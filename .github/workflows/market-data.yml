@@ -1,0 +1,67 @@
+name: Daily market data
+
+# Builds data/rs_stocks.csv, index_volume.csv, baskets.csv, groups.csv and meta.json
+# after the US close and commits them. Cron times are UTC.
+#   21:20 UTC = 4:20pm ET in winter (EST) / 5:20pm ET in summer (EDT)   first pass
+#   22:20 UTC = 5:20pm ET in winter        / 6:20pm ET in summer        second pass, settled volume
+#   12:20 UTC Tue-Sat = 7:20am / 8:20am ET next morning                   picks up late volume revisions
+# The close brief runs at 6:45pm ET, so at least one pass lands before it in both seasons.
+on:
+  schedule:
+    - cron: "20 21 * * 1-5"
+    - cron: "20 22 * * 1-5"
+    - cron: "20 12 * * 2-6"
+  workflow_dispatch:
+    inputs:
+      info_refresh:
+        description: "How many tickers' sector/industry/shares to refresh from Yahoo (default 200)"
+        required: false
+        default: "200"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install --quiet "pandas>=2.2" "numpy>=1.26" "curl_cffi>=0.7" "yfinance>=0.2.54"
+
+      - name: Build data files
+        id: build
+        continue-on-error: true
+        run: python build_market_data.py --info-refresh "${{ github.event.inputs.info_refresh || '200' }}"
+
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Market data $(jq -r '.session_date // "n/a"' data/meta.json) ($(date -u +%H:%MZ))"
+            for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 10; done
+          fi
+
+      - name: Fail the run if the build failed (GitHub emails you)
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "Build stage failed. Warnings:"
+          jq '.warnings' data/meta.json || true
+          exit 1
