@@ -852,316 +852,316 @@ BAND,Bandwidth Inc.,Technology,Software - Infrastructure,United States,EQUITY,30
 BANF,BancFirst Corporation,Financial Services,Banks - Regional,United States,EQUITY,33624724.0,23307986.0,0.0465,0.077,yahoo,2026-12-14
 BANFP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BANL,CBL International Limited,Energy,Oil & Gas Midstream,Malaysia,EQUITY,1485496.0,177821.0,0.0097,0.492,yahoo,2026-12-14
-BANR,,Financial Services,Banks - Regional,,,36442062.0,36442062.0,0.0517,0.038,fred_seed,2000-01-01
-BANX,,Financial Services,Asset Management,,,9688983.0,9688983.0,0.0015,-0.002,fred_seed,2000-01-01
-BAOS,,Communication Services,Advertising Agencies,,,33369815.0,33369815.0,0.0095,-0.778,fred_seed,2000-01-01
-BAP,,Financial Services,Banks - Regional,,,79419317.0,79419317.0,0.024,0.134,fred_seed,2000-01-01
-BAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BARK,,Consumer Cyclical,Specialty Retail,,,8911437.0,8911437.0,0.102299996,-0.181,fred_seed,2000-01-01
+BANR,Banner Corporation,Financial Services,Banks - Regional,United States,EQUITY,36442062.0,35631955.0,0.054899998,0.038,yahoo,2026-12-14
+BANX,ArrowMark Financial Corp.,Financial Services,Asset Management,United States,EQUITY,9688983.0,9688983.0,0.0016,-0.002,yahoo,2026-12-14
+BAOS,Baosheng Media Group Holdings Limited,Communication Services,Advertising Agencies,China,EQUITY,33369815.0,31357606.0,0.0084,-0.778,yahoo,2026-12-14
+BAP,Credicorp Ltd.,Financial Services,Banks - Regional,Peru,EQUITY,79419317.0,55385555.0,0.026600001,0.134,yahoo,2026-12-14
+BAR,GraniteShares Gold Trust,n/a,n/a,,ETF,,,,,yahoo,2026-12-14
+BARK,"BARK, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,8911437.0,6421849.0,0.107,-0.181,yahoo,2026-12-14
 BASE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BATL,,Energy,Oil & Gas E&P,,,59506510.0,59506510.0,0.0557,0.05,fred_seed,2000-01-01
-BATRA,,Communication Services,Entertainment,,,64499016.0,64499016.0,0.0525,0.042,fred_seed,2000-01-01
-BATRK,,Communication Services,Entertainment,,,64499016.0,64499016.0,0.0688,0.042,fred_seed,2000-01-01
-BAX,,Healthcare,Medical Instruments & Supplies,,,517348188.0,517348188.0,0.080299996,0.05,fred_seed,2000-01-01
+BATL,Battalion Oil Corporation,Energy,Oil & Gas E&P,United States,EQUITY,59506510.0,55308921.0,0.044299997,0.05,yahoo,2026-12-14
+BATRA,"Atlanta Braves Holdings, Inc.",Communication Services,Entertainment,United States,EQUITY,10318187.0,58639280.0,0.048800003,0.042,yahoo,2026-12-14
+BATRK,"Atlanta Braves Holdings, Inc.",Communication Services,Entertainment,United States,EQUITY,53203078.0,58639280.0,0.0692,0.042,yahoo,2026-12-14
+BAX,Baxter International Inc.,Healthcare,Medical Instruments & Supplies,United States,EQUITY,517348188.0,515511602.0,0.078,0.05,yahoo,2026-12-14
 BAYA,,n/a,n/a,,,2738292.0,2738292.0,,,fred_seed,2000-01-01
 BAYAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BAYAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BB,,Technology,Software - Infrastructure,,,587032279.0,587032279.0,0.056599997,0.26,fred_seed,2000-01-01
-BBAI,,Technology,Information Technology Services,,,481390957.0,481390957.0,0.265,0.315,fred_seed,2000-01-01
-BBAR,,Financial Services,Banks - Regional,,,204236693.0,204236693.0,0.0126,-0.025,fred_seed,2000-01-01
+BB,BlackBerry Limited,Technology,Software - Infrastructure,Canada,EQUITY,587032279.0,585746678.0,0.0531,0.26,yahoo,2026-12-14
+BBAI,"BigBear.ai Holdings, Inc.",Technology,Information Technology Services,United States,EQUITY,481390957.0,477222111.0,0.2644,0.315,yahoo,2026-12-14
+BBAR,Banco BBVA Argentina S.A.,Financial Services,Banks - Regional,Argentina,EQUITY,204236693.0,52985125.0,0.0201,-0.025,yahoo,2026-12-14
 BBBY,,n/a,n/a,,,95330379.0,95330379.0,,,fred_seed,2000-01-01
 BBBYW,,n/a,n/a,,,,,,0.28,fred_seed,2000-01-01
-BBCI,,Technology,Software - Infrastructure,,,27960384.0,27960384.0,0.05,,fred_seed,2000-01-01
+BBCI,Bradbury Capital Inc.,Technology,Software - Infrastructure,Malaysia,EQUITY,27960384.0,27960384.0,,,yahoo,2026-12-14
 BBCIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BBCP,,Industrials,Engineering & Construction,,,50393420.0,50393420.0,0.051599998,0.126,fred_seed,2000-01-01
+BBCP,"Concrete Pumping Holdings, Inc.",Industrials,Engineering & Construction,United States,EQUITY,50393420.0,21163221.0,0.0463,0.126,yahoo,2026-12-14
 BBCQ,,Financial Services,Shell Companies,,,38333333.0,38333333.0,0.0037,,fred_seed,2000-01-01
 BBCQU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BBCQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BBD,,Financial Services,Banks - Regional,,,11165377881.0,11165377881.0,0.0092,0.124,fred_seed,2000-01-01
-BBDC,,Financial Services,Asset Management,,,104706884.0,104706884.0,0.0249,-0.112,fred_seed,2000-01-01
-BBDO,,Financial Services,Banks - Regional,,,11165377881.0,11165377881.0,0.43,0.124,fred_seed,2000-01-01
-BBGI,,Communication Services,Broadcasting,,,2052751.0,2052751.0,0.17719999,-0.161,fred_seed,2000-01-01
-BBIO,,Healthcare,Biotechnology,,,194800782.0,194800782.0,0.1174,1.926,fred_seed,2000-01-01
-BBLG,,Healthcare,Biotechnology,,,3389057.0,3389057.0,0.056399997,,fred_seed,2000-01-01
+BBD,Banco Bradesco S.A.,Financial Services,Banks - Regional,Brazil,EQUITY,5574075304.0,7213453888.0,0.0082,0.124,yahoo,2026-12-14
+BBDC,"Barings BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,104706884.0,104706884.0,0.0292,-0.112,yahoo,2026-12-14
+BBDO,Banco Bradesco S.A.,Financial Services,Banks - Regional,Brazil,EQUITY,5591302577.0,7213453888.0,0.0001,0.124,yahoo,2026-12-14
+BBGI,"Beasley Broadcast Group, Inc.",Communication Services,Broadcasting,United States,EQUITY,1219614.0,705120.0,0.2026,-0.161,yahoo,2026-12-14
+BBIO,"BridgeBio Pharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,194800782.0,163057995.0,0.11399999,1.926,yahoo,2026-12-14
+BBLG,Bone Biologics Corporation,Healthcare,Biotechnology,United States,EQUITY,3389057.0,3098378.0,0.0217,,yahoo,2026-12-14
 BBLGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BBN,,Financial Services,Asset Management,,,61792514.0,61792514.0,0.0011,,fred_seed,2000-01-01
-BBNX,,Healthcare,Medical Devices,,,54367067.0,54367067.0,0.1018,0.303,fred_seed,2000-01-01
-BBOT,,Healthcare,Biotechnology,,,80251267.0,80251267.0,0.1095,,fred_seed,2000-01-01
-BBSI,,Industrials,Staffing & Employment Services,,,23964307.0,23964307.0,0.0563,0.047,fred_seed,2000-01-01
-BBT,,Financial Services,Banks - Regional,,,83303360.0,83303360.0,0.0514,0.772,fred_seed,2000-01-01
-BBTX,,Healthcare,Biotechnology,,,50942430.0,50942430.0,1.34,,fred_seed,2000-01-01
+BBN,BlackRock Taxable Municipal Bond Trust,Financial Services,Asset Management,United States,EQUITY,61792514.0,61792514.0,0.0011,,yahoo,2026-12-14
+BBNX,"Beta Bionics, Inc.",Healthcare,Medical Devices,United States,EQUITY,54367067.0,45568301.0,0.101,0.303,yahoo,2026-12-14
+BBOT,"BridgeBio Oncology Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,80251267.0,40776471.0,0.1154,,yahoo,2026-12-14
+BBSI,"Barrett Business Services, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,23964307.0,22932404.0,0.0683,0.047,yahoo,2026-12-14
+BBT,Beacon Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,83303360.0,81508412.0,0.0552,0.772,yahoo,2026-12-14
+BBTX,"Bambusa Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,51974723.0,4769729.0,0.0304,,yahoo,2026-12-14
 BBU,,n/a,n/a,,,88675931.0,88675931.0,,,fred_seed,2000-01-01
-BBUC,,Industrials,Conglomerates,,,204903215.0,204903215.0,0.0495,0.011,fred_seed,2000-01-01
-BBVA,,Financial Services,Banks - Diversified,,,5470660457.0,5470660457.0,0.0002,0.184,fred_seed,2000-01-01
-BBW,,Consumer Cyclical,Specialty Retail,,,12319335.0,12319335.0,0.25129998,-0.083,fred_seed,2000-01-01
-BBWI,,Consumer Cyclical,Specialty Retail,,,197824759.0,197824759.0,0.0795,-0.011,fred_seed,2000-01-01
-BBY,,Consumer Cyclical,Specialty Retail,,,208672334.0,208672334.0,0.0932,0.058,fred_seed,2000-01-01
-BC,,Consumer Cyclical,Recreational Vehicles,,,64229421.0,64229421.0,0.0,0.069,fred_seed,2000-01-01
+BBUC,Brookfield Business Corporation,Industrials,Conglomerates,Bermuda,EQUITY,204903207.0,44359496.0,0.0671,0.011,yahoo,2026-12-14
+BBVA,"Banco Bilbao Vizcaya Argentaria, S.A.",Financial Services,Banks - Diversified,Spain,EQUITY,5450212398.0,5426383181.0,0.00029999999,0.184,yahoo,2026-12-14
+BBW,"Build-A-Bear Workshop, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,11982234.0,11079117.0,0.2866,-0.083,yahoo,2026-12-14
+BBWI,"Bath & Body Works, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,197824759.0,196948395.0,0.0875,-0.011,yahoo,2026-12-14
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,208672334.0,195776384.0,0.0954,0.058,yahoo,2026-12-14
+BC,Brunswick Corporation,Consumer Cyclical,Recreational Vehicles,United States,EQUITY,64229421.0,59471948.0,0.0,0.069,yahoo,2026-12-14
 BCAB,,Healthcare,Biotechnology,,,1666100.0,1666100.0,0.0,,fred_seed,2000-01-01
-BCAL,,Financial Services,Banks - Regional,,,31845770.0,31845770.0,0.0276,-0.052,fred_seed,2000-01-01
+BCAL,California BanCorp,Financial Services,Banks - Regional,United States,EQUITY,31845770.0,24700216.0,0.0275,-0.052,yahoo,2026-12-14
 BCAN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BCAR,,n/a,n/a,,,41200000.0,41200000.0,,,fred_seed,2000-01-01
 BCARU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BCARW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BCAT,,Financial Services,Asset Management,,,107021348.0,107021348.0,1.06,,fred_seed,2000-01-01
-BCAX,,Healthcare,Biotechnology,,,66387197.0,66387197.0,0.2245,,fred_seed,2000-01-01
-BCBP,,Financial Services,Banks - Regional,,,30751822.0,30751822.0,0.0537,,fred_seed,2000-01-01
-BCC,,Basic Materials,Lumber & Wood Production,,,34802781.0,34802781.0,0.0672,0.081,fred_seed,2000-01-01
-BCCQ,,Financial Services,Shell Companies,,,46000000.0,46000000.0,0.02,,fred_seed,2000-01-01
+BCAT,BlackRock Capital Allocation Term Trust,Financial Services,Asset Management,United States,EQUITY,107021348.0,107021348.0,,,yahoo,2026-12-14
+BCAX,Bicara Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,66387197.0,36939164.0,0.2034,,yahoo,2026-12-14
+BCBP,"BCB Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,30751822.0,24743839.0,0.0622,,yahoo,2026-12-14
+BCC,Boise Cascade Company,Basic Materials,Lumber & Wood Production,United States,EQUITY,34802781.0,34351737.0,0.0591,0.081,yahoo,2026-12-14
+BCCQ,Bleichroeder Acquisition Corp. III,Financial Services,Shell Companies,United States,EQUITY,34500000.0,46000000.0,0.0001,,yahoo,2026-12-14
 BCCQU,,Financial Services,Shell Companies,,,,,1.63,,fred_seed,2000-01-01
 BCCQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BCDA,,Healthcare,Biotechnology,,,15138782.0,15138782.0,0.042600002,,fred_seed,2000-01-01
-BCE,,Communication Services,Telecom Services,,,932525817.0,932525817.0,4.99,0.022,fred_seed,2000-01-01
-BCG,,Financial Services,Asset Management,,,17060131.0,17060131.0,0.0011,0.096,fred_seed,2000-01-01
+BCDA,"BioCardia, Inc.",Healthcare,Biotechnology,United States,EQUITY,15138782.0,12300563.0,0.0466,,yahoo,2026-12-14
+BCE,BCE Inc.,Communication Services,Telecom Services,Canada,EQUITY,932525817.0,931453412.0,,0.022,yahoo,2026-12-14
+BCG,"Binah Capital Group, Inc.",Financial Services,Asset Management,United States,EQUITY,17060131.0,3183932.0,0.0069999998,0.096,yahoo,2026-12-14
 BCGWW,,n/a,n/a,,,,,,0.096,fred_seed,2000-01-01
-BCH,,Financial Services,Banks - Regional,,,505085406.0,505085406.0,0.0052,0.008,fred_seed,2000-01-01
-BCHT,,Industrials,Pollution & Treatment Controls,,,26137879.0,26137879.0,0.0011999999,-0.252,fred_seed,2000-01-01
-BCIC,,Financial Services,Asset Management,,,12389802.0,12389802.0,0.0177,-0.267,fred_seed,2000-01-01
+BCH,Banco de Chile,Financial Services,Banks - Regional,Chile,EQUITY,505085406.0,189103976.0,0.0055,0.008,yahoo,2026-12-14
+BCHT,Birchtech Corp.,Industrials,Pollution & Treatment Controls,United States,EQUITY,26137879.0,18236921.0,0.0008,-0.252,yahoo,2026-12-14
+BCIC,BCP Investment Corp.,Financial Services,Asset Management,United States,EQUITY,12389802.0,12389802.0,0.0275,-0.267,yahoo,2026-12-14
 BCLI,,Healthcare,Biotechnology,,,14259377.0,14259377.0,0.060500003,,fred_seed,2000-01-01
-BCML,,Financial Services,Banks - Regional,,,10920117.0,10920117.0,0.0128999995,-0.166,fred_seed,2000-01-01
-BCO,,Industrials,Security & Protection Services,,,41200799.0,41200799.0,0.1783,0.03,fred_seed,2000-01-01
+BCML,BayCom Corp,Financial Services,Banks - Regional,United States,EQUITY,10920117.0,10110975.0,0.0149,-0.166,yahoo,2026-12-14
+BCO,The Brink's Company,Industrials,Security & Protection Services,United States,EQUITY,41200799.0,40756654.0,0.1703,0.03,yahoo,2026-12-14
 BCOV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BCOW,,Financial Services,Banks - Regional,,,5144445.0,5144445.0,0.0047,1.168,fred_seed,2000-01-01
-BCPC,,Basic Materials,Specialty Chemicals,,,31777324.0,31777324.0,0.023,0.086,fred_seed,2000-01-01
-BCRX,,Healthcare,Drug Manufacturers - Specialty & Generic,,,257299269.0,257299269.0,0.1037,0.131,fred_seed,2000-01-01
-BCS,,Financial Services,Banks - Diversified,,,3311593172.0,3311593172.0,0.96,0.049,fred_seed,2000-01-01
-BCSF,,Financial Services,Asset Management,,,64868507.0,64868507.0,0.028399998,-0.109,fred_seed,2000-01-01
-BCSS,,Financial Services,Shell Companies,,,58400000.0,58400000.0,0.0001,,fred_seed,2000-01-01
-BCTX,,Healthcare,Biotechnology,,,8760286.0,8760286.0,0.090100005,,fred_seed,2000-01-01
+BCPC,Balchem Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,31777324.0,31567911.0,0.0248,0.086,yahoo,2026-12-14
+BCRX,"BioCryst Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,257299269.0,239504452.0,0.1073,0.131,yahoo,2026-12-14
+BCS,Barclays PLC,Financial Services,Banks - Diversified,United Kingdom,EQUITY,3308237767.0,3176888525.0,,0.049,yahoo,2026-12-14
+BCSF,"Bain Capital Specialty Finance, Inc.",Financial Services,Asset Management,United States,EQUITY,64868507.0,64868507.0,0.0276,-0.109,yahoo,2026-12-14
+BCSS,Bain Capital GSS Investment Corp.,Financial Services,Shell Companies,United States,EQUITY,46900000.0,34967000.0,0.0001,,yahoo,2026-12-14
+BCTX,BriaCell Therapeutics Corp.,Healthcare,Biotechnology,Canada,EQUITY,11960286.0,8613533.0,0.0942,,yahoo,2026-12-14
 BCTXL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BCTXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BCTXZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BCV,,Financial Services,Asset Management,,,5482296.0,5482296.0,0.0,-0.293,fred_seed,2000-01-01
-BCX,,Financial Services,Asset Management,,,76238090.0,76238090.0,0.00059999997,,fred_seed,2000-01-01
-BCYC,,Healthcare,Biotechnology,,,70093761.0,70093761.0,0.1113,1.902,fred_seed,2000-01-01
-BDAI,,Technology,Information Technology Services,,,12991860.0,12991860.0,0.0094,0.653,fred_seed,2000-01-01
-BDC,,Technology,Communication Equipment,,,39100023.0,39100023.0,0.16459998,0.383,fred_seed,2000-01-01
-BDCI,,Financial Services,Shell Companies,,,34746667.0,34746667.0,0.01,,fred_seed,2000-01-01
+BCV,Bancroft Fund Ltd.,Financial Services,Asset Management,United States,EQUITY,5482296.0,5482296.0,0.00029999999,-0.351,yahoo,2026-12-14
+BCX,Blackrock Resources & Commodities Strategy Trust,Financial Services,Asset Management,United States,EQUITY,76238090.0,76238090.0,0.0002,,yahoo,2026-12-14
+BCYC,Bicycle Therapeutics plc,Healthcare,Biotechnology,United Kingdom,EQUITY,50655817.0,7759379.0,0.1164,1.902,yahoo,2026-12-14
+BDAI,"Biddance AI Systems, Inc.",Technology,Information Technology Services,China,EQUITY,4799860.0,795330.0,0.0042,0.653,yahoo,2026-12-14
+BDC,Belden Inc.,Technology,Communication Equipment,United States,EQUITY,39100023.0,38373936.0,0.1694,0.383,yahoo,2026-12-14
+BDCI,BTC Development Corp.,Financial Services,Shell Companies,United States,EQUITY,26060000.0,23589165.0,0.0001,,yahoo,2026-12-14
 BDCIU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 BDCIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BDCZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BDJ,,Financial Services,Asset Management,,,176944689.0,176944689.0,0.0013,-0.198,fred_seed,2000-01-01
-BDL,,Consumer Cyclical,Restaurants,,,1858647.0,1858647.0,0.0161,0.083,fred_seed,2000-01-01
-BDMD,,Healthcare,Medical Devices,,,56518768.0,56518768.0,0.0589,0.246,fred_seed,2000-01-01
+BDCZ,UBS ETRACS Wells Fargo Business Development Company Index ETN,n/a,n/a,,ETF,,,,,yahoo,2026-12-14
+BDJ,BlackRock Enhanced Equity Dividend Trust,Financial Services,Asset Management,United States,EQUITY,176944689.0,176944689.0,0.0018000001,-0.198,yahoo,2026-12-14
+BDL,"Flanigan's Enterprises, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,1858647.0,528190.0,0.0188,0.083,yahoo,2026-12-14
+BDMD,Baird Medical Investment Holdings Limited,Healthcare,Medical Devices,China,EQUITY,56518768.0,6502242.0,0.0497,0.246,yahoo,2026-12-14
 BDMDW,,n/a,n/a,,,,,,0.246,fred_seed,2000-01-01
-BDN,,Real Estate,REIT - Office,,,170045584.0,170045584.0,0.0446,0.078,fred_seed,2000-01-01
-BDRX,,Healthcare,Biotechnology,,,524240.0,524240.0,0.0057,,fred_seed,2000-01-01
-BDSX,,Healthcare,Diagnostics & Research,,,11088511.0,11088511.0,0.0544,0.104,fred_seed,2000-01-01
-BDTX,,Healthcare,Biotechnology,,,57468255.0,57468255.0,0.1537,,fred_seed,2000-01-01
-BDX,,Healthcare,Medical Instruments & Supplies,,,271102845.0,271102845.0,0.036199998,0.054,fred_seed,2000-01-01
-BE,,Industrials,Electrical Equipment & Parts,,,295656689.0,295656689.0,0.080299996,1.381,fred_seed,2000-01-01
-BEAG,,Financial Services,Shell Companies,,,15920975.0,15920975.0,0.0095999995,,fred_seed,2000-01-01
+BDN,Brandywine Realty Trust,Real Estate,REIT - Office,United States,EQUITY,170045584.0,162034737.0,0.0512,0.078,yahoo,2026-12-14
+BDRX,Biodexa Pharmaceuticals Plc,Healthcare,Biotechnology,United Kingdom,EQUITY,524240.0,91259.0,0.0150999995,,yahoo,2026-12-14
+BDSX,"Biodesix, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,11088511.0,5323261.0,0.0661,0.104,yahoo,2026-12-14
+BDTX,"Black Diamond Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,57468255.0,52631727.0,0.1258,,yahoo,2026-12-14
+BDX,"Becton, Dickinson and Company",Healthcare,Medical Instruments & Supplies,United States,EQUITY,271102845.0,270316647.0,0.030299999,0.054,yahoo,2026-12-14
+BE,Bloom Energy Corporation,Industrials,Electrical Equipment & Parts,United States,EQUITY,295656689.0,290293477.0,0.0954,1.381,yahoo,2026-12-14
+BEAG,Bold Eagle Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,15920974.0,7434936.0,0.0097,,yahoo,2026-12-14
 BEAGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BEAGU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-BEAM,,Healthcare,Biotechnology,,,103495644.0,103495644.0,0.3953,-0.968,fred_seed,2000-01-01
-BEAT,,Healthcare,Health Information Services,,,63312796.0,63312796.0,0.0533,,fred_seed,2000-01-01
+BEAM,Beam Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,103495644.0,88033351.0,0.3557,-0.968,yahoo,2026-12-14
+BEAT,"HeartBeam, Inc.",Healthcare,Health Information Services,United States,EQUITY,63312796.0,50634409.0,0.0458,,yahoo,2026-12-14
 BEATW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BEBE,,Financial Services,Shell Companies,,,20000000.0,20000000.0,0.0,,fred_seed,2000-01-01
+BEBE,TGE Value Creative Solutions Corp,Financial Services,Shell Companies,France,EQUITY,15000000.0,12974000.0,0.0,,yahoo,2026-12-14
 BECN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BEDU,,n/a,n/a,,,29726205.0,29726205.0,,,fred_seed,2000-01-01
-BEEM,,Technology,Solar,,,24120334.0,24120334.0,0.082100004,0.151,fred_seed,2000-01-01
-BEEP,,Industrials,Infrastructure Operations,,,41300000.0,41300000.0,0.0056,0.055,fred_seed,2000-01-01
-BEKE,,Real Estate,Real Estate Services,,,1094899848.0,1094899848.0,0.056700002,-0.089,fred_seed,2000-01-01
-BELFA,,Technology,Electronic Components,,,14440102.0,14440102.0,0.091000006,0.232,fred_seed,2000-01-01
-BELFB,,Technology,Electronic Components,,,14440102.0,14440102.0,0.0719,0.232,fred_seed,2000-01-01
-BEN,,Financial Services,Asset Management,,,512500000.0,512500000.0,0.041100003,0.039,fred_seed,2000-01-01
-BENF,,Financial Services,Asset Management,,,19176656.0,19176656.0,0.0431,,fred_seed,2000-01-01
+BEEM,Beam Global,Technology,Solar,United States,EQUITY,24120334.0,23426392.0,0.0854,0.151,yahoo,2026-12-14
+BEEP,Mobile Infrastructure Corporation,Industrials,Infrastructure Operations,United States,EQUITY,41300000.0,11220332.0,0.005,0.055,yahoo,2026-12-14
+BEKE,KE Holdings Inc.,Real Estate,Real Estate Services,China,EQUITY,1050183740.0,618791676.0,0.0519,-0.089,yahoo,2026-12-14
+BELFA,Bel Fuse Inc.,Technology,Electronic Components,United States,EQUITY,2115263.0,13758096.0,0.098500006,0.232,yahoo,2026-12-14
+BELFB,Bel Fuse Inc.,Technology,Electronic Components,United States,EQUITY,12324839.0,13758096.0,0.0683,0.232,yahoo,2026-12-14
+BEN,Franklin Templeton Inc.,Financial Services,Asset Management,United States,EQUITY,512500000.0,294426133.0,0.0369,0.039,yahoo,2026-12-14
+BENF,Beneficient,Financial Services,Asset Management,United States,EQUITY,19146748.0,5035023.0,0.2161,,yahoo,2026-12-14
 BENFW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BEP,,Utilities,Utilities - Renewable,,,302782274.0,302782274.0,0.0069,0.115,fred_seed,2000-01-01
-BEPC,,Utilities,Utilities - Renewable,,,185642921.0,185642921.0,7.5,0.228,fred_seed,2000-01-01
+BEPC,Brookfield Renewable Corporation,Utilities,Utilities - Renewable,United States,EQUITY,150879577.0,137361496.0,,0.228,yahoo,2026-12-14
 BEPH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BEPI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BEPJ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BERY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BESS,,Utilities,Utilities - Renewable,,,7397573.0,7397573.0,0.05,,fred_seed,2000-01-01
+BESS,Bimergen Energy Corporation,Utilities,Utilities - Renewable,United States,EQUITY,7397573.0,4161357.0,0.0511,,yahoo,2026-12-14
 BEST,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BETA,,Industrials,Aerospace & Defense,,,234963092.0,234963092.0,0.082200006,0.982,fred_seed,2000-01-01
-BETR,,Financial Services,Mortgage Finance,,,19044987.0,19044987.0,0.4902,0.086,fred_seed,2000-01-01
+BETA,"BETA Technologies, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,226461608.0,126339655.0,0.0925,0.982,yahoo,2026-12-14
+BETR,Better Home & Finance Holding Company,Financial Services,Mortgage Finance,United States,EQUITY,13361270.0,8517680.0,0.5094,0.086,yahoo,2026-12-14
 BETRW,,n/a,n/a,,,,,,0.086,fred_seed,2000-01-01
 BF-B,,Consumer Defensive,Beverages - Wineries & Distilleries,,,458864265.0,458864265.0,0.11,-0.02,fred_seed,2000-01-01
 BF.A,Brown-Forman Corporation,Consumer Defensive,Beverages - Wineries & Distilleries,United States,EQUITY,168480849.0,318598636.0,0.0139,-0.02,yahoo,2026-12-12
 BF.B,Brown-Forman Corporation,Consumer Defensive,Beverages - Wineries & Distilleries,United States,EQUITY,290383416.0,318598636.0,0.11,-0.02,yahoo,2026-12-12
-BFAM,,Consumer Cyclical,Personal Services,,,47931035.0,47931035.0,0.0598,0.048,fred_seed,2000-01-01
-BFC,,Financial Services,Banks - Regional,,,11045182.0,11045182.0,0.0592,0.483,fred_seed,2000-01-01
-BFH,,Financial Services,Credit Services,,,37961242.0,37961242.0,0.0001,0.036,fred_seed,2000-01-01
+BFAM,Bright Horizons Family Solutions Inc.,Consumer Cyclical,Personal Services,United States,EQUITY,47931035.0,41689456.0,0.0572,0.048,yahoo,2026-12-14
+BFC,Bank First Corporation,Financial Services,Banks - Regional,United States,EQUITY,12445182.0,9887868.0,0.0637,0.483,yahoo,2026-12-14
+BFH,"Bread Financial Holdings, Inc.",Financial Services,Credit Services,United States,EQUITY,37961242.0,37378537.0,0.0018000001,0.036,yahoo,2026-12-14
 BFIN,,Financial Services,Banks - Regional,,,12460678.0,12460678.0,0.0308,0.075,fred_seed,2000-01-01
 BFK,,n/a,n/a,,,43854837.0,43854837.0,,,fred_seed,2000-01-01
 BFLR,,Communication Services,Telecom Services,,,97806304.0,97806304.0,0.0598,-0.968,fred_seed,2000-01-01
-BFLY,,Healthcare,Medical Devices,,,267461933.0,267461933.0,0.17,0.517,fred_seed,2000-01-01
-BFRG,,Healthcare,Health Information Services,,,1880000.0,1880000.0,0.036199998,-0.238,fred_seed,2000-01-01
+BFLY,"Butterfly Network, Inc.",Healthcare,Medical Devices,United States,EQUITY,246034996.0,223956575.0,0.1712,0.517,yahoo,2026-12-14
+BFRG,"Bullfrog AI Holdings, Inc.",Healthcare,Health Information Services,United States,EQUITY,1880000.0,1613735.0,0.0293,-0.238,yahoo,2026-12-14
 BFRGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BFRI,,Healthcare,Drug Manufacturers - Specialty & Generic,,,17949000.0,17949000.0,0.012,0.298,fred_seed,2000-01-01
+BFRI,Biofrontera Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,17949000.0,12902818.0,0.0034,0.298,yahoo,2026-12-14
 BFRIW,,n/a,n/a,,,,,,0.329,fred_seed,2000-01-01
-BFS,,Real Estate,REIT - Retail,,,24834068.0,24834068.0,0.00059999997,0.089,fred_seed,2000-01-01
-BFST,,Financial Services,Banks - Regional,,,32240101.0,32240101.0,0.0373,0.173,fred_seed,2000-01-01
+BFS,"Saul Centers, Inc.",Real Estate,REIT - Retail,United States,EQUITY,24834068.0,13856417.0,0.00090000004,0.089,yahoo,2026-12-14
+BFST,"Business First Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,32240101.0,30629708.0,0.033299997,0.173,yahoo,2026-12-14
 BFZ,,n/a,n/a,,,30063646.0,30063646.0,,,fred_seed,2000-01-01
-BG,,Consumer Defensive,Farm Products,,,192142343.0,192142343.0,0.063,0.074,fred_seed,2000-01-01
-BGB,,Financial Services,Asset Management,,,44678740.0,44678740.0,0.005,,fred_seed,2000-01-01
-BGC,,Financial Services,Capital Markets,,,470573722.0,470573722.0,0.030299999,0.138,fred_seed,2000-01-01
-BGDE,,Financial Services,Capital Markets,,,6419242.0,6419242.0,0.0335,-0.343,fred_seed,2000-01-01
+BG,Bunge Global SA,Consumer Defensive,Farm Products,United States,EQUITY,192142343.0,130940224.0,0.069,0.074,yahoo,2026-12-14
+BGB,Blackstone Strategic Credit 2027 Term Fund,Financial Services,Asset Management,United States,EQUITY,44678740.0,44678740.0,0.0039,,yahoo,2026-12-14
+BGC,"BGC Group, Inc.",Financial Services,Capital Markets,United States,EQUITY,361120769.0,332545038.0,0.0335,0.138,yahoo,2026-12-14
+BGDE,"Big Digital Energy, Inc.",Financial Services,Capital Markets,United States,EQUITY,6419242.0,3675465.0,0.042,-0.343,yahoo,2026-12-14
 BGFV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BGH,,Financial Services,Asset Management,,,20082411.0,20082411.0,0.0013,,fred_seed,2000-01-01
+BGH,Barings Global Short Duration High Yield Fund,Financial Services,Asset Management,United States,EQUITY,20082411.0,20082411.0,0.0013,,yahoo,2026-12-14
 BGI,,n/a,n/a,,,19705275.0,19705275.0,,,fred_seed,2000-01-01
-BGIN,,Technology,Computer Hardware,,,113135941.0,113135941.0,0.0127,-0.845,fred_seed,2000-01-01
-BGL,,Basic Materials,Gold,,,45527953.0,45527953.0,0.0339,,fred_seed,2000-01-01
-BGLC,,Basic Materials,Specialty Chemicals,,,3493442.0,3493442.0,0.0018000001,-0.981,fred_seed,2000-01-01
+BGIN,Bgin Blockchain Limited,Technology,Computer Hardware,Singapore,EQUITY,90581566.0,43350299.0,0.0817,-0.845,yahoo,2026-12-14
+BGL,Blue Gold Limited,Basic Materials,Gold,Cayman Islands,EQUITY,45527953.0,23600738.0,0.024600001,,yahoo,2026-12-14
+BGLC,BioNexus Gene Lab Corp.,Basic Materials,Specialty Chemicals,Malaysia,EQUITY,3493442.0,1722477.0,0.1185,-0.981,yahoo,2026-12-14
 BGLWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BGM,,Healthcare,Drug Manufacturers - Specialty & Generic,,,13354111.0,13354111.0,0.0008,0.698,fred_seed,2000-01-01
-BGMS,,Industrials,Building Products & Equipment,,,6622794.0,6622794.0,0.00029999999,4.605,fred_seed,2000-01-01
+BGM,BGM Group Ltd.,Healthcare,Drug Manufacturers - Specialty & Generic,China,EQUITY,12687445.0,4634328.0,0.00059999997,0.698,yahoo,2026-12-14
+BGMS,"Bio Green Med Solution, Inc.",Industrials,Building Products & Equipment,Malaysia,EQUITY,6622794.0,5310620.0,0.0077,4.605,yahoo,2026-12-14
 BGMSP,,Industrials,Building Products & Equipment,,,,,0.0,4.605,fred_seed,2000-01-01
 BGNE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BGR,,Financial Services,Asset Management,,,25456171.0,25456171.0,0.001,-0.058,fred_seed,2000-01-01
-BGS,,Consumer Defensive,Packaged Foods,,,81140774.0,81140774.0,0.1683,0.047,fred_seed,2000-01-01
-BGSF,,Industrials,Staffing & Employment Services,,,10633699.0,10633699.0,0.0031,-0.066,fred_seed,2000-01-01
-BGSI,,Consumer Cyclical,Auto & Truck Dealerships,,,27669413.0,27669413.0,7.16,0.282,fred_seed,2000-01-01
-BGT,,Financial Services,Asset Management,,,29824720.0,29824720.0,0.0034999999,-0.079,fred_seed,2000-01-01
-BGX,,Financial Services,Asset Management,,,12708275.0,12708275.0,0.0084,,fred_seed,2000-01-01
-BGY,,Financial Services,Asset Management,,,90614455.0,90614455.0,0.002,-0.037,fred_seed,2000-01-01
-BH,,Consumer Cyclical,Restaurants,,,3301055.0,3301055.0,0.1399,0.124,fred_seed,2000-01-01
+BGR,BlackRock Energy and Resources Trust,Financial Services,Asset Management,United States,EQUITY,25456171.0,25456171.0,0.0016,-0.058,yahoo,2026-12-14
+BGS,"B&G Foods, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,81140774.0,76885752.0,0.1445,0.047,yahoo,2026-12-14
+BGSF,"BGSF, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,10633699.0,9194641.0,0.0022,-0.066,yahoo,2026-12-14
+BGSI,Boyd Group Services Inc.,Consumer Cyclical,Auto & Truck Dealerships,Canada,EQUITY,27669413.0,27617671.0,,0.282,yahoo,2026-12-14
+BGT,BlackRock Floating Rate Income Trust,Financial Services,Asset Management,United States,EQUITY,29824720.0,29824720.0,0.0008,-0.079,yahoo,2026-12-14
+BGX,Blackstone Long-Short Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,12708275.0,12708275.0,0.0057,,yahoo,2026-12-14
+BGY,BlackRock Enhanced International Dividend Trust,Financial Services,Asset Management,United States,EQUITY,90614455.0,90614455.0,0.0018000001,-0.037,yahoo,2026-12-14
+BH,Biglari Holdings Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,2208995.0,194412.0,0.1504,0.124,yahoo,2026-12-14
 BH.A,Biglari Holdings Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,218412.0,194412.0,0.1666,0.124,yahoo,2026-12-12
-BHAI,,Financial Services,Shell Companies,,,13908333.0,13908333.0,,,fred_seed,2000-01-01
+BHAI,Bhav Acquisition Corp II,Financial Services,Shell Companies,United States,EQUITY,13908333.0,13908333.0,,,yahoo,2026-12-14
 BHAIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BHAIU,,Financial Services,Shell Companies,,,,,0.01,,fred_seed,2000-01-01
 BHAT,,n/a,n/a,,,3098241.0,3098241.0,,,fred_seed,2000-01-01
-BHAV,,Financial Services,Shell Companies,,,14033333.0,14033333.0,0.0007,,fred_seed,2000-01-01
+BHAV,BHAV Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,10700000.0,7824986.0,0.00059999997,,yahoo,2026-12-14
 BHAVR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BHAVU,,Financial Services,Shell Companies,,,,,0.48,,fred_seed,2000-01-01
-BHB,,Financial Services,Banks - Regional,,,16766080.0,16766080.0,0.0291,0.175,fred_seed,2000-01-01
-BHC,,Healthcare,Drug Manufacturers - Specialty & Generic,,,374266716.0,374266716.0,0.026600001,0.097,fred_seed,2000-01-01
-BHE,,Technology,Electronic Components,,,35765341.0,35765341.0,0.0631,0.191,fred_seed,2000-01-01
-BHF,,Financial Services,Insurance - Life,,,57512254.0,57512254.0,0.1451,-0.527,fred_seed,2000-01-01
+BHB,Bar Harbor Bankshares,Financial Services,Banks - Regional,United States,EQUITY,16766080.0,16203243.0,0.0251,0.175,yahoo,2026-12-14
+BHC,Bausch Health Companies Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,374266716.0,260848930.0,0.024300002,0.097,yahoo,2026-12-14
+BHE,"Benchmark Electronics, Inc.",Technology,Electronic Components,United States,EQUITY,35765341.0,35012123.0,0.0689,0.191,yahoo,2026-12-14
+BHF,"Brighthouse Financial, Inc.",Financial Services,Insurance - Life,United States,EQUITY,57512254.0,56659922.0,0.1385,-0.527,yahoo,2026-12-14
 BHFAL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BHFAM,,Financial Services,Insurance - Life,,,,,2.03,-0.527,fred_seed,2000-01-01
 BHFAN,,Financial Services,Insurance - Life,,,,,0.33,-0.527,fred_seed,2000-01-01
 BHFAO,,Financial Services,Insurance - Life,,,,,0.2,-0.527,fred_seed,2000-01-01
 BHFAP,,Financial Services,Insurance - Life,,,,,0.44,-0.527,fred_seed,2000-01-01
 BHIL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BHK,,Financial Services,Asset Management,,,72224224.0,72224224.0,0.005,0.173,fred_seed,2000-01-01
+BHK,BlackRock Core Bond Trust,Financial Services,Asset Management,United States,EQUITY,72224224.0,72224224.0,0.0049,0.173,yahoo,2026-12-14
 BHLB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BHM,,Real Estate,REIT - Residential,,,4107914.0,4107914.0,0.0038,0.17,fred_seed,2000-01-01
-BHP,,Basic Materials,Other Industrial Metals & Mining,,,2541476901.0,2541476901.0,0.0064999997,0.183,fred_seed,2000-01-01
-BHR,,Real Estate,REIT - Hotel & Motel,,,68679318.0,68679318.0,0.0359,-0.292,fred_seed,2000-01-01
-BHRB,,Financial Services,Banks - Regional,,,20193681.0,20193681.0,0.045100003,0.403,fred_seed,2000-01-01
-BHST,,Consumer Defensive,Packaged Foods,,,22667842.0,22667842.0,0.0042,-0.132,fred_seed,2000-01-01
-BHV,,Financial Services,Asset Management,,,1588357.0,1588357.0,0.0043,-0.025,fred_seed,2000-01-01
-BHVN,,Healthcare,Biotechnology,,,151058781.0,151058781.0,0.1412,,fred_seed,2000-01-01
-BIAF,,Healthcare,Diagnostics & Research,,,1820006.0,1820006.0,0.037100002,-0.26,fred_seed,2000-01-01
+BHM,"Bluerock Homes Trust, Inc.",Real Estate,REIT - Residential,United States,EQUITY,4099425.0,3192178.0,0.003,0.17,yahoo,2026-12-14
+BHP,BHP Group Limited,Basic Materials,Other Industrial Metals & Mining,Australia,EQUITY,2541476901.0,2477671745.0,0.0077,0.183,yahoo,2026-12-14
+BHR,Braemar Hotels & Resorts Inc.,Real Estate,REIT - Hotel & Motel,United States,EQUITY,68679318.0,52190101.0,0.0341,-0.292,yahoo,2026-12-14
+BHRB,Burke & Herbert Financial Services Corp.,Financial Services,Banks - Regional,United States,EQUITY,20193681.0,17331631.0,0.0434,0.403,yahoo,2026-12-14
+BHST,BioHarvest Sciences Inc. Common Stock,Consumer Defensive,Packaged Foods,Canada,EQUITY,22667842.0,19312822.0,0.0042,-0.132,yahoo,2026-12-14
+BHV,BlackRock Virginia Municipal Bond Trust,Financial Services,Asset Management,United States,EQUITY,1588357.0,1588357.0,0.0073,-0.025,yahoo,2026-12-14
+BHVN,Biohaven Ltd.,Healthcare,Biotechnology,United States,EQUITY,151058781.0,116588678.0,0.16299999,,yahoo,2026-12-14
+BIAF,"bioAffinity Technologies, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,1820006.0,1734768.0,0.0077,-0.26,yahoo,2026-12-14
 BIAFW,,n/a,n/a,,,,,,-0.26,fred_seed,2000-01-01
-BID,,Financial Services,Shell Companies,,,19276667.0,19276667.0,0.05,,fred_seed,2000-01-01
-BIDU,,Communication Services,Internet Content & Information,,,339954723.0,339954723.0,0.0388,-0.012,fred_seed,2000-01-01
+BID,Tribeca Strategic Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,14610000.0,11960015.0,0.0001,,yahoo,2026-12-14
+BIDU,"Baidu, Inc.",Communication Services,Internet Content & Information,China,EQUITY,274312914.0,270506820.0,0.0383,-0.012,yahoo,2026-12-14
 BIDWR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BIDWU,,Financial Services,Shell Companies,,,,,8.94,,fred_seed,2000-01-01
 BIGC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BIGZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BIIB,,Healthcare,Drug Manufacturers - General,,,147820223.0,147820223.0,0.0401,0.106,fred_seed,2000-01-01
-BIII,,Financial Services,Shell Companies,,,23000000.0,23000000.0,0.0001,,fred_seed,2000-01-01
-BILI,,Communication Services,Internet Content & Information,,,399751168.0,399751168.0,0.0764,0.082,fred_seed,2000-01-01
-BILL,,Technology,Software - Application,,,86047711.0,86047711.0,0.17709999,0.125,fred_seed,2000-01-01
-BIO,,Healthcare,Medical Devices,,,26892945.0,26892945.0,0.0596,0.005,fred_seed,2000-01-01
+BIIB,Biogen Inc.,Healthcare,Drug Manufacturers - General,United States,EQUITY,147820223.0,147286592.0,0.0388,0.106,yahoo,2026-12-14
+BIII,Black Spade Acquisition III Co,Financial Services,Shell Companies,Hong Kong,EQUITY,17250000.0,15324900.0,0.0,,yahoo,2026-12-14
+BILI,Bilibili Inc.,Communication Services,Internet Content & Information,China,EQUITY,319197139.0,289898458.0,0.0867,0.082,yahoo,2026-12-14
+BILL,"BILL Holdings, Inc.",Technology,Software - Application,United States,EQUITY,86047711.0,76666933.0,0.1164,0.125,yahoo,2026-12-14
+BIO,"Bio-Rad Laboratories, Inc.",Healthcare,Medical Devices,United States,EQUITY,21832130.0,21501985.0,0.0543,0.005,yahoo,2026-12-14
 BIO.B,"Bio-Rad Laboratories, Inc.",Healthcare,Medical Devices,United States,EQUITY,5060815.0,21501985.0,0.0,0.005,yahoo,2026-12-12
-BIOA,,Healthcare,Drug Manufacturers - Specialty & Generic,,,45958509.0,45958509.0,0.1062,-0.855,fred_seed,2000-01-01
-BIOT,,Consumer Defensive,Household & Personal Products,,,28794472.0,28794472.0,0.11,0.047,fred_seed,2000-01-01
+BIOA,"BioAge Labs, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,45958509.0,41641626.0,0.1102,-0.855,yahoo,2026-12-14
+BIOT,Instinct Bio Technical Company Holdings Inc.,Consumer Defensive,Household & Personal Products,Japan,EQUITY,28794472.0,13674528.0,,0.047,yahoo,2026-12-14
 BIOTW,,n/a,n/a,,,,,,0.047,fred_seed,2000-01-01
-BIOX,,Basic Materials,Agricultural Inputs,,,63815891.0,63815891.0,0.0031,-0.218,fred_seed,2000-01-01
-BIP,,Utilities,Utilities - Diversified,,,791926569.0,791926569.0,2.79,0.097,fred_seed,2000-01-01
+BIOX,Bioceres Crop Solutions Corp.,Basic Materials,Agricultural Inputs,Argentina,EQUITY,63815891.0,45326513.0,0.005,-0.218,yahoo,2026-12-14
+BIP,Brookfield Infrastructure Partners Inc.,Utilities,Utilities - Diversified,United States,EQUITY,789480066.0,337169018.0,,0.097,yahoo,2026-12-14
 BIPC,,Utilities,Utilities - Regulated Gas,,,123021062.0,123021062.0,10.86,-0.007,fred_seed,2000-01-01
 BIPH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BIPI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BIPJ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BIRD,,Technology,Software - Infrastructure,,,11985235.0,11985235.0,0.1759,,fred_seed,2000-01-01
-BIRK,,Consumer Cyclical,Footwear & Accessories,,,165126204.0,165126204.0,0.1371,0.133,fred_seed,2000-01-01
-BIT,,Financial Services,Asset Management,,,57062709.0,57062709.0,0.0022,,fred_seed,2000-01-01
+BIRD,"Smartbird, Inc",Technology,Software - Infrastructure,United States,EQUITY,9540103.0,7777459.0,0.16209999,,yahoo,2026-12-14
+BIRK,Birkenstock Holding plc,Consumer Cyclical,Footwear & Accessories,United Kingdom,EQUITY,165126204.0,64887993.0,0.12189999,0.159,yahoo,2026-12-14
+BIT,BlackRock Multi-Sector Income Trust,Financial Services,Asset Management,United States,EQUITY,57062709.0,57062709.0,0.00090000004,,yahoo,2026-12-14
 BITF,,n/a,n/a,,,605902288.0,605902288.0,,,fred_seed,2000-01-01
-BIVI,,Healthcare,Biotechnology,,,11431888.0,11431888.0,0.045900002,,fred_seed,2000-01-01
+BIVI,BioVie Inc.,Healthcare,Biotechnology,United States,EQUITY,11431888.0,10660237.0,0.0251,,yahoo,2026-12-14
 BIVIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BIXI,,Financial Services,Shell Companies,,,30103333.0,30103333.0,0.01,,fred_seed,2000-01-01
+BIXI,Bitcoin Infrastructure Acquisition Corp Ltd.,Financial Services,Shell Companies,United States,EQUITY,22770000.0,22769860.0,0.0001,,yahoo,2026-12-14
 BIXIU,,Financial Services,Shell Companies,,,,,0.61,,fred_seed,2000-01-01
 BIXIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BIYA,,Technology,Software - Application,,,7624346.0,7624346.0,0.031600002,,fred_seed,2000-01-01
-BJ,,Consumer Defensive,Discount Stores,,,126287049.0,126287049.0,0.0548,0.175,fred_seed,2000-01-01
-BJDX,,Healthcare,Medical Devices,,,1117009.0,1117009.0,0.0319,,fred_seed,2000-01-01
-BJRI,,Consumer Cyclical,Restaurants,,,21899859.0,21899859.0,0.16290002,0.086,fred_seed,2000-01-01
+BIYA,Baiya International Group Inc.,Technology,Software - Application,China,EQUITY,4024346.0,3347563.0,0.024300002,,yahoo,2026-12-14
+BJ,"BJ's Wholesale Club Holdings, Inc.",Consumer Defensive,Discount Stores,United States,EQUITY,126287049.0,125634145.0,0.0612,0.175,yahoo,2026-12-14
+BJDX,"Bluejay Diagnostics, Inc.",Healthcare,Medical Devices,United States,EQUITY,1117009.0,1094311.0,0.044099998,,yahoo,2026-12-14
+BJRI,"BJ's Restaurants, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,21899859.0,21076643.0,0.16229999,0.086,yahoo,2026-12-14
 BK,,n/a,n/a,,,686379000.0,686379000.0,,,fred_seed,2000-01-01
-BKD,,Healthcare,Medical Care Facilities,,,239316054.0,239316054.0,0.1608,-0.09,fred_seed,2000-01-01
+BKD,Brookdale Senior Living Inc.,Healthcare,Medical Care Facilities,United States,EQUITY,239316054.0,235982381.0,0.1612,-0.09,yahoo,2026-12-14
 BKDT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BKE,,Consumer Cyclical,Apparel Retail,,,51512344.0,51512344.0,0.1142,0.026,fred_seed,2000-01-01
+BKE,"The Buckle, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,51512344.0,30855475.0,0.1149,0.026,yahoo,2026-12-14
 BKH,,Utilities,Utilities - Regulated Gas,,,76524804.0,76524804.0,0.22219999,0.083,fred_seed,2000-01-01
 BKHA,,Financial Services,Shell Companies,,,4153578.0,4153578.0,0.045300003,,fred_seed,2000-01-01
 BKHAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BKHAU,,Financial Services,Shell Companies,,,,,0.13,,fred_seed,2000-01-01
-BKKT,,Technology,Software - Infrastructure,,,45126712.0,45126712.0,0.3667,-0.629,fred_seed,2000-01-01
+BKKT,"Bakkt, Inc.",Technology,Software - Infrastructure,United States,EQUITY,45126712.0,35973210.0,0.3971,-0.629,yahoo,2026-12-14
 BKN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BKNG,,Consumer Cyclical,Travel Services,,,743701257.0,743701257.0,0.0211,-0.013,fred_seed,2000-01-01
-BKR,,Energy,Oil & Gas Equipment & Services,,,993078473.0,993078473.0,0.0313,0.145,fred_seed,2000-01-01
-BKSY,,Industrials,Specialty Business Services,,,41101708.0,41101708.0,0.1616,1.184,fred_seed,2000-01-01
-BKT,,Financial Services,Asset Management,,,32388952.0,32388952.0,0.0018000001,0.45,fred_seed,2000-01-01
-BKTI,,Technology,Communication Equipment,,,3772056.0,3772056.0,0.0586,0.036,fred_seed,2000-01-01
-BKU,,Financial Services,Banks - Regional,,,69330828.0,69330828.0,0.0888,0.028,fred_seed,2000-01-01
-BKV,,Energy,Oil & Gas E&P,,,107991704.0,107991704.0,0.2469,0.375,fred_seed,2000-01-01
-BKYI,,Industrials,Security & Protection Services,,,2035149.0,2035149.0,0.1022,-0.043,fred_seed,2000-01-01
-BL,,Technology,Software - Application,,,57108894.0,57108894.0,0.095699996,0.085,fred_seed,2000-01-01
+BKNG,Booking Holdings Inc.,Consumer Cyclical,Travel Services,United States,EQUITY,743701257.0,741351161.0,0.0215,-0.013,yahoo,2026-12-14
+BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,United States,EQUITY,993078473.0,990744739.0,0.0328,0.145,yahoo,2026-12-14
+BKSY,BlackSky Technology Inc.,Industrials,Specialty Business Services,United States,EQUITY,41101708.0,35803259.0,0.1617,1.184,yahoo,2026-12-14
+BKT,"BlackRock Income Trust, Inc.",Financial Services,Asset Management,United States,EQUITY,32388952.0,32388952.0,0.0032,0.45,yahoo,2026-12-14
+BKTI,BK Technologies Corporation,Technology,Communication Equipment,United States,EQUITY,3772056.0,2767293.0,0.0756,0.036,yahoo,2026-12-14
+BKU,"BankUnited, Inc.",Financial Services,Banks - Regional,United States,EQUITY,69330828.0,65140473.0,0.086,0.028,yahoo,2026-12-14
+BKV,BKV Corporation,Energy,Oil & Gas E&P,United States,EQUITY,106011321.0,30044113.0,0.269,0.375,yahoo,2026-12-14
+BKYI,"BIO-key International, Inc.",Industrials,Security & Protection Services,United States,EQUITY,2035149.0,1931662.0,0.0665,-0.043,yahoo,2026-12-14
+BL,"BlackLine, Inc.",Technology,Software - Application,United States,EQUITY,57108894.0,42859083.0,0.103199996,0.085,yahoo,2026-12-14
 BLAC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BLACU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BLBD,,Industrials,Farm & Heavy Construction Machinery,,,34022856.0,34022856.0,0.15720001,0.473,fred_seed,2000-01-01
+BLBD,Blue Bird Corporation,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,31320676.0,29295794.0,0.16319999,0.473,yahoo,2026-12-14
 BLBX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BLCO,,Healthcare,Medical Instruments & Supplies,,,357497374.0,357497374.0,0.0555,0.073,fred_seed,2000-01-01
+BLCO,Bausch + Lomb Corporation,Healthcare,Medical Instruments & Supplies,Canada,EQUITY,357497374.0,46385284.0,0.060300004,0.073,yahoo,2026-12-14
 BLD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BLDE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BLDEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BLDP,,Industrials,Electrical Equipment & Parts,,,351645092.0,351645092.0,0.0623,-0.309,fred_seed,2000-01-01
-BLDR,,Industrials,Building Products & Equipment,,,107606319.0,107606319.0,0.094799995,-0.022,fred_seed,2000-01-01
+BLDP,Ballard Power Systems Inc.,Industrials,Electrical Equipment & Parts,Canada,EQUITY,351645092.0,306989682.0,0.0773,-0.309,yahoo,2026-12-14
+BLDR,"Builders FirstSource, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,107606319.0,104469595.0,0.0932,-0.022,yahoo,2026-12-14
 BLE,,n/a,n/a,,,47727056.0,47727056.0,,,fred_seed,2000-01-01
 BLFS,,Healthcare,Medical Instruments & Supplies,,,48923333.0,48923333.0,0.1082,0.215,fred_seed,2000-01-01
 BLFY,,n/a,n/a,,,20761226.0,20761226.0,,,fred_seed,2000-01-01
-BLIN,,Technology,Software - Infrastructure,,,12599879.0,12599879.0,0.0033000002,0.02,fred_seed,2000-01-01
-BLIV,,Technology,Software - Application,,,10864802.0,10864802.0,0.0004,0.884,fred_seed,2000-01-01
-BLK,,Financial Services,Asset Management,,,154423421.0,154423421.0,0.0164,0.191,fred_seed,2000-01-01
-BLKB,,Technology,Software - Application,,,36978875.0,36978875.0,0.0797,0.041,fred_seed,2000-01-01
-BLLN,,Healthcare,Diagnostics & Research,,,47774848.0,47774848.0,0.1329,0.472,fred_seed,2000-01-01
-BLMN,,Consumer Cyclical,Restaurants,,,85752395.0,85752395.0,0.1266,0.017,fred_seed,2000-01-01
+BLIN,"Bridgeline Digital, Inc.",Technology,Software - Infrastructure,United States,EQUITY,12599879.0,10151723.0,0.002,0.02,yahoo,2026-12-14
+BLIV,BeLive Holdings,Technology,Software - Application,Singapore,EQUITY,10864802.0,5270190.0,0.0007,0.884,yahoo,2026-12-14
+BLK,"BlackRock, Inc.",Financial Services,Asset Management,United States,EQUITY,154423421.0,143377514.0,0.0153,0.191,yahoo,2026-12-14
+BLKB,"Blackbaud, Inc.",Technology,Software - Application,United States,EQUITY,36978875.0,43253383.0,0.0594,0.041,yahoo,2026-12-14
+BLLN,"BillionToOne, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,43272198.0,32470653.0,0.1155,0.472,yahoo,2026-12-14
+BLMN,"Bloomin' Brands, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,85752395.0,84406082.0,0.1385,0.017,yahoo,2026-12-14
 BLMZ,,n/a,n/a,,,1465093.0,1465093.0,,,fred_seed,2000-01-01
-BLND,,Technology,Software - Application,,,238270480.0,238270480.0,0.0369,0.007,fred_seed,2000-01-01
-BLNE,,Financial Services,Mortgage Finance,,,35510462.0,35510462.0,0.0496,0.307,fred_seed,2000-01-01
-BLNK,,Industrials,Engineering & Construction,,,145201164.0,145201164.0,0.1043,-0.32,fred_seed,2000-01-01
-BLRK,,Financial Services,Shell Companies,,,23000000.0,23000000.0,0.0,,fred_seed,2000-01-01
+BLND,"Blend Labs, Inc.",Technology,Software - Application,United States,EQUITY,235014095.0,162929354.0,0.0336,0.007,yahoo,2026-12-14
+BLNE,"Beeline Holdings, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,35510462.0,25874343.0,0.0495,0.307,yahoo,2026-12-14
+BLNK,Blink Energy Co.,Industrials,Engineering & Construction,United States,EQUITY,4840039.0,4768934.0,0.1118,-0.32,yahoo,2026-12-14
+BLRK,Bluerock Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,17250000.0,17250000.0,0.0,,yahoo,2026-12-14
 BLRKU,,Financial Services,Shell Companies,,,,,1.08,,fred_seed,2000-01-01
 BLRKW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BLRX,,Healthcare,Biotechnology,,,4978216.0,4978216.0,0.027,-0.002,fred_seed,2000-01-01
-BLSH,,Technology,Software - Infrastructure,,,151648346.0,151648346.0,0.12,0.108,fred_seed,2000-01-01
-BLSM,,Healthcare,Biotechnology,,,31784909.0,31784909.0,3.3,,fred_seed,2000-01-01
-BLTE,,Healthcare,Biotechnology,,,40614160.0,40614160.0,0.0746,,fred_seed,2000-01-01
+BLRX,BioLineRx Ltd.,Healthcare,Biotechnology,Israel,EQUITY,4978216.0,4869442.0,0.026800001,-0.002,yahoo,2026-12-14
+BLSH,Bullish,Technology,Software - Infrastructure,Cayman Islands,EQUITY,151648346.0,38735607.0,0.1117,0.108,yahoo,2026-12-14
+BLSM,"BlossomHill Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,31784909.0,18355467.0,,,yahoo,2026-12-14
+BLTE,"Belite Bio, Inc",Healthcare,Biotechnology,United States,EQUITY,40614160.0,19851389.0,0.067600004,,yahoo,2026-12-14
 BLUE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BLUW,,Financial Services,Shell Companies,,,32308000.0,32308000.0,0.01,,fred_seed,2000-01-01
+BLUW,Blue Water Acquisition Corp. III,Financial Services,Shell Companies,United States,EQUITY,25983000.0,22637893.0,0.0,,yahoo,2026-12-14
 BLUWU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 BLUWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BLW,,Financial Services,Asset Management,,,39099064.0,39099064.0,0.0032,-0.084,fred_seed,2000-01-01
-BLX,,Financial Services,Banks - Regional,,,37230208.0,37230208.0,0.0161,0.163,fred_seed,2000-01-01
-BLZE,,Technology,Software - Infrastructure,,,63200000.0,63200000.0,0.1012,0.255,fred_seed,2000-01-01
-BLZR,,Financial Services,Shell Companies,,,34375000.0,34375000.0,0.0,,fred_seed,2000-01-01
+BLW,BlackRock Limited Duration Income Trust,Financial Services,Asset Management,United States,EQUITY,39099064.0,39099064.0,0.0013,-0.084,yahoo,2026-12-14
+BLX,Bladex Inc.,Financial Services,Banks - Regional,Panama,EQUITY,37230208.0,29257880.0,0.0242,0.163,yahoo,2026-12-14
+BLZE,"Backblaze, Inc.",Technology,Software - Infrastructure,United States,EQUITY,63200000.0,60666312.0,0.106300004,0.255,yahoo,2026-12-14
+BLZR,Trailblazer Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,27500000.0,27500000.0,0.0001,,yahoo,2026-12-14
 BLZRU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 BLZRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BMA,,Financial Services,Banks - Regional,,,63939030.0,63939030.0,0.020299999,0.448,fred_seed,2000-01-01
-BMBL,,Communication Services,Internet Content & Information,,,154857999.0,154857999.0,0.092700005,-0.159,fred_seed,2000-01-01
-BME,,Financial Services,Asset Management,,,12924103.0,12924103.0,0.0022,-0.038,fred_seed,2000-01-01
-BMEA,,Healthcare,Biotechnology,,,72678080.0,72678080.0,0.25030002,,fred_seed,2000-01-01
-BMEZ,,Financial Services,Asset Management,,,59376334.0,59376334.0,0.0034,,fred_seed,2000-01-01
-BMGL,,Healthcare,Medical Care Facilities,,,13582111.0,13582111.0,0.0105,0.913,fred_seed,2000-01-01
-BMHL,,Consumer Cyclical,Luxury Goods,,,25520147.0,25520147.0,0.0017,-0.315,fred_seed,2000-01-01
-BMI,,Technology,Scientific & Technical Instruments,,,28986847.0,28986847.0,0.1911,0.001,fred_seed,2000-01-01
-BMM,,Basic Materials,Other Industrial Metals & Mining,,,109759593.0,109759593.0,5.22,,fred_seed,2000-01-01
-BMMX,,Basic Materials,Other Industrial Metals & Mining,,,54244871.0,54244871.0,0.07,,fred_seed,2000-01-01
-BMN,,Financial Services,Asset Management,,,6147653.0,6147653.0,0.27,,fred_seed,2000-01-01
+BMA,Banco Macro S.A.,Financial Services,Banks - Regional,Argentina,EQUITY,61779873.0,20869175.0,0.026199998,0.086,yahoo,2026-12-14
+BMBL,Bumble Inc.,Communication Services,Internet Content & Information,United States,EQUITY,154857999.0,99078148.0,0.0809,-0.159,yahoo,2026-12-14
+BME,BlackRock Health Sciences Trust,Financial Services,Asset Management,United States,EQUITY,12924103.0,12924103.0,0.0014,-0.038,yahoo,2026-12-14
+BMEA,"Biomea Fusion, Inc.",Healthcare,Biotechnology,United States,EQUITY,72678080.0,67866791.0,0.2549,,yahoo,2026-12-14
+BMEZ,BlackRock Health Sciences Term Trust,Financial Services,Asset Management,United States,EQUITY,59376334.0,59376334.0,0.0016,,yahoo,2026-12-14
+BMGL,Basel Medical Group Ltd,Healthcare,Medical Care Facilities,Singapore,EQUITY,13582111.0,7107395.0,0.0293,0.913,yahoo,2026-12-14
+BMHL,Bluemount Holdings Limited,Consumer Cyclical,Luxury Goods,Hong Kong,EQUITY,14014999.0,1323220.0,0.0017,-0.315,yahoo,2026-12-14
+BMI,"Badger Meter, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,28986847.0,28381130.0,0.21540001,0.001,yahoo,2026-12-14
+BMM,Blue Moon Metals Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,109759593.0,82865570.0,,,yahoo,2026-12-14
+BMMX,Black Mammoth Metals Corporation,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,54244871.0,41722443.0,,,yahoo,2026-12-14
+BMN,Blackrock 2037 Municipal Target Term Trust,Financial Services,Asset Management,United States,EQUITY,6147653.0,6147653.0,,,yahoo,2026-12-14
 BMNP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BMNR,,Financial Services,Capital Markets,,,626451021.0,626451021.0,0.061,48.013,fred_seed,2000-01-01
-BMO,,Financial Services,Banks - Diversified,,,690160059.0,690160059.0,5.47,0.043,fred_seed,2000-01-01
-BMR,,Technology,Software - Application,,,15529855.0,15529855.0,0.026400002,-0.172,fred_seed,2000-01-01
-BMRA,,Healthcare,Medical Devices,,,4598968.0,4598968.0,0.0019,-0.083,fred_seed,2000-01-01
-BMRC,,Financial Services,Banks - Regional,,,16213611.0,16213611.0,0.069299996,0.145,fred_seed,2000-01-01
-BMRN,,Healthcare,Biotechnology,,,193694734.0,193694734.0,0.072399996,0.32,fred_seed,2000-01-01
+BMNR,"Bitmine Immersion Technologies, Inc.",Financial Services,Capital Markets,United States,EQUITY,626451021.0,617649384.0,0.061100002,48.013,yahoo,2026-12-14
+BMO,Bank of Montreal,Financial Services,Banks - Diversified,Canada,EQUITY,690160059.0,689331867.0,,0.043,yahoo,2026-12-14
+BMR,Beamr Imaging Ltd.,Technology,Software - Application,Israel,EQUITY,15529854.0,10752560.0,0.0308,-0.172,yahoo,2026-12-14
+BMRA,"Biomerica, Inc.",Healthcare,Medical Devices,United States,EQUITY,4598968.0,4220841.0,0.0011999999,-0.083,yahoo,2026-12-14
+BMRC,Bank of Marin Bancorp,Financial Services,Banks - Regional,United States,EQUITY,16213611.0,15231177.0,0.070300005,0.145,yahoo,2026-12-14
+BMRN,BioMarin Pharmaceutical Inc.,Healthcare,Biotechnology,United States,EQUITY,193694734.0,192621665.0,0.0615,0.32,yahoo,2026-12-14
 BMTX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BMY,,Healthcare,Drug Manufacturers - General,,,2044085831.0,2044085831.0,0.0231,0.069,fred_seed,2000-01-01
-BN,,Financial Services,Asset Management,,,2225934263.0,2225934263.0,3.25,0.131,fred_seed,2000-01-01
-BNAI,,Technology,Software - Infrastructure,,,7654882.0,7654882.0,0.1346,31.671,fred_seed,2000-01-01
+BMY,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General,United States,EQUITY,2044085831.0,2040876616.0,0.0232,0.069,yahoo,2026-12-14
+BN,Brookfield Corporation Ltd.,Financial Services,Asset Management,Canada,EQUITY,2225849143.0,2225934263.0,,0.131,yahoo,2026-12-14
+BNAI,"Brand Engagement Network, Inc.",Technology,Software - Infrastructure,United States,EQUITY,7654882.0,4545928.0,0.2194,31.671,yahoo,2026-12-14
 BNAIW,,n/a,n/a,,,,,,31.671,fred_seed,2000-01-01
 BNBX,,Financial Services,Asset Management,,,7480075.0,7480075.0,0.0292,0.989,fred_seed,2000-01-01
 BNC,,Industrials,Farm & Heavy Construction Machinery,,,48773114.0,48773114.0,0.0802,-0.046,fred_seed,2000-01-01

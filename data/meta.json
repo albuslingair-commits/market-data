@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T22:38:15Z",
+  "generated_utc": "2026-12-14T23:41:14Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
@@ -49,7 +49,7 @@
   "ticker_info": {
     "rows": 8578,
     "refreshed_this_run": 200,
-    "never_refreshed_from_yahoo": 7978
+    "never_refreshed_from_yahoo": 7778
   },
   "session_date": "2026-12-14",
   "universe": 5874,
@@ -81,5 +81,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 650
+  "runtime_s": 631
 }
