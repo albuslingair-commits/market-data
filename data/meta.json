@@ -1,36 +1,36 @@
 {
-  "generated_utc": "2026-12-14T23:41:14Z",
+  "generated_utc": "2026-12-15T13:01:53Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
     "^NYA": {
       "date": "2026-12-14",
-      "close": 22822.3672,
-      "volume": 0,
-      "vol_status": "missing"
+      "close": 22822.3691,
+      "volume": 5560250000,
+      "vol_status": "ok"
     },
     "^GSPC": {
       "date": "2026-12-14",
       "close": 6984.5801,
-      "volume": 3395065000,
-      "vol_status": "unsettled"
+      "volume": 5560250000,
+      "vol_status": "ok"
     },
     "^IXIC": {
       "date": "2026-12-14",
       "close": 23308.75,
-      "volume": 7579645000,
+      "volume": 8671120000,
       "vol_status": "ok"
     },
     "SPY": {
       "date": "2026-12-14",
       "close": 697.43,
-      "volume": 50646189,
+      "volume": 51128800,
       "vol_status": "ok"
     },
     "QQQ": {
       "date": "2026-12-14",
       "close": 631.8,
-      "volume": 37725445,
+      "volume": 38231400,
       "vol_status": "ok"
     },
     "^VIX": {
@@ -41,24 +41,24 @@
     },
     "^RUT": {
       "date": "2026-12-14",
-      "close": 2620.5781,
-      "volume": 0,
+      "close": 2620.5801,
+      "volume": 5560250000,
       "vol_status": "n/a"
     }
   },
   "ticker_info": {
-    "rows": 8578,
+    "rows": 8579,
     "refreshed_this_run": 200,
-    "never_refreshed_from_yahoo": 7778
+    "never_refreshed_from_yahoo": 7579
   },
   "session_date": "2026-12-14",
-  "universe": 5874,
-  "fetched": 5859,
-  "fetch_failed": 0,
-  "priced_on_session": 5725,
-  "coverage_pct": 97.5,
-  "rs_rows": 5650,
-  "rs_rows_on_session": 5547,
+  "universe": 5870,
+  "fetched": 5854,
+  "fetch_failed": 1,
+  "priced_on_session": 5853,
+  "coverage_pct": 99.7,
+  "rs_rows": 5658,
+  "rs_rows_on_session": 5658,
   "groups": {
     "ranked_industries": 91,
     "baskets": 7,
@@ -81,5 +81,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 631
+  "runtime_s": 614
 }
