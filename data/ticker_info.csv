@@ -1770,281 +1770,281 @@ CMBM,,n/a,n/a,,,28243808.0,28243808.0,,,fred_seed,2000-01-01
 CMBT,Cmb.Tech NV,Energy,Oil & Gas Midstream,Belgium,EQUITY,290169769.0,111175645.0,0.0256,0.768,yahoo,2026-12-15
 CMC,Commercial Metals Company,Industrials,Metal Fabrication,United States,EQUITY,109977893.0,109098070.0,0.0682,0.257,yahoo,2026-12-15
 CMCL,Caledonia Mining Corporation Plc,Basic Materials,Gold,Jersey,EQUITY,19335079.0,19161149.0,0.13,0.103,yahoo,2026-12-15
-CMCM,,Communication Services,Internet Content & Information,,,31038627.0,31038627.0,0.0026,-0.099,fred_seed,2000-01-01
-CMCO,,Industrials,Farm & Heavy Construction Machinery,,,28926568.0,28926568.0,0.25,1.066,fred_seed,2000-01-01
-CMCSA,,Communication Services,Telecom Services,,,3551006335.0,3551006335.0,0.028900001,-0.061,fred_seed,2000-01-01
-CMCT,,Real Estate,REIT - Office,,,3445533.0,3445533.0,0.026199998,0.068,fred_seed,2000-01-01
-CMDB,,Industrials,Marine Shipping,,,24361999.0,24361999.0,0.030299999,-0.41,fred_seed,2000-01-01
-CME,,Financial Services,Financial Data & Stock Exchanges,,,357933884.0,357933884.0,0.0147,0.13,fred_seed,2000-01-01
-CMG,,Consumer Cyclical,Restaurants,,,1264975000.0,1264975000.0,0.0292,0.096,fred_seed,2000-01-01
-CMI,,Industrials,Specialty Industrial Machinery,,,137000000.0,137000000.0,0.0358,0.135,fred_seed,2000-01-01
+CMCM,Cheetah Mobile Inc.,Communication Services,Internet Content & Information,China,EQUITY,10224887.0,8782385.0,0.0034,-0.161,yahoo,2026-12-15
+CMCO,Columbus McKinnon Corporation,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,28926568.0,27709280.0,0.22639999,1.066,yahoo,2026-12-15
+CMCSA,Comcast Corporation,Communication Services,Telecom Services,United States,EQUITY,3541561960.0,3514999131.0,0.028199999,-0.061,yahoo,2026-12-15
+CMCT,Creative Media & Community Trust Corporation,Real Estate,REIT - Office,United States,EQUITY,3445533.0,2949858.0,0.0161,0.068,yahoo,2026-12-15
+CMDB,Costamare Bulkers Holdings Limited,Industrials,Marine Shipping,Monaco,EQUITY,24361999.0,11809259.0,0.030199999,-0.41,yahoo,2026-12-15
+CME,CME Group Inc.,Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,357930746.0,353094618.0,0.0148,0.13,yahoo,2026-12-15
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,1264975000.0,1254893149.0,0.0296,0.096,yahoo,2026-12-15
+CMI,Cummins Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,137000000.0,136510388.0,0.0336,0.135,yahoo,2026-12-15
 CMII,,n/a,n/a,,,31331667.0,31331667.0,,,fred_seed,2000-01-01
 CMIIU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CMIIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CMLS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CMMB,,Healthcare,Biotechnology,,,8048615.0,8048615.0,0.002,,fred_seed,2000-01-01
-CMND,,Healthcare,Biotechnology,,,507404.0,507404.0,0.0007,,fred_seed,2000-01-01
-CMP,,Basic Materials,Other Industrial Metals & Mining,,,42158426.0,42158426.0,0.057600003,0.103,fred_seed,2000-01-01
+CMMB,Chemomab Therapeutics Ltd.,Healthcare,Biotechnology,Israel,EQUITY,8048615.0,6791970.0,0.0013,,yahoo,2026-12-15
+CMND,Clearmind Medicine Inc.,Healthcare,Biotechnology,Canada,EQUITY,507404.0,395437.0,0.0004,,yahoo,2026-12-15
+CMP,"Compass Minerals International, Inc.",Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,42158426.0,39348567.0,0.051799998,0.103,yahoo,2026-12-15
 CMPO,,n/a,n/a,,,289415410.0,289415410.0,,,fred_seed,2000-01-01
 CMPOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CMPR,,Industrials,Specialty Business Services,,,24620977.0,24620977.0,0.1195,0.082,fred_seed,2000-01-01
-CMPS,,Healthcare,Medical Care Facilities,,,141710353.0,141710353.0,0.1175,,fred_seed,2000-01-01
-CMPX,,Healthcare,Biotechnology,,,180087915.0,180087915.0,0.2593,,fred_seed,2000-01-01
-CMRC,,Technology,Software - Application,,,83352671.0,83352671.0,0.0802,-0.021,fred_seed,2000-01-01
-CMRE,,Industrials,Marine Shipping,,,120892607.0,120892607.0,0.0479,-0.021,fred_seed,2000-01-01
+CMPR,Cimpress plc,Industrials,Specialty Business Services,Ireland,EQUITY,24620977.0,14892737.0,0.13939999,0.082,yahoo,2026-12-15
+CMPS,COMPASS Pathways plc,Healthcare,Medical Care Facilities,United Kingdom,EQUITY,141710353.0,109954480.0,0.122700006,,yahoo,2026-12-15
+CMPX,"Compass Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,180087915.0,132188131.0,0.24530001,,yahoo,2026-12-15
+CMRC,"Commerce.com, Inc.",Technology,Software - Application,United States,EQUITY,83352671.0,57932607.0,0.0825,-0.021,yahoo,2026-12-15
+CMRE,Costamare Inc.,Industrials,Marine Shipping,Monaco,EQUITY,120892607.0,46662475.0,0.0502,-0.021,yahoo,2026-12-15
 CMRX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CMS,,Utilities,Utilities - Regulated Electric,,,313625618.0,313625618.0,0.0004,0.08,fred_seed,2000-01-01
+CMS,CMS Energy Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,313625618.0,311609005.0,0.00029999999,0.08,yahoo,2026-12-15
 CMSA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CMSC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CMSD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CMT,,Basic Materials,Specialty Chemicals,,,8554888.0,8554888.0,0.03,0.544,fred_seed,2000-01-01
-CMTG,,Real Estate,REIT - Mortgage,,,141085961.0,141085961.0,0.0307,0.897,fred_seed,2000-01-01
-CMTL,,Technology,Communication Equipment,,,30947132.0,30947132.0,0.0159,,fred_seed,2000-01-01
-CMTV,,Financial Services,Banks - Regional,,,5610187.0,5610187.0,0.0396,0.06,fred_seed,2000-01-01
+CMT,"Core Molding Technologies, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,8554888.0,7677328.0,0.0311,0.544,yahoo,2026-12-15
+CMTG,"Claros Mortgage Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,141085961.0,128860862.0,0.0327,0.897,yahoo,2026-12-15
+CMTL,Comtech Telecommunications Corp.,Technology,Communication Equipment,United States,EQUITY,30947132.0,28440414.0,0.0171,0.014,yahoo,2026-12-15
+CMTV,Community Bancorp,Financial Services,Banks - Regional,United States,EQUITY,5610187.0,4966642.0,0.0388,0.06,yahoo,2026-12-15
 CMU,,n/a,n/a,,,25492782.0,25492782.0,,,fred_seed,2000-01-01
-CNA,,Financial Services,Insurance - Property & Casualty,,,270614393.0,270614393.0,0.19530001,0.001,fred_seed,2000-01-01
-CNC,,Healthcare,Healthcare Plans,,,495068000.0,495068000.0,0.0222,0.002,fred_seed,2000-01-01
-CNCK,,Financial Services,Capital Markets,,,191520241.0,191520241.0,0.0064999997,-0.433,fred_seed,2000-01-01
+CNA,CNA Financial Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,270614393.0,20658703.0,0.2219,0.001,yahoo,2026-12-15
+CNC,Centene Corporation,Healthcare,Healthcare Plans,United States,EQUITY,495068000.0,462116274.0,0.028099999,0.002,yahoo,2026-12-15
+CNCK,Coincheck Group N.V.,Financial Services,Capital Markets,Netherlands,EQUITY,191520241.0,44218698.0,0.0066000004,-0.433,yahoo,2026-12-15
 CNCKW,,n/a,n/a,,,,,,-0.433,fred_seed,2000-01-01
-CNDT,,Technology,Information Technology Services,,,155681722.0,155681722.0,0.032,-0.117,fred_seed,2000-01-01
-CNET,,Communication Services,Advertising Agencies,,,3668429.0,3668429.0,0.0023999999,-0.785,fred_seed,2000-01-01
-CNEY,,Basic Materials,Specialty Chemicals,,,5623756.0,5623756.0,0.0082,0.082,fred_seed,2000-01-01
-CNF,,Financial Services,Mortgage Finance,,,16858216.0,16858216.0,0.0018000001,,fred_seed,2000-01-01
+CNDT,Conduent Incorporated,Technology,Information Technology Services,United States,EQUITY,155681722.0,141952151.0,0.0394,-0.117,yahoo,2026-12-15
+CNET,ZW Data Action Technologies Inc.,Communication Services,Advertising Agencies,Hong Kong,EQUITY,3668429.0,3026160.0,0.0052,-0.785,yahoo,2026-12-15
+CNEY,CN Energy Group. Inc.,Basic Materials,Specialty Chemicals,China,EQUITY,12649534.0,11620517.0,0.0027,0.082,yahoo,2026-12-15
+CNF,CNFinance Holdings Limited,Financial Services,Mortgage Finance,China,EQUITY,6858216.0,4824821.0,0.0062,,yahoo,2026-12-15
 CNFR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CNH,,Industrials,Farm & Heavy Construction Machinery,,,1605846468.0,1605846468.0,0.0475,-0.01,fred_seed,2000-01-01
-CNI,,Industrials,Railroads,,,599700000.0,599700000.0,3.22,0.146,fred_seed,2000-01-01
-CNK,,Communication Services,Entertainment,,,115889924.0,115889924.0,0.0963,0.235,fred_seed,2000-01-01
-CNL,,Basic Materials,Gold,,,93098707.0,93098707.0,11.31,,fred_seed,2000-01-01
-CNM,,Industrials,Industrial Distribution,,,180566816.0,180566816.0,0.0637,0.025,fred_seed,2000-01-01
-CNMD,,Healthcare,Medical Devices,,,29803323.0,29803323.0,0.078099996,-0.007,fred_seed,2000-01-01
-CNNE,,Consumer Cyclical,Restaurants,,,39227478.0,39227478.0,0.1069,-0.162,fred_seed,2000-01-01
-CNO,,Financial Services,Insurance - Life,,,91349359.0,91349359.0,0.0001,-0.086,fred_seed,2000-01-01
-CNOB,,Financial Services,Banks - Regional,,,50268879.0,50268879.0,0.0385,-0.156,fred_seed,2000-01-01
+CNH,CNH Industrial N.V.,Industrials,Farm & Heavy Construction Machinery,United Kingdom,EQUITY,1235413682.0,1230990901.0,0.0515,-0.01,yahoo,2026-12-15
+CNI,Canadian National Railway Company,Industrials,Railroads,Canada,EQUITY,599700000.0,599088306.0,,0.146,yahoo,2026-12-15
+CNK,"Cinemark Holdings, Inc.",Communication Services,Entertainment,United States,EQUITY,115889924.0,102347123.0,0.0958,0.235,yahoo,2026-12-15
+CNL,Collective Mining Ltd.,Basic Materials,Gold,United States,EQUITY,93098707.0,47621851.0,,,yahoo,2026-12-15
+CNM,"Core & Main, Inc.",Industrials,Industrial Distribution,United States,EQUITY,180570286.0,180187477.0,0.0585,0.031,yahoo,2026-12-15
+CNMD,CONMED Corporation,Healthcare,Medical Devices,United States,EQUITY,29803323.0,29529728.0,0.069299996,-0.007,yahoo,2026-12-15
+CNNE,"Cannae Holdings, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,38800000.0,27250937.0,0.0986,-0.162,yahoo,2026-12-15
+CNO,"CNO Financial Group, Inc.",Financial Services,Insurance - Life,United States,EQUITY,91349359.0,88878359.0,0.0001,-0.086,yahoo,2026-12-15
+CNOB,"ConnectOne Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,50268879.0,47476194.0,0.0405,-0.156,yahoo,2026-12-15
 CNOBP,,Financial Services,Banks - Regional,,,,,7.69,-0.156,fred_seed,2000-01-01
-CNP,,Utilities,Utilities - Regulated Electric,,,662879606.0,662879606.0,0.090500005,0.102,fred_seed,2000-01-01
-CNQ,,Energy,Oil & Gas E&P,,,2035130000.0,2035130000.0,4.14,0.344,fred_seed,2000-01-01
-CNR,,Energy,Thermal Coal,,,48696355.0,48696355.0,0.0806,0.142,fred_seed,2000-01-01
-CNS,,Financial Services,Asset Management,,,51432922.0,51432922.0,0.0586,0.111,fred_seed,2000-01-01
+CNP,"CenterPoint Energy, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,662879606.0,660619187.0,0.089099996,0.102,yahoo,2026-12-15
+CNQ,Canadian Natural Resources Limited,Energy,Oil & Gas E&P,Canada,EQUITY,2035130000.0,1986836365.0,,0.344,yahoo,2026-12-15
+CNR,"Core Natural Resources, Inc.",Energy,Thermal Coal,United States,EQUITY,48696355.0,47555399.0,0.0771,0.142,yahoo,2026-12-15
+CNS,"Cohen & Steers, Inc.",Financial Services,Asset Management,United States,EQUITY,51432922.0,27830868.0,0.066199996,0.111,yahoo,2026-12-15
 CNSL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CNSP,,Healthcare,Biotechnology,,,1475699.0,1475699.0,0.0011999999,,fred_seed,2000-01-01
-CNSY,,Healthcare,Biotechnology,,,9776935.0,9776935.0,0.1038,-0.483,fred_seed,2000-01-01
+CNSP,"CNS Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,1475699.0,1330756.0,0.0028,,yahoo,2026-12-15
+CNSY,"Cerenome, Inc.",Healthcare,Biotechnology,United States,EQUITY,9776935.0,9686596.0,0.0951,-0.483,yahoo,2026-12-15
 CNTA,,n/a,n/a,,,154731309.0,154731309.0,,,fred_seed,2000-01-01
-CNTB,,Healthcare,Biotechnology,,,64488293.0,64488293.0,0.078600004,45.0,fred_seed,2000-01-01
+CNTB,Connect Biopharma Holdings Limited,Healthcare,Biotechnology,United States,EQUITY,64488293.0,28197506.0,0.0596,45.0,yahoo,2026-12-15
 CNTM,,Technology,Software - Application,,,5903074.0,5903074.0,0.0355,0.091,fred_seed,2000-01-01
-CNTN,,Healthcare,Biotechnology,,,81638745.0,81638745.0,0.1185,,fred_seed,2000-01-01
-CNTX,,Healthcare,Biotechnology,,,91879177.0,91879177.0,0.05,,fred_seed,2000-01-01
-CNTY,,Consumer Cyclical,Resorts & Casinos,,,28137692.0,28137692.0,0.0043,0.008,fred_seed,2000-01-01
-CNVS,,Communication Services,Entertainment,,,26819055.0,26819055.0,0.0215,1.1,fred_seed,2000-01-01
-CNX,,Energy,Oil & Gas E&P,,,142861133.0,142861133.0,0.1743,-0.07,fred_seed,2000-01-01
-CNXC,,Technology,Information Technology Services,,,61105440.0,61105440.0,0.1519,-0.012,fred_seed,2000-01-01
-CNXN,,Technology,Electronics & Computer Distribution,,,25247910.0,25247910.0,0.057800002,0.233,fred_seed,2000-01-01
-CNXU,,Healthcare,Biotechnology,,,31096365.0,31096365.0,1.41,,fred_seed,2000-01-01
-COAG,,Healthcare,Biotechnology,,,46730608.0,46730608.0,5.46,,fred_seed,2000-01-01
-COCH,,Healthcare,Medical Devices,,,7744488.0,7744488.0,0.0212,0.571,fred_seed,2000-01-01
+CNTN,"Canton Strategic Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,81638745.0,72456019.0,0.1285,,yahoo,2026-12-15
+CNTX,Context Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,91879177.0,68732056.0,0.0431,,yahoo,2026-12-15
+CNTY,"Century Casinos, Inc.",Consumer Cyclical,Resorts & Casinos,United States,EQUITY,28137692.0,21311207.0,0.0139,0.008,yahoo,2026-12-15
+CNVS,Cineverse Corp.,Communication Services,Entertainment,United States,EQUITY,26819055.0,23130899.0,0.0254,1.1,yahoo,2026-12-15
+CNX,CNX Resources Corporation,Energy,Oil & Gas E&P,United States,EQUITY,142861133.0,138152430.0,0.17860001,-0.07,yahoo,2026-12-15
+CNXC,Concentrix Corporation,Technology,Information Technology Services,United States,EQUITY,61105440.0,56042243.0,0.1449,-0.012,yahoo,2026-12-15
+CNXN,"PC Connection, Inc.",Technology,Electronics & Computer Distribution,United States,EQUITY,25247910.0,11037376.0,0.0659,0.233,yahoo,2026-12-15
+CNXU,Conexeu Sciences Inc.,Healthcare,Biotechnology,United States,EQUITY,31096365.0,16438582.0,,,yahoo,2026-12-15
+COAG,"Hemab Therapeutics Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,46730608.0,21276913.0,,,yahoo,2026-12-15
+COCH,"Envoy Medical, Inc.",Healthcare,Medical Devices,United States,EQUITY,7744488.0,4343728.0,0.0221,0.571,yahoo,2026-12-15
 COCHW,,n/a,n/a,,,,,,0.571,fred_seed,2000-01-01
-COCO,,Consumer Defensive,Beverages - Non-Alcoholic,,,57063861.0,57063861.0,0.1681,0.337,fred_seed,2000-01-01
-COCP,,Healthcare,Biotechnology,,,19264893.0,19264893.0,0.0115,,fred_seed,2000-01-01
-CODA,,Industrials,Aerospace & Defense,,,11283101.0,11283101.0,0.026600001,0.092,fred_seed,2000-01-01
-CODI,,Industrials,Conglomerates,,,75235966.0,75235966.0,0.059,-0.105,fred_seed,2000-01-01
-CODX,,Healthcare,Medical Devices,,,521779.0,521779.0,0.14060001,0.946,fred_seed,2000-01-01
-COE,,Consumer Defensive,Education & Training Services,,,6007315.0,6007315.0,0.003,0.588,fred_seed,2000-01-01
+COCO,"The Vita Coco Company, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,57063861.0,51370029.0,0.1759,0.337,yahoo,2026-12-15
+COCP,"Cocrystal Pharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,19264893.0,14559828.0,0.010299999,,yahoo,2026-12-15
+CODA,"Coda Octopus Group, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,11283101.0,5663214.0,0.033,0.092,yahoo,2026-12-15
+CODI,Compass Diversified,Industrials,Conglomerates,United States,EQUITY,75235966.0,66893050.0,0.0515,-0.105,yahoo,2026-12-15
+CODX,"Co-Diagnostics, Inc.",Healthcare,Medical Devices,United States,EQUITY,521779.0,416779.0,0.2343,0.946,yahoo,2026-12-15
+COE,51Talk Online Education Group,Consumer Defensive,Education & Training Services,Singapore,EQUITY,4280532.0,1690965.0,0.0023999999,0.307,yahoo,2026-12-15
 COEP,,n/a,n/a,,,6223221.0,6223221.0,,,fred_seed,2000-01-01
 COEPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-COF,,Financial Services,Credit Services,,,601533153.0,601533153.0,0.0149,0.062,fred_seed,2000-01-01
-COFS,,Financial Services,Banks - Regional,,,14923972.0,14923972.0,0.0239,-0.006,fred_seed,2000-01-01
-COGT,,Healthcare,Biotechnology,,,173994452.0,173994452.0,0.1007,,fred_seed,2000-01-01
-COHN,,Financial Services,Capital Markets,,,3366686.0,3366686.0,0.0047999998,-0.624,fred_seed,2000-01-01
-COHR,,Technology,Scientific & Technical Instruments,,,196958669.0,196958669.0,0.060100004,0.499,fred_seed,2000-01-01
-COHU,,Technology,Semiconductor Equipment & Materials,,,47348471.0,47348471.0,0.2131,0.37,fred_seed,2000-01-01
-COIN,,Financial Services,Financial Data & Stock Exchanges,,,264763418.0,264763418.0,0.111099996,-0.342,fred_seed,2000-01-01
-COKE,,Consumer Defensive,Beverages - Non-Alcoholic,,,66564294.0,66564294.0,0.063200004,0.054,fred_seed,2000-01-01
+COF,Capital One Financial Corporation,Financial Services,Credit Services,United States,EQUITY,601533153.0,594964411.0,0.0165,0.062,yahoo,2026-12-15
+COFS,"ChoiceOne Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,14923972.0,13672149.0,0.0229,-0.006,yahoo,2026-12-15
+COGT,"Cogent Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,173994452.0,173030700.0,0.097200006,,yahoo,2026-12-15
+COHN,Cohen & Company Inc.,Financial Services,Capital Markets,United States,EQUITY,3366686.0,1503348.0,0.0105,-0.624,yahoo,2026-12-15
+COHR,Coherent Corp.,Technology,Scientific & Technical Instruments,United States,EQUITY,196958669.0,195845853.0,0.059699997,0.499,yahoo,2026-12-15
+COHU,"Cohu, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,47348471.0,46227263.0,0.2085,0.37,yahoo,2026-12-15
+COIN,"Coinbase Global, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,223729527.0,220751795.0,0.1267,-0.342,yahoo,2026-12-15
+COKE,"Coca-Cola Consolidated, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,56517334.0,56467822.0,0.0679,0.054,yahoo,2026-12-15
 COLA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 COLAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 COLAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-COLB,,Financial Services,Banks - Regional,,,282902268.0,282902268.0,0.0405,0.293,fred_seed,2000-01-01
-COLD,,Real Estate,REIT - Industrial,,,285532047.0,285532047.0,0.092,0.038,fred_seed,2000-01-01
-COLL,,Healthcare,Drug Manufacturers - Specialty & Generic,,,31075424.0,31075424.0,0.2025,0.033,fred_seed,2000-01-01
-COLM,,Consumer Cyclical,Apparel Manufacturing,,,50368480.0,50368480.0,0.1573,0.02,fred_seed,2000-01-01
+COLB,"Columbia Banking System, Inc.",Financial Services,Banks - Regional,United States,EQUITY,282902268.0,273789131.0,0.0423,0.293,yahoo,2026-12-15
+COLD,"Americold Realty Trust, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,285532047.0,284664030.0,0.0739,0.038,yahoo,2026-12-15
+COLL,"Collegium Pharmaceutical, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,31075424.0,28274907.0,0.2037,0.033,yahoo,2026-12-15
+COLM,Columbia Sportswear Company,Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,50368480.0,24127006.0,0.1251,0.02,yahoo,2026-12-15
 COMM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-COMP,,Real Estate,Real Estate Services,,,766884741.0,766884741.0,0.069699995,1.111,fred_seed,2000-01-01
-CON,,Healthcare,Medical Care Facilities,,,125717736.0,125717736.0,0.0392,0.086,fred_seed,2000-01-01
-COO,,Healthcare,Medical Instruments & Supplies,,,190155294.0,190155294.0,0.060500003,0.009,fred_seed,2000-01-01
-COOK,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,2802459.0,2802459.0,0.0748,-0.404,fred_seed,2000-01-01
+COMP,"Compass, Inc.",Real Estate,Real Estate Services,United States,EQUITY,756762308.0,699628949.0,0.069699995,1.111,yahoo,2026-12-15
+CON,"Concentra Group Holdings Parent, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,125717736.0,117855067.0,0.040999997,0.086,yahoo,2026-12-15
+COO,"The Cooper Companies, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,187228995.0,185845373.0,0.060500003,0.009,yahoo,2026-12-15
+COOK,"Traeger, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,2802459.0,1656997.0,0.0851,-0.404,yahoo,2026-12-15
 COOP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-COOT,,Consumer Defensive,Packaged Foods,,,999937500.0,999937500.0,0.0002,,fred_seed,2000-01-01
+COOT,Australian Oilseeds Holdings Limited,Consumer Defensive,Packaged Foods,Australia,EQUITY,67108604.0,33349890.0,0.0046,,yahoo,2026-12-15
 COOTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-COP,,Energy,Oil & Gas E&P,,,1182335057.0,1182335057.0,0.0154,0.293,fred_seed,2000-01-01
-COPL,,Financial Services,Shell Companies,,,10828673.0,10828673.0,0.0011999999,,fred_seed,2000-01-01
-COPR,,Basic Materials,Copper,,,18778604.0,18778604.0,0.0,,fred_seed,2000-01-01
-COR,,Healthcare,Medical Distribution,,,190379777.0,190379777.0,0.0217,0.055,fred_seed,2000-01-01
-CORT,,Healthcare,Biotechnology,,,109443109.0,109443109.0,0.1022,0.64,fred_seed,2000-01-01
-CORZ,,Technology,Software - Infrastructure,,,322236200.0,322236200.0,0.2544,1.871,fred_seed,2000-01-01
+COP,ConocoPhillips,Energy,Oil & Gas E&P,United States,EQUITY,1182335057.0,1179840330.0,0.0166,0.293,yahoo,2026-12-15
+COPL,Copley Acquisition Corp,Financial Services,Shell Companies,Hong Kong,EQUITY,5078673.0,7468211.0,0.001,,yahoo,2026-12-15
+COPR,Idaho Copper Corporation,Basic Materials,Copper,United States,EQUITY,17709273.0,8403613.0,0.0,,yahoo,2026-12-15
+COR,"Cencora, Inc.",Healthcare,Medical Distribution,United States,EQUITY,190379777.0,179756585.0,0.0226,0.055,yahoo,2026-12-15
+CORT,Corcept Therapeutics Incorporated,Healthcare,Biotechnology,United States,EQUITY,109443109.0,97803834.0,0.103199996,0.64,yahoo,2026-12-15
+CORZ,"Core Scientific, Inc.",Technology,Software - Infrastructure,United States,EQUITY,322236200.0,276884677.0,0.2622,1.871,yahoo,2026-12-15
 CORZW,,n/a,n/a,,,,,,1.871,fred_seed,2000-01-01
 CORZZ,,n/a,n/a,,,,,,1.871,fred_seed,2000-01-01
-COSM,,Healthcare,Medical Distribution,,,5430385.0,5430385.0,0.0256,-0.025,fred_seed,2000-01-01
-COSO,,Financial Services,Banks - Regional,,,11673458.0,11673458.0,0.020399999,0.225,fred_seed,2000-01-01
-COST,,Consumer Defensive,Discount Stores,,,443129349.0,443129349.0,0.0212,0.111,fred_seed,2000-01-01
-COTY,,Consumer Defensive,Household & Personal Products,,,881343089.0,881343089.0,0.08140001,-0.014,fred_seed,2000-01-01
-COUR,,Consumer Defensive,Education & Training Services,,,253300000.0,253300000.0,0.0912,0.94,fred_seed,2000-01-01
-COYA,,Healthcare,Biotechnology,,,23457849.0,23457849.0,0.059299998,-0.934,fred_seed,2000-01-01
-CP,,Industrials,Railroads,,,869554740.0,869554740.0,0.015800001,0.152,fred_seed,2000-01-01
-CPA,,Industrials,Airlines,,,40821421.0,40821421.0,0.0558,0.319,fred_seed,2000-01-01
-CPAC,,Basic Materials,Building Materials,,,85621369.0,85621369.0,0.0005,0.163,fred_seed,2000-01-01
-CPAY,,Technology,Software - Infrastructure,,,63971827.0,63971827.0,0.0626,0.179,fred_seed,2000-01-01
-CPB,,Consumer Defensive,Packaged Foods,,,298956460.0,298956460.0,0.22729999,-0.079,fred_seed,2000-01-01
-CPBI,,Financial Services,Banks - Regional,,,3871670.0,3871670.0,0.0013,0.076,fred_seed,2000-01-01
-CPF,,Financial Services,Banks - Regional,,,25443686.0,25443686.0,0.047199998,0.061,fred_seed,2000-01-01
-CPHC,,Consumer Cyclical,Resorts & Casinos,,,5197717.0,5197717.0,0.0061000003,0.042,fred_seed,2000-01-01
-CPHI,,Healthcare,Drug Manufacturers - Specialty & Generic,,,43022002.0,43022002.0,0.0018000001,0.525,fred_seed,2000-01-01
-CPIX,,Healthcare,Drug Manufacturers - Specialty & Generic,,,14995547.0,14995547.0,0.0468,11.55,fred_seed,2000-01-01
-CPK,,Utilities,Utilities - Regulated Gas,,,24448944.0,24448944.0,0.0404,0.09,fred_seed,2000-01-01
-CPNG,,Consumer Cyclical,Internet Retail,,,1792297638.0,1792297638.0,0.06,0.075,fred_seed,2000-01-01
-CPOP,,Communication Services,Entertainment,,,1707953.0,1707953.0,0.0155,-0.203,fred_seed,2000-01-01
-CPRI,,Consumer Cyclical,Luxury Goods,,,103349705.0,103349705.0,0.099300005,-0.055,fred_seed,2000-01-01
-CPRT,,Industrials,Specialty Business Services,,,926378016.0,926378016.0,0.053400002,0.048,fred_seed,2000-01-01
+COSM,Cosmos Health Inc.,Healthcare,Medical Distribution,Greece,EQUITY,5490604.0,3949736.0,0.0482,-0.025,yahoo,2026-12-15
+COSO,"CoastalSouth Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,11673458.0,8574622.0,0.021300001,0.225,yahoo,2026-12-15
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,United States,EQUITY,443801000.0,442904522.0,0.02,0.126,yahoo,2026-12-15
+COTY,Coty Inc.,Consumer Defensive,Household & Personal Products,United States,EQUITY,881343089.0,376941626.0,0.078200005,-0.014,yahoo,2026-12-15
+COUR,"Coursera, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,253300000.0,194248171.0,0.1019,0.94,yahoo,2026-12-15
+COYA,"Coya Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,23457849.0,17543422.0,0.047399998,-0.934,yahoo,2026-12-15
+CP,Canadian Pacific Kansas City Limited,Industrials,Railroads,Canada,EQUITY,870378494.0,823720510.0,0.0161,0.152,yahoo,2026-12-15
+CPA,"Copa Holdings, S.A.",Industrials,Airlines,Panama,EQUITY,29883296.0,28264246.0,0.0543,0.319,yahoo,2026-12-15
+CPAC,Cementos Pacasmayo S.A.A.,Basic Materials,Building Materials,Peru,EQUITY,84773690.0,5232322.0,0.0034999999,0.163,yahoo,2026-12-15
+CPAY,"Corpay, Inc.",Technology,Software - Infrastructure,United States,EQUITY,63971827.0,61600391.0,0.059,0.179,yahoo,2026-12-15
+CPB,The Campbell's Company,Consumer Defensive,Packaged Foods,United States,EQUITY,298971614.0,194301652.0,0.24290001,-0.013,yahoo,2026-12-15
+CPBI,"Central Plains Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,3871670.0,2786247.0,0.0015,0.076,yahoo,2026-12-15
+CPF,Central Pacific Financial Corp.,Financial Services,Banks - Regional,United States,EQUITY,25443686.0,22587887.0,0.0543,0.061,yahoo,2026-12-15
+CPHC,Canterbury Park Holding Corporation,Consumer Cyclical,Resorts & Casinos,United States,EQUITY,5197717.0,2578172.0,0.0026,0.042,yahoo,2026-12-15
+CPHI,"China Pharma Holdings, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,China,EQUITY,43022002.0,2400628.0,0.0015,0.525,yahoo,2026-12-15
+CPIX,Cumberland Pharmaceuticals Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,14995547.0,8758599.0,0.0551,11.55,yahoo,2026-12-15
+CPK,Chesapeake Utilities Corporation,Utilities,Utilities - Regulated Gas,United States,EQUITY,24448944.0,24205188.0,0.0339,0.09,yahoo,2026-12-15
+CPNG,"Coupang, Inc.",Consumer Cyclical,Internet Retail,United States,EQUITY,1634494648.0,1338290723.0,0.060900003,0.075,yahoo,2026-12-15
+CPOP,"Pop Culture Group Co., Ltd",Communication Services,Entertainment,China,EQUITY,1637443.0,491703.0,0.0146,-0.203,yahoo,2026-12-15
+CPRI,Capri Holdings Limited,Consumer Cyclical,Luxury Goods,United Kingdom,EQUITY,103349705.0,102801952.0,0.1182,-0.055,yahoo,2026-12-15
+CPRT,"Copart, Inc.",Industrials,Specialty Business Services,United States,EQUITY,872262440.0,795102105.0,0.0596,0.048,yahoo,2026-12-15
 CPRX,,n/a,n/a,,,122417458.0,122417458.0,,,fred_seed,2000-01-01
-CPS,,Consumer Cyclical,Auto Parts,,,17771463.0,17771463.0,0.052399997,0.019,fred_seed,2000-01-01
-CPSH,,Technology,Electronic Components,,,19425442.0,19425442.0,0.081199996,0.011,fred_seed,2000-01-01
-CPSS,,Financial Services,Credit Services,,,21850564.0,21850564.0,0.0177,0.245,fred_seed,2000-01-01
-CPT,,Real Estate,REIT - Residential,,,100069681.0,100069681.0,0.0646,-0.023,fred_seed,2000-01-01
+CPS,Cooper-Standard Holdings Inc.,Consumer Cyclical,Auto Parts,United States,EQUITY,17771463.0,16763466.0,0.0612,0.019,yahoo,2026-12-15
+CPSH,CPS Technologies Corporation,Technology,Electronic Components,United States,EQUITY,19425442.0,15960526.0,0.078099996,0.011,yahoo,2026-12-15
+CPSS,"Consumer Portfolio Services, Inc.",Financial Services,Credit Services,United States,EQUITY,21850564.0,9109937.0,0.0184,0.245,yahoo,2026-12-15
+CPT,Camden Property Trust,Real Estate,REIT - Residential,United States,EQUITY,100069681.0,98135334.0,0.0675,-0.023,yahoo,2026-12-15
 CPTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CPTNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CPZ,,Financial Services,Asset Management,,,19632194.0,19632194.0,0.0011,,fred_seed,2000-01-01
+CPZ,Calamos Long/Short Equity & Dynamic Income Term Trust,Financial Services,Asset Management,United States,EQUITY,19632194.0,19632194.0,0.0022,,yahoo,2026-12-15
 CQP,,Energy,Oil & Gas Midstream,,,484057704.0,484057704.0,0.0134000005,0.071,fred_seed,2000-01-01
-CR,,Industrials,Specialty Industrial Machinery,,,57833158.0,57833158.0,0.024,0.281,fred_seed,2000-01-01
-CRAC,,Financial Services,Shell Companies,,,22368750.0,22368750.0,0.02,,fred_seed,2000-01-01
+CR,Crane Company,Industrials,Specialty Industrial Machinery,United States,EQUITY,57833158.0,54227839.0,0.0251,0.281,yahoo,2026-12-15
+CRAC,Crown Reserve Acquisition Corp. I,Financial Services,Shell Companies,Cayman Islands,EQUITY,18056250.0,13392394.0,0.0001,,yahoo,2026-12-15
 CRACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CRACU,,Financial Services,Shell Companies,,,,,0.28,,fred_seed,2000-01-01
 CRACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CRAI,,Industrials,Consulting Services,,,6277118.0,6277118.0,0.0405,0.156,fred_seed,2000-01-01
-CRAN,,Financial Services,Shell Companies,,,46900000.0,46900000.0,0.0001,,fred_seed,2000-01-01
+CRAI,"CRA International, Inc.",Industrials,Consulting Services,United States,EQUITY,6277118.0,6051958.0,0.049200002,0.156,yahoo,2026-12-15
+CRAN,Crane Harbor Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,35400000.0,29267007.0,0.0001,,yahoo,2026-12-15
 CRANR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CRANU,,Financial Services,Shell Companies,,,,,3.08,,fred_seed,2000-01-01
-CRAQ,,Financial Services,Shell Companies,,,31325900.0,31325900.0,0.0,,fred_seed,2000-01-01
+CRAQ,Cal Redwood Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23660000.0,13250856.0,0.0,,yahoo,2026-12-15
 CRAQR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CRAQU,,Financial Services,Shell Companies,,,,,3.28,,fred_seed,2000-01-01
 CRBD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CRBG,,Financial Services,Asset Management,,,438475911.0,438475911.0,0.089099996,0.186,fred_seed,2000-01-01
-CRBP,,Healthcare,Biotechnology,,,20606760.0,20606760.0,0.1719,,fred_seed,2000-01-01
-CRBU,,Healthcare,Biotechnology,,,108036729.0,108036729.0,0.1699,-0.269,fred_seed,2000-01-01
-CRC,,Energy,Oil & Gas E&P,,,88275781.0,88275781.0,0.08180001,0.248,fred_seed,2000-01-01
-CRCL,,Financial Services,Capital Markets,,,256553104.0,256553104.0,0.122700006,0.169,fred_seed,2000-01-01
-CRCT,,Technology,Computer Hardware,,,208296263.0,208296263.0,0.10569999,0.107,fred_seed,2000-01-01
+CRBG,"Corebridge Financial, Inc.",Financial Services,Asset Management,United States,EQUITY,438475911.0,264817526.0,0.097200006,0.186,yahoo,2026-12-15
+CRBP,"Corbus Pharmaceuticals Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,20606760.0,13763049.0,0.1823,,yahoo,2026-12-15
+CRBU,"Caribou Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,108036729.0,103736867.0,0.15020001,-0.269,yahoo,2026-12-15
+CRC,California Resources Corporation,Energy,Oil & Gas E&P,United States,EQUITY,88275781.0,82434573.0,0.0877,0.248,yahoo,2026-12-15
+CRCL,Circle Internet Group,Financial Services,Capital Markets,United States,EQUITY,237492044.0,208490445.0,0.118599996,0.169,yahoo,2026-12-15
+CRCT,"Cricut, Inc.",Technology,Computer Hardware,United States,EQUITY,55276866.0,47751918.0,0.1095,0.107,yahoo,2026-12-15
 CRD.A,Crawford & Company,Financial Services,Insurance Brokers,United States,EQUITY,28753899.0,21682373.0,0.0291,-0.002,yahoo,2026-12-12
 CRD.B,Crawford & Company,Financial Services,Insurance Brokers,United States,EQUITY,18904905.0,21682373.0,0.0045,-0.002,yahoo,2026-12-12
-CRDF,,Healthcare,Biotechnology,,,77795249.0,77795249.0,0.1602,0.425,fred_seed,2000-01-01
-CRDL,,Healthcare,Drug Manufacturers - Specialty & Generic,,,127688399.0,127688399.0,0.0176,,fred_seed,2000-01-01
-CRDO,,Technology,Semiconductors,,,189091968.0,189091968.0,0.0523,1.015,fred_seed,2000-01-01
-CRE,,Industrials,Specialty Business Services,,,2013985.0,2013985.0,0.011,0.574,fred_seed,2000-01-01
+CRDF,"Cardiff Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,77795249.0,75379707.0,0.1711,0.425,yahoo,2026-12-15
+CRDL,Cardiol Therapeutics Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,127688399.0,108454695.0,0.0188,,yahoo,2026-12-15
+CRDO,Credo Technology Group Holding Ltd,Technology,Semiconductors,Cayman Islands,EQUITY,189091968.0,172018854.0,0.0587,1.015,yahoo,2026-12-15
+CRE,Cre8 Enterprise Limited,Industrials,Specialty Business Services,Hong Kong,EQUITY,1638959.0,1102703.0,0.0028,0.893,yahoo,2026-12-15
 CREG,,Utilities,Utilities - Renewable,,,2745912.0,2745912.0,0.0318,4.253,fred_seed,2000-01-01
 CRESW,,n/a,n/a,,,,,,0.203,fred_seed,2000-01-01
-CRESY,,Industrials,Conglomerates,,,70926103.0,70926103.0,0.0573,-0.026,fred_seed,2000-01-01
+CRESY,"Cresud Sociedad Anónima, Comercial, Inmobiliaria, Financiera y Agropecuaria",Industrials,Conglomerates,Argentina,EQUITY,70926103.0,35790461.0,0.0727,-0.026,yahoo,2026-12-15
 CREV,,n/a,n/a,,,1927815.0,1927815.0,,,fred_seed,2000-01-01
 CREVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CREX,,Technology,Software - Application,,,13526506.0,13526506.0,0.0018000001,1.485,fred_seed,2000-01-01
-CRF,,Financial Services,Asset Management,,,170263672.0,170263672.0,0.090900004,-0.324,fred_seed,2000-01-01
-CRGO,,Technology,Software - Application,,,52714800.0,52714800.0,0.0011,0.015,fred_seed,2000-01-01
+CREX,"Creative Realities, Inc.",Technology,Software - Application,United States,EQUITY,13526506.0,10074001.0,0.002,1.485,yahoo,2026-12-15
+CRF,"Cornerstone Total Return Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,170263672.0,170263672.0,0.0683,-0.324,yahoo,2026-12-15
+CRGO,Freightos Limited,Technology,Software - Application,Spain,EQUITY,52714800.0,35548392.0,0.0029,0.015,yahoo,2026-12-15
 CRGOW,,n/a,n/a,,,,,,0.015,fred_seed,2000-01-01
 CRGX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CRGY,,Energy,Oil & Gas E&P,,,422456708.0,422456708.0,0.09060001,0.559,fred_seed,2000-01-01
-CRH,,Basic Materials,Building Materials,,,665230751.0,665230751.0,0.0231,0.03,fred_seed,2000-01-01
-CRI,,Consumer Cyclical,Apparel Retail,,,36692500.0,36692500.0,0.20969999,-0.007,fred_seed,2000-01-01
-CRIS,,Healthcare,Biotechnology,,,792686.0,792686.0,0.0833,,fred_seed,2000-01-01
-CRK,,Energy,Oil & Gas E&P,,,293613651.0,293613651.0,0.3728,-0.146,fred_seed,2000-01-01
+CRGY,Crescent Energy Company,Energy,Oil & Gas E&P,United States,EQUITY,422456708.0,346904550.0,0.095699996,0.559,yahoo,2026-12-15
+CRH,CRH plc,Basic Materials,Building Materials,Ireland,EQUITY,665230751.0,663447933.0,0.0229,0.03,yahoo,2026-12-15
+CRI,"Carter's, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,36692500.0,34922821.0,0.1762,-0.007,yahoo,2026-12-15
+CRIS,"Curis, Inc.",Healthcare,Biotechnology,United States,EQUITY,792686.0,776349.0,0.037100002,,yahoo,2026-12-15
+CRK,"Comstock Resources, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,293613651.0,63467527.0,0.38919997,-0.146,yahoo,2026-12-15
 CRKN,,Basic Materials,Specialty Chemicals,,,1738224.0,1738224.0,0.1748,3.065,fred_seed,2000-01-01
-CRL,,Healthcare,Diagnostics & Research,,,47917467.0,47917467.0,0.070199996,-0.022,fred_seed,2000-01-01
-CRM,,Technology,Software - Application,,,796000000.0,796000000.0,0.0323,0.134,fred_seed,2000-01-01
-CRMD,,Healthcare,Biotechnology,,,79537626.0,79537626.0,0.21260001,-0.477,fred_seed,2000-01-01
-CRML,,Basic Materials,Other Industrial Metals & Mining,,,194219631.0,194219631.0,0.20959999,5.577,fred_seed,2000-01-01
+CRL,"Charles River Laboratories International, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,47917467.0,47419125.0,0.073,-0.022,yahoo,2026-12-15
+CRM,"Salesforce, Inc.",Technology,Software - Application,United States,EQUITY,796000000.0,770575760.0,0.032899998,0.134,yahoo,2026-12-15
+CRMD,CorMedix Inc.,Healthcare,Biotechnology,United States,EQUITY,79537626.0,67360415.0,0.2101,-0.477,yahoo,2026-12-15
+CRML,Critical Metals Corp.,Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,194219631.0,70606979.0,0.16700001,5.577,yahoo,2026-12-15
 CRMLW,,n/a,n/a,,,,,,5.577,fred_seed,2000-01-01
-CRMN,,Industrials,Engineering & Construction,,,17942094.0,17942094.0,0.0753,0.121,fred_seed,2000-01-01
+CRMN,Skyline Builders Group Holding Limited,Industrials,Engineering & Construction,Hong Kong,EQUITY,15947094.0,399212.0,0.0685,0.121,yahoo,2026-12-15
 CRMT,,Consumer Cyclical,Auto & Truck Dealerships,,,8338478.0,8338478.0,0.3789,-0.576,fred_seed,2000-01-01
-CRNC,,Technology,Software - Application,,,46500537.0,46500537.0,0.11350001,0.038,fred_seed,2000-01-01
-CRNT,,Technology,Communication Equipment,,,91280512.0,91280512.0,0.008,0.117,fred_seed,2000-01-01
+CRNC,Cerence Inc.,Technology,Software - Application,United States,EQUITY,46500537.0,44215501.0,0.1078,0.038,yahoo,2026-12-15
+CRNT,Ceragon Networks Ltd.,Technology,Communication Equipment,Israel,EQUITY,91280512.0,81730554.0,0.0066000004,0.117,yahoo,2026-12-15
 CRNX,,Healthcare,Biotechnology,,,106095205.0,106095205.0,0.0726,23.363,fred_seed,2000-01-01
-CRON,,Healthcare,Drug Manufacturers - Specialty & Generic,,,366471299.0,366471299.0,0.0224,0.746,fred_seed,2000-01-01
-CROX,,Consumer Cyclical,Footwear & Accessories,,,45725039.0,45725039.0,0.1046,0.046,fred_seed,2000-01-01
-CRS,,Industrials,Aerospace & Defense,,,49540733.0,49540733.0,0.0346,0.088,fred_seed,2000-01-01
-CRSP,,Healthcare,Biotechnology,,,97000813.0,97000813.0,0.2054,13.251,fred_seed,2000-01-01
-CRSR,,Technology,Computer Hardware,,,109251955.0,109251955.0,0.18969999,0.061,fred_seed,2000-01-01
-CRT,,Energy,Oil & Gas E&P,,,6000000.0,6000000.0,0.0056,0.727,fred_seed,2000-01-01
-CRTO,,Communication Services,Advertising Agencies,,,49214439.0,49214439.0,0.0339,-0.113,fred_seed,2000-01-01
-CRUS,,Technology,Semiconductors,,,49862052.0,49862052.0,0.0828,-0.003,fred_seed,2000-01-01
-CRVL,,Financial Services,Insurance Brokers,,,50345612.0,50345612.0,0.090100005,0.115,fred_seed,2000-01-01
-CRVO,,Healthcare,Biotechnology,,,15128540.0,15128540.0,0.111499995,,fred_seed,2000-01-01
-CRVS,,Healthcare,Biotechnology,,,84353126.0,84353126.0,0.2345,,fred_seed,2000-01-01
-CRWD,,Technology,Software - Infrastructure,,,1030596521.0,1030596521.0,0.0223,0.283,fred_seed,2000-01-01
-CRWS,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,10871796.0,10871796.0,0.0036000002,-0.197,fred_seed,2000-01-01
-CRWV,,Technology,Software - Infrastructure,,,556125724.0,556125724.0,0.2746,1.682,fred_seed,2000-01-01
-CSAI,,Technology,Software - Infrastructure,,,1209730.0,1209730.0,0.059899997,0.061,fred_seed,2000-01-01
+CRON,Cronos Group Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,366471299.0,185042353.0,0.0222,0.746,yahoo,2026-12-15
+CROX,"Crocs, Inc.",Consumer Cyclical,Footwear & Accessories,United States,EQUITY,45725039.0,43849855.0,0.0945,0.046,yahoo,2026-12-15
+CRS,Carpenter Technology Corporation,Industrials,Aerospace & Defense,United States,EQUITY,49540733.0,48363150.0,0.042600002,0.088,yahoo,2026-12-15
+CRSP,CRISPR Therapeutics AG,Healthcare,Biotechnology,Switzerland,EQUITY,97000813.0,96592440.0,0.1689,13.251,yahoo,2026-12-15
+CRSR,"Corsair Gaming, Inc.",Technology,Computer Hardware,United States,EQUITY,109251955.0,48526441.0,0.183,0.061,yahoo,2026-12-15
+CRT,Cross Timbers Royalty Trust,Energy,Oil & Gas E&P,United States,EQUITY,6000000.0,4975080.0,0.0094,0.727,yahoo,2026-12-15
+CRTO,Criteo S.A.,Communication Services,Advertising Agencies,France,EQUITY,49214439.0,43366287.0,0.0404,-0.113,yahoo,2026-12-15
+CRUS,"Cirrus Logic, Inc.",Technology,Semiconductors,United States,EQUITY,49862052.0,49405316.0,0.0804,-0.003,yahoo,2026-12-15
+CRVL,CorVel Corporation,Financial Services,Insurance Brokers,United States,EQUITY,50345612.0,30703775.0,0.0936,0.115,yahoo,2026-12-15
+CRVO,CervoMed Inc.,Healthcare,Biotechnology,United States,EQUITY,15128540.0,9513885.0,0.047399998,,yahoo,2026-12-15
+CRVS,"Corvus Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,84353126.0,73016909.0,0.24190001,,yahoo,2026-12-15
+CRWD,"CrowdStrike Holdings, Inc.",Technology,Software - Infrastructure,United States,EQUITY,1030596521.0,1014756252.0,0.0293,0.283,yahoo,2026-12-15
+CRWS,"Crown Crafts, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,10871796.0,9487599.0,0.0036000002,-0.197,yahoo,2026-12-15
+CRWV,"CoreWeave, Inc.",Technology,Software - Infrastructure,United States,EQUITY,472847732.0,339609296.0,0.30629998,1.682,yahoo,2026-12-15
+CSAI,Cloudastructure Inc.,Technology,Software - Infrastructure,United States,EQUITY,1209540.0,1207915.0,0.103199996,0.061,yahoo,2026-12-15
 CSAN,,Energy,Oil & Gas Refining & Marketing,,,986215737.0,986215737.0,0.0045,0.028,fred_seed,2000-01-01
-CSBR,,Healthcare,Biotechnology,,,13918569.0,13918569.0,0.0106,0.088,fred_seed,2000-01-01
+CSBR,"Champions Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,13918569.0,6037875.0,0.0101,0.088,yahoo,2026-12-15
 CSCI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CSCO,,Technology,Communication Equipment,,,3942448184.0,3942448184.0,0.0168,0.244,fred_seed,2000-01-01
-CSGP,,Real Estate,Real Estate Services,,,402337328.0,402337328.0,0.0286,0.141,fred_seed,2000-01-01
+CSCO,"Cisco Systems, Inc.",Technology,Communication Equipment,United States,EQUITY,3942448184.0,3936258540.0,0.0184,0.244,yahoo,2026-12-15
+CSGP,"CoStar Group, Inc.",Real Estate,Real Estate Services,United States,EQUITY,402337328.0,398913437.0,0.028900001,0.141,yahoo,2026-12-15
 CSGS,,n/a,n/a,,,28509904.0,28509904.0,,,fred_seed,2000-01-01
-CSHR,,Financial Services,Capital Markets,,,131780209.0,131780209.0,0.0106,-0.449,fred_seed,2000-01-01
+CSHR,CoinShares PLC,Financial Services,Capital Markets,Jersey,EQUITY,131780209.0,44257065.0,0.0105,-0.449,yahoo,2026-12-15
 CSHRW,,n/a,n/a,,,,,,-0.449,fred_seed,2000-01-01
-CSIQ,,Technology,Solar,,,67896749.0,67896749.0,0.3732,-0.287,fred_seed,2000-01-01
-CSL,,Industrials,Building Products & Equipment,,,38647658.0,38647658.0,0.0551,0.086,fred_seed,2000-01-01
+CSIQ,Canadian Solar Inc.,Technology,Solar,Canada,EQUITY,67896749.0,47617630.0,0.4002,-0.053,yahoo,2026-12-15
+CSL,Carlisle Companies Incorporated,Industrials,Building Products & Equipment,United States,EQUITY,38647658.0,38038026.0,0.0537,0.086,yahoo,2026-12-15
 CSLM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CSLMU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CSLR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CSPI,,Technology,Information Technology Services,,,10080645.0,10080645.0,0.0095,-0.068,fred_seed,2000-01-01
-CSQ,,Financial Services,Asset Management,,,160369635.0,160369635.0,0.0005,-0.028,fred_seed,2000-01-01
-CSQR,,Technology,Information Technology Services,,,166633984.0,166633984.0,0.1866,0.256,fred_seed,2000-01-01
-CSR,,Real Estate,REIT - Residential,,,16823940.0,16823940.0,0.0571,-0.166,fred_seed,2000-01-01
-CSTE,,Industrials,Building Products & Equipment,,,34589257.0,34589257.0,0.0058,-0.057,fred_seed,2000-01-01
-CSTL,,Healthcare,Diagnostics & Research,,,30818291.0,30818291.0,0.0572,0.239,fred_seed,2000-01-01
-CSTM,,Basic Materials,Aluminum,,,134536604.0,134536604.0,0.031400003,0.218,fred_seed,2000-01-01
-CSV,,Consumer Cyclical,Personal Services,,,15877049.0,15877049.0,0.08140001,-0.024,fred_seed,2000-01-01
-CSW,,Industrials,Specialty Industrial Machinery,,,16292144.0,16292144.0,0.0736,0.305,fred_seed,2000-01-01
-CSWC,,Financial Services,Asset Management,,,66495019.0,66495019.0,0.0636,0.179,fred_seed,2000-01-01
+CSPI,CSP Inc.,Technology,Information Technology Services,United States,EQUITY,10080645.0,7090826.0,0.0092,-0.068,yahoo,2026-12-15
+CSQ,Calamos Strategic Total Return Fund,Financial Services,Asset Management,United States,EQUITY,160369635.0,160369635.0,0.0008,-0.028,yahoo,2026-12-15
+CSQR,"Csquare, Inc.",Technology,Information Technology Services,United States,EQUITY,166633984.0,57078805.0,0.2015,0.256,yahoo,2026-12-15
+CSR,Centerspace,Real Estate,REIT - Residential,United States,EQUITY,16823940.0,15471463.0,0.044499997,-0.166,yahoo,2026-12-15
+CSTE,Caesarstone Ltd.,Industrials,Building Products & Equipment,Israel,EQUITY,34589257.0,19156115.0,0.0231,-0.057,yahoo,2026-12-15
+CSTL,"Castle Biosciences, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,30818291.0,25900924.0,0.043899998,0.239,yahoo,2026-12-15
+CSTM,Constellium SE,Basic Materials,Aluminum,France,EQUITY,134536604.0,122433691.0,0.034,0.218,yahoo,2026-12-15
+CSV,"Carriage Services, Inc.",Consumer Cyclical,Personal Services,United States,EQUITY,15877049.0,12832784.0,0.12060001,-0.024,yahoo,2026-12-15
+CSW,"CSW Industrials, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,16292144.0,16077414.0,0.0665,0.305,yahoo,2026-12-15
+CSWC,Capital Southwest Corporation,Financial Services,Asset Management,United States,EQUITY,66495019.0,64528761.0,0.0621,0.179,yahoo,2026-12-15
 CSWI,,Industrials,Specialty Industrial Machinery,,,16807700.0,16807700.0,0.0311,0.093,fred_seed,2000-01-01
-CSX,,Industrials,Railroads,,,1843398210.0,1843398210.0,0.019299999,0.12,fred_seed,2000-01-01
-CTAA,,Financial Services,Shell Companies,,,17001667.0,17001667.0,0.0,,fred_seed,2000-01-01
+CSX,CSX Corporation,Industrials,Railroads,United States,EQUITY,1843398210.0,1838344569.0,0.0211,0.12,yahoo,2026-12-15
+CTAA,ClearThink 1 Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,12830000.0,8302594.0,0.0,,yahoo,2026-12-15
 CTAAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CTAAU,,Financial Services,Shell Companies,,,,,0.08,,fred_seed,2000-01-01
-CTAS,,Industrials,Specialty Business Services,,,397075093.0,397075093.0,0.039300002,0.109,fred_seed,2000-01-01
+CTAS,Cintas Corporation,Industrials,Specialty Business Services,United States,EQUITY,397075093.0,339070363.0,0.0437,0.109,yahoo,2026-12-15
 CTBB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CTBI,,Financial Services,Banks - Regional,,,18173438.0,18173438.0,0.0318,0.043,fred_seed,2000-01-01
+CTBI,"Community Trust Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,18173438.0,16691758.0,0.0313,0.043,yahoo,2026-12-15
 CTCX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CTDD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CTEV,,Healthcare,Health Information Services,,,17074785.0,17074785.0,0.059699997,0.091,fred_seed,2000-01-01
+CTEV,Claritev Corporation,Healthcare,Health Information Services,United States,EQUITY,17074785.0,7692361.0,0.0683,0.091,yahoo,2026-12-15
 CTGG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CTGO,,Basic Materials,Gold,,,33790119.0,33790119.0,0.0787,,fred_seed,2000-01-01
+CTGO,Contango Silver & Gold Inc.,Basic Materials,Gold,United States,EQUITY,33790119.0,28328609.0,0.0776,,yahoo,2026-12-15
 CTHH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CTHR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CTKB,,Healthcare,Medical Devices,,,130783967.0,130783967.0,0.0372,0.018,fred_seed,2000-01-01
+CTKB,"Cytek Biosciences, Inc.",Healthcare,Medical Devices,United States,EQUITY,130783967.0,105665598.0,0.0358,0.018,yahoo,2026-12-15
 CTLP,,n/a,n/a,,,73733567.0,73733567.0,,,fred_seed,2000-01-01
-CTM,,Technology,Information Technology Services,,,95023801.0,95023801.0,0.0635,0.006,fred_seed,2000-01-01
-CTMX,,Healthcare,Biotechnology,,,218004920.0,218004920.0,0.2204,-0.717,fred_seed,2000-01-01
-CTNM,,Healthcare,Biotechnology,,,39265813.0,39265813.0,0.1082,,fred_seed,2000-01-01
-CTNT,,Industrials,Integrated Freight & Logistics,,,1433445.0,1433445.0,0.018,8.83,fred_seed,2000-01-01
-CTO,,Real Estate,REIT - Diversified,,,38760232.0,38760232.0,0.0374,0.243,fred_seed,2000-01-01
-CTOR,,Healthcare,Drug Manufacturers - Specialty & Generic,,,105758982.0,105758982.0,0.004,,fred_seed,2000-01-01
-CTOS,,Industrials,Rental & Leasing Services,,,227173348.0,227173348.0,0.0577,0.027,fred_seed,2000-01-01
+CTM,"Castellum, Inc.",Technology,Information Technology Services,United States,EQUITY,95023801.0,83460355.0,0.069699995,0.006,yahoo,2026-12-15
+CTMX,"CytomX Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,218004920.0,180331490.0,0.2034,-0.717,yahoo,2026-12-15
+CTNM,"Contineum Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,35353313.0,30124732.0,0.105100006,,yahoo,2026-12-15
+CTNT,Cheetah Net Supply Chain Service Inc.,Industrials,Integrated Freight & Logistics,United States,EQUITY,1332087.0,1318655.0,0.0107,8.83,yahoo,2026-12-15
+CTO,"CTO Realty Growth, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,38760232.0,35338091.0,0.0357,0.243,yahoo,2026-12-15
+CTOR,"Citius Oncology, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,112889107.0,26498971.0,0.0039,,yahoo,2026-12-15
+CTOS,"Custom Truck One Source, Inc.",Industrials,Rental & Leasing Services,United States,EQUITY,227173348.0,59739775.0,0.0596,0.027,yahoo,2026-12-15
 CTRA,,n/a,n/a,,,759356619.0,759356619.0,,,fred_seed,2000-01-01
-CTRE,,Real Estate,REIT - Healthcare Facilities,,,257657945.0,257657945.0,0.0956,0.332,fred_seed,2000-01-01
-CTRI,,Utilities,Utilities - Regulated Gas,,,100967595.0,100967595.0,0.080299996,0.402,fred_seed,2000-01-01
-CTRM,,Industrials,Marine Shipping,,,9662354.0,9662354.0,0.0023999999,0.403,fred_seed,2000-01-01
-CTRN,,Consumer Cyclical,Apparel Retail,,,8339447.0,8339447.0,0.24340001,0.079,fred_seed,2000-01-01
-CTS,,Technology,Electronic Components,,,28497611.0,28497611.0,0.047199998,0.046,fred_seed,2000-01-01
-CTSH,,Technology,Information Technology Services,,,447030425.0,447030425.0,0.0454,0.046,fred_seed,2000-01-01
-CTSO,,Healthcare,Medical Devices,,,4914765.0,4914765.0,0.044499997,0.026,fred_seed,2000-01-01
+CTRE,"CareTrust REIT, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,257657945.0,255692015.0,0.048899997,0.332,yahoo,2026-12-15
+CTRI,"Centuri Holdings, Inc.",Utilities,Utilities - Regulated Gas,United States,EQUITY,100967595.0,93665619.0,0.09770001,0.402,yahoo,2026-12-15
+CTRM,Castor Maritime Inc.,Industrials,Marine Shipping,Cyprus,EQUITY,9662354.0,9651146.0,0.0032,0.403,yahoo,2026-12-15
+CTRN,"Citi Trends, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,8337835.0,5400955.0,0.26520002,0.079,yahoo,2026-12-15
+CTS,CTS Corporation,Technology,Electronic Components,United States,EQUITY,28497611.0,28031675.0,0.045100003,0.046,yahoo,2026-12-15
+CTSH,Cognizant Technology Solutions Corporation,Technology,Information Technology Services,United States,EQUITY,447030425.0,445787680.0,0.0615,0.046,yahoo,2026-12-15
+CTSO,Cytosorbents Corporation,Healthcare,Medical Devices,United States,EQUITY,4914765.0,2493336.0,0.026600001,0.026,yahoo,2026-12-15
 CTV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CTVA,,Basic Materials,Agricultural Inputs,,,667323000.0,667323000.0,0.0767,-0.058,fred_seed,2000-01-01
-CTW,,Communication Services,Electronic Gaming & Multimedia,,,62529048.0,62529048.0,2.11,-0.154,fred_seed,2000-01-01
-CTXR,,Healthcare,Biotechnology,,,27452570.0,27452570.0,0.21049999,,fred_seed,2000-01-01
-CTY,,Healthcare,Biotechnology,,,53634670.0,53634670.0,2.9,0.158,fred_seed,2000-01-01
-CUB,,Financial Services,Shell Companies,,,26162831.0,26162831.0,0.0,,fred_seed,2000-01-01
+CTVA,"Corteva, Inc.",Basic Materials,Agricultural Inputs,United States,EQUITY,667323000.0,666849201.0,0.093100004,-0.058,yahoo,2026-12-15
+CTW,CTW,Communication Services,Electronic Gaming & Multimedia,Japan,EQUITY,50529048.0,2504914.0,,-0.154,yahoo,2026-12-15
+CTXR,"Citius Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,27452570.0,26959796.0,0.2024,,yahoo,2026-12-15
+CTY,"City Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,53634670.0,26013904.0,0.0325,0.158,yahoo,2026-12-15
+CUB,Lionheart Holdings,Financial Services,Shell Companies,United States,EQUITY,21496164.0,13362143.0,0.0,,yahoo,2026-12-15
 CUBA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CUBB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CUBE,,Real Estate,REIT - Industrial,,,223402687.0,223402687.0,0.0499,0.031,fred_seed,2000-01-01
-CUBI,,Financial Services,Banks - Regional,,,33352441.0,33352441.0,0.12189999,0.041,fred_seed,2000-01-01
+CUBE,CubeSmart,Real Estate,REIT - Industrial,United States,EQUITY,223402687.0,209040128.0,0.0377,0.031,yahoo,2026-12-15
+CUBI,"Customers Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,33352441.0,31478367.0,0.12100001,0.041,yahoo,2026-12-15
 CUBWU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 CUBWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CUE,,Healthcare,Biotechnology,,,8359523.0,8359523.0,0.1176,-0.939,fred_seed,2000-01-01
+CUE,"Cue Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,8359523.0,6760430.0,0.1295,-0.939,yahoo,2026-12-15
 CUK,,n/a,n/a,,,1386277967.0,1386277967.0,,,fred_seed,2000-01-01
 CULP,,Consumer Cyclical,Textile Manufacturing,,,12735324.0,12735324.0,0.0033000002,0.065,fred_seed,2000-01-01
 CUPR,,Healthcare,Medical Instruments & Supplies,,,7652131.0,7652131.0,0.0034999999,2.674,fred_seed,2000-01-01
