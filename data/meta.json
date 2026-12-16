@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-15T23:41:26Z",
+  "generated_utc": "2026-12-16T13:13:55Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
     "^NYA": {
       "date": "2026-12-15",
-      "close": 22497.6543,
+      "close": 22497.654,
       "volume": 0,
       "vol_status": "missing"
     },
@@ -17,7 +17,7 @@
     },
     "^IXIC": {
       "date": "2026-12-15",
-      "close": 23106.4277,
+      "close": 23106.428,
       "volume": 8690359000,
       "vol_status": "ok"
     },
@@ -37,7 +37,7 @@
       "date": "2026-12-15",
       "close": 25.4,
       "volume": 0,
-      "vol_status": "n/a"
+      "vol_status": NaN
     },
     "^RUT": {
       "date": "2026-12-15",
@@ -62,7 +62,7 @@
       "today": "pending",
       "pct_change": -1.305,
       "vol_symbol": "^GSPC",
-      "vol_status": "provisional",
+      "vol_status": "unsettled",
       "vol_vs_prev_pct": -36.3,
       "dd_last25_raw": 9,
       "pending_last25": 1,
@@ -73,7 +73,7 @@
       "today": "DD",
       "pct_change": -0.868,
       "vol_symbol": "^IXIC",
-      "vol_status": "provisional",
+      "vol_status": "final",
       "vol_vs_prev_pct": 0.22,
       "dd_last25_raw": 8,
       "pending_last25": 0,
@@ -81,18 +81,18 @@
     }
   },
   "ticker_info": {
-    "rows": 8579,
+    "rows": 8580,
     "refreshed_this_run": 200,
-    "never_refreshed_from_yahoo": 6779
+    "never_refreshed_from_yahoo": 6580
   },
   "session_date": "2026-12-15",
   "universe": 5870,
-  "fetched": 5855,
-  "fetch_failed": 0,
-  "priced_on_session": 5728,
-  "coverage_pct": 97.6,
-  "rs_rows": 5662,
-  "rs_rows_on_session": 5558,
+  "fetched": 5854,
+  "fetch_failed": 1,
+  "priced_on_session": 5753,
+  "coverage_pct": 98.0,
+  "rs_rows": 5658,
+  "rs_rows_on_session": 5577,
   "groups": {
     "ranked_industries": 90,
     "baskets": 7,
@@ -116,5 +116,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 611
+  "runtime_s": 636
 }

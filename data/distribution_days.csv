@@ -595,5 +595,5 @@ date,index,index_symbol,close,pct_change,vol_symbol,volume,prior_volume,vol_vs_p
 2026-12-11,S&P 500,^GSPC,7066.1699,0.278,^NYA,6409710000,5421020000,18.24,final,no,,61188900.0,-12.39,,
 2026-12-14,Nasdaq Composite,^IXIC,23308.75,-1.184,^IXIC,8671120000,10774480000,-19.52,final,no,,,,,
 2026-12-14,S&P 500,^GSPC,6984.5801,-1.155,^NYA,5560250000,6409710000,-13.25,final,no,,51787600.0,-15.36,no,
-2026-12-15,Nasdaq Composite,^IXIC,23106.4277,-0.868,^IXIC,8690359000,8671120000,0.22,provisional,DD,provisional volume already above the prior session,,,,
-2026-12-15,S&P 500,^GSPC,6893.46,-1.305,^GSPC,3542142000,5560250000,-36.3,provisional,pending,volume provisional: recheck next run,74816897.0,44.47,DD,
+2026-12-15,Nasdaq Composite,^IXIC,23106.428,-0.868,^IXIC,8690359000,8671120000,0.22,final,DD,,,,,
+2026-12-15,S&P 500,^GSPC,6893.46,-1.305,^GSPC,3542142000,5560250000,-36.3,unsettled,pending,volume unsettled: recheck next run,74816897.0,44.47,DD,

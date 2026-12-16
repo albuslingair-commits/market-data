@@ -201,21 +201,21 @@ date,group,kind,n_liquid,n_priced,median_rs,median_rs_5d_ago,rs_chg_5d,median_1m
 2026-12-15,Oil tankers,basket,6,6,93.0,95.5,-2.5,94.5,95.0,1,0,-1.08,-0.93,0,0,-14.21,-28.07,"ECO,INSW,FRO,TRMD,DHT",BREAKING DOWN,
 2026-12-15,Optics,basket,6,6,32.5,35.5,-3.0,35.5,90.5,0,0,-0.29,-0.73,0,0,-0.85,-58.92,"COHR,LITE,GLW,CIEN,FN",BREAKING DOWN,
 2026-12-15,Power and grid for AI,basket,7,7,39.0,42.0,-3.0,44.0,76.0,0,0,-0.11,0.37,0,0,-4.24,-35.99,"PWR,BE,CEG,VST,GEV",BREAKING DOWN,
-2026-12-15,Semiconductor equipment,basket,6,6,33.0,35.5,-2.5,45.0,90.0,0,0,-1.23,-1.41,0,0,-6.03,-57.05,"ASML,KLAC,AMAT,ONTO,TER",BREAKING DOWN,
+2026-12-15,Semiconductor equipment,basket,6,6,32.5,35.5,-3.0,45.0,90.0,0,0,-1.23,-1.41,0,0,-6.03,-57.05,"ASML,KLAC,AMAT,ONTO,TER",BREAKING DOWN,
 2026-12-15,REIT - Hotel & Motel,industry,7,7,92.0,94.0,-2.0,93.0,77.0,7,6,-1.62,-1.51,0,0,-6.87,-7.91,"APLE,PEB,DRH,PK,RHP",ok,1.0
-2026-12-15,Diagnostics & Research,industry,23,12,91.0,91.0,0.0,89.0,85.0,16,11,0.53,0.13,0,0,-4.08,-8.76,"CDNA,ADPT,CRL,NEO,ICLR",ok,2.0
+2026-12-15,Diagnostics & Research,industry,23,12,91.0,91.0,0.0,89.0,85.0,16,11,0.54,0.13,0,0,-4.07,-8.76,"CDNA,ADPT,CRL,NEO,ICLR",ok,2.0
 2026-12-15,Medical Care Facilities,industry,14,12,91.0,90.0,1.0,89.0,81.0,10,6,-1.19,-1.19,0,0,-1.67,-11.34,"SGRY,LFST,CON,ACHC,AVAH",ok,3.0
 2026-12-15,Health Information Services,industry,9,9,89.0,86.0,3.0,87.0,86.0,4,2,-1.22,-1.08,0,0,-5.53,-19.33,"HNGE,BTSG,VEEV,HTFL,PRVA",BREAKING DOWN,4.0
 2026-12-15,Biotechnology,industry,80,12,89.0,86.0,3.0,75.0,81.0,44,25,-2.06,-1.78,0,0,-6.05,-15.0,"KOD,MRNA,REPL,XNCR,SLS",BREAKING DOWN,5.0
 2026-12-15,Drug Manufacturers - Specialty & Generic,industry,19,12,88.0,88.0,0.0,87.0,84.0,13,7,-1.41,-1.91,0,0,-2.69,-9.54,"XERS,KNSA,AMLX,ALKS,PRGO",ok,6.0
-2026-12-15,Software - Infrastructure,industry,55,12,88.0,89.0,-1.0,85.0,82.0,32,17,2.74,1.93,3,0,-4.82,-16.8,"NTSK,BB,TENB,S,APPN",BREAKING DOWN; RIPPING,7.0
-2026-12-15,Household & Personal Products,industry,8,8,87.0,85.5,1.5,82.0,53.0,6,0,-1.39,-0.96,0,0,-4.93,-12.11,"ELF,CLX,PG,CHD,EL",ok,8.0
-2026-12-15,"Furnishings, Fixtures & Appliances",industry,5,5,87.0,90.0,-3.0,85.0,60.0,4,2,-1.86,-2.53,0,0,-5.24,-9.65,"SN,HNI,ALH,MHK,SGI",ok,9.0
+2026-12-15,Software - Infrastructure,industry,55,12,88.0,89.0,-1.0,84.0,82.0,32,17,2.74,1.93,3,0,-4.82,-16.8,"NTSK,BB,TENB,S,APPN",BREAKING DOWN; RIPPING,7.0
+2026-12-15,Household & Personal Products,industry,8,8,87.0,85.5,1.5,82.0,52.5,6,0,-1.39,-0.96,0,0,-4.93,-12.11,"ELF,CLX,PG,CHD,EL",ok,8.0
+2026-12-15,"Furnishings, Fixtures & Appliances",industry,5,5,87.0,90.0,-3.0,84.0,60.0,4,2,-1.86,-2.53,0,0,-5.24,-9.65,"SN,HNI,ALH,MHK,SGI",ok,9.0
 2026-12-15,Insurance Brokers,industry,8,8,86.5,88.5,-2.0,82.0,48.0,7,1,0.47,-0.6,1,0,-3.15,-9.81,"LIFE,BWIN,MRSH,AJG,RYAN",ok,10.0
-2026-12-15,Entertainment,industry,16,12,85.0,80.0,5.0,72.0,71.0,12,4,-0.92,-1.12,0,0,-1.52,-9.13,"SIRI,CNK,DIS,BATRK,WMG",ok,11.0
+2026-12-15,Entertainment,industry,16,12,85.0,80.0,5.0,72.0,71.0,12,4,-0.89,-1.12,0,0,-1.49,-9.13,"SIRI,CNK,DIS,BATRK,WMG",ok,11.0
 2026-12-15,Advertising Agencies,industry,5,5,85.0,83.0,2.0,71.0,12.0,3,2,-0.7,-0.89,0,0,-1.73,-9.27,"MGNI,LFTO,OMC,APP,TTD",ok,12.0
 2026-12-15,Travel Services,industry,11,11,85.0,85.0,0.0,74.0,31.0,6,2,-2.44,-2.42,0,0,-2.82,-16.81,"LIND,ABNB,VIK,RCL,TNL",BREAKING DOWN,13.0
-2026-12-15,Lodging,industry,7,7,85.0,85.0,0.0,81.0,37.0,6,0,-3.25,-3.08,0,0,-5.47,-9.5,"HTHT,MAR,CHH,HLT,ATAT",BREAKING DOWN,14.0
+2026-12-15,Lodging,industry,7,7,85.0,85.0,0.0,81.0,37.0,6,0,-3.17,-2.79,0,0,-5.4,-9.5,"HTHT,MAR,CHH,HLT,ATAT",BREAKING DOWN,14.0
 2026-12-15,Financial Data & Stock Exchanges,industry,10,10,84.5,83.5,1.0,81.0,56.0,6,2,-1.66,-1.35,0,0,-7.23,-11.87,"CBOE,NDAQ,ICE,FDS,CME",ok,15.0
 2026-12-15,Oil & Gas Refining & Marketing,industry,8,8,84.5,88.0,-3.5,95.0,97.0,1,0,-2.48,-2.23,0,1,-8.47,-36.2,"VLO,MPC,PSX,PBF,DINO",BREAKING DOWN,16.0
 2026-12-15,Discount Stores,industry,8,8,83.5,82.0,1.5,82.5,50.5,6,3,-2.05,-2.2,0,0,-3.31,-11.62,"TBBB,TGT,DLTR,COST,DG",ok,17.0
@@ -224,28 +224,28 @@ date,group,kind,n_liquid,n_priced,median_rs,median_rs_5d_ago,rs_chg_5d,median_1m
 2026-12-15,REIT - Healthcare Facilities,industry,10,10,82.5,78.0,4.5,69.0,66.5,6,1,-0.86,-0.94,0,0,-0.5,-8.15,"AHR,WELL,HR,SBRA,LTC",ok,20.0
 2026-12-15,Apparel Manufacturing,industry,8,8,81.5,84.0,-2.5,83.0,34.5,4,2,-2.36,-2.64,0,0,-5.16,-18.09,"FIGS,PVH,VFC,COLM,KTB",BREAKING DOWN,21.0
 2026-12-15,Medical Devices,industry,22,12,80.5,82.0,-1.5,76.0,51.0,11,4,-0.19,-0.24,0,0,-2.26,-14.57,"TXG,GKOS,AXGN,HAE,LIVN",ok,22.0
-2026-12-15,Drug Manufacturers - General,industry,14,12,80.5,82.0,-1.5,80.5,78.5,7,4,-1.72,-1.94,0,0,-5.62,-12.85,"BIIB,AMGN,LLY,SNY,ABBV",ok,23.0
-2026-12-15,Restaurants,industry,15,12,80.0,78.0,2.0,68.0,35.0,8,0,-2.4,-1.66,0,0,-3.34,-13.46,"CAKE,EAT,YUMC,YUM,DRI",ok,24.0
+2026-12-15,Restaurants,industry,15,12,80.0,78.0,2.0,68.0,35.0,8,0,-2.4,-1.66,0,0,-3.34,-13.46,"CAKE,EAT,YUMC,YUM,DRI",ok,23.0
+2026-12-15,Drug Manufacturers - General,industry,14,12,80.0,82.0,-2.0,80.5,78.5,7,4,-1.72,-1.94,0,0,-5.62,-13.12,"BIIB,AMGN,LLY,SNY,ABBV",ok,24.0
 2026-12-15,Beverages - Non-Alcoholic,industry,9,9,80.0,82.0,-2.0,83.0,64.0,5,1,-0.19,-0.11,0,0,-3.33,-15.64,"CCEP,KO,PRMB,KDP,COKE",BREAKING DOWN,25.0
-2026-12-15,Railroads,industry,6,6,80.0,78.5,1.5,80.0,71.5,4,0,-1.5,-1.5,0,0,-5.4,-10.92,"CNI,CSX,UNP,WAB,CP",ok,26.0
+2026-12-15,Railroads,industry,6,6,80.0,78.5,1.5,79.0,71.5,4,0,-1.5,-1.5,0,0,-5.4,-10.92,"CNI,CSX,UNP,WAB,CP",ok,26.0
 2026-12-15,Insurance - Property & Casualty,industry,12,12,78.5,81.5,-3.0,82.5,53.5,5,2,-0.11,-1.23,1,0,-4.74,-11.79,"PRCH,SLDE,TRV,RLI,ALL",ok,27.0
 2026-12-15,Healthcare Plans,industry,9,9,78.0,82.0,-4.0,93.0,74.0,4,2,-0.75,-2.0,0,0,-5.0,-21.54,"HUM,PGNY,MOH,CNC,OSCR",BREAKING DOWN,28.0
-2026-12-15,Waste Management,industry,6,6,78.0,75.5,2.5,76.0,47.0,2,0,-0.93,-1.09,0,0,-3.4,-12.48,"RSG,WM,CWST,WCN,CLH",ok,29.0
+2026-12-15,Waste Management,industry,6,6,77.5,75.5,2.0,76.0,47.0,2,0,-0.93,-1.09,0,0,-3.4,-12.48,"RSG,WM,CWST,WCN,CLH",ok,29.0
 2026-12-15,Telecom Services,industry,17,12,76.0,59.0,17.0,52.0,45.0,4,0,-1.14,-1.14,0,0,-1.14,-22.36,"IRDM,GSAT,CHTR,TIGO,CMCSA",BREAKING DOWN,30.0
 2026-12-15,Information Technology Services,industry,21,12,76.0,77.0,-1.0,76.0,42.0,7,2,-2.08,-2.09,0,1,-7.42,-32.75,"EXLS,CDW,DXC,EPAM,ACN",BREAKING DOWN,31.0
 2026-12-15,Software - Application,industry,61,12,75.0,80.0,-5.0,78.0,66.0,24,14,-0.79,-1.12,1,0,-5.19,-31.66,"NAVN,BRZE,VIA,RNG,FROG",BREAKING DOWN; FADING,32.0
 2026-12-15,Specialty Chemicals,industry,21,12,75.0,78.0,-3.0,70.0,54.0,7,0,-1.71,-2.29,0,0,-5.22,-15.62,"AVNT,ASH,AXTA,DD,ECL",BREAKING DOWN,33.0
 2026-12-15,REIT - Office,industry,6,6,75.0,70.0,5.0,69.5,68.0,2,0,-0.09,0.02,0,0,0.16,-18.64,"CUZ,HIW,SLG,BXP,KRC",BREAKING DOWN,34.0
 2026-12-15,REIT - Retail,industry,16,12,74.5,68.0,6.5,69.5,46.5,4,0,-1.42,-1.58,0,0,-2.33,-13.4,"SPG,MAC,KIM,CURB,BRX",ok,35.0
-2026-12-15,Oil & Gas Midstream,industry,22,12,74.0,77.0,-3.0,73.0,73.5,5,2,-1.88,-1.86,0,0,-6.9,-12.77,"INSW,FRO,TRMD,KNTK,LNG",ok,36.0
+2026-12-15,Oil & Gas Midstream,industry,22,12,74.0,77.0,-3.0,73.0,73.5,5,2,-1.84,-1.86,0,0,-6.87,-12.77,"INSW,FRO,TRMD,KNTK,LNG",ok,36.0
 2026-12-15,Specialty Business Services,industry,12,12,74.0,76.5,-2.5,67.5,38.5,5,0,-1.9,-1.96,0,0,-4.42,-22.92,"FA,ARMK,RELX,CTAS,GPN",BREAKING DOWN,37.0
-2026-12-15,Rental & Leasing Services,industry,6,6,74.0,79.5,-5.5,73.0,54.5,2,0,-1.37,-1.93,0,0,-8.18,-21.01,"AER,URI,SUNB,HRI,WSC",BREAKING DOWN; FADING,38.0
+2026-12-15,Rental & Leasing Services,industry,6,6,74.0,79.0,-5.0,73.0,54.0,2,0,-1.37,-1.93,0,0,-8.18,-21.01,"AER,URI,SUNB,HRI,WSC",BREAKING DOWN; FADING,38.0
 2026-12-15,Leisure,industry,8,8,73.0,71.0,2.0,68.0,46.0,4,3,-2.21,-2.45,0,0,-6.1,-24.05,"OSW,HAS,LTH,CALY,MAT",BREAKING DOWN,39.0
 2026-12-15,REIT - Specialty,industry,12,12,73.0,68.0,5.0,69.5,53.5,4,0,0.37,-0.26,0,0,-1.12,-14.76,"OUT,EPR,AMT,LAMR,CCI",ok,40.0
-2026-12-15,Auto & Truck Dealerships,industry,6,6,72.0,77.5,-5.5,66.5,51.5,2,0,-3.26,-3.15,0,1,-4.78,-21.84,"VVV,CVNA,OPLN,KMX,RUSHA",BREAKING DOWN; FADING,41.0
-2026-12-15,REIT - Industrial,industry,12,12,71.0,68.0,3.0,66.5,59.0,5,0,-1.2,-1.47,0,0,-3.19,-14.18,"SMA,COLD,EXR,CUBE,PSA",ok,42.0
-2026-12-15,REIT - Residential,industry,12,12,70.5,67.5,3.0,55.0,45.0,3,1,-0.52,-0.52,0,0,-0.6,-11.96,"JAN,VMRK,AMH,UDR,ESS",ok,43.0
-2026-12-15,Airlines,industry,8,8,70.5,56.5,14.0,63.5,48.0,1,0,-0.45,-0.86,0,0,5.41,-24.23,"DAL,ALGT,UAL,LUV,LTM",BREAKING DOWN,44.0
+2026-12-15,REIT - Industrial,industry,12,12,72.5,68.0,4.5,66.5,59.0,5,0,-1.12,-1.14,0,0,-3.12,-14.18,"SMA,COLD,EXR,CUBE,PSA",ok,41.0
+2026-12-15,Auto & Truck Dealerships,industry,6,6,72.0,77.5,-5.5,66.5,51.5,2,0,-3.26,-3.15,0,1,-4.78,-21.84,"VVV,CVNA,OPLN,KMX,RUSHA",BREAKING DOWN; FADING,42.0
+2026-12-15,REIT - Residential,industry,12,12,70.5,67.5,3.0,55.0,45.0,3,1,-0.48,-0.52,0,0,-0.56,-11.96,"JAN,VMRK,AMH,UDR,ESS",ok,43.0
+2026-12-15,Airlines,industry,8,8,70.5,56.5,14.0,63.5,47.5,0,0,-0.45,-0.86,0,0,5.41,-24.23,"DAL,ALGT,UAL,LUV,LTM",BREAKING DOWN,44.0
 2026-12-15,Packaging & Containers,industry,11,11,69.0,76.0,-7.0,65.0,57.0,2,0,-3.09,-2.91,0,1,-6.26,-20.34,"CCK,BALL,REYN,PKG,AVY",BREAKING DOWN; FADING,45.0
 2026-12-15,Industrial Distribution,industry,12,12,68.5,69.0,-0.5,58.0,33.0,3,0,-2.43,-2.29,0,1,-6.49,-27.9,"XMTR,FAST,MSM,FERG,POOL",BREAKING DOWN,46.0
 2026-12-15,Utilities - Regulated Electric,industry,30,12,68.5,71.0,-2.5,68.0,43.0,3,0,-0.98,-1.08,0,0,-4.91,-13.91,"FTS,ED,OGE,WEC,EIX",ok,47.0
@@ -255,20 +255,20 @@ date,group,kind,n_liquid,n_priced,median_rs,median_rs_5d_ago,rs_chg_5d,median_1m
 2026-12-15,Oil & Gas Integrated,industry,12,12,64.5,75.5,-11.0,77.5,80.5,1,0,-2.43,-2.58,0,0,-8.22,-21.91,"SU,SHEL,EQNR,CVX,XOM",BREAKING DOWN; FADING,51.0
 2026-12-15,Building Products & Equipment,industry,16,12,64.0,63.5,0.5,42.0,31.0,3,0,-1.43,-1.48,0,0,-1.76,-29.42,"MOD,TREX,MAS,OC,FBIN",BREAKING DOWN,52.0
 2026-12-15,Steel,industry,5,5,63.0,71.0,-8.0,78.0,89.0,2,0,-0.73,-0.77,0,0,-8.26,-28.74,"NUE,TX,STLD,MT,CLF",BREAKING DOWN; FADING,53.0
-2026-12-15,Utilities - Regulated Gas,industry,10,10,61.5,68.5,-7.0,69.5,43.5,0,0,-1.62,-1.69,0,0,-3.57,-15.35,"HZN,OGS,NJR,NI,SR",BREAKING DOWN; FADING,54.0
-2026-12-15,Computer Hardware,industry,12,12,61.5,59.0,2.5,57.5,90.5,2,0,-0.0,-0.49,1,0,-3.03,-52.66,"P,DELL,ANET,HPQ,SNDK",BREAKING DOWN,55.0
+2026-12-15,Utilities - Regulated Gas,industry,10,10,61.5,68.5,-7.0,69.5,43.5,0,0,-1.51,-1.45,0,0,-3.46,-15.35,"HZN,OGS,NJR,NI,SR",BREAKING DOWN; FADING,54.0
+2026-12-15,Computer Hardware,industry,12,12,61.5,59.0,2.5,57.0,90.5,2,0,-0.0,-0.49,1,0,-3.03,-52.66,"P,DELL,ANET,HPQ,SNDK",BREAKING DOWN,55.0
 2026-12-15,Engineering & Construction,industry,19,12,60.0,66.0,-6.0,47.0,38.0,2,0,-1.39,-1.36,0,0,-3.49,-23.36,"TPC,APG,ACM,GVA,J",BREAKING DOWN; FADING,56.0
-2026-12-15,Specialty Industrial Machinery,industry,26,12,59.0,63.0,-4.0,53.0,46.5,2,0,-1.81,-1.94,0,0,-5.97,-23.02,"ITT,IEX,EMR,IR,FLS",BREAKING DOWN,57.0
+2026-12-15,Specialty Industrial Machinery,industry,26,12,58.5,63.0,-4.5,53.0,46.5,2,0,-1.81,-1.94,0,0,-5.97,-23.02,"ITT,IEX,EMR,IR,FLS",BREAKING DOWN,57.0
 2026-12-15,Insurance - Life,industry,10,10,58.0,75.0,-17.0,78.0,73.5,0,0,-1.73,-1.6,0,0,-10.69,-22.7,"CNO,MET,MFC,AFL,PRU",BREAKING DOWN; FADING,58.0
 2026-12-15,Insurance - Diversified,industry,5,5,58.0,72.0,-14.0,73.0,53.0,1,0,-1.14,-1.27,0,0,-6.51,-15.59,"BRK.B,ACGL,AIG,SLF,HIG",BREAKING DOWN; FADING,59.0
 2026-12-15,Real Estate Services,industry,5,5,57.0,71.0,-14.0,45.0,46.0,1,0,-1.32,-1.36,0,0,-7.24,-26.05,"BEKE,COMP,CWK,CBRE,CSGP",BREAKING DOWN; FADING,60.0
 2026-12-15,Asset Management,industry,31,12,57.0,71.0,-14.0,66.0,60.0,1,0,-1.46,-1.61,0,0,-8.84,-23.3,"VCTR,BEN,SEIC,BAM,WT",BREAKING DOWN; FADING,61.0
 2026-12-15,Scientific & Technical Instruments,industry,11,11,57.0,57.0,0.0,53.0,68.0,4,1,-1.45,-1.46,0,0,-3.57,-31.34,"VNT,GRMN,FTV,ITRI,KEYS",BREAKING DOWN,62.0
 2026-12-15,Residential Construction,industry,7,7,55.0,61.0,-6.0,55.0,33.0,1,0,-2.87,-2.98,0,0,-5.73,-23.32,"SKY,PHM,DHI,TOL,MTH",BREAKING DOWN; FADING,63.0
-2026-12-15,Personal Services,industry,5,5,55.0,53.0,2.0,50.0,54.0,2,1,-2.84,-3.25,0,0,-6.04,-21.36,"FTDR,HRB,SCI,ROL,BFAM",BREAKING DOWN,64.0
+2026-12-15,Personal Services,industry,5,5,55.0,53.0,2.0,50.0,54.0,2,1,-2.84,-3.25,0,0,-6.04,-21.75,"FTDR,HRB,SCI,ROL,BFAM",BREAKING DOWN,64.0
 2026-12-15,Resorts & Casinos,industry,9,9,54.0,53.0,1.0,51.0,27.0,1,0,-2.31,-2.04,0,1,-3.09,-30.16,"PENN,CZR,MTN,BYD,HGV",BREAKING DOWN,65.0
-2026-12-15,Recreational Vehicles,industry,5,5,54.0,68.0,-14.0,59.0,29.0,1,0,-3.1,-3.66,0,0,-10.35,-29.96,"HOG,PII,BC,PATK,THO",BREAKING DOWN; FADING,66.0
-2026-12-15,Apparel Retail,industry,10,10,54.0,50.0,4.0,58.5,32.0,1,1,-2.15,-2.0,0,0,-2.15,-33.03,"ANF,VSXY,AEO,URBN,TJX",BREAKING DOWN,67.0
+2026-12-15,Apparel Retail,industry,10,10,54.0,50.0,4.0,58.5,32.0,1,1,-2.15,-2.0,0,0,-2.15,-33.03,"ANF,VSXY,AEO,URBN,TJX",BREAKING DOWN,66.0
+2026-12-15,Recreational Vehicles,industry,5,5,53.0,68.0,-15.0,59.0,29.0,1,0,-3.1,-3.66,0,0,-10.35,-29.96,"HOG,PII,BC,PATK,THO",BREAKING DOWN; FADING,67.0
 2026-12-15,Farm & Heavy Construction Machinery,industry,7,7,53.0,57.0,-4.0,59.0,65.0,0,0,-1.57,-0.96,0,0,-5.34,-26.32,"DE,CNH,TEX,OSK,PCAR",BREAKING DOWN,68.0
 2026-12-15,Packaged Foods,industry,16,12,53.0,50.0,3.0,48.0,32.5,1,0,-1.13,-1.52,0,0,-4.04,-32.84,"BRBR,SJM,LW,JBS,KHC",BREAKING DOWN,69.0
 2026-12-15,Banks - Diversified,industry,18,12,52.0,63.5,-11.5,74.5,80.5,0,0,-1.44,-1.58,0,0,-7.54,-25.49,"TD,BNY,RY,CM,BNS",BREAKING DOWN; FADING,70.0
@@ -276,19 +276,19 @@ date,group,kind,n_liquid,n_priced,median_rs,median_rs_5d_ago,rs_chg_5d,median_1m
 2026-12-15,Aerospace & Defense,industry,33,12,51.0,48.0,3.0,40.0,37.0,4,1,-1.26,-1.25,0,0,-1.11,-29.36,"ARXS,ATRO,SARO,LOAR,LMT",BREAKING DOWN,72.0
 2026-12-15,Insurance - Specialty,industry,7,7,50.0,52.0,-2.0,56.0,63.0,0,0,-0.42,-0.33,0,0,-4.15,-21.48,"RDN,ESNT,AXS,MTG,NMIH",BREAKING DOWN,73.0
 2026-12-15,Utilities - Renewable,industry,5,5,50.0,55.0,-5.0,36.0,27.0,0,0,0.38,-0.43,0,0,1.68,-42.62,"BEPC,CWEN,MWH,ORA,FRVO",BREAKING DOWN; FADING,74.0
-2026-12-15,Auto Manufacturers,industry,6,6,49.5,47.0,2.5,47.5,50.5,1,0,-1.26,-1.64,0,0,0.06,-31.32,"HMC,GM,TSLA,F,LI",BREAKING DOWN,75.0
-2026-12-15,Auto Parts,industry,16,12,49.5,45.0,4.5,40.5,40.0,1,0,-3.36,-3.39,0,0,-5.18,-26.33,"VGNT,ALSN,ATMU,ALV,MGA",BREAKING DOWN,76.0
+2026-12-15,Auto Parts,industry,16,12,49.5,45.0,4.5,40.5,40.0,1,0,-3.36,-3.39,0,0,-5.18,-26.33,"VGNT,ALSN,ATMU,ALV,MGA",BREAKING DOWN,75.0
+2026-12-15,Auto Manufacturers,industry,6,6,49.0,47.0,2.0,47.5,50.5,1,0,-1.26,-1.64,0,0,0.06,-31.32,"HMC,GM,TSLA,F,LI",BREAKING DOWN,76.0
 2026-12-15,Credit Services,industry,15,12,49.0,54.0,-5.0,50.0,60.0,2,1,-2.37,-2.63,0,0,-4.85,-27.59,"SEZL,V,MA,PYPL,AFRM",BREAKING DOWN; FADING,77.0
 2026-12-15,Oil & Gas E&P,industry,24,12,49.0,59.0,-10.0,67.0,75.0,1,0,-2.9,-2.54,0,0,-10.32,-26.6,"RRC,APA,COP,EOG,LB",BREAKING DOWN; FADING,78.0
 2026-12-15,Oil & Gas Equipment & Services,industry,13,12,48.0,50.0,-2.0,52.0,80.0,1,0,-0.16,-0.03,0,0,-9.84,-32.02,"TS,WHD,SEI,TDW,FTI",BREAKING DOWN,79.0
 2026-12-15,Semiconductors,industry,37,12,46.0,44.0,2.0,66.0,83.0,3,1,-0.61,-1.06,0,0,-1.84,-40.34,"LSCC,MU,MXL,SYNA,AMD",BREAKING DOWN,80.0
 2026-12-15,Banks - Regional,industry,50,12,46.0,54.5,-8.5,69.0,62.0,3,2,-1.5,-1.81,0,0,-6.72,-26.73,"IBN,CBC,HDB,UBSI,CVBF",BREAKING DOWN; FADING,81.0
-2026-12-15,Internet Content & Information,industry,16,12,45.0,46.5,-1.5,36.0,33.0,2,0,-1.01,-1.4,0,0,-4.01,-39.54,"SPOT,MTCH,TME,META,PPLI",BREAKING DOWN,82.0
+2026-12-15,Internet Content & Information,industry,16,12,44.5,46.5,-2.0,36.0,33.0,2,0,-1.01,-1.4,0,0,-4.01,-39.54,"SPOT,MTCH,TME,META,PPLI",BREAKING DOWN,82.0
 2026-12-15,Gold,industry,18,12,42.5,46.5,-4.0,41.0,77.0,0,0,0.29,0.29,0,0,-6.18,-39.52,"RGLD,FNV,WPM,AUGO,OR",BREAKING DOWN,83.0
 2026-12-15,Metal Fabrication,industry,5,5,41.0,51.0,-10.0,42.0,42.0,1,0,-0.53,0.04,0,0,-3.82,-36.27,"ATI,GPGI,MLI,ESAB,CMC",BREAKING DOWN; FADING,84.0
 2026-12-15,Capital Markets,industry,28,12,40.5,41.0,-0.5,42.0,61.5,2,0,-1.93,-1.27,0,1,-6.61,-32.41,"TW,MRX,MKTX,VIRT,BGC",BREAKING DOWN,85.0
 2026-12-15,Electronic Components,industry,13,12,40.0,36.0,4.0,41.0,85.0,1,1,0.71,0.3,0,0,-1.16,-55.81,"RAL,APH,TEL,VSH,SANM",BREAKING DOWN,86.0
-2026-12-15,Utilities - Independent Power Producers,industry,5,5,39.0,37.0,2.0,38.0,21.0,1,0,1.1,1.19,0,0,0.21,-35.99,"TLN,CEG,VST,NRG,OKLO",BREAKING DOWN,87.0
+2026-12-15,Utilities - Independent Power Producers,industry,5,5,39.0,37.0,2.0,38.0,20.0,1,0,1.1,1.19,0,0,0.21,-35.99,"TLN,CEG,VST,NRG,OKLO",BREAKING DOWN,87.0
 2026-12-15,Electrical Equipment & Parts,industry,9,9,38.0,36.0,2.0,34.0,67.0,1,0,-1.17,-1.38,0,0,-3.95,-47.53,"HAYW,BE,HUBB,POWL,NVT",BREAKING DOWN,88.0
-2026-12-15,Footwear & Accessories,industry,6,6,34.0,40.0,-6.0,46.5,18.5,1,0,-3.56,-3.04,0,1,-9.63,-42.5,"CROX,ONON,DECK,NKE,SHOO",BREAKING DOWN; FADING,89.0
+2026-12-15,Footwear & Accessories,industry,6,6,34.0,39.5,-5.5,46.5,18.5,1,0,-3.56,-3.04,0,1,-9.63,-42.5,"CROX,ONON,DECK,NKE,SHOO",BREAKING DOWN; FADING,89.0
 2026-12-15,Semiconductor Equipment & Materials,industry,15,12,34.0,37.0,-3.0,46.0,87.0,0,0,-0.8,-0.69,0,0,-6.92,-57.05,"ENTG,Q,VECO,ASML,KLAC",BREAKING DOWN,90.0

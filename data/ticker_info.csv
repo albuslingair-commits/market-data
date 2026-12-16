@@ -2619,35 +2619,35 @@ EPSM,Epsium Enterprise Limited,Consumer Defensive,Beverages - Wineries & Distill
 EPSN,Epsilon Energy Ltd.,Energy,Oil & Gas E&P,United States,EQUITY,30283779.0,18673887.0,0.12979999,1.164,yahoo,2026-12-15
 EPWK,,n/a,n/a,,,754743.0,754743.0,,,fred_seed,2000-01-01
 EQ,"Equillium, Inc.",Healthcare,Biotechnology,United States,EQUITY,82324700.0,67241168.0,0.0752,,yahoo,2026-12-15
-EQBK,,Financial Services,Banks - Regional,,,20610134.0,20610134.0,0.0341,5.97,fred_seed,2000-01-01
+EQBK,"Equity Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,20610134.0,17695243.0,0.0344,5.97,yahoo,2026-12-16
 EQC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EQH,,Financial Services,Asset Management,,,266677313.0,266677313.0,0.0002,1.725,fred_seed,2000-01-01
-EQIX,,Real Estate,REIT - Specialty,,,98988318.0,98988318.0,0.0186,0.104,fred_seed,2000-01-01
-EQNR,,Energy,Oil & Gas Integrated,,,2363799530.0,2363799530.0,0.0198,0.266,fred_seed,2000-01-01
-EQPT,,Industrials,Rental & Leasing Services,,,253740243.0,253740243.0,0.1344,0.553,fred_seed,2000-01-01
+EQH,"Equitable Holdings, Inc.",Financial Services,Asset Management,United States,EQUITY,266677313.0,246647180.0,0.0001,1.725,yahoo,2026-12-16
+EQIX,"Equinix, Inc.",Real Estate,REIT - Specialty,United States,EQUITY,98988318.0,98618102.0,0.0228,0.104,yahoo,2026-12-16
+EQNR,Equinor ASA,Energy,Oil & Gas Integrated,Norway,EQUITY,2362160415.0,4747382760.0,0.0221,0.266,yahoo,2026-12-16
+EQPT,EquipmentShare.com Inc.,Industrials,Rental & Leasing Services,United States,EQUITY,216171299.0,104797258.0,0.1469,0.553,yahoo,2026-12-16
 EQR,,Real Estate,REIT - Residential,,,374944409.0,374944409.0,0.0312,0.021,fred_seed,2000-01-01
-EQS,,Financial Services,Asset Management,,,14506696.0,14506696.0,0.0016,-0.096,fred_seed,2000-01-01
-EQT,,Energy,Oil & Gas E&P,,,625549428.0,625549428.0,0.0484,-0.081,fred_seed,2000-01-01
+EQS,"Equus Total Return, Inc.",Financial Services,Asset Management,United States,EQUITY,14506696.0,6292134.0,0.0014,-0.096,yahoo,2026-12-16
+EQT,EQT Corporation,Energy,Oil & Gas E&P,United States,EQUITY,625549428.0,617798448.0,0.0531,-0.081,yahoo,2026-12-16
 EQV,,n/a,n/a,,,44572500.0,44572500.0,,,fred_seed,2000-01-01
-EQX,,Basic Materials,Gold,,,1195591053.0,1195591053.0,2.88,0.792,fred_seed,2000-01-01
-ERAS,,Healthcare,Biotechnology,,,350956416.0,350956416.0,0.1145,,fred_seed,2000-01-01
-ERC,,Financial Services,Asset Management,,,28053801.0,28053801.0,0.27,-0.047,fred_seed,2000-01-01
-ERH,,Financial Services,Asset Management,,,8832156.0,8832156.0,0.27,-0.06,fred_seed,2000-01-01
-ERIC,,Technology,Communication Equipment,,,3237936998.0,3237936998.0,0.020399999,0.058,fred_seed,2000-01-01
-ERIE,,Financial Services,Insurance Brokers,,,52289868.0,52289868.0,0.0968,0.003,fred_seed,2000-01-01
-ERII,,Industrials,Pollution & Treatment Controls,,,50763193.0,50763193.0,0.0625,-0.65,fred_seed,2000-01-01
+EQX,Equinox Gold Corp.,Basic Materials,Gold,Canada,EQUITY,1195591053.0,1162413401.0,,0.792,yahoo,2026-12-16
+ERAS,"Erasca, Inc.",Healthcare,Biotechnology,United States,EQUITY,350956416.0,245199210.0,0.121199995,,yahoo,2026-12-16
+ERC,Allspring Multi-Sector Income Fund,Financial Services,Asset Management,United States,EQUITY,28053801.0,28053801.0,,-0.047,yahoo,2026-12-16
+ERH,Allspring Utilities and High Income Fund,Financial Services,Asset Management,United States,EQUITY,8832156.0,8832156.0,,-0.06,yahoo,2026-12-16
+ERIC,Telefonaktiebolaget LM Ericsson (publ),Technology,Communication Equipment,Sweden,EQUITY,2973555014.0,2829786817.0,0.018,0.058,yahoo,2026-12-16
+ERIE,Erie Indemnity Company,Financial Services,Insurance Brokers,United States,EQUITY,46189068.0,25150381.0,0.0995,0.003,yahoo,2026-12-16
+ERII,"Energy Recovery, Inc.",Industrials,Pollution & Treatment Controls,United States,EQUITY,50763193.0,48913382.0,0.0617,-0.65,yahoo,2026-12-16
 ERJ,,n/a,n/a,,,191239820.0,191239820.0,,,fred_seed,2000-01-01
-ERNA,,Healthcare,Biotechnology,,,1692550.0,1692550.0,0.0299,,fred_seed,2000-01-01
+ERNA,Ernexa Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,1692550.0,1277943.0,0.026300002,,yahoo,2026-12-16
 ERNAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ERO,,Basic Materials,Copper,,,104419206.0,104419206.0,3.41,0.965,fred_seed,2000-01-01
-EROC,,Industrials,Specialty Industrial Machinery,,,48174023.0,48174023.0,2.8089,3.112,fred_seed,2000-01-01
-EROK,,Energy,Oil & Gas Equipment & Services,,,26355259.0,26355259.0,0.0631,1.473,fred_seed,2000-01-01
-ES,,Utilities,Utilities - Regulated Electric,,,376674754.0,376674754.0,0.0359,-0.075,fred_seed,2000-01-01
-ESAB,,Industrials,Metal Fabrication,,,62176227.0,62176227.0,0.121400006,0.133,fred_seed,2000-01-01
+ERO,Ero Copper Corp.,Basic Materials,Copper,Canada,EQUITY,104419206.0,101964310.0,,0.965,yahoo,2026-12-16
+EROC,"ERock, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,48174023.0,19014769.0,2.8089,3.112,yahoo,2026-12-16
+EROK,EagleRock Land LLC,Energy,Oil & Gas Equipment & Services,United States,EQUITY,26355259.0,21996099.0,0.044,1.473,yahoo,2026-12-16
+ES,Eversource Energy,Utilities,Utilities - Regulated Electric,United States,EQUITY,376674754.0,376326284.0,0.0348,-0.075,yahoo,2026-12-16
+ESAB,ESAB Corporation,Industrials,Metal Fabrication,United States,EQUITY,62176227.0,58077570.0,0.1184,0.133,yahoo,2026-12-16
 ESBA,,Real Estate,REIT - Office,,,277163549.0,277163549.0,0.13,-0.024,fred_seed,2000-01-01
-ESCA,,Consumer Cyclical,Leisure,,,13757134.0,13757134.0,0.030199999,-0.032,fred_seed,2000-01-01
-ESE,,Technology,Scientific & Technical Instruments,,,31012335.0,31012335.0,0.0297,0.089,fred_seed,2000-01-01
-ESEA,,Industrials,Marine Shipping,,,7055381.0,7055381.0,0.0126,-0.05,fred_seed,2000-01-01
+ESCA,"Escalade, Incorporated",Consumer Cyclical,Leisure,United States,EQUITY,13757134.0,9296108.0,0.0298,-0.032,yahoo,2026-12-16
+ESE,ESCO Technologies Inc.,Technology,Scientific & Technical Instruments,United States,EQUITY,31042454.0,25707675.0,0.0247,0.089,yahoo,2026-12-16
+ESEA,Euroseas Ltd.,Industrials,Marine Shipping,Greece,EQUITY,7055381.0,2843107.0,0.0171,-0.05,yahoo,2026-12-16
 ESGL,,n/a,n/a,,,42391240.0,42391240.0,,,fred_seed,2000-01-01
 ESGLW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ESGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -2655,249 +2655,249 @@ ESGRO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ESGRP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ESHA,,n/a,n/a,,,3902381.0,3902381.0,,,fred_seed,2000-01-01
 ESHAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ESI,,Basic Materials,Specialty Chemicals,,,242602998.0,242602998.0,0.0385,0.517,fred_seed,2000-01-01
-ESLA,,Healthcare,Biotechnology,,,43970085.0,43970085.0,0.0347,,fred_seed,2000-01-01
+ESI,Element Solutions Inc,Basic Materials,Specialty Chemicals,United States,EQUITY,242602998.0,228177824.0,0.0348,0.517,yahoo,2026-12-16
+ESLA,"Estrella Immunopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,43970085.0,38686200.0,0.071,,yahoo,2026-12-16
 ESLAW,,Healthcare,Biotechnology,,,,,,,fred_seed,2000-01-01
-ESLT,,Industrials,Aerospace & Defense,,,46882169.0,46882169.0,0.0091,0.172,fred_seed,2000-01-01
-ESNT,,Financial Services,Insurance - Specialty,,,87971999.0,87971999.0,0.0581,0.2,fred_seed,2000-01-01
-ESOA,,Industrials,Engineering & Construction,,,18659181.0,18659181.0,0.0349,0.255,fred_seed,2000-01-01
-ESP,,Industrials,Electrical Equipment & Parts,,,2876209.0,2876209.0,0.0175,0.167,fred_seed,2000-01-01
+ESLT,Elbit Systems Ltd.,Industrials,Aerospace & Defense,Israel,EQUITY,46882169.0,27532824.0,0.0070999996,0.172,yahoo,2026-12-16
+ESNT,Essent Group Ltd.,Financial Services,Insurance - Specialty,Bermuda,EQUITY,87971999.0,84809406.0,0.0598,0.2,yahoo,2026-12-16
+ESOA,Energy Services of America Corporation,Industrials,Engineering & Construction,United States,EQUITY,18996980.0,14847850.0,0.039100002,-0.046,yahoo,2026-12-16
+ESP,Espey Mfg. & Electronics Corp.,Industrials,Electrical Equipment & Parts,United States,EQUITY,2876209.0,2236396.0,0.0405,0.167,yahoo,2026-12-16
 ESPR,,n/a,n/a,,,257693347.0,257693347.0,,,fred_seed,2000-01-01
-ESQ,,Financial Services,Banks - Regional,,,12164607.0,12164607.0,0.12,0.664,fred_seed,2000-01-01
-ESRT,,Real Estate,REIT - Diversified,,,158355758.0,158355758.0,0.1007,-0.024,fred_seed,2000-01-01
-ESS,,Real Estate,REIT - Residential,,,64337514.0,64337514.0,0.059899997,0.022,fred_seed,2000-01-01
+ESQ,"Esquire Financial Holdings, Inc.",Financial Services,Banks - Regional,United States,EQUITY,12164607.0,10496347.0,0.1121,0.664,yahoo,2026-12-16
+ESRT,"Empire State Realty Trust, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,157394999.0,114298019.0,0.0971,-0.024,yahoo,2026-12-16
+ESS,"Essex Property Trust, Inc.",Real Estate,REIT - Residential,United States,EQUITY,64337514.0,63602780.0,0.0623,0.022,yahoo,2026-12-16
 ESSA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ESTA,,Healthcare,Medical Devices,,,29823470.0,29823470.0,0.16389999,0.339,fred_seed,2000-01-01
-ESTC,,Technology,Software - Application,,,105699302.0,105699302.0,0.047199998,0.171,fred_seed,2000-01-01
-ESYN,,Consumer Cyclical,Restaurants,,,33726400.0,33726400.0,0.0016,-0.649,fred_seed,2000-01-01
+ESTA,Establishment Labs Holdings Inc.,Healthcare,Medical Devices,United States,EQUITY,29823470.0,19783697.0,0.186,0.339,yahoo,2026-12-16
+ESTC,Elastic N.V.,Technology,Software - Application,Netherlands,EQUITY,105699302.0,91432010.0,0.048600003,0.171,yahoo,2026-12-16
+ESYN,EnerSyn Global Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,33726400.0,1444502.0,0.0015,-0.649,yahoo,2026-12-16
 ET,,Energy,Oil & Gas Midstream,,,3444252756.0,3444252756.0,0.0087,0.859,fred_seed,2000-01-01
-ETB,,Financial Services,Asset Management,,,29374715.0,29374715.0,0.45,-0.095,fred_seed,2000-01-01
-ETD,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,25204416.0,25204416.0,0.116000004,-0.118,fred_seed,2000-01-01
-ETG,,Financial Services,Asset Management,,,76321908.0,76321908.0,0.23,-0.035,fred_seed,2000-01-01
+ETB,Eaton Vance Tax-Managed Buy-Write Income Fund,Financial Services,Asset Management,United States,EQUITY,29374715.0,29374715.0,,-0.095,yahoo,2026-12-16
+ETD,Ethan Allen Interiors Inc.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,25204416.0,22488640.0,0.1274,-0.118,yahoo,2026-12-16
+ETG,Eaton Vance Tax-Advantaged Global Dividend Income Fund,Financial Services,Asset Management,United States,EQUITY,76321908.0,76321908.0,,-0.035,yahoo,2026-12-16
 ETHM,,n/a,n/a,,,22133333.0,22133333.0,,,fred_seed,2000-01-01
 ETHMU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ETHMW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ETHZ,,n/a,n/a,,,19012232.0,19012232.0,,,fred_seed,2000-01-01
-ETJ,,Financial Services,Asset Management,,,67301787.0,67301787.0,0.17,,fred_seed,2000-01-01
-ETN,,Industrials,Specialty Industrial Machinery,,,388500000.0,388500000.0,0.0217,0.28,fred_seed,2000-01-01
+ETJ,Eaton Vance Risk-Managed Diversified Equity Income Fund,Financial Services,Asset Management,United States,EQUITY,67301787.0,67301787.0,,,yahoo,2026-12-16
+ETN,Eaton Corporation plc,Industrials,Specialty Industrial Machinery,Ireland,EQUITY,388500000.0,387827895.0,0.022,0.28,yahoo,2026-12-16
 ETNB,,n/a,n/a,,,148492428.0,148492428.0,,,fred_seed,2000-01-01
-ETO,,Financial Services,Asset Management,,,16388138.0,16388138.0,0.2,0.314,fred_seed,2000-01-01
-ETON,,Healthcare,Drug Manufacturers - Specialty & Generic,,,28842215.0,28842215.0,0.1001,1.579,fred_seed,2000-01-01
-ETOR,,Financial Services,Capital Markets,,,79527090.0,79527090.0,0.0797,-0.642,fred_seed,2000-01-01
-ETR,,Utilities,Utilities - Regulated Electric,,,477827121.0,477827121.0,0.0368,0.145,fred_seed,2000-01-01
-ETRA,,Healthcare,Biotechnology,,,62866792.0,62866792.0,1.68,,fred_seed,2000-01-01
-ETS,,Industrials,Trucking,,,44550009.0,44550009.0,0.0036000002,0.209,fred_seed,2000-01-01
-ETSS,,Financial Services,Shell Companies,,,20000000.0,20000000.0,0.01,,fred_seed,2000-01-01
-ETSY,,Consumer Cyclical,Internet Retail,,,86205886.0,86205886.0,0.1975,0.109,fred_seed,2000-01-01
-ETV,,Financial Services,Asset Management,,,116754569.0,116754569.0,0.11,-0.061,fred_seed,2000-01-01
-ETW,,Financial Services,Asset Management,,,108597786.0,108597786.0,0.64,-0.014,fred_seed,2000-01-01
+ETO,Eaton Vance Tax-Advantaged Global Dividend Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,16388138.0,16388138.0,,0.314,yahoo,2026-12-16
+ETON,"Eton Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,28842215.0,22517983.0,0.1287,1.579,yahoo,2026-12-16
+ETOR,eToro Group Ltd.,Financial Services,Capital Markets,Israel,EQUITY,66806610.0,60326904.0,0.08930001,-0.642,yahoo,2026-12-16
+ETR,Entergy Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,477827121.0,475782021.0,0.0374,0.145,yahoo,2026-12-16
+ETRA,"Electra Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,62866792.0,29886873.0,0.0136,,yahoo,2026-12-16
+ETS,Elite Express Holding Inc.,Industrials,Trucking,United States,EQUITY,44550005.0,8900049.0,0.0029,0.209,yahoo,2026-12-16
+ETSS,Energy Transition Special Opportunities,Financial Services,Shell Companies,United States,EQUITY,15000000.0,12400000.0,0.0,,yahoo,2026-12-16
+ETSY,"Etsy, Inc.",Consumer Cyclical,Internet Retail,United States,EQUITY,86205886.0,73916375.0,0.1856,0.109,yahoo,2026-12-16
+ETV,Eaton Vance Tax-Managed Buy-Write Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,116754568.0,116754569.0,,-0.061,yahoo,2026-12-16
+ETW,Eaton Vance Tax-Managed Global Buy-Write Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,108597786.0,108597786.0,,-0.014,yahoo,2026-12-16
 ETWO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ETX,,Financial Services,Asset Management,,,10902448.0,10902448.0,0.0011999999,,fred_seed,2000-01-01
-ETY,,Financial Services,Asset Management,,,159280608.0,159280608.0,0.06,0.021,fred_seed,2000-01-01
-EU,,Energy,Uranium,,,195668102.0,195668102.0,0.19370002,0.881,fred_seed,2000-01-01
-EUDA,,Real Estate,Real Estate Services,,,2994325.0,2994325.0,0.0022,0.134,fred_seed,2000-01-01
+ETX,Eaton Vance Municipal Income 2028 Term Trust,Financial Services,Asset Management,United States,EQUITY,10902448.0,10902448.0,0.0014,,yahoo,2026-12-16
+ETY,Eaton Vance Tax-Managed Diversified Equity Income Fund,Financial Services,Asset Management,United States,EQUITY,159280608.0,159280608.0,,0.021,yahoo,2026-12-16
+EU,enCore Energy Corp.,Energy,Uranium,United States,EQUITY,195668102.0,191469065.0,0.1583,0.881,yahoo,2026-12-16
+EUDA,EUDA Health Holdings Limited,Real Estate,Real Estate Services,Singapore,EQUITY,2994325.0,1761681.0,0.0179,0.134,yahoo,2026-12-16
 EUDAW,,n/a,n/a,,,,,,0.134,fred_seed,2000-01-01
-EURK,,Financial Services,Shell Companies,,,2170601.0,2170601.0,0.2,,fred_seed,2000-01-01
+EURK,Eureka Acquisition Corp,Financial Services,Shell Companies,Singapore,EQUITY,733101.0,713108.0,0.00029999999,,yahoo,2026-12-16
 EURKR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 EURKU,,Financial Services,Shell Companies,,,,,0.12,,fred_seed,2000-01-01
-EVAC,,Financial Services,Shell Companies,,,58447858.0,58447858.0,0.0007,,fred_seed,2000-01-01
-EVAX,,Healthcare,Biotechnology,,,9222681.0,9222681.0,0.010199999,,fred_seed,2000-01-01
+EVAC,EQV Ventures Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,46947857.0,46347982.0,0.00029999999,,yahoo,2026-12-16
+EVAX,Evaxion A/S,Healthcare,Biotechnology,Denmark,EQUITY,9222681.0,6202661.0,0.009,,yahoo,2026-12-16
 EVBN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EVC,,Communication Services,Advertising Agencies,,,92288305.0,92288305.0,0.16290002,0.876,fred_seed,2000-01-01
-EVCM,,Technology,Software - Application,,,175634171.0,175634171.0,0.134,0.027,fred_seed,2000-01-01
-EVER,,Communication Services,Internet Content & Information,,,35472131.0,35472131.0,0.2518,0.254,fred_seed,2000-01-01
-EVEX,,Industrials,Aerospace & Defense,,,348498789.0,348498789.0,0.1545,,fred_seed,2000-01-01
-EVF,,Financial Services,Asset Management,,,18170289.0,18170289.0,0.36,-0.237,fred_seed,2000-01-01
-EVG,,Financial Services,Asset Management,,,13456906.0,13456906.0,1.72,-0.163,fred_seed,2000-01-01
-EVGN,,Healthcare,Biotechnology,,,18052405.0,18052405.0,0.0031,-0.548,fred_seed,2000-01-01
-EVGO,,Consumer Cyclical,Specialty Retail,,,142131320.0,142131320.0,0.2481,-0.01,fred_seed,2000-01-01
+EVC,Entravision Communications Corporation,Communication Services,Advertising Agencies,United States,EQUITY,82935576.0,64939589.0,0.15890001,0.876,yahoo,2026-12-16
+EVCM,EverCommerce Inc.,Technology,Software - Application,United States,EQUITY,175634171.0,11500526.0,0.1368,0.027,yahoo,2026-12-16
+EVER,"EverQuote, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,31914485.0,27596254.0,0.25059998,0.254,yahoo,2026-12-16
+EVEX,"Eve Holding, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,348498789.0,97074338.0,0.1568,,yahoo,2026-12-16
+EVF,Eaton Vance Senior Income Trust,Financial Services,Asset Management,United States,EQUITY,18170289.0,18170289.0,,-0.237,yahoo,2026-12-16
+EVG,Eaton Vance Short Duration Diversified Income Fund,Financial Services,Asset Management,United States,EQUITY,13456906.0,13456906.0,,-0.163,yahoo,2026-12-16
+EVGN,Evogene Ltd.,Healthcare,Biotechnology,Israel,EQUITY,18052405.0,16707320.0,0.0013,-0.548,yahoo,2026-12-16
+EVGO,"EVgo, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,142131320.0,140044832.0,0.2392,-0.01,yahoo,2026-12-16
 EVGOW,,n/a,n/a,,,,,,0.455,fred_seed,2000-01-01
 EVGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 EVGRU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 EVGRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EVH,,Healthcare,Health Information Services,,,113105519.0,113105519.0,0.0884,0.513,fred_seed,2000-01-01
-EVI,,Industrials,Industrial Distribution,,,14680450.0,14680450.0,0.0255,0.043,fred_seed,2000-01-01
-EVLV,,Industrials,Security & Protection Services,,,181385455.0,181385455.0,0.0537,0.105,fred_seed,2000-01-01
+EVH,"Evolent Health, Inc.",Healthcare,Health Information Services,United States,EQUITY,113105519.0,110905617.0,0.096599996,0.513,yahoo,2026-12-16
+EVI,"EVI Industries, Inc.",Industrials,Industrial Distribution,United States,EQUITY,14680450.0,5395103.0,0.019299999,0.043,yahoo,2026-12-16
+EVLV,"Evolv Technologies Holdings, Inc.",Industrials,Security & Protection Services,United States,EQUITY,181385455.0,171995130.0,0.056399997,0.105,yahoo,2026-12-16
 EVLVW,,n/a,n/a,,,,,,0.447,fred_seed,2000-01-01
 EVM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EVMN,,Healthcare,Biotechnology,,,41349860.0,41349860.0,0.1019,,fred_seed,2000-01-01
-EVN,,Financial Services,Asset Management,,,39922876.0,39922876.0,0.87,0.059,fred_seed,2000-01-01
-EVO,,Healthcare,Drug Manufacturers - Specialty & Generic,,,355389118.0,355389118.0,0.0002,0.006,fred_seed,2000-01-01
+EVMN,"Evommune, Inc.",Healthcare,Biotechnology,United States,EQUITY,41349860.0,24376983.0,0.1142,,yahoo,2026-12-16
+EVN,Eaton Vance Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,39922876.0,39922876.0,,0.059,yahoo,2026-12-16
+EVO,Evotec SE,Healthcare,Drug Manufacturers - Specialty & Generic,Germany,EQUITY,355029040.0,294021761.0,0.0002,0.006,yahoo,2026-12-16
 EVOK,,n/a,n/a,,,1722410.0,1722410.0,,,fred_seed,2000-01-01
-EVOX,,Financial Services,Shell Companies,,,32000000.0,32000000.0,0.0002,,fred_seed,2000-01-01
+EVOX,Evolution Global Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,24000000.0,21209920.0,0.0002,,yahoo,2026-12-16
 EVOXU,,Financial Services,Shell Companies,,,,,0.62,,fred_seed,2000-01-01
 EVOXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EVR,,Financial Services,Capital Markets,,,37980760.0,37980760.0,0.0242,0.124,fred_seed,2000-01-01
-EVRG,,Utilities,Utilities - Regulated Electric,,,234496657.0,234496657.0,0.077800006,0.158,fred_seed,2000-01-01
+EVR,Evercore Inc.,Financial Services,Capital Markets,United States,EQUITY,37980760.0,35909669.0,0.0248,0.124,yahoo,2026-12-16
+EVRG,"Evergy, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,234496657.0,233246790.0,0.0847,0.158,yahoo,2026-12-16
 EVRI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EVRL,,Consumer Cyclical,Internet Retail,,,28286836.0,28286836.0,,,fred_seed,2000-01-01
+EVRL,"Everli Global Holdings, Inc.",Consumer Cyclical,Internet Retail,Italy,EQUITY,28286836.0,28286836.0,,,yahoo,2026-12-16
 EVRLW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EVT,,Financial Services,Asset Management,,,74542782.0,74542782.0,0.48,-0.127,fred_seed,2000-01-01
-EVTC,,Technology,Software - Infrastructure,,,59252142.0,59252142.0,0.0614,0.238,fred_seed,2000-01-01
-EVTL,,Industrials,Aerospace & Defense,,,168640928.0,168640928.0,0.122700006,,fred_seed,2000-01-01
+EVT,Eaton Vance Tax-Advantaged Dividend Income Fund,Financial Services,Asset Management,United States,EQUITY,74542782.0,74542782.0,,-0.127,yahoo,2026-12-16
+EVTC,"EVERTEC, Inc.",Technology,Software - Infrastructure,United States,EQUITY,59252142.0,58544671.0,0.0629,0.238,yahoo,2026-12-16
+EVTL,Vertical Aerospace Ltd.,Industrials,Aerospace & Defense,United Kingdom,EQUITY,168640928.0,71572699.0,0.1336,,yahoo,2026-12-16
 EVTV,,n/a,n/a,,,15391070.0,15391070.0,,,fred_seed,2000-01-01
-EVV,,Financial Services,Asset Management,,,116203460.0,116203460.0,0.13,-0.108,fred_seed,2000-01-01
-EW,,Healthcare,Medical Devices,,,575000000.0,575000000.0,0.0196,0.105,fred_seed,2000-01-01
-EWAV,,Financial Services,Shell Companies,,,10407817.0,10407817.0,0.8,,fred_seed,2000-01-01
+EVV,Eaton Vance Limited Duration Income Fund,Financial Services,Asset Management,United States,EQUITY,116203460.0,116203460.0,,-0.108,yahoo,2026-12-16
+EW,Edwards Lifesciences Corporation,Healthcare,Medical Devices,United States,EQUITY,575000000.0,573338250.0,0.0188,0.105,yahoo,2026-12-16
+EWAV,East West Ave Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,10407817.0,8518694.0,0.003,,yahoo,2026-12-16
 EWAVR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 EWAVU,,Financial Services,Shell Companies,,,,,0.14,,fred_seed,2000-01-01
-EWBC,,Financial Services,Banks - Regional,,,137037321.0,137037321.0,0.0311,0.038,fred_seed,2000-01-01
+EWBC,"East West Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,137037321.0,135821800.0,0.0305,0.038,yahoo,2026-12-16
 EWCZ,,n/a,n/a,,,44315571.0,44315571.0,,,fred_seed,2000-01-01
-EWTX,,Healthcare,Biotechnology,,,109482763.0,109482763.0,0.19510001,,fred_seed,2000-01-01
+EWTX,"Edgewise Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,109482763.0,74581848.0,0.1992,,yahoo,2026-12-16
 EXAS,,n/a,n/a,,,190888211.0,190888211.0,,,fred_seed,2000-01-01
-EXC,,Utilities,Utilities - Regulated Electric,,,1034896686.0,1034896686.0,0.0396,0.092,fred_seed,2000-01-01
-EXE,,Energy,Oil & Gas E&P,,,230957348.0,230957348.0,0.056199998,0.116,fred_seed,2000-01-01
+EXC,Exelon Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,1034896686.0,1033023523.0,0.0431,0.092,yahoo,2026-12-16
+EXE,Expand Energy Corporation,Energy,Oil & Gas E&P,United States,EQUITY,230957348.0,229763299.0,0.0583,0.116,yahoo,2026-12-16
 EXEEL,,n/a,n/a,,,,,,0.116,fred_seed,2000-01-01
 EXEEW,,n/a,n/a,,,,,,0.116,fred_seed,2000-01-01
 EXEEZ,,n/a,n/a,,,,,,0.116,fred_seed,2000-01-01
-EXEL,,Healthcare,Biotechnology,,,244010895.0,244010895.0,0.1548,0.102,fred_seed,2000-01-01
-EXFY,,Technology,Software - Application,,,92393539.0,92393539.0,0.0093,-0.058,fred_seed,2000-01-01
-EXG,,Financial Services,Asset Management,,,305936026.0,305936026.0,0.9,,fred_seed,2000-01-01
-EXK,,Basic Materials,Silver,,,296227259.0,296227259.0,3.42,0.292,fred_seed,2000-01-01
-EXLS,,Technology,Information Technology Services,,,150788731.0,150788731.0,0.0684,0.197,fred_seed,2000-01-01
-EXOD,,Technology,Software - Infrastructure,,,30502728.0,30502728.0,0.024,0.072,fred_seed,2000-01-01
-EXOZ,,Healthcare,Biotechnology,,,9439915.0,9439915.0,0.0047,,fred_seed,2000-01-01
-EXP,,Basic Materials,Building Materials,,,30398658.0,30398658.0,0.0717,0.022,fred_seed,2000-01-01
-EXPD,,Industrials,Integrated Freight & Logistics,,,129110669.0,129110669.0,0.0417,0.419,fred_seed,2000-01-01
-EXPE,,Consumer Cyclical,Travel Services,,,118574304.0,118574304.0,0.1087,0.119,fred_seed,2000-01-01
+EXEL,"Exelixis, Inc.",Healthcare,Biotechnology,United States,EQUITY,244010895.0,209783487.0,0.1495,0.102,yahoo,2026-12-16
+EXFY,"Expensify, Inc.",Technology,Software - Application,United States,EQUITY,80054198.0,59269531.0,0.0105,-0.058,yahoo,2026-12-16
+EXG,Eaton Vance Tax-Managed Global Diversified Equity Income Fund,Financial Services,Asset Management,United States,EQUITY,305936026.0,305936026.0,,,yahoo,2026-12-16
+EXK,Endeavour Silver Corp.,Basic Materials,Silver,Canada,EQUITY,296227259.0,295670352.0,,0.292,yahoo,2026-12-16
+EXLS,"ExlService Holdings, Inc.",Technology,Information Technology Services,United States,EQUITY,150788731.0,145930318.0,0.0769,0.197,yahoo,2026-12-16
+EXOD,"Exodus Movement, Inc.",Technology,Software - Infrastructure,United States,EQUITY,11314572.0,4887757.0,0.0497,0.072,yahoo,2026-12-16
+EXOZ,"eXoZymes, Inc.",Healthcare,Biotechnology,United States,EQUITY,9439915.0,7327451.0,0.0077,,yahoo,2026-12-16
+EXP,Eagle Materials Inc.,Basic Materials,Building Materials,United States,EQUITY,30398658.0,29981588.0,0.0817,0.022,yahoo,2026-12-16
+EXPD,"Expeditors International of Washington, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,129110669.0,128144921.0,0.041300002,0.419,yahoo,2026-12-16
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,Travel Services,United States,EQUITY,113050852.0,112103704.0,0.108,0.119,yahoo,2026-12-16
 EXPI,,n/a,n/a,,,159268414.0,159268414.0,,,fred_seed,2000-01-01
-EXPO,,Industrials,Engineering & Construction,,,47552453.0,47552453.0,0.052800003,0.117,fred_seed,2000-01-01
-EXR,,Real Estate,REIT - Industrial,,,208719831.0,208719831.0,0.0269,0.011,fred_seed,2000-01-01
+EXPO,"Exponent, Inc.",Industrials,Engineering & Construction,United States,EQUITY,47552453.0,46912397.0,0.0521,0.117,yahoo,2026-12-16
+EXR,Extra Space Storage Inc.,Real Estate,REIT - Industrial,United States,EQUITY,208719831.0,206346687.0,0.0249,0.011,yahoo,2026-12-16
 EXTO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EXTR,,Technology,Communication Equipment,,,131190896.0,131190896.0,0.043,0.099,fred_seed,2000-01-01
-EXYN,,Technology,Software - Infrastructure,,,7953957.0,7953957.0,0.09,0.186,fred_seed,2000-01-01
+EXTR,"Extreme Networks, Inc.",Technology,Communication Equipment,United States,EQUITY,131190896.0,126990164.0,0.0435,0.099,yahoo,2026-12-16
+EXYN,"Exyn Technologies, Inc.",Technology,Software - Infrastructure,United States,EQUITY,7953957.0,4538210.0,,0.186,yahoo,2026-12-16
 EXYNW,,n/a,n/a,,,,,,0.186,fred_seed,2000-01-01
-EYE,,Consumer Cyclical,Specialty Retail,,,78067119.0,78067119.0,0.277,0.048,fred_seed,2000-01-01
+EYE,"National Vision Holdings, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,78067119.0,75988972.0,0.26209998,0.048,yahoo,2026-12-16
 EYEN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EYPT,,Healthcare,Biotechnology,,,113782597.0,113782597.0,0.13340001,-0.217,fred_seed,2000-01-01
+EYPT,"EyePoint, Inc.",Healthcare,Biotechnology,United States,EQUITY,113782597.0,98548245.0,0.1329,-0.217,yahoo,2026-12-16
 EZFL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EZGO,,Consumer Cyclical,Recreational Vehicles,,,4268650.0,4268650.0,0.0095999995,-0.031,fred_seed,2000-01-01
-EZPW,,Financial Services,Credit Services,,,61348327.0,61348327.0,0.2856,0.327,fred_seed,2000-01-01
+EZGO,EZGO Technologies Ltd.,Consumer Cyclical,Recreational Vehicles,China,EQUITY,4268650.0,46411.0,0.0054,-0.031,yahoo,2026-12-16
+EZPW,"EZCORP, Inc.",Financial Services,Credit Services,United States,EQUITY,58378156.0,54982825.0,0.2904,0.327,yahoo,2026-12-16
 EZRA,,n/a,n/a,,,1679936.0,1679936.0,,-0.262,fred_seed,2000-01-01
-F,,Consumer Cyclical,Auto Manufacturers,,,3993217466.0,3993217466.0,0.0,-0.02,fred_seed,2000-01-01
-FA,,Industrials,Specialty Business Services,,,171970264.0,171970264.0,0.1025,0.138,fred_seed,2000-01-01
+F,Ford Motor Company,Consumer Cyclical,Auto Manufacturers,United States,EQUITY,3922365390.0,3904528106.0,0.0,-0.02,yahoo,2026-12-16
+FA,First Advantage Corporation,Industrials,Specialty Business Services,United States,EQUITY,171970264.0,113400631.0,0.0883,0.138,yahoo,2026-12-16
 FAAS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FAASW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FABC,,Technology,Semiconductors,,,7591447.0,7591447.0,0.1591,,fred_seed,2000-01-01
-FAC,,Industrials,Electrical Equipment & Parts,,,107472334.0,107472334.0,5.44,,fred_seed,2000-01-01
-FACT,,n/a,n/a,,,12448108.0,12448108.0,,,fred_seed,2000-01-01
+FABC,"Fabric.AI, Inc.",Technology,Semiconductors,United States,EQUITY,7591447.0,6294752.0,0.1577,,yahoo,2026-12-16
+FAC,Factorial Energy Inc.,Industrials,Electrical Equipment & Parts,United States,EQUITY,91959592.0,46683832.0,,,yahoo,2026-12-16
+FACT,FACT II Acquisition Corp,n/a,n/a,,EQUITY,12448107.0,12448108.0,,,yahoo,2026-12-16
 FACTU,,Financial Services,Shell Companies,,,,,2.06,,fred_seed,2000-01-01
 FACTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FACWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FAF,,Financial Services,Insurance - Specialty,,,102100000.0,102100000.0,0.0648,0.053,fred_seed,2000-01-01
-FAMI,,Consumer Defensive,Packaged Foods,,,37437950.0,37437950.0,0.0434,-0.604,fred_seed,2000-01-01
-FANG,,Energy,Oil & Gas E&P,,,279167841.0,279167841.0,0.0382,0.32,fred_seed,2000-01-01
+FAF,First American Financial Corporation,Financial Services,Insurance - Specialty,United States,EQUITY,102100000.0,98760309.0,0.0695,0.053,yahoo,2026-12-16
+FAMI,"Farmmi, Inc.",Consumer Defensive,Packaged Foods,China,EQUITY,37434077.0,8572751.0,0.0308,-0.604,yahoo,2026-12-16
+FANG,"Diamondback Energy, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,279167841.0,212390893.0,0.048499998,0.32,yahoo,2026-12-16
 FARM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FARO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FAST,,Industrials,Industrial Distribution,,,1147301488.0,1147301488.0,0.039100002,0.155,fred_seed,2000-01-01
+FAST,Fastenal Company,Industrials,Industrial Distribution,United States,EQUITY,1147301488.0,1144708587.0,0.0428,0.155,yahoo,2026-12-16
 FAT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FATBB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FATBP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FATBW,,Consumer Cyclical,Restaurants,,,,,,-0.065,fred_seed,2000-01-01
-FATE,,Healthcare,Biotechnology,,,121674910.0,121674910.0,0.0686,,fred_seed,2000-01-01
-FATN,,Technology,Software - Infrastructure,,,14128468.0,14128468.0,0.007900001,0.221,fred_seed,2000-01-01
-FAX,,Financial Services,Asset Management,,,41282628.0,41282628.0,0.6,-0.157,fred_seed,2000-01-01
-FBDT,,Industrials,Aerospace & Defense,,,48076730.0,48076730.0,2.25,11.406,fred_seed,2000-01-01
-FBGL,,Industrials,Engineering & Construction,,,1350023.0,1350023.0,0.0256,2.267,fred_seed,2000-01-01
-FBIN,,Industrials,Building Products & Equipment,,,118475656.0,118475656.0,0.0775,-0.031,fred_seed,2000-01-01
-FBIO,,Healthcare,Biotechnology,,,33742297.0,33742297.0,0.18049999,0.087,fred_seed,2000-01-01
+FATE,"Fate Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,121674910.0,107492309.0,0.063200004,,yahoo,2026-12-16
+FATN,"FatPipe, Inc.",Technology,Software - Infrastructure,United States,EQUITY,14128468.0,6224862.0,0.0086,0.221,yahoo,2026-12-16
+FAX,Abrdn Asia-Pacific Income Fund Inc,Financial Services,Asset Management,Singapore,EQUITY,41282628.0,41282628.0,,-0.157,yahoo,2026-12-16
+FBDT,"First Breach, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,48076730.0,22135007.0,,11.406,yahoo,2026-12-16
+FBGL,FBS Global Limited,Industrials,Engineering & Construction,Singapore,EQUITY,1350023.0,658436.0,0.0211,2.081,yahoo,2026-12-16
+FBIN,"Fortune Brands Innovations, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,118475656.0,117737553.0,0.0813,-0.031,yahoo,2026-12-16
+FBIO,"Fortress Biotech, Inc.",Healthcare,Biotechnology,United States,EQUITY,33742297.0,24031264.0,0.1566,0.087,yahoo,2026-12-16
 FBIOP,,Healthcare,Biotechnology,,,,,0.07,0.087,fred_seed,2000-01-01
-FBIZ,,Financial Services,Banks - Regional,,,8328723.0,8328723.0,0.0469,0.058,fred_seed,2000-01-01
-FBK,,Financial Services,Banks - Regional,,,49024297.0,49024297.0,0.0647,0.241,fred_seed,2000-01-01
-FBLA,,Financial Services,Banks - Regional,,,14356454.0,14356454.0,0.024400001,-0.024,fred_seed,2000-01-01
-FBLG,,Healthcare,Biotechnology,,,9210973.0,9210973.0,0.035099998,,fred_seed,2000-01-01
+FBIZ,"First Business Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,8328723.0,7790687.0,0.0525,0.058,yahoo,2026-12-16
+FBK,FB Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,49024297.0,47842321.0,0.0758,0.241,yahoo,2026-12-16
+FBLA,"FB Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,14356454.0,13324369.0,0.025899999,-0.024,yahoo,2026-12-16
+FBLG,"FibroBiologics, Inc.",Healthcare,Biotechnology,United States,EQUITY,9699569.0,6797302.0,0.0274,,yahoo,2026-12-16
 FBLL,Football Manager SPAC Inc.,,,Italy,EQUITY,8000000.0,,,,yahoo,2026-12-14
 FBLLU,,Financial Services,Shell Companies,,,,,,,fred_seed,2000-01-01
 FBMS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FBNC,,Financial Services,Banks - Regional,,,41399233.0,41399233.0,0.0557,0.493,fred_seed,2000-01-01
-FBP,,Financial Services,Banks - Regional,,,149372776.0,149372776.0,0.0647,0.062,fred_seed,2000-01-01
-FBRT,,Real Estate,REIT - Mortgage,,,75672895.0,75672895.0,0.0875,-0.647,fred_seed,2000-01-01
+FBNC,First Bancorp,Financial Services,Banks - Regional,United States,EQUITY,41399233.0,40584496.0,0.0547,0.493,yahoo,2026-12-16
+FBP,First BanCorp.,Financial Services,Banks - Regional,United States,EQUITY,149372776.0,144544469.0,0.0758,0.062,yahoo,2026-12-16
+FBRT,"Franklin BSP Realty Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,75672895.0,70333416.0,0.0937,-0.647,yahoo,2026-12-16
 FBRX,,Healthcare,Biotechnology,,,21229087.0,21229087.0,0.0774,,fred_seed,2000-01-01
-FBYD,,Industrials,Conglomerates,,,49226743.0,49226743.0,0.0617,0.798,fred_seed,2000-01-01
+FBYD,"Falcon's Beyond Global, Inc.",Industrials,Conglomerates,United States,EQUITY,49226743.0,39773236.0,0.0804,0.798,yahoo,2026-12-16
 FBYDP,,Industrials,Conglomerates,,,,,0.04,0.798,fred_seed,2000-01-01
 FBYDW,,n/a,n/a,,,,,,0.798,fred_seed,2000-01-01
-FC,,Consumer Defensive,Education & Training Services,,,11335471.0,11335471.0,0.083900005,-0.018,fred_seed,2000-01-01
-FCAP,,Financial Services,Banks - Regional,,,3345531.0,3345531.0,0.0637,0.102,fred_seed,2000-01-01
-FCBC,,Financial Services,Banks - Regional,,,18916116.0,18916116.0,0.0295,0.134,fred_seed,2000-01-01
-FCBM,,Financial Services,Banks - Regional,,,31069852.0,31069852.0,0.0087,0.231,fred_seed,2000-01-01
-FCCO,,Financial Services,Banks - Regional,,,9400301.0,9400301.0,0.0167,0.285,fred_seed,2000-01-01
-FCDH,,Communication Services,Advertising Agencies,,,915383.0,915383.0,0.0072000003,0.03,fred_seed,2000-01-01
-FCEL,,Industrials,Electrical Equipment & Parts,,,79954196.0,79954196.0,0.2776,-0.294,fred_seed,2000-01-01
-FCF,,Financial Services,Banks - Regional,,,96927715.0,96927715.0,0.070199996,0.027,fred_seed,2000-01-01
-FCFS,,Financial Services,Credit Services,,,42887671.0,42887671.0,0.076799996,0.177,fred_seed,2000-01-01
-FCHL,,Consumer Defensive,Education & Training Services,,,1149450.0,1149450.0,0.0583,-0.054,fred_seed,2000-01-01
-FCN,,Industrials,Consulting Services,,,27254187.0,27254187.0,0.1076,0.059,fred_seed,2000-01-01
-FCNCA,,Financial Services,Banks - Regional,,,11061894.0,11061894.0,0.056399997,0.069,fred_seed,2000-01-01
+FC,Franklin Covey Co.,Consumer Defensive,Education & Training Services,United States,EQUITY,11335471.0,9410481.0,0.0866,-0.018,yahoo,2026-12-16
+FCAP,"First Capital, Inc.",Financial Services,Banks - Regional,United States,EQUITY,3344625.0,3206091.0,0.0809,0.102,yahoo,2026-12-16
+FCBC,"First Community Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,18916116.0,15939665.0,0.0304,0.134,yahoo,2026-12-16
+FCBM,"First Carolina Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,31069852.0,23166924.0,0.0113,0.231,yahoo,2026-12-16
+FCCO,First Community Corporation,Financial Services,Banks - Regional,United States,EQUITY,9400301.0,8686160.0,0.0182,0.285,yahoo,2026-12-16
+FCDH,Forcendra Holding Limited,Communication Services,Advertising Agencies,Singapore,EQUITY,912526.0,511809.0,0.0116,0.03,yahoo,2026-12-16
+FCEL,"FuelCell Energy, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,79954196.0,73718568.0,0.29639998,-0.294,yahoo,2026-12-16
+FCF,First Commonwealth Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,96927715.0,94662837.0,0.0743,0.027,yahoo,2026-12-16
+FCFS,"FirstCash Holdings, Inc.",Financial Services,Credit Services,United States,EQUITY,42887671.0,39230639.0,0.0833,0.177,yahoo,2026-12-16
+FCHL,Fitness Champs Holdings Limited,Consumer Defensive,Education & Training Services,Singapore,EQUITY,1149354.0,22641.0,0.4903,-0.054,yahoo,2026-12-16
+FCN,"FTI Consulting, Inc.",Industrials,Consulting Services,United States,EQUITY,27254187.0,26012649.0,0.0708,0.059,yahoo,2026-12-16
+FCNCA,"First Citizens BancShares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,10056709.0,7939343.0,0.053400002,0.069,yahoo,2026-12-16
 FCNCN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FCNCO,,Financial Services,Banks - Regional,,,,,0.27,0.069,fred_seed,2000-01-01
 FCNCP,,Financial Services,Banks - Regional,,,,,1.54,0.069,fred_seed,2000-01-01
 FCO,,n/a,n/a,,,13476542.0,13476542.0,,,fred_seed,2000-01-01
-FCPT,,Real Estate,REIT - Retail,,,109756406.0,109756406.0,0.0423,0.129,fred_seed,2000-01-01
-FCRS,,Financial Services,Shell Companies,,,35937500.0,35937500.0,0.0034,,fred_seed,2000-01-01
+FCPT,"Four Corners Property Trust, Inc.",Real Estate,REIT - Retail,United States,EQUITY,109756406.0,108352622.0,0.0414,0.129,yahoo,2026-12-16
+FCRS,FutureCrest Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,28750000.0,28750000.0,0.0037,,yahoo,2026-12-16
 FCRX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FCT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FCUV,,Technology,Scientific & Technical Instruments,,,982012.0,982012.0,0.0037,26.97,fred_seed,2000-01-01
-FCX,,Basic Materials,Copper,,,1434936034.0,1434936034.0,0.0212,0.082,fred_seed,2000-01-01
-FDBC,,Financial Services,Banks - Regional,,,5808508.0,5808508.0,0.0078,0.144,fred_seed,2000-01-01
-FDGX,,Financial Services,Shell Companies,,,31557917.0,31557917.0,0.0001,,fred_seed,2000-01-01
+FCUV,Focus Universal Inc.,Technology,Scientific & Technical Instruments,United States,EQUITY,982012.0,825983.0,0.2192,26.97,yahoo,2026-12-16
+FCX,Freeport-McMoRan Inc.,Basic Materials,Copper,United States,EQUITY,1434936034.0,1424791036.0,0.0177,0.082,yahoo,2026-12-16
+FDBC,"Fidelity D & D Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5808508.0,4438629.0,0.008,0.144,yahoo,2026-12-16
+FDGX,First Digital Acquisition Corp Ltd.,Financial Services,Shell Companies,United States,EQUITY,23891250.0,23316251.0,0.0,,yahoo,2026-12-16
 FDGXU,,Financial Services,Shell Companies,,,,,15.06,,fred_seed,2000-01-01
 FDGXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FDMM,,Financial Services,Shell Companies,,,37491667.0,37491667.0,0.02,,fred_seed,2000-01-01
+FDMM,Freedom Metals Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,28325000.0,37491667.0,,,yahoo,2026-12-16
 FDMMU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 FDMMW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FDMT,,Healthcare,Biotechnology,,,56379402.0,56379402.0,0.22790001,45.056,fred_seed,2000-01-01
+FDMT,"4D Molecular Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,56379402.0,43938159.0,0.2571,45.056,yahoo,2026-12-16
 FDP,,n/a,n/a,,,47576609.0,47576609.0,,,fred_seed,2000-01-01
-FDS,,Financial Services,Financial Data & Stock Exchanges,,,35255660.0,35255660.0,0.1349,0.063,fred_seed,2000-01-01
-FDSB,,Financial Services,Banks - Regional,,,5197813.0,5197813.0,0.0015,0.118,fred_seed,2000-01-01
-FDUS,,Financial Services,Asset Management,,,39770605.0,39770605.0,0.033,0.232,fred_seed,2000-01-01
-FDVS,,Consumer Cyclical,Restaurants,,,7539156.0,7539156.0,0.0018000001,0.101,fred_seed,2000-01-01
-FDX,,Industrials,Integrated Freight & Logistics,,,234199353.0,234199353.0,0.019199999,0.119,fred_seed,2000-01-01
-FDXF,,Industrials,Integrated Freight & Logistics,,,149521266.0,149521266.0,0.041199997,0.081,fred_seed,2000-01-01
-FE,,Utilities,Utilities - Regulated Electric,,,585227789.0,585227789.0,0.0748,0.099,fred_seed,2000-01-01
-FEAM,,Basic Materials,Specialty Chemicals,,,49634871.0,49634871.0,0.0323,,fred_seed,2000-01-01
-FEBO,,Technology,Consumer Electronics,,,11062500.0,11062500.0,0.0294,0.058,fred_seed,2000-01-01
-FEDU,,Consumer Defensive,Education & Training Services,,,2261438.0,2261438.0,0.0056,-0.062,fred_seed,2000-01-01
+FDS,FactSet Research Systems Inc.,Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,35255660.0,35124156.0,0.14770001,0.063,yahoo,2026-12-16
+FDSB,"Fifth District Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5197813.0,4758182.0,0.0017,0.118,yahoo,2026-12-16
+FDUS,Fidus Investment Corporation,Financial Services,Asset Management,United States,EQUITY,39770605.0,39770605.0,0.032899998,0.232,yahoo,2026-12-16
+FDVS,Foodverse Holding Limited,Consumer Cyclical,Restaurants,Malaysia,EQUITY,7215158.0,1085242.0,0.0018000001,0.101,yahoo,2026-12-16
+FDX,FedEx Corporation,Industrials,Integrated Freight & Logistics,United States,EQUITY,234199353.0,216205817.0,0.019,0.119,yahoo,2026-12-16
+FDXF,"FedEx Freight Holding Company, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,149521266.0,119440578.0,0.040599998,0.081,yahoo,2026-12-16
+FE,FirstEnergy Corp.,Utilities,Utilities - Regulated Electric,United States,EQUITY,585227789.0,548530375.0,0.076,0.099,yahoo,2026-12-16
+FEAM,"5E Advanced Materials, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,49634871.0,23354200.0,0.0352,,yahoo,2026-12-16
+FEBO,Fenbo Holdings Limited,Technology,Consumer Electronics,Hong Kong,EQUITY,3062500.0,3062543.0,0.0254,0.058,yahoo,2026-12-16
+FEDU,Four Seasons Education (Cayman) Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,2261438.0,502424.0,0.0067000003,-0.062,yahoo,2026-12-16
 FEED,,Healthcare,Medical Devices,,,923717.0,923717.0,0.0174,-0.516,fred_seed,2000-01-01
-FEIM,,Technology,Communication Equipment,,,11273287.0,11273287.0,0.0967,0.698,fred_seed,2000-01-01
-FELE,,Industrials,Specialty Industrial Machinery,,,44170452.0,44170452.0,0.0229,0.089,fred_seed,2000-01-01
-FEMY,,Healthcare,Medical Instruments & Supplies,,,8656277.0,8656277.0,0.0057,-0.445,fred_seed,2000-01-01
-FENC,,Healthcare,Biotechnology,,,35305117.0,35305117.0,0.0168,0.573,fred_seed,2000-01-01
-FENG,,Communication Services,Internet Content & Information,,,12010776.0,12010776.0,0.0008,0.083,fred_seed,2000-01-01
-FER,,Industrials,Engineering & Construction,,,717692155.0,717692155.0,0.0137,0.052,fred_seed,2000-01-01
-FERA,,Financial Services,Shell Companies,,,31266667.0,31266667.0,0.01,,fred_seed,2000-01-01
+FEIM,"Frequency Electronics, Inc.",Technology,Communication Equipment,United States,EQUITY,11273287.0,8843517.0,0.1183,0.348,yahoo,2026-12-16
+FELE,"Franklin Electric Co., Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,44170452.0,40864294.0,0.0295,0.089,yahoo,2026-12-16
+FEMY,Femasys Inc.,Healthcare,Medical Instruments & Supplies,United States,EQUITY,8656277.0,5979583.0,0.0146,-0.445,yahoo,2026-12-16
+FENC,Fennec Pharmaceuticals Inc.,Healthcare,Biotechnology,United States,EQUITY,35305117.0,24633086.0,0.0188,0.573,yahoo,2026-12-16
+FENG,Phoenix New Media Limited,Communication Services,Internet Content & Information,China,EQUITY,5399831.0,5249430.0,0.0004,0.083,yahoo,2026-12-16
+FER,Ferrovial N.V.,Industrials,Engineering & Construction,Netherlands,EQUITY,717142155.0,495100492.0,0.013099999,0.052,yahoo,2026-12-16
+FERA,Fifth Era Acquisition Corp I,Financial Services,Shell Companies,Cayman Islands,EQUITY,23600000.0,19513840.0,0.0,,yahoo,2026-12-16
 FERAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FERAU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-FERG,,Industrials,Industrial Distribution,,,193648602.0,193648602.0,0.0343,0.095,fred_seed,2000-01-01
-FET,,Energy,Oil & Gas Equipment & Services,,,11472699.0,11472699.0,0.0417,0.207,fred_seed,2000-01-01
-FF,,Basic Materials,Specialty Chemicals,,,43863318.0,43863318.0,0.0726,3.613,fred_seed,2000-01-01
-FFA,,Financial Services,Asset Management,,,19988086.0,19988086.0,0.0004,0.055,fred_seed,2000-01-01
-FFAI,,Consumer Cyclical,Auto Manufacturers,,,12771805.0,12771805.0,0.38990003,30.081,fred_seed,2000-01-01
+FERG,Ferguson Enterprises Inc.,Industrials,Industrial Distribution,United States,EQUITY,193648602.0,193147052.0,0.0336,0.095,yahoo,2026-12-16
+FET,"Forum Energy Technologies, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,11472699.0,10644255.0,0.0469,0.207,yahoo,2026-12-16
+FF,FutureFuel Corp.,Basic Materials,Specialty Chemicals,United States,EQUITY,43863318.0,25822335.0,0.066599995,3.613,yahoo,2026-12-16
+FFA,First Trust Enhanced Equity Income Fund,Financial Services,Asset Management,United States,EQUITY,19988085.0,19988086.0,0.0007,0.055,yahoo,2026-12-16
+FFAI,Faraday Future Intelligent Electric Inc.,Consumer Cyclical,Auto Manufacturers,United States,EQUITY,12771760.0,11455287.0,0.21370001,30.081,yahoo,2026-12-16
 FFAIW,,n/a,n/a,,,,,,0.62,fred_seed,2000-01-01
-FFBC,,Financial Services,Banks - Regional,,,105185146.0,105185146.0,0.0793,0.175,fred_seed,2000-01-01
+FFBC,First Financial Bancorp.,Financial Services,Banks - Regional,United States,EQUITY,105185146.0,103712554.0,0.081599995,0.175,yahoo,2026-12-16
 FFC,,Financial Services,Asset Management,,,48177896.0,48177896.0,0.54,0.012,fred_seed,2000-01-01
 FFIC,,n/a,n/a,,,33883626.0,33883626.0,,,fred_seed,2000-01-01
 FFIE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FFIN,,Financial Services,Banks - Regional,,,143160889.0,143160889.0,0.0829,0.258,fred_seed,2000-01-01
-FFIV,,Technology,Software - Infrastructure,,,56811000.0,56811000.0,0.0291,0.133,fred_seed,2000-01-01
+FFIN,"First Financial Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,143160889.0,136975232.0,0.082399994,0.258,yahoo,2026-12-16
+FFIV,"F5, Inc.",Technology,Software - Infrastructure,United States,EQUITY,56936090.0,56501098.0,0.0328,0.133,yahoo,2026-12-16
 FFNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FFR,,Technology,Computer Hardware,,,27674296.0,27674296.0,0.0153,,fred_seed,2000-01-01
-FFTT,,Industrials,Engineering & Construction,,,3481147.0,3481147.0,0.0047,0.21,fred_seed,2000-01-01
+FFR,FF EAI Robotics Ecosystem Inc.,Technology,Computer Hardware,United States,EQUITY,28424296.0,8822339.0,2.0384,,yahoo,2026-12-16
+FFTT,Masonglory Limited,Industrials,Engineering & Construction,Hong Kong,EQUITY,3481147.0,14177409.0,0.0086,0.21,yahoo,2026-12-16
 FFWM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FG,,Financial Services,Insurance - Life,,,130944220.0,130944220.0,0.1184,-0.332,fred_seed,2000-01-01
+FG,"F&G Annuities & Life, Inc.",Financial Services,Insurance - Life,United States,EQUITY,130944220.0,32136330.0,0.14310001,-0.332,yahoo,2026-12-16
 FGB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FGBI,,Financial Services,Banks - Regional,,,16638371.0,16638371.0,0.0763,,fred_seed,2000-01-01
+FGBI,"First Guaranty Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,16638371.0,4421481.0,0.0907,,yahoo,2026-12-16
 FGBIP,,Financial Services,Banks - Regional,,,,,0.23,,fred_seed,2000-01-01
-FGC,,Financial Services,Asset Management,,,4575300.0,4575300.0,0.0787,-0.076,fred_seed,2000-01-01
+FGC,FG Communities Holdings Inc.,Financial Services,Asset Management,United States,EQUITY,4575300.0,3372591.0,0.0701,-0.076,yahoo,2026-12-16
 FGCPP,,Financial Services,Asset Management,,,,,3.77,-0.076,fred_seed,2000-01-01
 FGEN,,n/a,n/a,,,4045445.0,4045445.0,,,fred_seed,2000-01-01
 FGF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FGFPP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FGI,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,1931271.0,1931271.0,0.031600002,-0.116,fred_seed,2000-01-01
-FGII,,Financial Services,Shell Companies,,,28940000.0,28940000.0,0.0002,,fred_seed,2000-01-01
+FGI,FGI Industries Ltd.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,1931271.0,517639.0,0.0226,-0.116,yahoo,2026-12-16
+FGII,FG Imperii Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23252500.0,17729223.0,0.0002,,yahoo,2026-12-16
 FGIIU,,Financial Services,Shell Companies,,,,,0.29,,fred_seed,2000-01-01
 FGIIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FGIWW,,n/a,n/a,,,,,,-0.116,fred_seed,2000-01-01
-FGL,,Industrials,Engineering & Construction,,,77613.0,77613.0,0.3397,0.497,fred_seed,2000-01-01
+FGL,Founder Group Limited,Industrials,Engineering & Construction,Malaysia,EQUITY,10574784.0,1612212.0,0.015700001,0.497,yahoo,2026-12-16
 FGMC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FGMCR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FGMCU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -2905,30 +2905,30 @@ FGN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FGNX,,n/a,n/a,,,4707615.0,4707615.0,,0.169,fred_seed,2000-01-01
 FGNXP,,n/a,n/a,,,,,,0.169,fred_seed,2000-01-01
 FGSN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-FHB,,Financial Services,Banks - Regional,,,121681352.0,121681352.0,0.1758,-0.054,fred_seed,2000-01-01
-FHI,,Financial Services,Asset Management,,,73930682.0,73930682.0,0.0582,0.081,fred_seed,2000-01-01
-FHN,,Financial Services,Banks - Regional,,,470863790.0,470863790.0,0.0002,-0.517,fred_seed,2000-01-01
-FHTX,,Healthcare,Biotechnology,,,59962650.0,59962650.0,0.0759,9.247,fred_seed,2000-01-01
+FHB,"First Hawaiian, Inc.",Financial Services,Banks - Regional,United States,EQUITY,121681352.0,120514428.0,0.1729,-0.054,yahoo,2026-12-16
+FHI,"Federated Hermes, Inc.",Financial Services,Asset Management,United States,EQUITY,73921682.0,67116118.0,0.059,0.081,yahoo,2026-12-16
+FHN,First Horizon Corporation,Financial Services,Banks - Regional,United States,EQUITY,470863790.0,465976224.0,0.0001,-0.517,yahoo,2026-12-16
+FHTX,Foghorn Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,59962650.0,26153909.0,0.0708,9.247,yahoo,2026-12-16
 FI,,n/a,n/a,,,537851887.0,537851887.0,,,fred_seed,2000-01-01
-FIBK,,Financial Services,Banks - Regional,,,92581035.0,92581035.0,0.1625,-0.046,fred_seed,2000-01-01
-FICO,,Technology,Software - Application,,,21380929.0,21380929.0,0.13520001,0.274,fred_seed,2000-01-01
-FIEE,,Technology,Communication Equipment,,,8528598.0,8528598.0,0.0099,0.351,fred_seed,2000-01-01
-FIG,,Technology,Software - Application,,,535634348.0,535634348.0,0.14770001,0.428,fred_seed,2000-01-01
-FIGR,,Financial Services,Capital Markets,,,225538407.0,225538407.0,0.1311,0.856,fred_seed,2000-01-01
-FIGS,,Consumer Cyclical,Apparel Manufacturing,,,165771620.0,165771620.0,0.22209999,0.257,fred_seed,2000-01-01
-FIGX,,Financial Services,Shell Companies,,,19385589.0,19385589.0,0.0,,fred_seed,2000-01-01
+FIBK,"First Interstate BancSystem, Inc.",Financial Services,Banks - Regional,United States,EQUITY,92581035.0,75861826.0,0.152,-0.046,yahoo,2026-12-16
+FICO,Fair Isaac Corporation,Technology,Software - Application,United States,EQUITY,21380929.0,20686263.0,0.1399,0.274,yahoo,2026-12-16
+FIEE,"FiEE, Inc.",Technology,Communication Equipment,Hong Kong,EQUITY,8528598.0,2220506.0,0.012999999,0.351,yahoo,2026-12-16
+FIG,"Figma, Inc.",Technology,Software - Application,United States,EQUITY,457738092.0,312194480.0,0.1554,0.428,yahoo,2026-12-16
+FIGR,"Figure Technology Solutions, Inc.",Financial Services,Capital Markets,United States,EQUITY,184892247.0,158463285.0,0.107700005,0.856,yahoo,2026-12-16
+FIGS,"FIGS, Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,157487979.0,150379725.0,0.2066,0.257,yahoo,2026-12-16
+FIGX,FIGX Capital Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,15508470.0,14146051.0,0.0,,yahoo,2026-12-16
 FIGXU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 FIGXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FIHL,,n/a,n/a,,,86318571.0,86318571.0,,,fred_seed,2000-01-01
-FINS,,Financial Services,Asset Management,,,33416851.0,33416851.0,0.0011,0.242,fred_seed,2000-01-01
-FINV,,Financial Services,Credit Services,,,236094002.0,236094002.0,0.047399998,-0.266,fred_seed,2000-01-01
-FINW,,Financial Services,Banks - Regional,,,13660827.0,13660827.0,0.0085,1.076,fred_seed,2000-01-01
-FIP,,Industrials,Conglomerates,,,118181737.0,118181737.0,0.22940001,0.558,fred_seed,2000-01-01
-FIRY,,Communication Services,Electronic Gaming & Multimedia,,,16836808.0,16836808.0,0.1835,0.145,fred_seed,2000-01-01
-FIS,,Technology,Information Technology Services,,,515470244.0,515470244.0,0.0478,0.271,fred_seed,2000-01-01
-FISI,,Financial Services,Banks - Regional,,,19600935.0,19600935.0,0.0366,-0.004,fred_seed,2000-01-01
+FINS,Angel Oak Financial Strategies Income Term Trust,Financial Services,Asset Management,United States,EQUITY,33416851.0,33416851.0,0.001,0.242,yahoo,2026-12-16
+FINV,FinVolution Group,Financial Services,Credit Services,China,EQUITY,122754002.0,109287966.0,0.046,-0.266,yahoo,2026-12-16
+FINW,FinWise Bancorp,Financial Services,Banks - Regional,United States,EQUITY,13660827.0,8947295.0,0.0086,1.076,yahoo,2026-12-16
+FIP,FTAI Infrastructure Inc.,Industrials,Conglomerates,United States,EQUITY,118181737.0,107781744.0,0.20799999,0.558,yahoo,2026-12-16
+FIRY,Firy Inc.,Communication Services,Electronic Gaming & Multimedia,United States,EQUITY,13406745.0,9005503.0,0.1885,0.145,yahoo,2026-12-16
+FIS,"Fidelity National Information Services, Inc.",Technology,Information Technology Services,United States,EQUITY,515470244.0,514186723.0,0.0542,0.271,yahoo,2026-12-16
+FISI,"Financial Institutions, Inc.",Financial Services,Banks - Regional,United States,EQUITY,19600935.0,17218441.0,0.037100002,-0.004,yahoo,2026-12-16
 FISK,,Real Estate,REIT - Office,,,277163549.0,277163549.0,0.75,-0.024,fred_seed,2000-01-01
-FISN,,Industrials,Specialty Industrial Machinery,,,58909588.0,58909588.0,0.0608,,fred_seed,2000-01-01
+FISN,"Deep Fission, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,58909588.0,31073040.0,0.0634,,yahoo,2026-12-16
 FISV,,n/a,n/a,,,532047720.0,532047720.0,,,fred_seed,2000-01-01
 FITB,,Financial Services,Banks - Regional,,,903645765.0,903645765.0,0.0,0.505,fred_seed,2000-01-01
 FITBI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -5494,6 +5494,7 @@ NSTR,,Industrials,Aerospace & Defense,,,41322854.0,41322854.0,0.0,0.438,fred_see
 NSTS,,n/a,n/a,,,5253131.0,5253131.0,,,fred_seed,2000-01-01
 NSYS,,Healthcare,Medical Devices,,,2865782.0,2865782.0,0.00090000004,0.084,fred_seed,2000-01-01
 NTAP,,Technology,Software - Infrastructure,,,195447354.0,195447354.0,0.0437,0.349,fred_seed,2000-01-01
+NTAQ,,,,,NONE,,,,,yahoo,2026-12-16
 NTB,,Financial Services,Banks - Diversified,,,39554431.0,39554431.0,0.0179,0.057,fred_seed,2000-01-01
 NTCL,,Technology,Software - Application,,,958558.0,958558.0,0.005,0.74,fred_seed,2000-01-01
 NTCT,,Technology,Software - Infrastructure,,,71067586.0,71067586.0,0.0571,0.014,fred_seed,2000-01-01
