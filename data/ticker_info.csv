@@ -3214,303 +3214,303 @@ GDSTU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GDSTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GDTC,CytoMed Therapeutics Limited,Healthcare,Biotechnology,Singapore,EQUITY,11934908.0,4281648.0,0.0044,-0.159,yahoo,2026-12-16
 GDV,The Gabelli Dividend & Income Trust,Financial Services,Asset Management,United States,EQUITY,86696040.0,86696040.0,0.0004,0.07,yahoo,2026-12-16
-GDYN,,Technology,Information Technology Services,,,80370851.0,80370851.0,0.0645,0.097,fred_seed,2000-01-01
-GE,,Industrials,Aerospace & Defense,,,1033351921.0,1033351921.0,0.0119,0.159,fred_seed,2000-01-01
-GECC,,Financial Services,Asset Management,,,13659450.0,13659450.0,0.0466,-0.183,fred_seed,2000-01-01
+GDYN,"Grid Dynamics Holdings, Inc.",Technology,Information Technology Services,United States,EQUITY,80370851.0,56187563.0,0.0669,0.097,yahoo,2026-12-16
+GE,GE Aerospace,Industrials,Aerospace & Defense,United States,EQUITY,1033351921.0,1029580186.0,0.013200001,0.159,yahoo,2026-12-16
+GECC,Great Elm Capital Corp.,Financial Services,Asset Management,United States,EQUITY,13659450.0,13659450.0,0.0685,-0.183,yahoo,2026-12-16
 GECCG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GECCH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GECCI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GECCO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GEF,,Consumer Cyclical,Packaging & Containers,,,55593837.0,55593837.0,0.020399999,0.069,fred_seed,2000-01-01
+GEF,"Greif, Inc.",Consumer Cyclical,Packaging & Containers,United States,EQUITY,23597147.0,26735077.0,0.020399999,0.069,yahoo,2026-12-16
 GEF.B,"Greif, Inc.",Consumer Cyclical,Packaging & Containers,United States,EQUITY,21331127.0,26735077.0,1.4889,0.069,yahoo,2026-12-12
-GEG,,Financial Services,Asset Management,,,30848485.0,30848485.0,0.0531,-0.691,fred_seed,2000-01-01
+GEG,"Great Elm Group, Inc.",Financial Services,Asset Management,United States,EQUITY,30848485.0,10166427.0,0.024,-0.691,yahoo,2026-12-16
 GEGGL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GEHC,,Healthcare,Medical Devices,,,452137831.0,452137831.0,0.045,0.072,fred_seed,2000-01-01
+GEHC,GE HealthCare Technologies Inc.,Healthcare,Medical Devices,United States,EQUITY,452137831.0,450681947.0,0.045700002,0.072,yahoo,2026-12-16
 GEL,,Energy,Oil & Gas Midstream,,,122214318.0,122214318.0,0.0434,0.085,fred_seed,2000-01-01
-GELS,,Healthcare,Drug Manufacturers - Specialty & Generic,,,11508177.0,11508177.0,0.0234,-0.447,fred_seed,2000-01-01
-GEMI,,Financial Services,Capital Markets,,,131025652.0,131025652.0,0.2587,-0.192,fred_seed,2000-01-01
-GEN,,Technology,Software - Infrastructure,,,593276080.0,593276080.0,0.066700004,0.122,fred_seed,2000-01-01
-GENB,,Healthcare,Biotechnology,,,129096666.0,129096666.0,0.1278,-0.562,fred_seed,2000-01-01
-GENC,,Industrials,Farm & Heavy Construction Machinery,,,14657702.0,14657702.0,0.0058,0.253,fred_seed,2000-01-01
-GENI,,Communication Services,Internet Content & Information,,,267917282.0,267917282.0,0.1776,0.623,fred_seed,2000-01-01
-GENK,,Consumer Cyclical,Restaurants,,,9348201.0,9348201.0,0.0383,-0.033,fred_seed,2000-01-01
+GELS,Gelteq Limited,Healthcare,Drug Manufacturers - Specialty & Generic,Australia,EQUITY,11508177.0,5978383.0,0.0139,-0.447,yahoo,2026-12-16
+GEMI,"Gemini Space Station, Inc.",Financial Services,Capital Markets,United States,EQUITY,55898868.0,47029037.0,0.2433,-0.192,yahoo,2026-12-16
+GEN,Gen Digital Inc.,Technology,Software - Infrastructure,United States,EQUITY,593276080.0,534399362.0,0.0587,0.122,yahoo,2026-12-16
+GENB,"Generate Biomedicines, Inc.",Healthcare,Biotechnology,United States,EQUITY,129096666.0,61204729.0,0.1254,-0.562,yahoo,2026-12-16
+GENC,"Gencor Industries, Inc.",Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,12338845.0,10320488.0,0.0070999996,0.489,yahoo,2026-12-16
+GENI,Genius Sports Limited,Communication Services,Internet Content & Information,United Kingdom,EQUITY,267917282.0,209508635.0,0.1884,0.623,yahoo,2026-12-16
+GENK,"GEN Restaurant Group, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,9348201.0,8768360.0,0.0311,-0.033,yahoo,2026-12-16
 GENVR,,n/a,n/a,,,,,,0.122,fred_seed,2000-01-01
-GEO,,Industrials,Security & Protection Services,,,131619584.0,131619584.0,0.122600004,0.115,fred_seed,2000-01-01
-GEOS,,Energy,Oil & Gas Equipment & Services,,,12935993.0,12935993.0,0.026099999,-0.362,fred_seed,2000-01-01
-GERN,,Healthcare,Biotechnology,,,644238859.0,644238859.0,0.0925,0.274,fred_seed,2000-01-01
+GEO,"The GEO Group, Inc.",Industrials,Security & Protection Services,United States,EQUITY,131619584.0,106541163.0,0.1965,0.115,yahoo,2026-12-16
+GEOS,Geospace Technologies Corporation,Energy,Oil & Gas Equipment & Services,United States,EQUITY,12935993.0,12471979.0,0.038900003,-0.362,yahoo,2026-12-16
+GERN,Geron Corporation,Healthcare,Biotechnology,United States,EQUITY,644238859.0,554135612.0,0.083900005,0.274,yahoo,2026-12-16
 GES,,n/a,n/a,,,52151735.0,52151735.0,,,fred_seed,2000-01-01
 GETY,,Communication Services,Internet Content & Information,,,414811306.0,414811306.0,0.1301,-0.025,fred_seed,2000-01-01
-GEV,,Industrials,Specialty Industrial Machinery,,,264677066.0,264677066.0,0.0361,0.268,fred_seed,2000-01-01
-GEVO,,Basic Materials,Specialty Chemicals,,,247376240.0,247376240.0,0.106300004,0.942,fred_seed,2000-01-01
-GF,,Financial Services,Asset Management,,,16307695.0,16307695.0,0.0002,-0.054,fred_seed,2000-01-01
-GFAI,,Industrials,Security & Protection Services,,,798950.0,798950.0,0.0202,0.064,fred_seed,2000-01-01
+GEV,GE Vernova Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,264677066.0,264097423.0,0.0402,0.268,yahoo,2026-12-16
+GEVO,"Gevo, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,247376240.0,228178155.0,0.09770001,0.942,yahoo,2026-12-16
+GF,"The New Germany Fund, Inc.",Financial Services,Asset Management,Germany,EQUITY,16307695.0,16307695.0,0.0022,-0.054,yahoo,2026-12-16
+GFAI,"Guardforce AI Co., Limited",Industrials,Security & Protection Services,Singapore,EQUITY,719199.0,771753.0,0.0234,0.064,yahoo,2026-12-16
 GFAIW,,n/a,n/a,,,,,,0.064,fred_seed,2000-01-01
-GFF,,Industrials,Building Products & Equipment,,,44977512.0,44977512.0,0.0493,0.032,fred_seed,2000-01-01
-GFI,,Basic Materials,Gold,,,870573692.0,870573692.0,0.011,0.789,fred_seed,2000-01-01
-GFL,,Industrials,Waste Management,,,442236528.0,442236528.0,0.0777,0.272,fred_seed,2000-01-01
-GFR,,Energy,Oil & Gas E&P,,,240416199.0,240416199.0,0.0078,0.977,fred_seed,2000-01-01
-GFS,,Technology,Semiconductors,,,557448741.0,557448741.0,0.1506,0.125,fred_seed,2000-01-01
-GFUZ,,Industrials,Specialty Industrial Machinery,,,63548721.0,63548721.0,6.32,,fred_seed,2000-01-01
+GFF,Griffon Corporation,Industrials,Building Products & Equipment,United States,EQUITY,44977512.0,41951875.0,0.0493,0.032,yahoo,2026-12-16
+GFI,Gold Fields Limited,Basic Materials,Gold,South Africa,EQUITY,870573692.0,1780723992.0,0.0116,0.789,yahoo,2026-12-16
+GFL,GFL Environmental Inc.,Industrials,Waste Management,United States,EQUITY,430423564.0,350696897.0,0.072,0.272,yahoo,2026-12-16
+GFR,Greenfire Resources Ltd.,Energy,Oil & Gas E&P,Canada,EQUITY,240416199.0,65274805.0,0.0126,0.977,yahoo,2026-12-16
+GFS,GLOBALFOUNDRIES Inc.,Technology,Semiconductors,United States,EQUITY,557448741.0,157094630.0,0.1527,0.125,yahoo,2026-12-16
+GFUZ,General Fusion Group Ltd.,Industrials,Specialty Industrial Machinery,Canada,EQUITY,53132058.0,38770439.0,,,yahoo,2026-12-16
 GFUZW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GGAL,,Financial Services,Banks - Regional,,,169453445.0,169453445.0,0.2252,0.019,fred_seed,2000-01-01
-GGB,,Basic Materials,Steel,,,1961396150.0,1961396150.0,0.0438,0.039,fred_seed,2000-01-01
-GGG,,Industrials,Specialty Industrial Machinery,,,160375132.0,160375132.0,0.0416,0.079,fred_seed,2000-01-01
-GGN,,Financial Services,Asset Management,,,156224761.0,156224761.0,0.0015,0.143,fred_seed,2000-01-01
-GGR,,Consumer Cyclical,Auto Manufacturers,,,20073579.0,20073579.0,0.0056,-0.091,fred_seed,2000-01-01
+GGAL,Grupo Financiero Galicia S.A.,Financial Services,Banks - Regional,Argentina,EQUITY,132503208.0,837356131.0,0.259,0.019,yahoo,2026-12-16
+GGB,Gerdau S.A.,Basic Materials,Steel,Brazil,EQUITY,1245011731.0,1257846557.0,0.0431,0.039,yahoo,2026-12-16
+GGG,Graco Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,160375132.0,158917322.0,0.0427,0.079,yahoo,2026-12-16
+GGN,"GAMCO Global Gold, Natural Resources & Income Trust",Financial Services,Asset Management,United States,EQUITY,156224761.0,156224761.0,0.00029999999,0.143,yahoo,2026-12-16
+GGR,Gogoro Inc.,Consumer Cyclical,Auto Manufacturers,Taiwan,EQUITY,20073579.0,20073579.0,0.0061000003,-0.091,yahoo,2026-12-16
 GGROW,,n/a,n/a,,,,,,-0.091,fred_seed,2000-01-01
 GGRP,,Technology,Software - Infrastructure,,,21698812.0,21698812.0,0.0174,-0.538,fred_seed,2000-01-01
-GGT,,Financial Services,Asset Management,,,53256107.0,53256107.0,0.0058999998,0.415,fred_seed,2000-01-01
-GGZ,,Financial Services,Asset Management,,,7530232.0,7530232.0,0.0004,,fred_seed,2000-01-01
-GH,,Healthcare,Diagnostics & Research,,,135285975.0,135285975.0,0.0769,0.361,fred_seed,2000-01-01
-GHC,,Industrials,Conglomerates,,,4168786.0,4168786.0,0.1481,0.037,fred_seed,2000-01-01
-GHG,,Consumer Cyclical,Lodging,,,100897325.0,100897325.0,0.0004,-0.2,fred_seed,2000-01-01
+GGT,The Gabelli Multimedia Trust Inc.,Financial Services,Asset Management,United States,EQUITY,53256107.0,53256107.0,0.0038,0.415,yahoo,2026-12-16
+GGZ,The Gabelli Global Small and Mid Cap Value Trust,Financial Services,Asset Management,United States,EQUITY,7530232.0,7530232.0,0.00029999999,,yahoo,2026-12-16
+GH,"Guardant Health, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,135285975.0,130633490.0,0.0776,0.361,yahoo,2026-12-16
+GHC,Graham Holdings Company,Industrials,Conglomerates,United States,EQUITY,3204785.0,2785541.0,0.1526,0.037,yahoo,2026-12-16
+GHG,GreenTree Hospitality Group Ltd.,Consumer Cyclical,Lodging,China,EQUITY,66134416.0,8148468.0,0.00029999999,-0.2,yahoo,2026-12-16
 GHI,,Financial Services,Mortgage Finance,,,23493038.0,23493038.0,0.0105,0.242,fred_seed,2000-01-01
 GHLD,,n/a,n/a,,,62275102.0,62275102.0,,,fred_seed,2000-01-01
-GHM,,Industrials,Specialty Industrial Machinery,,,11737969.0,11737969.0,0.088,0.057,fred_seed,2000-01-01
-GHRS,,Healthcare,Biotechnology,,,68675908.0,68675908.0,0.0773,,fred_seed,2000-01-01
-GHXI,,Financial Services,Shell Companies,,,45075000.0,45075000.0,0.0,,fred_seed,2000-01-01
+GHM,Graham Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,11737969.0,11176777.0,0.0855,0.057,yahoo,2026-12-16
+GHRS,GH Research PLC,Healthcare,Biotechnology,Ireland,EQUITY,68675908.0,32619000.0,0.080699995,,yahoo,2026-12-16
+GHXI,"Gores Holdings XI, Inc.",Financial Services,Shell Companies,United States,EQUITY,36105000.0,45075000.0,,,yahoo,2026-12-16
 GHXIU,,Financial Services,Shell Companies,,,,,1.4,,fred_seed,2000-01-01
 GHXIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GHY,,Financial Services,Asset Management,,,40961118.0,40961118.0,0.48,,fred_seed,2000-01-01
-GIB,,Technology,Information Technology Services,,,204109464.0,204109464.0,6.81,0.033,fred_seed,2000-01-01
-GIBO,,Communication Services,Internet Content & Information,,,2604704.0,2604704.0,0.0017,,fred_seed,2000-01-01
+GHY,"PGIM Global High Yield Fund, Inc",Financial Services,Asset Management,United States,EQUITY,40961118.0,40961118.0,,,yahoo,2026-12-16
+GIB,CGI Inc.,Technology,Information Technology Services,Canada,EQUITY,179986706.0,162695654.0,,0.033,yahoo,2026-12-16
+GIBO,GIBO Holdings Limited,Communication Services,Internet Content & Information,Hong Kong,EQUITY,2433961.0,366021800.0,0.0017,,yahoo,2026-12-16
 GIBOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GIC,,Industrials,Industrial Distribution,,,38199823.0,38199823.0,0.059,0.102,fred_seed,2000-01-01
+GIC,Global Industrial Company,Industrials,Industrial Distribution,United States,EQUITY,38199823.0,11950433.0,0.062,0.102,yahoo,2026-12-16
 GIFI,,n/a,n/a,,,15998611.0,15998611.0,,,fred_seed,2000-01-01
-GIFT,,Communication Services,Internet Content & Information,,,35800996.0,35800996.0,0.0021,0.188,fred_seed,2000-01-01
+GIFT,"Giftify, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,35800996.0,26164084.0,0.0016,0.188,yahoo,2026-12-16
 GIG,,n/a,n/a,,,33333333.0,33333333.0,,,fred_seed,2000-01-01
 GIGGU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GIGGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GIGM,,Communication Services,Electronic Gaming & Multimedia,,,11052235.0,11052235.0,0.02,2.454,fred_seed,2000-01-01
-GIII,,Consumer Cyclical,Apparel Manufacturing,,,42876508.0,42876508.0,0.2486,-0.096,fred_seed,2000-01-01
-GIL,,Consumer Cyclical,Apparel Manufacturing,,,185203126.0,185203126.0,0.0629,0.611,fred_seed,2000-01-01
-GILD,,Healthcare,Drug Manufacturers - General,,,1240338614.0,1240338614.0,0.016900001,0.068,fred_seed,2000-01-01
-GILT,,Technology,Communication Equipment,,,77029657.0,77029657.0,0.0363,-0.012,fred_seed,2000-01-01
-GIPR,,Real Estate,REIT - Diversified,,,7274682.0,7274682.0,0.0317,-0.251,fred_seed,2000-01-01
+GIGM,GigaMedia Limited,Communication Services,Electronic Gaming & Multimedia,Taiwan,EQUITY,11052235.0,6203930.0,0.0,2.454,yahoo,2026-12-16
+GIII,"G-III Apparel Group, Ltd.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,41708700.0,33061652.0,0.2607,-0.057,yahoo,2026-12-16
+GIL,Gildan Activewear Inc.,Consumer Cyclical,Apparel Manufacturing,Canada,EQUITY,185203126.0,169036745.0,0.065,0.611,yahoo,2026-12-16
+GILD,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General,United States,EQUITY,1240338614.0,1237833130.0,0.0178,0.068,yahoo,2026-12-16
+GILT,Gilat Satellite Networks Ltd.,Technology,Communication Equipment,Israel,EQUITY,77029657.0,76110071.0,0.039,-0.012,yahoo,2026-12-16
+GIPR,"Generation Income Properties, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,7274682.0,7044366.0,0.0034999999,-0.251,yahoo,2026-12-16
 GIPRW,,n/a,n/a,,,,,,-0.132,fred_seed,2000-01-01
-GIS,,Consumer Defensive,Packaged Foods,,,534687144.0,534687144.0,0.0954,-0.028,fred_seed,2000-01-01
-GITS,,Communication Services,Internet Content & Information,,,4867464.0,4867464.0,0.002,-0.985,fred_seed,2000-01-01
-GIW,,Financial Services,Shell Companies,,,36472057.0,36472057.0,0.01,,fred_seed,2000-01-01
+GIS,"General Mills, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,534687144.0,532307786.0,0.0952,-0.028,yahoo,2026-12-16
+GITS,"Global Interactive Technologies, Inc.",Communication Services,Internet Content & Information,South Korea,EQUITY,4867464.0,3287144.0,0.0029,-0.985,yahoo,2026-12-16
+GIW,GigCapital8 Corp.,Financial Services,Shell Companies,United States,EQUITY,25657625.0,21961649.0,0.0,,yahoo,2026-12-16
 GIWWR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GIWWU,,Financial Services,Shell Companies,,,,,0.04,,fred_seed,2000-01-01
-GIX,,Financial Services,Shell Companies,,,36546811.0,36546811.0,0.00029999999,,fred_seed,2000-01-01
-GIXI,,Technology,Software - Infrastructure,,,2492351.0,2492351.0,0.06,-0.742,fred_seed,2000-01-01
+GIX,GigCapital9 Corp.,Financial Services,Shell Companies,United States,EQUITY,25688954.0,19137738.0,0.00029999999,,yahoo,2026-12-16
+GIXI,Gix Internet Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,2492351.0,621756.0,,-0.742,yahoo,2026-12-16
 GIXXR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GIXXU,,Financial Services,Shell Companies,,,,,0.16,,fred_seed,2000-01-01
 GJH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GJO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GJP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GJR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GJS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GJT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GKOS,,Healthcare,Medical Devices,,,59196870.0,59196870.0,0.0765,0.58,fred_seed,2000-01-01
-GL,,Financial Services,Insurance - Life,,,75439736.0,75439736.0,0.00059999997,0.055,fred_seed,2000-01-01
+GJO,Strats Trust Wal Mart Stores Inc. STRT CTF 05-4,n/a,n/a,,EQUITY,,,,,yahoo,2026-12-16
+GJP,"STRATS Trust For Dominion Resources Inc. Securities, Series 2005-6",n/a,n/a,,EQUITY,,,,,yahoo,2026-12-16
+GJR,Strats Trust For Procter &amp; Gambel Security CTF 2006-1,n/a,n/a,,EQUITY,,,,,yahoo,2026-12-16
+GJS,"STRATS Trust for Goldman Sachs Group Securities, Series 2006-2",n/a,n/a,,EQUITY,,,,,yahoo,2026-12-16
+GJT,"Strats(SM) Trust For Allstate Corp Securities, Series 2006-3 06-3 ASSET BKD",n/a,n/a,,EQUITY,,,,,yahoo,2026-12-16
+GKOS,Glaukos Corporation,Healthcare,Medical Devices,United States,EQUITY,59196870.0,57067192.0,0.0754,0.58,yahoo,2026-12-16
+GL,Globe Life Inc.,Financial Services,Insurance - Life,United States,EQUITY,75439736.0,74752480.0,0.0001,0.055,yahoo,2026-12-16
 GLAC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GLACU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GLAD,,Financial Services,Asset Management,,,22593069.0,22593069.0,0.047199998,0.027,fred_seed,2000-01-01
-GLAS,,Healthcare,Drug Manufacturers - Specialty & Generic,,,100095110.0,100095110.0,0.49,1.169,fred_seed,2000-01-01
-GLBE,,Consumer Cyclical,Internet Retail,,,167967391.0,167967391.0,0.045100003,0.423,fred_seed,2000-01-01
-GLBS,,Industrials,Marine Shipping,,,21582301.0,21582301.0,0.0336,0.2,fred_seed,2000-01-01
+GLAD,Gladstone Capital Corporation,Financial Services,Asset Management,United States,EQUITY,22593069.0,22593069.0,0.0507,0.027,yahoo,2026-12-16
+GLAS,Glass House Brands Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,93850589.0,78952020.0,,1.169,yahoo,2026-12-16
+GLBE,Global-E Online Ltd.,Consumer Cyclical,Internet Retail,Israel,EQUITY,167967391.0,115612732.0,0.037,0.423,yahoo,2026-12-16
+GLBS,Globus Maritime Limited,Industrials,Marine Shipping,Greece,EQUITY,21582301.0,12369680.0,0.020499999,0.2,yahoo,2026-12-16
 GLBZ,,Financial Services,Banks - Regional,,,2934863.0,2934863.0,0.0078,0.113,fred_seed,2000-01-01
 GLDD,,n/a,n/a,,,66780798.0,66780798.0,,,fred_seed,2000-01-01
-GLDG,,Basic Materials,Gold,,,215484089.0,215484089.0,0.0346,,fred_seed,2000-01-01
-GLE,,Technology,Information Technology Services,,,2602406.0,2602406.0,0.0139,2.79,fred_seed,2000-01-01
-GLED,,Financial Services,Shell Companies,,,15982500.0,15982500.0,0.0,,fred_seed,2000-01-01
-GLIBA,,Communication Services,Telecom Services,,,39904994.0,39904994.0,0.0859,0.039,fred_seed,2000-01-01
-GLIBK,,Communication Services,Telecom Services,,,39904994.0,39904994.0,0.0748,0.039,fred_seed,2000-01-01
+GLDG,GoldMining Inc.,Basic Materials,Gold,Canada,EQUITY,215486589.0,206076054.0,0.0373,,yahoo,2026-12-16
+GLE,Global Engine Group Holding Limited,Technology,Information Technology Services,Hong Kong,EQUITY,2138406.0,1188677.0,0.0166,2.79,yahoo,2026-12-16
+GLED,GalaxyEdge Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,15982500.0,10865063.0,,,yahoo,2026-12-16
+GLIBA,Liberty Capital Corporation,Communication Services,Telecom Services,United States,EQUITY,3650938.0,30630674.0,0.082200006,0.039,yahoo,2026-12-16
+GLIBK,Liberty Capital Corporation,Communication Services,Telecom Services,United States,EQUITY,35853250.0,30630674.0,0.076799996,0.039,yahoo,2026-12-16
 GLMD,,n/a,n/a,,,1068234.0,1068234.0,,,fred_seed,2000-01-01
-GLND,,Energy,Oil & Gas E&P,,,43815400.0,43815400.0,0.38,,fred_seed,2000-01-01
+GLND,Greenland Energy Company,Energy,Oil & Gas E&P,United States,EQUITY,43815400.0,43815400.0,,,yahoo,2026-12-16
 GLNDW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GLNG,,Energy,Oil & Gas Midstream,,,102097000.0,102097000.0,0.1082,-0.317,fred_seed,2000-01-01
-GLO,,Financial Services,Asset Management,,,42766222.0,42766222.0,0.0018000001,-0.066,fred_seed,2000-01-01
-GLOB,,Technology,Information Technology Services,,,43179556.0,43179556.0,0.22870001,-0.01,fred_seed,2000-01-01
-GLOO,,Technology,Software - Application,,,91531041.0,91531041.0,4.9,1.88,fred_seed,2000-01-01
+GLNG,Golar LNG Limited,Energy,Oil & Gas Midstream,Bermuda,EQUITY,102097000.0,79801057.0,0.11359999,-0.317,yahoo,2026-12-16
+GLO,Clough Global Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,42766222.0,42766222.0,0.0007,-0.066,yahoo,2026-12-16
+GLOB,Globant S.A.,Technology,Information Technology Services,Luxembourg,EQUITY,43179556.0,40873851.0,0.19469999,-0.01,yahoo,2026-12-16
+GLOO,"Gloo Holdings, Inc.",Technology,Software - Application,United States,EQUITY,44380962.0,35191855.0,,0.865,yahoo,2026-12-16
 GLP,,Energy,Oil & Gas Midstream,,,33823979.0,33823979.0,0.0078,0.424,fred_seed,2000-01-01
 GLPG,,n/a,n/a,,,67159294.0,67159294.0,,,fred_seed,2000-01-01
-GLPI,,Real Estate,REIT - Specialty,,,290923261.0,290923261.0,0.0424,0.095,fred_seed,2000-01-01
-GLQ,,Financial Services,Asset Management,,,18738121.0,18738121.0,0.0028,-0.003,fred_seed,2000-01-01
-GLRE,,Financial Services,Insurance - Reinsurance,,,32240043.0,32240043.0,0.0214,0.005,fred_seed,2000-01-01
-GLSI,,Healthcare,Biotechnology,,,14678208.0,14678208.0,0.21260001,,fred_seed,2000-01-01
+GLPI,"Gaming and Leisure Properties, Inc.",Real Estate,REIT - Specialty,United States,EQUITY,290923261.0,278623026.0,0.044499997,0.095,yahoo,2026-12-16
+GLQ,Clough Global Equity Fund,Financial Services,Asset Management,United States,EQUITY,18738121.0,18738121.0,0.001,-0.003,yahoo,2026-12-16
+GLRE,"Greenlight Capital Re, Ltd.",Financial Services,Insurance - Reinsurance,Cayman Islands,EQUITY,32240043.0,24138765.0,0.0191,0.005,yahoo,2026-12-16
+GLSI,"Greenwich LifeSciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,14678208.0,7645732.0,0.1875,,yahoo,2026-12-16
 GLST,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GLSTU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GLSTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GLTO,,n/a,n/a,,,60240072.0,60240072.0,,,fred_seed,2000-01-01
-GLU,,Financial Services,Asset Management,,,5991855.0,5991855.0,0.0017,0.224,fred_seed,2000-01-01
-GLUE,,Healthcare,Biotechnology,,,85450119.0,85450119.0,0.2665,3.258,fred_seed,2000-01-01
-GLV,,Financial Services,Asset Management,,,12409684.0,12409684.0,0.0187,-0.22,fred_seed,2000-01-01
-GLW,,Technology,Electronic Components,,,861401106.0,861401106.0,0.0269,0.184,fred_seed,2000-01-01
-GLXG,,Industrials,Staffing & Employment Services,,,6721515.0,6721515.0,0.0046,0.079,fred_seed,2000-01-01
-GLXY,,Financial Services,Capital Markets,,,385736936.0,385736936.0,0.19790001,-0.703,fred_seed,2000-01-01
+GLU,The Gabelli Global Utility & Income Trust,Financial Services,Asset Management,United States,EQUITY,5991855.0,5991855.0,0.00059999997,0.224,yahoo,2026-12-16
+GLUE,"Monte Rosa Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,85450119.0,56889271.0,0.27290002,3.258,yahoo,2026-12-16
+GLV,Clough Global Dividend and Income Fund,Financial Services,Asset Management,United States,EQUITY,12409683.0,12409684.0,0.0150999995,-0.22,yahoo,2026-12-16
+GLW,Corning Incorporated,Technology,Electronic Components,United States,EQUITY,861401106.0,790817899.0,0.0255,0.184,yahoo,2026-12-16
+GLXG,Galaxy Payroll Group Limited,Industrials,Staffing & Employment Services,Hong Kong,EQUITY,6361515.0,5241543.0,0.0399,0.079,yahoo,2026-12-16
+GLXY,Galaxy Digital,Financial Services,Capital Markets,United States,EQUITY,189140238.0,184841080.0,0.2361,-0.703,yahoo,2026-12-16
 GLYC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GM,,Consumer Cyclical,Auto Manufacturers,,,843549423.0,843549423.0,0.020599999,0.029,fred_seed,2000-01-01
-GMAB,,Healthcare,Biotechnology,,,617833390.0,617833390.0,0.0145000005,0.161,fred_seed,2000-01-01
-GME,,Consumer Cyclical,Specialty Retail,,,504500990.0,504500990.0,0.0883,-0.187,fred_seed,2000-01-01
-GMED,,Healthcare,Medical Devices,,,132471693.0,132471693.0,0.0848,-0.007,fred_seed,2000-01-01
-GMEX,,Technology,Consumer Electronics,,,671515.0,671515.0,0.012200001,0.128,fred_seed,2000-01-01
+GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,United States,EQUITY,843549423.0,841069388.0,0.0225,0.029,yahoo,2026-12-16
+GMAB,Genmab A/S,Healthcare,Biotechnology,Denmark,EQUITY,617833390.0,589612202.0,0.0137,0.161,yahoo,2026-12-16
+GME,GameStop Corp.,Consumer Cyclical,Specialty Retail,United States,EQUITY,504885143.0,460813719.0,0.0935,-0.091,yahoo,2026-12-16
+GMED,"Globus Medical, Inc.",Healthcare,Medical Devices,United States,EQUITY,110041596.0,109136804.0,0.074200004,-0.007,yahoo,2026-12-16
+GMEX,GMEX Robotics Corporation,Technology,Consumer Electronics,Australia,EQUITY,671510.0,19024.0,0.0234,0.128,yahoo,2026-12-16
 GMGI,,n/a,n/a,,,12641063.0,12641063.0,,,fred_seed,2000-01-01
-GMHS,,Communication Services,Electronic Gaming & Multimedia,,,84515311.0,84515311.0,0.0022,-0.204,fred_seed,2000-01-01
-GMM,,Technology,Information Technology Services,,,57751007.0,57751007.0,0.0011,0.494,fred_seed,2000-01-01
+GMHS,Gamehaus Holdings Inc.,Communication Services,Electronic Gaming & Multimedia,China,EQUITY,7671626.0,526904.0,0.0028,-0.173,yahoo,2026-12-16
+GMM,Global Mofy AI Limited,Technology,Information Technology Services,China,EQUITY,54587663.0,1022841.0,0.012,0.494,yahoo,2026-12-16
 GMRE,,n/a,n/a,,,27231137.0,27231137.0,,,fred_seed,2000-01-01
-GMRS,,Healthcare,Medical Care Facilities,,,66698468.0,66698468.0,4.13,0.059,fred_seed,2000-01-01
+GMRS,GMR Solutions Inc.,Healthcare,Medical Care Facilities,United States,EQUITY,66698468.0,42052463.0,,0.059,yahoo,2026-12-16
 GMS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GMTL,,Basic Materials,Other Precious Metals & Mining,,,39919402.0,39919402.0,1.07,,fred_seed,2000-01-01
-GNE,,Utilities,Utilities - Regulated Electric,,,26175619.0,26175619.0,0.0274,-0.08,fred_seed,2000-01-01
+GMTL,Guardian Metal Resources PLC,Basic Materials,Other Precious Metals & Mining,United Kingdom,EQUITY,39919402.0,25425948.0,,,yahoo,2026-12-16
+GNE,Genie Energy Ltd.,Utilities,Utilities - Regulated Electric,United States,EQUITY,24601293.0,20375887.0,0.0287,-0.08,yahoo,2026-12-16
 GNFT,,n/a,n/a,,,50398633.0,50398633.0,,,fred_seed,2000-01-01
-GNK,,Industrials,Marine Shipping,,,43586605.0,43586605.0,0.051599998,0.9,fred_seed,2000-01-01
-GNL,,Real Estate,REIT - Diversified,,,222839920.0,222839920.0,0.0,-0.067,fred_seed,2000-01-01
-GNLN,,Consumer Defensive,Tobacco,,,1073464.0,1073464.0,0.0056,-0.91,fred_seed,2000-01-01
-GNLX,,Healthcare,Biotechnology,,,48064184.0,48064184.0,0.101,,fred_seed,2000-01-01
-GNPX,,Healthcare,Biotechnology,,,1334753.0,1334753.0,0.0583,,fred_seed,2000-01-01
-GNRC,,Industrials,Specialty Industrial Machinery,,,58988982.0,58988982.0,0.0583,0.162,fred_seed,2000-01-01
-GNS,,Consumer Defensive,Education & Training Services,,,19194751.0,19194751.0,0.0373,1.281,fred_seed,2000-01-01
-GNSS,,Technology,Scientific & Technical Instruments,,,45542009.0,45542009.0,0.0182,-0.26,fred_seed,2000-01-01
-GNT,,Financial Services,Asset Management,,,17517342.0,17517342.0,0.0001,,fred_seed,2000-01-01
+GNK,Genco Shipping & Trading Limited,Industrials,Marine Shipping,United States,EQUITY,43586605.0,40370349.0,0.0624,0.9,yahoo,2026-12-16
+GNL,"Global Net Lease, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,222839920.0,218204384.0,0.0,-0.067,yahoo,2026-12-16
+GNLN,"Greenlane Holdings, Inc.",Consumer Defensive,Tobacco,United States,EQUITY,1073464.0,811962.0,0.052600004,-0.91,yahoo,2026-12-16
+GNLX,Genelux Corporation,Healthcare,Biotechnology,United States,EQUITY,47630851.0,39330699.0,0.1043,,yahoo,2026-12-16
+GNPX,"Genprex, Inc.",Healthcare,Biotechnology,United States,EQUITY,1334753.0,1333765.0,0.0692,,yahoo,2026-12-16
+GNRC,Generac Holdings Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,58988982.0,57946057.0,0.062,0.162,yahoo,2026-12-16
+GNS,Genius Group Limited,Consumer Defensive,Education & Training Services,Singapore,EQUITY,22768246.0,14650529.0,0.033,1.281,yahoo,2026-12-16
+GNSS,Genasys Inc.,Technology,Scientific & Technical Instruments,United States,EQUITY,45542009.0,38543568.0,0.0187,-0.26,yahoo,2026-12-16
+GNT,"GAMCO Natural Resources, Gold & Income Trust",Financial Services,Asset Management,United States,EQUITY,17517342.0,17517342.0,0.0001,,yahoo,2026-12-16
 GNTA,,Industrials,Conglomerates,,,48216858.0,48216858.0,0.0023999999,,fred_seed,2000-01-01
-GNTX,,Consumer Cyclical,Auto Parts,,,205326516.0,205326516.0,0.092700005,-0.011,fred_seed,2000-01-01
+GNTX,Gentex Corporation,Consumer Cyclical,Auto Parts,United States,EQUITY,205326516.0,204326576.0,0.096599996,-0.011,yahoo,2026-12-16
 GNTY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GNW,,Financial Services,Insurance - Life,,,366209888.0,366209888.0,0.0388,-0.071,fred_seed,2000-01-01
-GO,,Consumer Defensive,Grocery Stores,,,99165036.0,99165036.0,0.2901,0.009,fred_seed,2000-01-01
-GOAI,,Technology,Software - Infrastructure,,,41133378.0,41133378.0,0.018,-0.241,fred_seed,2000-01-01
+GNW,"Genworth Financial, Inc.",Financial Services,Insurance - Life,United States,EQUITY,366209888.0,357490431.0,0.039,-0.071,yahoo,2026-12-16
+GO,Grocery Outlet Holding Corp.,Consumer Defensive,Grocery Stores,United States,EQUITY,99165036.0,87268207.0,0.32259998,0.009,yahoo,2026-12-16
+GOAI,"Eva Live, Inc.",Technology,Software - Infrastructure,United States,EQUITY,41133378.0,12108432.0,0.0201,-0.241,yahoo,2026-12-16
 GOCO,,n/a,n/a,,,16686419.0,16686419.0,,,fred_seed,2000-01-01
 GODN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GODNU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GOEV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GOEVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GOF,,Financial Services,Asset Management,,,212043120.0,212043120.0,0.82,,fred_seed,2000-01-01
+GOF,Guggenheim Strategic Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,223447753.0,212043120.0,,,yahoo,2026-12-16
 GOGL,,n/a,n/a,,,199403008.0,199403008.0,,,fred_seed,2000-01-01
-GOGO,,Communication Services,Telecom Services,,,135637641.0,135637641.0,0.1856,-0.046,fred_seed,2000-01-01
-GOLD,,Financial Services,Capital Markets,,,29157347.0,29157347.0,0.2079,-0.113,fred_seed,2000-01-01
-GOLF,,Consumer Cyclical,Leisure,,,57204768.0,57204768.0,0.11399999,-0.013,fred_seed,2000-01-01
-GOOD,,Real Estate,REIT - Diversified,,,48579926.0,48579926.0,0.090900004,0.039,fred_seed,2000-01-01
+GOGO,Gogo Inc.,Communication Services,Telecom Services,United States,EQUITY,135637641.0,93838189.0,0.1868,-0.046,yahoo,2026-12-16
+GOLD,"Gold.com, Inc.",Financial Services,Capital Markets,United States,EQUITY,29157347.0,19587031.0,0.2197,-0.113,yahoo,2026-12-16
+GOLF,Acushnet Holdings Corp.,Consumer Cyclical,Leisure,United States,EQUITY,57204768.0,26522419.0,0.123900004,-0.013,yahoo,2026-12-16
+GOOD,Gladstone Commercial Corporation,Real Estate,REIT - Diversified,United States,EQUITY,48579926.0,48408439.0,0.0867,0.039,yahoo,2026-12-16
 GOODN,,Real Estate,REIT - Diversified,,,,,0.48,0.039,fred_seed,2000-01-01
 GOODO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GOOG,,Communication Services,Internet Content & Information,,,12294000000.0,12294000000.0,2.26,0.247,fred_seed,2000-01-01
-GOOGL,,Communication Services,Internet Content & Information,,,12294000000.0,12294000000.0,0.0134000005,0.247,fred_seed,2000-01-01
+GOOG,Alphabet Inc.,Communication Services,Internet Content & Information,United States,EQUITY,5579000000.0,10952109900.0,,0.247,yahoo,2026-12-16
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,United States,EQUITY,5888000000.0,10952109900.0,0.0149,0.247,yahoo,2026-12-16
 GOOGM,,Communication Services,Internet Content & Information,,,,,0.3,0.247,fred_seed,2000-01-01
 GOOGN,,Communication Services,Internet Content & Information,,,,,0.09,0.247,fred_seed,2000-01-01
-GOOS,,Consumer Cyclical,Apparel Manufacturing,,,94234848.0,94234848.0,0.1177,0.059,fred_seed,2000-01-01
-GORO,,Basic Materials,Gold,,,171986799.0,171986799.0,2.34,14.393,fred_seed,2000-01-01
+GOOS,Canada Goose Holdings Inc.,Consumer Cyclical,Apparel Manufacturing,Canada,EQUITY,43230772.0,31763398.0,0.1187,0.059,yahoo,2026-12-16
+GORO,Goldgroup Mining Inc.,Basic Materials,Gold,Canada,EQUITY,171986799.0,158518513.0,,14.393,yahoo,2026-12-16
 GORV,,n/a,n/a,,,3735655.0,3735655.0,,,fred_seed,2000-01-01
-GOSS,,Healthcare,Biotechnology,,,6116390.0,6116390.0,0.22680001,1.891,fred_seed,2000-01-01
-GOTU,,Consumer Defensive,Education & Training Services,,,233255712.0,233255712.0,0.0189,0.183,fred_seed,2000-01-01
-GOVX,,Healthcare,Biotechnology,,,545483.0,545483.0,0.1726,,fred_seed,2000-01-01
+GOSS,"Gossamer Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,6116390.0,4064402.0,0.1838,1.891,yahoo,2026-12-16
+GOTU,Gaotu Techedu Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,123297780.0,106553009.0,0.0199,0.183,yahoo,2026-12-16
+GOVX,"GeoVax Labs, Inc.",Healthcare,Biotechnology,United States,EQUITY,833035.0,521488.0,0.22790001,,yahoo,2026-12-16
 GOVXW,,Healthcare,Biotechnology,,,,,,1.835,fred_seed,2000-01-01
-GOW,,Energy,Oil & Gas Equipment & Services,,,46740180.0,46740180.0,0.2,0.433,fred_seed,2000-01-01
-GP,,Industrials,Farm & Heavy Construction Machinery,,,2439723.0,2439723.0,0.67300004,0.026,fred_seed,2000-01-01
-GPAC,,Financial Services,Shell Companies,,,29410000.0,29410000.0,0.0017,,fred_seed,2000-01-01
+GOW,GOWell Energy Technology,Energy,Oil & Gas Equipment & Services,Singapore,EQUITY,38602261.0,8400000.0,,0.433,yahoo,2026-12-16
+GP,GreenPower Motor Company Inc.,Industrials,Farm & Heavy Construction Machinery,Canada,EQUITY,2439723.0,1580013.0,0.0705,0.026,yahoo,2026-12-16
+GPAC,General Purpose Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23660000.0,21429891.0,0.0016,,yahoo,2026-12-16
 GPACU,,Financial Services,Shell Companies,,,,,0.2,,fred_seed,2000-01-01
 GPACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GPAT,,Financial Services,Shell Companies,,,9895034.0,9895034.0,0.00029999999,,fred_seed,2000-01-01
+GPAT,GP-Act III Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,9895034.0,2142275.0,0.0008,,yahoo,2026-12-16
 GPATU,,Financial Services,Shell Companies,,,,,0.21,,fred_seed,2000-01-01
 GPATW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GPC,,Consumer Cyclical,Auto Parts,,,137864682.0,137864682.0,0.051599998,0.042,fred_seed,2000-01-01
-GPCR,,Healthcare,Biotechnology,,,71590355.0,71590355.0,0.0988,,fred_seed,2000-01-01
-GPGI,,Industrials,Metal Fabrication,,,289901892.0,289901892.0,0.1566,,fred_seed,2000-01-01
-GPI,,Consumer Cyclical,Auto & Truck Dealerships,,,11947308.0,11947308.0,0.18190001,-0.067,fred_seed,2000-01-01
+GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,United States,EQUITY,137864682.0,137478661.0,0.0515,0.042,yahoo,2026-12-16
+GPCR,Structure Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,71590355.0,55483241.0,0.098000005,,yahoo,2026-12-16
+GPGI,"GPGI, Inc.",Industrials,Metal Fabrication,United States,EQUITY,289901892.0,140761864.0,0.1475,,yahoo,2026-12-16
+GPI,"Group 1 Automotive, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,11947308.0,9516299.0,0.17719999,-0.067,yahoo,2026-12-16
 GPJA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GPK,,Consumer Cyclical,Packaging & Containers,,,296090044.0,296090044.0,0.084,0.001,fred_seed,2000-01-01
+GPK,Graphic Packaging Holding Company,Consumer Cyclical,Packaging & Containers,United States,EQUITY,296090044.0,272515355.0,0.08189999,0.001,yahoo,2026-12-16
 GPMT,,Real Estate,REIT - Mortgage,,,4820831.0,4820831.0,0.0145000005,,fred_seed,2000-01-01
-GPN,,Industrials,Specialty Business Services,,,264635810.0,264635810.0,0.056999996,0.637,fred_seed,2000-01-01
-GPOR,,Energy,Oil & Gas E&P,,,17412032.0,17412032.0,0.096999995,0.036,fred_seed,2000-01-01
-GPRE,,Basic Materials,Chemicals,,,70619488.0,70619488.0,0.2011,-0.025,fred_seed,2000-01-01
-GPRK,,Energy,Oil & Gas E&P,,,107058329.0,107058329.0,0.0402,,fred_seed,2000-01-01
-GPRO,,Technology,Consumer Electronics,,,220837682.0,220837682.0,0.1689,-0.41,fred_seed,2000-01-01
-GPUS,,Industrials,Conglomerates,,,260555388.0,260555388.0,0.087299995,0.843,fred_seed,2000-01-01
-GRAB,,Technology,Software - Application,,,4037000000.0,4037000000.0,0.048600003,0.274,fred_seed,2000-01-01
+GPN,Global Payments Inc.,Industrials,Specialty Business Services,United States,EQUITY,264635810.0,219618612.0,0.051799998,0.637,yahoo,2026-12-16
+GPOR,Gulfport Energy Corporation,Energy,Oil & Gas E&P,United States,EQUITY,17412032.0,14392786.0,0.1074,0.036,yahoo,2026-12-16
+GPRE,Green Plains Inc.,Basic Materials,Chemicals,United States,EQUITY,70619488.0,69414013.0,0.2171,-0.025,yahoo,2026-12-16
+GPRK,GeoPark Limited,Energy,Oil & Gas E&P,Colombia,EQUITY,107058329.0,107058329.0,0.0349,,yahoo,2026-12-16
+GPRO,"GoPro, Inc.",Technology,Consumer Electronics,United States,EQUITY,194579136.0,170919686.0,0.1491,-0.41,yahoo,2026-12-16
+GPUS,"Hyperscale Data, Inc.",Industrials,Conglomerates,United States,EQUITY,236083524.0,210276015.0,0.0908,0.843,yahoo,2026-12-16
+GRAB,Grab Holdings Limited,Technology,Software - Application,Singapore,EQUITY,3942000000.0,2962229490.0,0.0481,0.274,yahoo,2026-12-16
 GRABW,,n/a,n/a,,,,,,0.274,fred_seed,2000-01-01
 GRAF,,n/a,n/a,,,14159633.0,14159633.0,,,fred_seed,2000-01-01
-GRAL,,Healthcare,Diagnostics & Research,,,44962171.0,44962171.0,0.1518,0.037,fred_seed,2000-01-01
-GRAN,,Financial Services,Capital Markets,,,31985090.0,31985090.0,0.015800001,-0.118,fred_seed,2000-01-01
-GRBK,,Consumer Cyclical,Residential Construction,,,42432826.0,42432826.0,0.0002,-0.088,fred_seed,2000-01-01
-GRC,,Industrials,Specialty Industrial Machinery,,,26410243.0,26410243.0,0.0301,0.118,fred_seed,2000-01-01
-GRCE,,Healthcare,Biotechnology,,,21035930.0,21035930.0,0.092700005,,fred_seed,2000-01-01
-GRDN,,Healthcare,Medical Care Facilities,,,63353919.0,63353919.0,0.047199998,-0.017,fred_seed,2000-01-01
-GRDX,,Healthcare,Biotechnology,,,13290560.0,13290560.0,0.0046,,fred_seed,2000-01-01
+GRAL,"GRAIL, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,44962171.0,34733277.0,0.143,0.037,yahoo,2026-12-16
+GRAN,Grande Group Limited,Financial Services,Capital Markets,Hong Kong,EQUITY,19985090.0,4712263.0,0.0126,-0.118,yahoo,2026-12-16
+GRBK,"Green Brick Partners, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,42432826.0,29346542.0,0.0,-0.088,yahoo,2026-12-16
+GRC,The Gorman-Rupp Company,Industrials,Specialty Industrial Machinery,United States,EQUITY,26410243.0,20804933.0,0.031400003,0.118,yahoo,2026-12-16
+GRCE,"Grace Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,21035930.0,13144511.0,0.0936,,yahoo,2026-12-16
+GRDN,"Guardian Pharmacy Services, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,63320300.0,36078790.0,0.063,-0.017,yahoo,2026-12-16
+GRDX,GridAI Power Corp.,Healthcare,Biotechnology,United States,EQUITY,13290560.0,4240522.0,0.0037,,yahoo,2026-12-16
 GREE,,n/a,n/a,,,18133942.0,18133942.0,,,fred_seed,2000-01-01
 GREEL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GRF,,Financial Services,Asset Management,,,3967836.0,3967836.0,0.0004,-0.191,fred_seed,2000-01-01
-GRFS,,Healthcare,Drug Manufacturers - General,,,680650875.0,680650875.0,7.38,0.094,fred_seed,2000-01-01
+GRF,"Eagle Capital Growth Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,3967836.0,3967836.0,0.0001,-0.191,yahoo,2026-12-16
+GRFS,"Grifols, S.A.",Healthcare,Drug Manufacturers - General,Spain,EQUITY,258223442.0,836447416.0,,0.094,yahoo,2026-12-16
 GRFX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GRI,,Healthcare,Biotechnology,,,2186115.0,2186115.0,0.0344,,fred_seed,2000-01-01
-GRML,,Basic Materials,Other Precious Metals & Mining,,,14819209.0,14819209.0,0.1733,,fred_seed,2000-01-01
+GRI,"GRI Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,2186115.0,2186115.0,0.028900001,,yahoo,2026-12-16
+GRML,Greenland Mines Ltd,Basic Materials,Other Precious Metals & Mining,United States,EQUITY,14949079.0,13086547.0,0.1699,,yahoo,2026-12-16
 GRMLW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GRMN,,Technology,Scientific & Technical Instruments,,,192695298.0,192695298.0,0.0217,0.122,fred_seed,2000-01-01
+GRMN,Garmin Ltd.,Technology,Scientific & Technical Instruments,Switzerland,EQUITY,192695298.0,164378724.0,0.0224,0.122,yahoo,2026-12-16
 GRN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GRND,,Technology,Software - Application,,,176729538.0,176729538.0,0.1906,0.221,fred_seed,2000-01-01
-GRNQ,,Industrials,Consulting Services,,,1816186.0,1816186.0,0.0063,5.101,fred_seed,2000-01-01
-GRNT,,Energy,Oil & Gas E&P,,,131949243.0,131949243.0,0.0754,0.575,fred_seed,2000-01-01
-GRO,,Basic Materials,Other Industrial Metals & Mining,,,62126240.0,62126240.0,0.0108,,fred_seed,2000-01-01
-GROV,,Consumer Defensive,Household & Personal Products,,,42971538.0,42971538.0,0.0888,-0.158,fred_seed,2000-01-01
-GROW,,Financial Services,Asset Management,,,12198401.0,12198401.0,0.0008,0.18,fred_seed,2000-01-01
-GROY,,Basic Materials,Gold,,,232317568.0,232317568.0,0.045500003,1.47,fred_seed,2000-01-01
-GRPN,,Communication Services,Internet Content & Information,,,40006208.0,40006208.0,0.538,0.021,fred_seed,2000-01-01
-GRRR,,Technology,Software - Infrastructure,,,28615882.0,28615882.0,0.2223,1.626,fred_seed,2000-01-01
+GRND,Grindr Inc.,Technology,Software - Application,United States,EQUITY,176729538.0,49756434.0,0.15630001,0.221,yahoo,2026-12-16
+GRNQ,Greenpro Capital Corp.,Industrials,Consulting Services,Malaysia,EQUITY,1816186.0,679199.0,0.0049,5.101,yahoo,2026-12-16
+GRNT,"Granite Ridge Resources, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,131949243.0,79236840.0,0.0896,0.575,yahoo,2026-12-16
+GRO,Brazil Potash Corp.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,62126240.0,39842800.0,0.0099,,yahoo,2026-12-16
+GROV,"Grove Collaborative Holdings, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,42971538.0,26294714.0,0.0887,-0.158,yahoo,2026-12-16
+GROW,"U.S. Global Investors, Inc.",Financial Services,Asset Management,United States,EQUITY,10129912.0,9444978.0,0.0022,0.18,yahoo,2026-12-16
+GROY,Gold Royalty Corp.,Basic Materials,Gold,Canada,EQUITY,232317568.0,172326202.0,0.0454,1.47,yahoo,2026-12-16
+GRPN,"Groupon, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,40006208.0,17747554.0,0.6,0.021,yahoo,2026-12-16
+GRRR,Gorilla Technology Group Inc.,Technology,Software - Infrastructure,United Kingdom,EQUITY,28615882.0,25365320.0,0.1991,1.626,yahoo,2026-12-16
 GRRRW,,n/a,n/a,,,,,,1.626,fred_seed,2000-01-01
-GRSD,,Consumer Cyclical,Gambling,,,35606844.0,35606844.0,0.0465,0.033,fred_seed,2000-01-01
-GRVY,,Communication Services,Electronic Gaming & Multimedia,,,6948900.0,6948900.0,0.0072000003,0.435,fred_seed,2000-01-01
-GRWG,,Consumer Cyclical,Specialty Retail,,,58618995.0,58618995.0,0.027,-0.052,fred_seed,2000-01-01
-GRX,,Financial Services,Asset Management,,,14544733.0,14544733.0,0.0004,,fred_seed,2000-01-01
+GRSD,Grandstand Limited,Consumer Cyclical,Gambling,Jersey,EQUITY,35606844.0,19573438.0,0.0573,0.033,yahoo,2026-12-16
+GRVY,"Gravity Co., Ltd.",Communication Services,Electronic Gaming & Multimedia,South Korea,EQUITY,6948900.0,2827160.0,0.0068,0.435,yahoo,2026-12-16
+GRWG,GrowGeneration Corp.,Consumer Cyclical,Specialty Retail,United States,EQUITY,58618995.0,50034829.0,0.025999999,-0.052,yahoo,2026-12-16
+GRX,The Gabelli Healthcare & Wellness Trust,Financial Services,Asset Management,United States,EQUITY,14544733.0,14544733.0,0.00090000004,,yahoo,2026-12-16
 GRYP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GS,,Financial Services,Capital Markets,,,288434583.0,288434583.0,0.0226,0.233,fred_seed,2000-01-01
-GSAT,,Communication Services,Telecom Services,,,129619359.0,129619359.0,0.0771,-0.04,fred_seed,2000-01-01
-GSBC,,Financial Services,Banks - Regional,,,10667515.0,10667515.0,0.0859,-0.089,fred_seed,2000-01-01
-GSBD,,Financial Services,Asset Management,,,111049130.0,111049130.0,0.0515,-0.181,fred_seed,2000-01-01
-GSHD,,Financial Services,Insurance Brokers,,,23802805.0,23802805.0,0.1273,0.207,fred_seed,2000-01-01
-GSHR,,Financial Services,Shell Companies,,,20454109.0,20454109.0,0.01,,fred_seed,2000-01-01
+GS,"The Goldman Sachs Group, Inc.",Financial Services,Capital Markets,United States,EQUITY,288434583.0,298216315.0,0.0199,0.233,yahoo,2026-12-16
+GSAT,"Globalstar, Inc.",Communication Services,Telecom Services,United States,EQUITY,129619359.0,52919696.0,0.082100004,-0.04,yahoo,2026-12-16
+GSBC,"Great Southern Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,10667515.0,7866866.0,0.09020001,-0.089,yahoo,2026-12-16
+GSBD,"Goldman Sachs BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,111049130.0,111049130.0,0.049099997,-0.181,yahoo,2026-12-16
+GSHD,"Goosehead Insurance, Inc.",Financial Services,Insurance Brokers,United States,EQUITY,23802805.0,20773898.0,0.1274,0.207,yahoo,2026-12-16
+GSHR,Gesher Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,20454107.0,7420955.0,0.0001,,yahoo,2026-12-16
 GSHRU,,Financial Services,Shell Companies,,,,,1.4,,fred_seed,2000-01-01
 GSHRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GSIT,,Technology,Semiconductors,,,38372073.0,38372073.0,0.1168,-0.066,fred_seed,2000-01-01
-GSIW,,Financial Services,Capital Markets,,,1462399.0,1462399.0,0.0075,-0.179,fred_seed,2000-01-01
-GSK,,Healthcare,Drug Manufacturers - General,,,2015476398.0,2015476398.0,0.0086,0.04,fred_seed,2000-01-01
-GSL,,Industrials,Marine Shipping,,,36040050.0,36040050.0,0.0178,0.029,fred_seed,2000-01-01
-GSM,,Basic Materials,Other Industrial Metals & Mining,,,186860517.0,186860517.0,0.041100003,0.186,fred_seed,2000-01-01
+GSIT,"GSI Technology, Inc.",Technology,Semiconductors,United States,EQUITY,38432590.0,32649423.0,0.1157,-0.066,yahoo,2026-12-16
+GSIW,Garden Stage Limited,Financial Services,Capital Markets,Hong Kong,EQUITY,1462399.0,1462350.0,0.0074,-0.179,yahoo,2026-12-16
+GSK,GSK plc,Healthcare,Drug Manufacturers - General,United Kingdom,EQUITY,2015476398.0,1942701265.0,0.008,0.04,yahoo,2026-12-16
+GSL,"Global Ship Lease, Inc.",Industrials,Marine Shipping,Greece,EQUITY,36040050.0,31903373.0,0.0179,0.029,yahoo,2026-12-16
+GSM,Ferroglobe PLC,Basic Materials,Other Industrial Metals & Mining,United Kingdom,EQUITY,186860517.0,105723315.0,0.0366,0.186,yahoo,2026-12-16
 GSMGW,,Communication Services,Advertising Agencies,,,,,,0.054,fred_seed,2000-01-01
-GSRF,,Financial Services,Shell Companies,,,29405500.0,29405500.0,0.01,,fred_seed,2000-01-01
+GSRF,GSR IV Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23655500.0,22157926.0,0.0,,yahoo,2026-12-16
 GSRFR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GSRFU,,Financial Services,Shell Companies,,,26360500.0,26360500.0,0.0,,fred_seed,2000-01-01
 GSRT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GSRTU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GSRV,,Financial Services,Shell Companies,,,30421000.0,30421000.0,0.0001,,fred_seed,2000-01-01
+GSRV,GSR V Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23671000.0,15226015.0,0.0,,yahoo,2026-12-16
 GSRVR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GSRVU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-GSUN,,Consumer Defensive,Education & Training Services,,,10028870.0,10028870.0,0.1157,0.301,fred_seed,2000-01-01
-GT,,Consumer Cyclical,Auto Parts,,,287952468.0,287952468.0,0.2289,-0.023,fred_seed,2000-01-01
-GTBP,,Healthcare,Biotechnology,,,2137240.0,2137240.0,0.0962,,fred_seed,2000-01-01
-GTE,,Energy,Oil & Gas E&P,,,35381811.0,35381811.0,0.026600001,0.128,fred_seed,2000-01-01
-GTEC,,Consumer Cyclical,Auto Parts,,,26544222.0,26544222.0,0.0011999999,0.062,fred_seed,2000-01-01
-GTEN,,Financial Services,Shell Companies,,,45075000.0,45075000.0,0.01,,fred_seed,2000-01-01
+GSUN,Golden Sun Technology Group Limited,Consumer Defensive,Education & Training Services,China,EQUITY,9625870.0,9368669.0,0.1025,0.301,yahoo,2026-12-16
+GT,The Goodyear Tire & Rubber Company,Consumer Cyclical,Auto Parts,United States,EQUITY,287952468.0,276201128.0,0.2069,-0.023,yahoo,2026-12-16
+GTBP,"GT Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,2137240.0,1974382.0,0.1148,,yahoo,2026-12-16
+GTE,Gran Tierra Energy Inc.,Energy,Oil & Gas E&P,Canada,EQUITY,35381811.0,33969723.0,0.0339,0.128,yahoo,2026-12-16
+GTEC,Greenland Technologies Holding Corporation,Consumer Cyclical,Auto Parts,United States,EQUITY,20532482.0,20333405.0,0.0032,0.062,yahoo,2026-12-16
+GTEN,"Gores Holdings X, Inc.",Financial Services,Shell Companies,United States,EQUITY,36105000.0,32673966.0,0.0,,yahoo,2026-12-16
 GTENU,,Financial Services,Shell Companies,,,,,1.83,,fred_seed,2000-01-01
 GTENW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GTERA,,Financial Services,Shell Companies,,,7249004.0,7249004.0,0.03,,fred_seed,2000-01-01
+GTERA,Globa Terra Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,1415821.0,5466836.0,0.0076,,yahoo,2026-12-16
 GTERR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GTERU,,Financial Services,Shell Companies,,,,,1.41,,fred_seed,2000-01-01
 GTERW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GTES,,Industrials,Specialty Industrial Machinery,,,251137390.0,251137390.0,0.0592,0.056,fred_seed,2000-01-01
+GTES,Gates Industrial Corporation Ltd.,Industrials,Specialty Industrial Machinery,United States,EQUITY,251137390.0,245454151.0,0.0571,0.056,yahoo,2026-12-16
 GTI,,n/a,n/a,,,3210062.0,3210062.0,,,fred_seed,2000-01-01
-GTIM,,Consumer Cyclical,Restaurants,,,10557896.0,10557896.0,0.0050999997,-0.05,fred_seed,2000-01-01
-GTLB,,Technology,Software - Infrastructure,,,166300000.0,166300000.0,0.086,0.202,fred_seed,2000-01-01
+GTIM,Good Times Restaurants Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,10557896.0,8420661.0,0.0081,-0.05,yahoo,2026-12-16
+GTLB,GitLab Inc.,Technology,Software - Infrastructure,United States,EQUITY,166300000.0,140832818.0,0.0871,0.202,yahoo,2026-12-16
 GTLS,,n/a,n/a,,,47869076.0,47869076.0,,,fred_seed,2000-01-01
-GTM,,Technology,Software - Application,,,293442121.0,293442121.0,0.129,-0.029,fred_seed,2000-01-01
-GTN,,Communication Services,Broadcasting,,,102984383.0,102984383.0,0.0,0.298,fred_seed,2000-01-01
+GTM,ZoomInfo Technologies Inc.,Technology,Software - Application,United States,EQUITY,293442121.0,246060022.0,0.1302,-0.029,yahoo,2026-12-16
+GTN,"Gray Media, Inc.",Communication Services,Broadcasting,United States,EQUITY,93115076.0,83379928.0,0.0,0.298,yahoo,2026-12-16
 GTN.A,"Gray Media, Inc.",Communication Services,Broadcasting,United States,EQUITY,9869307.0,83379928.0,0.00029999999,0.298,yahoo,2026-12-12
-GTX,,Consumer Cyclical,Auto Parts,,,184605654.0,184605654.0,0.056199998,0.031,fred_seed,2000-01-01
-GTY,,Real Estate,REIT - Retail,,,67123711.0,67123711.0,0.074099995,0.133,fred_seed,2000-01-01
-GUAC,,Financial Services,Shell Companies,,,39387500.0,39387500.0,0.0,,fred_seed,2000-01-01
+GTX,Garrett Motion Inc.,Consumer Cyclical,Auto Parts,United States,EQUITY,184605654.0,182543609.0,0.0721,0.031,yahoo,2026-12-16
+GTY,Getty Realty Corp.,Real Estate,REIT - Retail,United States,EQUITY,67123711.0,64659600.0,0.0645,0.133,yahoo,2026-12-16
+GUAC,Berto Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,39387500.0,31829827.0,0.0,,yahoo,2026-12-16
 GUACU,,Financial Services,Shell Companies,,,,,11.24,,fred_seed,2000-01-01
 GUACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-GUER,,Technology,Semiconductors,,,18153768.0,18153768.0,,0.606,fred_seed,2000-01-01
-GUG,,Financial Services,Asset Management,,,32980083.0,32980083.0,0.23,,fred_seed,2000-01-01
-GUNN,,Basic Materials,Copper,,,515053821.0,515053821.0,0.76,11.625,fred_seed,2000-01-01
-GURE,,Basic Materials,Chemicals,,,1813531.0,1813531.0,0.0067000003,0.509,fred_seed,2000-01-01
-GUT,,Financial Services,Asset Management,,,90344561.0,90344561.0,0.0224,0.07,fred_seed,2000-01-01
-GUTS,,Healthcare,Biotechnology,,,13264926.0,13264926.0,0.0678,,fred_seed,2000-01-01
+GUER,"Guerrilla RF, Inc.",Technology,Semiconductors,United States,EQUITY,21028768.0,5002830.0,0.0002,0.606,yahoo,2026-12-16
+GUG,Guggenheim Active Allocation Fund,Financial Services,Asset Management,United States,EQUITY,32980083.0,32980083.0,,,yahoo,2026-12-16
+GUNN,Gunnison Copper Corp.,Basic Materials,Copper,United States,EQUITY,17168461.0,16736502.0,,11.625,yahoo,2026-12-16
+GURE,"Gulf Resources, Inc.",Basic Materials,Chemicals,China,EQUITY,1813531.0,1303729.0,0.0099,0.509,yahoo,2026-12-16
+GUT,The Gabelli Utility Trust,Financial Services,Asset Management,United States,EQUITY,90344561.0,90344561.0,0.0108,0.07,yahoo,2026-12-16
+GUTS,"Fractyl Health, Inc.",Healthcare,Biotechnology,United States,EQUITY,13264926.0,12348320.0,0.065799996,,yahoo,2026-12-16
 GV,,n/a,n/a,,,5607348.0,5607348.0,,,fred_seed,2000-01-01
-GVA,,Industrials,Engineering & Construction,,,44130293.0,44130293.0,0.1193,0.232,fred_seed,2000-01-01
+GVA,Granite Construction Incorporated,Industrials,Engineering & Construction,United States,EQUITY,44130293.0,43832414.0,0.1016,0.232,yahoo,2026-12-16
 GVAI,,Technology,Software - Infrastructure,United States,EQUITY,,,,,yahoo,2026-12-12
-GVH,,Industrials,Integrated Freight & Logistics,,,4304176.0,4304176.0,0.0068,0.08,fred_seed,2000-01-01
-GWAV,,Industrials,Waste Management,,,2982484.0,2982484.0,0.0344,0.228,fred_seed,2000-01-01
+GVH,Globavend Holdings Limited,Industrials,Integrated Freight & Logistics,Australia,EQUITY,4304176.0,2348636.0,0.0064,0.08,yahoo,2026-12-16
+GWAV,"Greenwave Technology Solutions, Inc.",Industrials,Waste Management,United States,EQUITY,2982484.0,791402.0,0.0346,0.228,yahoo,2026-12-16
 GWH,,Industrials,Electrical Equipment & Parts,,,40274150.0,40274150.0,0.060700003,-0.969,fred_seed,2000-01-01
-GWRE,,Technology,Software - Application,,,82631323.0,82631323.0,0.055,0.147,fred_seed,2000-01-01
+GWRE,"Guidewire Software, Inc.",Technology,Software - Application,United States,EQUITY,82631323.0,74554937.0,0.0505,0.147,yahoo,2026-12-16
 GWRS,,Utilities,Utilities - Regulated Water,,,29935348.0,29935348.0,0.0226,0.05,fred_seed,2000-01-01
 GWW,,Industrials,Industrial Distribution,,,46814148.0,46814148.0,0.0319,0.113,fred_seed,2000-01-01
 GXAI,,Communication Services,Electronic Gaming & Multimedia,,,13752288.0,13752288.0,0.0499,4.649,fred_seed,2000-01-01
