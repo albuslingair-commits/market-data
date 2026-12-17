@@ -3511,216 +3511,216 @@ GVH,Globavend Holdings Limited,Industrials,Integrated Freight & Logistics,Austra
 GWAV,"Greenwave Technology Solutions, Inc.",Industrials,Waste Management,United States,EQUITY,2982484.0,791402.0,0.0346,0.228,yahoo,2026-12-16
 GWH,,Industrials,Electrical Equipment & Parts,,,40274150.0,40274150.0,0.060700003,-0.969,fred_seed,2000-01-01
 GWRE,"Guidewire Software, Inc.",Technology,Software - Application,United States,EQUITY,82631323.0,74554937.0,0.0505,0.147,yahoo,2026-12-16
-GWRS,,Utilities,Utilities - Regulated Water,,,29935348.0,29935348.0,0.0226,0.05,fred_seed,2000-01-01
-GWW,,Industrials,Industrial Distribution,,,46814148.0,46814148.0,0.0319,0.113,fred_seed,2000-01-01
-GXAI,,Communication Services,Electronic Gaming & Multimedia,,,13752288.0,13752288.0,0.0499,4.649,fred_seed,2000-01-01
-GXO,,Industrials,Integrated Freight & Logistics,,,113029173.0,113029173.0,0.0733,0.057,fred_seed,2000-01-01
-GYGY,,Technology,Software - Infrastructure,,,14392000.0,14392000.0,0.29,3.146,fred_seed,2000-01-01
-GYRE,,Healthcare,Biotechnology,,,109451571.0,109451571.0,0.0734,0.007,fred_seed,2000-01-01
-GYRO,,Real Estate,Real Estate Services,,,2199308.0,2199308.0,0.0011999999,-0.018,fred_seed,2000-01-01
-H,,Consumer Cyclical,Lodging,,,93390088.0,93390088.0,0.32930002,-0.153,fred_seed,2000-01-01
-HACQ,,Financial Services,Shell Companies,,,37375000.0,37375000.0,0.0,,fred_seed,2000-01-01
+GWRS,"Global Water Resources, Inc.",Utilities,Utilities - Regulated Water,United States,EQUITY,29935348.0,13911256.0,0.0208,0.05,yahoo,2026-12-17
+GWW,"W.W. Grainger, Inc.",Industrials,Industrial Distribution,United States,EQUITY,46814148.0,42818560.0,0.0345,0.113,yahoo,2026-12-17
+GXAI,Gaxos.ai Inc.,Communication Services,Electronic Gaming & Multimedia,United States,EQUITY,13752288.0,13546554.0,0.009,4.649,yahoo,2026-12-17
+GXO,"GXO Logistics, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,113029173.0,104120214.0,0.0641,0.057,yahoo,2026-12-17
+GYGY,"Game Your Game, Inc.",Technology,Software - Infrastructure,United States,EQUITY,14392000.0,4413451.0,,3.146,yahoo,2026-12-17
+GYRE,"Gyre Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,109451571.0,39359879.0,0.0806,0.007,yahoo,2026-12-17
+GYRO,"Gyrodyne, LLC",Real Estate,Real Estate Services,United States,EQUITY,2199308.0,737767.0,0.0015,-0.018,yahoo,2026-12-17
+H,Hyatt Hotels Corporation,Consumer Cyclical,Lodging,United States,EQUITY,40754281.0,39272400.0,0.3229,-0.153,yahoo,2026-12-17
+HACQ,HCM IV Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,28750000.0,28749971.0,0.0,,yahoo,2026-12-17
 HACQU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 HACQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HAE,,Healthcare,Medical Devices,,,45537511.0,45537511.0,0.099300005,0.093,fred_seed,2000-01-01
-HAFC,,Financial Services,Banks - Regional,,,29486335.0,29486335.0,0.0434,0.047,fred_seed,2000-01-01
-HAFN,,Industrials,Marine Shipping,,,535331154.0,535331154.0,0.0557,0.178,fred_seed,2000-01-01
-HAIN,,Consumer Defensive,Packaged Foods,,,91583582.0,91583582.0,0.0775,-0.293,fred_seed,2000-01-01
-HAL,,Energy,Oil & Gas Equipment & Services,,,827126342.0,827126342.0,0.051,0.018,fred_seed,2000-01-01
-HALO,,Healthcare,Biotechnology,,,114010000.0,114010000.0,0.17,0.392,fred_seed,2000-01-01
-HAO,,Communication Services,Advertising Agencies,,,637634.0,637634.0,0.0183,1.373,fred_seed,2000-01-01
-HAPN,,Financial Services,Banks - Regional,,,115202539.0,115202539.0,0.0589,0.025,fred_seed,2000-01-01
-HAS,,Consumer Cyclical,Leisure,,,139862589.0,139862589.0,0.0588,0.15,fred_seed,2000-01-01
-HASI,,Financial Services,Asset Management,,,127945053.0,127945053.0,0.1507,-0.483,fred_seed,2000-01-01
-HAVA,,Financial Services,Shell Companies,,,20693189.0,20693189.0,0.0,,fred_seed,2000-01-01
+HAE,Haemonetics Corporation,Healthcare,Medical Devices,United States,EQUITY,45537511.0,44936416.0,0.089899994,0.093,yahoo,2026-12-17
+HAFC,Hanmi Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,29486335.0,28589415.0,0.043,0.047,yahoo,2026-12-17
+HAFN,Hafnia Limited,Industrials,Marine Shipping,Singapore,EQUITY,535331154.0,277087405.0,0.0456,0.178,yahoo,2026-12-17
+HAIN,"The Hain Celestial Group, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,91583582.0,61837235.0,0.0635,-0.293,yahoo,2026-12-17
+HAL,Halliburton Company,Energy,Oil & Gas Equipment & Services,United States,EQUITY,827126342.0,822163584.0,0.049099997,0.018,yahoo,2026-12-17
+HALO,"Halozyme Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,114010000.0,112723967.0,0.165,0.392,yahoo,2026-12-17
+HAO,Haoxi Health Technology Limited,Communication Services,Advertising Agencies,China,EQUITY,621739.0,621655.0,0.0189,1.373,yahoo,2026-12-17
+HAPN,"Happen, Inc.",Financial Services,Banks - Regional,United States,EQUITY,115202539.0,111395095.0,0.0619,0.025,yahoo,2026-12-17
+HAS,"Hasbro, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,139862589.0,139188451.0,0.0558,0.15,yahoo,2026-12-17
+HASI,"HA Sustainable Infrastructure Capital, Inc.",Financial Services,Asset Management,United States,EQUITY,127945053.0,125391270.0,0.1552,-0.483,yahoo,2026-12-17
+HAVA,Harvard Ave Acquisition Corporation,Financial Services,Shell Companies,South Korea,EQUITY,15859856.0,14499924.0,0.0,,yahoo,2026-12-17
 HAVAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HAVAU,,Financial Services,Shell Companies,,,18339964.0,18339964.0,0.0,,fred_seed,2000-01-01
-HAWK,,Industrials,Aerospace & Defense,,,99317330.0,99317330.0,0.03,0.843,fred_seed,2000-01-01
-HAYW,,Industrials,Electrical Equipment & Parts,,,208390131.0,208390131.0,0.045900002,0.065,fred_seed,2000-01-01
-HBAN,,Financial Services,Banks - Regional,,,2015387251.0,2015387251.0,0.026099999,0.322,fred_seed,2000-01-01
+HAWK,"HawkEye 360, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,99317330.0,73633868.0,0.021,0.843,yahoo,2026-12-17
+HAYW,"Hayward Holdings, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,208390131.0,203405439.0,0.0366,0.065,yahoo,2026-12-17
+HBAN,Huntington Bancshares Incorporated,Financial Services,Banks - Regional,United States,EQUITY,2015387251.0,2002468619.0,0.0276,0.322,yahoo,2026-12-17
 HBANL,,Financial Services,Banks - Regional,,,,,0.51,0.322,fred_seed,2000-01-01
 HBANM,,Financial Services,Banks - Regional,,,,,0.02,0.322,fred_seed,2000-01-01
 HBANP,,Financial Services,Banks - Regional,,,,,0.54,0.322,fred_seed,2000-01-01
 HBANZ,,Financial Services,Banks - Regional,,,,,0.29,0.322,fred_seed,2000-01-01
-HBB,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,13439130.0,13439130.0,0.0679,0.056,fred_seed,2000-01-01
-HBCP,,Financial Services,Banks - Regional,,,7779122.0,7779122.0,0.041100003,0.027,fred_seed,2000-01-01
+HBB,Hamilton Beach Brands Holding Company,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,9856278.0,7320429.0,0.074,0.056,yahoo,2026-12-17
+HBCP,"Home Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,7779122.0,6685144.0,0.0513,0.027,yahoo,2026-12-17
 HBI,,n/a,n/a,,,353802158.0,353802158.0,,,fred_seed,2000-01-01
-HBIO,,Healthcare,Medical Instruments & Supplies,,,4573080.0,4573080.0,0.0139,0.078,fred_seed,2000-01-01
-HBM,,Basic Materials,Copper,,,444150822.0,444150822.0,1.71,1.208,fred_seed,2000-01-01
-HBNB,,Real Estate,Real Estate Services,,,234032386.0,234032386.0,0.0001,8.926,fred_seed,2000-01-01
-HBNC,,Financial Services,Banks - Regional,,,51347804.0,51347804.0,0.0547,,fred_seed,2000-01-01
-HBT,,Financial Services,Banks - Regional,,,36365612.0,36365612.0,0.071,0.43,fred_seed,2000-01-01
-HCA,,Healthcare,Medical Care Facilities,,,208892500.0,208892500.0,0.0365,0.036,fred_seed,2000-01-01
-HCAC,,Financial Services,Shell Companies,,,29197293.0,29197293.0,0.01,,fred_seed,2000-01-01
+HBIO,"Harvard Bioscience, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,4573080.0,3697792.0,0.010199999,0.078,yahoo,2026-12-17
+HBM,Hudbay Minerals Inc.,Basic Materials,Copper,Canada,EQUITY,444150822.0,427228676.0,,1.208,yahoo,2026-12-17
+HBNB,Hotel101 Global Holdings Corp.,Real Estate,Real Estate Services,Singapore,EQUITY,234032386.0,11652472.0,0.0002,8.926,yahoo,2026-12-17
+HBNC,"Horizon Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,51347804.0,50706470.0,0.0519,,yahoo,2026-12-17
+HBT,"HBT Financial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,36365612.0,15837588.0,0.072,0.43,yahoo,2026-12-17
+HCA,"HCA Healthcare, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,208892500.0,136937389.0,0.0334,0.036,yahoo,2026-12-17
+HCAC,Hall Chadwick Acquisition Corp.,Financial Services,Shell Companies,Singapore,EQUITY,21314000.0,10867524.0,0.0002,,yahoo,2026-12-17
 HCACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HCACU,,Financial Services,Shell Companies,,,25424639.0,25424639.0,0.19,,fred_seed,2000-01-01
-HCAI,,Industrials,Building Products & Equipment,,,566645.0,566645.0,0.0476,,fred_seed,2000-01-01
-HCAT,,Healthcare,Health Information Services,,,76155467.0,76155467.0,0.0325,-0.263,fred_seed,2000-01-01
-HCC,,Basic Materials,Coking Coal,,,52802087.0,52802087.0,0.1285,0.55,fred_seed,2000-01-01
-HCHL,,Consumer Cyclical,Restaurants,,,29844401.0,29844401.0,0.0171,-0.442,fred_seed,2000-01-01
-HCI,,Financial Services,Insurance - Property & Casualty,,,12430682.0,12430682.0,0.052600004,0.132,fred_seed,2000-01-01
-HCIC,,Financial Services,Shell Companies,,,35513515.0,35513515.0,0.0001,,fred_seed,2000-01-01
+HCAI,"Huachen AI Parking Management Technology Holding Co., Ltd",Industrials,Building Products & Equipment,China,EQUITY,539978.0,51799.0,0.0311,,yahoo,2026-12-17
+HCAT,"Health Catalyst, Inc.",Healthcare,Health Information Services,United States,EQUITY,76155467.0,60248113.0,0.0345,-0.263,yahoo,2026-12-17
+HCC,"Warrior Met Coal, Inc.",Basic Materials,Coking Coal,United States,EQUITY,52802087.0,51801487.0,0.1272,0.55,yahoo,2026-12-17
+HCHL,Happy City Holdings Limited,Consumer Cyclical,Restaurants,Hong Kong,EQUITY,17844401.0,6209248.0,0.0137,-0.442,yahoo,2026-12-17
+HCI,"HCI Group, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,12430682.0,10597405.0,0.051599998,0.132,yahoo,2026-12-17
+HCIC,Hennessy Capital Investment Corp. VIII,Financial Services,Shell Companies,United States,EQUITY,24821000.0,22259871.0,0.0001,,yahoo,2026-12-17
 HCICR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HCICU,,Financial Services,Shell Companies,,,,,281.0,,fred_seed,2000-01-01
-HCKT,,Technology,Information Technology Services,,,24804403.0,24804403.0,0.0544,-0.045,fred_seed,2000-01-01
-HCM,,Healthcare,Drug Manufacturers - Specialty & Generic,,,173814168.0,173814168.0,0.0023,0.002,fred_seed,2000-01-01
-HCMA,,Financial Services,Shell Companies,,,33733333.0,33733333.0,0.0001,,fred_seed,2000-01-01
+HCKT,"The Hackett Group, Inc.",Technology,Information Technology Services,United States,EQUITY,24804403.0,21811256.0,0.0584,-0.045,yahoo,2026-12-17
+HCM,HUTCHMED (China) Limited,Healthcare,Drug Manufacturers - Specialty & Generic,Hong Kong,EQUITY,173814168.0,105611226.0,0.0021,0.002,yahoo,2026-12-17
+HCMA,HCM III Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,25300000.0,25300000.0,0.0001,,yahoo,2026-12-17
 HCMAU,,Financial Services,Shell Companies,,,,,3.58,,fred_seed,2000-01-01
 HCMAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HCP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HCSG,,Healthcare,Medical Care Facilities,,,67432007.0,67432007.0,0.0478,0.033,fred_seed,2000-01-01
+HCSG,"Healthcare Services Group, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,67432007.0,66672048.0,0.0454,0.033,yahoo,2026-12-17
 HCTI,,Healthcare,Health Information Services,,,915189.0,915189.0,0.0625,1.613,fred_seed,2000-01-01
 HCVI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HCVIU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HCVIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HCWB,,Healthcare,Biotechnology,,,3139938.0,3139938.0,0.0196,2.554,fred_seed,2000-01-01
+HCWB,HCW Biologics Inc.,Healthcare,Biotechnology,United States,EQUITY,3139938.0,2953394.0,0.016,2.554,yahoo,2026-12-17
 HCWC,,n/a,n/a,,,927367.0,927367.0,,,fred_seed,2000-01-01
 HCXY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HD,,Consumer Cyclical,Home Improvement Retail,,,997852247.0,997852247.0,0.0145000005,0.049,fred_seed,2000-01-01
-HDB,,Financial Services,Banks - Regional,,,5144966763.0,5144966763.0,0.0088,0.808,fred_seed,2000-01-01
-HDL,,Consumer Cyclical,Restaurants,,,58836600.0,58836600.0,0.16,0.071,fred_seed,2000-01-01
-HDRN,,Industrials,Specialty Industrial Machinery,,,70974018.0,70974018.0,2.75,,fred_seed,2000-01-01
+HD,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,United States,EQUITY,997852247.0,996205791.0,0.014099999,0.049,yahoo,2026-12-17
+HDB,HDFC Bank Limited,Financial Services,Banks - Regional,India,EQUITY,5144966763.0,25592203881.0,0.0091,0.808,yahoo,2026-12-17
+HDL,Super Hi International Holding Ltd.,Consumer Cyclical,Restaurants,Singapore,EQUITY,58836600.0,41482131.0,0.0,0.071,yahoo,2026-12-17
+HDRN,"Hadron Energy, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,70974018.0,13015215.0,,,yahoo,2026-12-17
 HDRNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HDSN,,Basic Materials,Specialty Chemicals,,,42088547.0,42088547.0,0.059499998,-0.197,fred_seed,2000-01-01
-HE,,Utilities,Utilities - Regulated Electric,,,172728004.0,172728004.0,0.1168,0.276,fred_seed,2000-01-01
+HDSN,"Hudson Technologies, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,42088547.0,32745310.0,0.065,-0.197,yahoo,2026-12-17
+HE,"Hawaiian Electric Industries, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,172728004.0,172061274.0,0.1157,0.276,yahoo,2026-12-17
 HEAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HEES,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HEI,,Industrials,Aerospace & Defense,,,139737708.0,139737708.0,0.024600001,0.231,fred_seed,2000-01-01
+HEI,HEICO Corporation,Industrials,Aerospace & Defense,United States,EQUITY,55300000.0,123932700.0,0.0114,0.206,yahoo,2026-12-17
 HEI.A,HEICO Corporation,Industrials,Aerospace & Defense,United States,EQUITY,84515758.0,123894940.0,0.0088,0.231,yahoo,2026-12-12
-HELE,,Consumer Defensive,Household & Personal Products,,,23390635.0,23390635.0,0.051799998,0.021,fred_seed,2000-01-01
-HELP,,Healthcare,Biotechnology,,,97850495.0,97850495.0,2.05,,fred_seed,2000-01-01
+HELE,Helen of Troy Limited,Consumer Defensive,Household & Personal Products,United States,EQUITY,23390635.0,22807974.0,0.0458,0.021,yahoo,2026-12-17
+HELP,Helus Pharma Inc,Healthcare,Biotechnology,Canada,EQUITY,97840999.0,66442277.0,,,yahoo,2026-12-17
 HEPA,,Healthcare,Biotechnology,,,125074297.0,125074297.0,0.040999997,,fred_seed,2000-01-01
-HEPS,,Consumer Cyclical,Internet Retail,,,428653700.0,428653700.0,0.0107,0.362,fred_seed,2000-01-01
-HEQ,,Financial Services,Asset Management,,,11928574.0,11928574.0,0.39,,fred_seed,2000-01-01
-HERE,,Consumer Cyclical,Leisure,,,52198097.0,52198097.0,0.0228,-0.793,fred_seed,2000-01-01
-HERZ,,Financial Services,Asset Management,,,1925339.0,1925339.0,0.0087,1.943,fred_seed,2000-01-01
+HEPS,D-Market Elektronik Hizmetler ve Ticaret A.S.,Consumer Cyclical,Internet Retail,Turkey,EQUITY,388653700.0,24038600.0,0.0101,0.362,yahoo,2026-12-17
+HEQ,John Hancock Diversified Income Fund,Financial Services,Asset Management,United States,EQUITY,11928574.0,11928574.0,,,yahoo,2026-12-17
+HERE,Here Group Limited,Consumer Cyclical,Leisure,China,EQUITY,35578414.0,10856160.0,0.0077,-0.793,yahoo,2026-12-17
+HERZ,"Herzfeld Credit Income Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,1925339.0,1925339.0,0.0089,1.943,yahoo,2026-12-17
 HES,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HESM,,Energy,Oil & Gas Midstream,,,128350881.0,128350881.0,0.1872,-0.026,fred_seed,2000-01-01
-HFBL,,Financial Services,Banks - Regional,,,2997518.0,2997518.0,0.0017,0.105,fred_seed,2000-01-01
-HFFG,,Consumer Defensive,Food Distribution,,,54030921.0,54030921.0,0.0066000004,0.041,fred_seed,2000-01-01
-HFRO,,Financial Services,Asset Management,,,55218484.0,55218484.0,0.0017,,fred_seed,2000-01-01
-HFWA,,Financial Services,Banks - Regional,,,40576875.0,40576875.0,0.089499995,0.318,fred_seed,2000-01-01
-HG,,Financial Services,Insurance - Reinsurance,,,98464807.0,98464807.0,0.0221,0.247,fred_seed,2000-01-01
-HGBL,,Financial Services,Capital Markets,,,34647415.0,34647415.0,0.0004,0.284,fred_seed,2000-01-01
-HGLB,,Financial Services,Asset Management,,,23837029.0,23837029.0,0.0,,fred_seed,2000-01-01
-HGTY,,Financial Services,Insurance - Property & Casualty,,,132124052.0,132124052.0,0.0134000005,-0.095,fred_seed,2000-01-01
-HGV,,Consumer Cyclical,Resorts & Casinos,,,75822729.0,75822729.0,0.2446,0.548,fred_seed,2000-01-01
-HHH,,Real Estate,Real Estate - Development,,,59716007.0,59716007.0,0.1412,0.631,fred_seed,2000-01-01
-HHS,,Industrials,Conglomerates,,,7454240.0,7454240.0,0.0164,-0.001,fred_seed,2000-01-01
+HESM,Hess Midstream LP,Energy,Oil & Gas Midstream,United States,EQUITY,128350881.0,127623132.0,0.18620001,-0.026,yahoo,2026-12-17
+HFBL,"Home Federal Bancorp, Inc. of Louisiana",Financial Services,Banks - Regional,United States,EQUITY,2997518.0,1669697.0,0.0016,0.105,yahoo,2026-12-17
+HFFG,HF Foods Group Inc.,Consumer Defensive,Food Distribution,United States,EQUITY,54030921.0,42238679.0,0.0052,0.041,yahoo,2026-12-17
+HFRO,Highland Funds I - Highland Opportunities and Income Fund,Financial Services,Asset Management,United States,EQUITY,55218484.0,55218484.0,0.002,,yahoo,2026-12-17
+HFWA,Heritage Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,40576875.0,39933732.0,0.0935,0.318,yahoo,2026-12-17
+HG,"Hamilton Insurance Group, Ltd.",Financial Services,Insurance - Reinsurance,Bermuda,EQUITY,66221080.0,47826583.0,0.019299999,0.247,yahoo,2026-12-17
+HGBL,Heritage Global Inc.,Financial Services,Capital Markets,United States,EQUITY,34647415.0,23836729.0,0.0007,0.284,yahoo,2026-12-17
+HGLB,Highland Global Allocation Fund,Financial Services,Asset Management,United States,EQUITY,23837029.0,23837029.0,0.0002,,yahoo,2026-12-17
+HGTY,"Hagerty, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,132124052.0,66799188.0,0.0189,-0.095,yahoo,2026-12-17
+HGV,Hilton Grand Vacations Inc.,Consumer Cyclical,Resorts & Casinos,United States,EQUITY,75822729.0,48399164.0,0.21149999,0.548,yahoo,2026-12-17
+HHH,Howard Hughes Holdings Inc.,Real Estate,Real Estate - Development,United States,EQUITY,59716007.0,30444403.0,0.1383,0.631,yahoo,2026-12-17
+HHS,"Harte Hanks, Inc.",Industrials,Conglomerates,United States,EQUITY,7454240.0,3916160.0,0.0194,-0.001,yahoo,2026-12-17
 HI,,n/a,n/a,,,70656607.0,70656607.0,,,fred_seed,2000-01-01
-HIFS,,Financial Services,Banks - Regional,,,2203250.0,2203250.0,0.1522,-0.162,fred_seed,2000-01-01
-HIG,,Financial Services,Insurance - Diversified,,,267413397.0,267413397.0,0.0001,0.039,fred_seed,2000-01-01
-HIHO,,Industrials,Metal Fabrication,,,4626676.0,4626676.0,0.0007,1.067,fred_seed,2000-01-01
-HII,,Industrials,Aerospace & Defense,,,39406060.0,39406060.0,0.0416,0.108,fred_seed,2000-01-01
-HIMS,,Healthcare,Drug Manufacturers - Specialty & Generic,,,234412422.0,234412422.0,0.26770002,0.486,fred_seed,2000-01-01
-HIMX,,Technology,Semiconductors,,,174425914.0,174425914.0,0.0342,0.239,fred_seed,2000-01-01
-HIND,,Healthcare,Biotechnology,,,7018528.0,7018528.0,0.0041,0.675,fred_seed,2000-01-01
-HIO,,Financial Services,Asset Management,,,95028542.0,95028542.0,0.23,0.018,fred_seed,2000-01-01
-HIPO,,Financial Services,Insurance - Property & Casualty,,,26621710.0,26621710.0,0.0277,0.294,fred_seed,2000-01-01
-HIT,,Technology,Software - Application,,,79404071.0,79404071.0,0.0182,-0.224,fred_seed,2000-01-01
-HITI,,Healthcare,Pharmaceutical Retailers,,,89142614.0,89142614.0,1.63,0.328,fred_seed,2000-01-01
-HIVE,,Financial Services,Capital Markets,,,276878228.0,276878228.0,5.46,-0.027,fred_seed,2000-01-01
-HIW,,Real Estate,REIT - Office,,,110315322.0,110315322.0,0.16139999,0.082,fred_seed,2000-01-01
-HIX,,Financial Services,Asset Management,,,90069709.0,90069709.0,0.002,-0.026,fred_seed,2000-01-01
-HKD,,Technology,Software - Application,,,314279350.0,314279350.0,0.0029,-0.128,fred_seed,2000-01-01
+HIFS,Hingham Institution for Savings,Financial Services,Banks - Regional,United States,EQUITY,2203250.0,1601190.0,0.14819999,-0.162,yahoo,2026-12-17
+HIG,"The Hartford Insurance Group, Inc.",Financial Services,Insurance - Diversified,United States,EQUITY,267413397.0,266145857.0,0.0,0.039,yahoo,2026-12-17
+HIHO,Highway Holdings Limited,Industrials,Metal Fabrication,Hong Kong,EQUITY,4626676.0,2967056.0,0.0184,1.067,yahoo,2026-12-17
+HII,"Huntington Ingalls Industries, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,39406060.0,38855163.0,0.041100003,0.108,yahoo,2026-12-17
+HIMS,"Hims & Hers Health, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,226034799.0,215246862.0,0.2794,0.486,yahoo,2026-12-17
+HIMX,"Himax Technologies, Inc.",Technology,Semiconductors,Taiwan,EQUITY,174425914.0,123748270.0,0.0369,0.239,yahoo,2026-12-17
+HIND,"Vyome Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,7018528.0,3177217.0,0.0043,0.675,yahoo,2026-12-17
+HIO,Western Asset High Income Opportunity Fund Inc.,Financial Services,Asset Management,United States,EQUITY,95028542.0,95028542.0,,0.018,yahoo,2026-12-17
+HIPO,Hippo Holdings Inc.,Financial Services,Insurance - Property & Casualty,United States,EQUITY,26621710.0,22797235.0,0.026700001,0.294,yahoo,2026-12-17
+HIT,"Health In Tech, Inc.",Technology,Software - Application,United States,EQUITY,66804071.0,17339686.0,0.0128,-0.224,yahoo,2026-12-17
+HITI,High Tide Inc.,Healthcare,Pharmaceutical Retailers,Canada,EQUITY,89142614.0,77919559.0,,0.328,yahoo,2026-12-17
+HIVE,HIVE Digital Technologies Ltd.,Financial Services,Capital Markets,United States,EQUITY,276878228.0,272594922.0,,-0.027,yahoo,2026-12-17
+HIW,"Highwoods Properties, Inc.",Real Estate,REIT - Office,United States,EQUITY,110315322.0,108830478.0,0.1531,0.082,yahoo,2026-12-17
+HIX,Western Asset High Income Fund II Inc.,Financial Services,Asset Management,United States,EQUITY,90069708.0,90069709.0,0.0022,-0.026,yahoo,2026-12-17
+HKD,AMTD Digital Inc.,Technology,Software - Application,France,EQUITY,197023250.0,108662473.0,0.0025,-0.128,yahoo,2026-12-17
 HKIT,,Technology,Information Technology Services,,,8991860.0,8991860.0,0.0174,4.409,fred_seed,2000-01-01
-HKPD,,Healthcare,Medical Distribution,,,2465873.0,2465873.0,0.0185,-0.317,fred_seed,2000-01-01
-HL,,Basic Materials,Silver,,,671777326.0,671777326.0,0.0,0.249,fred_seed,2000-01-01
-HLF,,Consumer Defensive,Packaged Foods,,,104895787.0,104895787.0,0.0883,0.06,fred_seed,2000-01-01
-HLI,,Financial Services,Capital Markets,,,69416298.0,69416298.0,0.038,0.048,fred_seed,2000-01-01
-HLIO,,Industrials,Specialty Industrial Machinery,,,32659598.0,32659598.0,0.0326,0.043,fred_seed,2000-01-01
-HLIT,,Technology,Communication Equipment,,,107450289.0,107450289.0,0.0759,0.645,fred_seed,2000-01-01
-HLLY,,Consumer Cyclical,Auto Parts,,,121647086.0,121647086.0,0.0423,0.023,fred_seed,2000-01-01
-HLMN,,Industrials,Tools & Accessories,,,194139409.0,194139409.0,0.0235,0.077,fred_seed,2000-01-01
-HLN,,Healthcare,Drug Manufacturers - Specialty & Generic,,,4374728401.0,4374728401.0,0.0029,0.022,fred_seed,2000-01-01
-HLNE,,Financial Services,Asset Management,,,55830301.0,55830301.0,0.0999,0.071,fred_seed,2000-01-01
-HLP,,Basic Materials,Steel,,,74738750.0,74738750.0,0.006,0.402,fred_seed,2000-01-01
+HKPD,"Cellyan Biotechnology Co., Ltd",Healthcare,Medical Distribution,Hong Kong,EQUITY,2108406.0,639575.0,0.012999999,-0.317,yahoo,2026-12-17
+HL,Hecla Mining Company,Basic Materials,Silver,United States,EQUITY,671777326.0,668263931.0,0.0,0.249,yahoo,2026-12-17
+HLF,Herbalife Ltd.,Consumer Defensive,Packaged Foods,United States,EQUITY,104895787.0,83678516.0,0.0868,0.06,yahoo,2026-12-17
+HLI,"Houlihan Lokey, Inc.",Financial Services,Capital Markets,United States,EQUITY,53974184.0,53558145.0,0.0403,0.048,yahoo,2026-12-17
+HLIO,"Helios Technologies, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,32659598.0,32500872.0,0.0423,0.043,yahoo,2026-12-17
+HLIT,Harmonic Inc.,Technology,Communication Equipment,United States,EQUITY,107450289.0,105331369.0,0.0695,0.645,yahoo,2026-12-17
+HLLY,Holley Inc.,Consumer Cyclical,Auto Parts,United States,EQUITY,121647086.0,80281289.0,0.0464,0.023,yahoo,2026-12-17
+HLMN,Hillman Solutions Corp.,Industrials,Tools & Accessories,United States,EQUITY,194139409.0,191866037.0,0.024600001,0.077,yahoo,2026-12-17
+HLN,Haleon plc,Healthcare,Drug Manufacturers - Specialty & Generic,United Kingdom,EQUITY,4366719369.0,4428017450.0,0.0032,0.022,yahoo,2026-12-17
+HLNE,Hamilton Lane Incorporated,Financial Services,Asset Management,United States,EQUITY,43993851.0,40520000.0,0.0954,0.071,yahoo,2026-12-17
+HLP,Hongli Group Inc.,Basic Materials,Steel,China,EQUITY,74738750.0,35751281.0,0.0061000003,0.36,yahoo,2026-12-17
 HLSQ,,Technology,Information Technology Services,,,25995794.0,25995794.0,0.0034,,fred_seed,2000-01-01
-HLT,,Consumer Cyclical,Lodging,,,222504355.0,222504355.0,0.0306,0.058,fred_seed,2000-01-01
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,Lodging,United States,EQUITY,222504355.0,218201121.0,0.0335,0.058,yahoo,2026-12-17
 HLVX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HLX,,Energy,Oil & Gas Equipment & Services,,,147382447.0,147382447.0,0.062,0.235,fred_seed,2000-01-01
 HLXB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HLXC,,Financial Services,Shell Companies,,,22060000.0,22060000.0,0.01,,fred_seed,2000-01-01
-HMC,,Consumer Cyclical,Auto Manufacturers,,,1297672335.0,1297672335.0,0.0015,0.129,fred_seed,2000-01-01
-HMH,,Energy,Oil & Gas Equipment & Services,,,12201501.0,12201501.0,0.070300005,-0.212,fred_seed,2000-01-01
-HMN,,Financial Services,Insurance - Property & Casualty,,,40518742.0,40518742.0,0.028800001,0.002,fred_seed,2000-01-01
-HMR,,Industrials,Marine Shipping,,,58991997.0,58991997.0,0.00029999999,0.197,fred_seed,2000-01-01
+HLXC,Helix Acquisition Corp. III,Financial Services,Shell Companies,United States,EQUITY,17747500.0,11094195.0,0.0,,yahoo,2026-12-17
+HMC,"Honda Motor Co., Ltd.",Consumer Cyclical,Auto Manufacturers,Japan,EQUITY,1297672335.0,1297244103.0,0.0016,0.129,yahoo,2026-12-17
+HMH,HMH Holding Inc.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,12201501.0,12201501.0,0.0904,-0.212,yahoo,2026-12-17
+HMN,Horace Mann Educators Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,40518742.0,40322631.0,0.0298,0.002,yahoo,2026-12-17
+HMR,Heidmar Maritime Holdings Corp.,Industrials,Marine Shipping,Greece,EQUITY,58991997.0,6075107.0,0.0018000001,0.197,yahoo,2026-12-17
 HMST,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HMY,,Basic Materials,Gold,,,627033514.0,627033514.0,0.019,0.492,fred_seed,2000-01-01
-HNGE,,Healthcare,Health Information Services,,,81271302.0,81271302.0,0.0796,0.524,fred_seed,2000-01-01
-HNI,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,72273322.0,72273322.0,0.051599998,1.329,fred_seed,2000-01-01
-HNNA,,Financial Services,Asset Management,,,7904410.0,7904410.0,0.00029999999,0.042,fred_seed,2000-01-01
+HMY,Harmony Gold Mining Company Limited,Basic Materials,Gold,South Africa,EQUITY,627033514.0,548167702.0,0.020599999,0.492,yahoo,2026-12-17
+HNGE,"Hinge Health, Inc.",Healthcare,Health Information Services,United States,EQUITY,68485043.0,57666052.0,0.0748,0.524,yahoo,2026-12-17
+HNI,HNI Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,72273322.0,71188499.0,0.055,1.329,yahoo,2026-12-17
+HNNA,"Hennessy Advisors, Inc.",Financial Services,Asset Management,United States,EQUITY,8013954.0,4396591.0,0.00029999999,0.042,yahoo,2026-12-17
 HNNAZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HNRG,,Utilities,Utilities - Independent Power Producers,,,47145251.0,47145251.0,0.106300004,-0.111,fred_seed,2000-01-01
-HNST,,Consumer Defensive,Household & Personal Products,,,109084717.0,109084717.0,0.12979999,-0.086,fred_seed,2000-01-01
-HNVR,,Financial Services,Banks - Regional,,,6984009.0,6984009.0,0.006,0.09,fred_seed,2000-01-01
+HNRG,Hallador Energy Company,Utilities,Utilities - Independent Power Producers,United States,EQUITY,47145251.0,37331967.0,0.115600005,-0.111,yahoo,2026-12-17
+HNST,"The Honest Company, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,109084717.0,98654036.0,0.1398,-0.086,yahoo,2026-12-17
+HNVR,"Hanover Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,6984009.0,4136349.0,0.0072000003,0.09,yahoo,2026-12-17
 HNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HODO,,Technology,Software - Application,,,89152985.0,89152985.0,0.13,,fred_seed,2000-01-01
-HOFT,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,10692197.0,10692197.0,0.012200001,-0.087,fred_seed,2000-01-01
+HOFT,Hooker Furnishings Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,10574588.0,10094170.0,0.0137,-0.078,yahoo,2026-12-17
 HOFV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HOFVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HOG,,Consumer Cyclical,Recreational Vehicles,,,100992350.0,100992350.0,0.252,-0.192,fred_seed,2000-01-01
-HOLO,,Technology,Software - Application,,,22912360.0,22912360.0,0.0479,0.339,fred_seed,2000-01-01
+HOG,"Harley-Davidson, Inc.",Consumer Cyclical,Recreational Vehicles,United States,EQUITY,100992350.0,99808720.0,0.2169,-0.192,yahoo,2026-12-17
+HOLO,MicroCloud Hologram Inc.,Technology,Software - Application,China,EQUITY,22512360.0,22304724.0,0.0461,0.339,yahoo,2026-12-17
 HOLOW,,n/a,n/a,,,,,,0.339,fred_seed,2000-01-01
 HOLX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HOMB,,Financial Services,Banks - Regional,,,198766931.0,198766931.0,0.0669,0.065,fred_seed,2000-01-01
-HON,,Industrials,Conglomerates,,,317358518.0,317358518.0,0.0234,0.013,fred_seed,2000-01-01
-HONA,,Industrials,Aerospace & Defense,,,317031836.0,317031836.0,2.69,0.024,fred_seed,2000-01-01
+HOMB,"Home BancShares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,198766931.0,186282380.0,0.0704,0.065,yahoo,2026-12-17
+HON,Honeywell International Inc.,Industrials,Conglomerates,United States,EQUITY,317358518.0,297628339.0,0.025899999,0.013,yahoo,2026-12-17
+HONA,Honeywell Aerospace Inc.,Industrials,Aerospace & Defense,United States,EQUITY,317031836.0,316670420.0,,0.024,yahoo,2026-12-17
 HONAV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HOND,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HONDU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HONDW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HONE,,n/a,n/a,,,43158596.0,43158596.0,,,fred_seed,2000-01-01
 HONIV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HOOD,,Financial Services,Capital Markets,,,900491277.0,900491277.0,0.0468,0.118,fred_seed,2000-01-01
+HOOD,"Robinhood Markets, Inc.",Financial Services,Capital Markets,United States,EQUITY,793425151.0,787047386.0,0.051999997,0.118,yahoo,2026-12-17
 HOOK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HOPE,,Financial Services,Banks - Regional,,,127758427.0,127758427.0,0.0735,0.124,fred_seed,2000-01-01
-HOS,,Industrials,Marine Shipping,,,221971035.0,221971035.0,3.2,0.473,fred_seed,2000-01-01
-HOST,,Technology,Software - Infrastructure,,,28200377.0,28200377.0,0.1,,fred_seed,2000-01-01
+HOPE,"Hope Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,127758427.0,125148322.0,0.0774,0.124,yahoo,2026-12-17
+HOS,"Hornbeck Offshore Services, Inc",Industrials,Marine Shipping,United States,EQUITY,221971035.0,290286482.0,,0.473,yahoo,2026-12-17
+HOST,Host Digital Inc.,Technology,Software - Infrastructure,United States,EQUITY,28200377.0,15368641.0,,,yahoo,2026-12-17
 HOTH,,n/a,n/a,,,19127643.0,19127643.0,,,fred_seed,2000-01-01
-HOUR,,Consumer Cyclical,Internet Retail,,,35208030.0,35208030.0,0.0069999998,-0.04,fred_seed,2000-01-01
+HOUR,"Hour Loop, Inc.",Consumer Cyclical,Internet Retail,United States,EQUITY,35208030.0,1749135.0,0.005,-0.04,yahoo,2026-12-17
 HOUS,,n/a,n/a,,,112130697.0,112130697.0,,,fred_seed,2000-01-01
-HOV,,Consumer Cyclical,Residential Construction,,,5959960.0,5959960.0,0.0928,-0.118,fred_seed,2000-01-01
+HOV,"Hovnanian Enterprises, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,5122325.0,4426879.0,0.1016,0.026,yahoo,2026-12-17
 HOVNP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HOVR,,Industrials,Aerospace & Defense,,,67123941.0,67123941.0,0.0519,,fred_seed,2000-01-01
+HOVR,New Horizon Aircraft Ltd.,Industrials,Aerospace & Defense,Canada,EQUITY,67123941.0,54808040.0,0.0533,,yahoo,2026-12-17
 HOVRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HOWL,,Healthcare,Biotechnology,,,48599066.0,48599066.0,0.0546,,fred_seed,2000-01-01
-HP,,Energy,Oil & Gas Drilling,,,99967282.0,99967282.0,0.08939999,0.079,fred_seed,2000-01-01
-HPAI,,Technology,Software - Infrastructure,,,39896155.0,39896155.0,0.0153,-0.762,fred_seed,2000-01-01
+HOWL,"Werewolf Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,48599066.0,42339506.0,0.0148,,yahoo,2026-12-17
+HP,"Helmerich & Payne, Inc.",Energy,Oil & Gas Drilling,United States,EQUITY,99967282.0,95795647.0,0.0721,0.079,yahoo,2026-12-17
+HPAI,Helport AI Limited,Technology,Software - Infrastructure,Singapore,EQUITY,1994808.0,625572.0,0.0119,-0.762,yahoo,2026-12-17
 HPAIW,,n/a,n/a,,,,,,-0.762,fred_seed,2000-01-01
-HPE,,Technology,Communication Equipment,,,1316000000.0,1316000000.0,0.040599998,0.503,fred_seed,2000-01-01
-HPF,,Financial Services,Asset Management,,,21683605.0,21683605.0,0.42,-0.054,fred_seed,2000-01-01
+HPE,Hewlett Packard Enterprise Company,Technology,Communication Equipment,United States,EQUITY,1313576841.0,1307639474.0,0.0436,0.503,yahoo,2026-12-17
+HPF,John Hancock Preferred Income Fund II,Financial Services,Asset Management,United States,EQUITY,21689464.0,21683605.0,,-0.054,yahoo,2026-12-17
 HPH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HPI,,Financial Services,Asset Management,,,26767165.0,26767165.0,0.29,-0.055,fred_seed,2000-01-01
-HPK,,Energy,Oil & Gas E&P,,,126539533.0,126539533.0,0.4166,0.23,fred_seed,2000-01-01
+HPK,"HighPeak Energy, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,126539533.0,21911586.0,0.3716,0.23,yahoo,2026-12-17
 HPKEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HPP,,Real Estate,REIT - Office,,,54268741.0,54268741.0,0.0089,-0.03,fred_seed,2000-01-01
-HPQ,,Technology,Computer Hardware,,,901790969.0,901790969.0,0.1079,0.093,fred_seed,2000-01-01
+HPP,"Hudson Pacific Properties, Inc.",Real Estate,REIT - Office,United States,EQUITY,54268741.0,53385729.0,0.01,-0.03,yahoo,2026-12-17
+HPQ,HP Inc.,Technology,Computer Hardware,United States,EQUITY,885813597.0,882624668.0,0.1089,0.093,yahoo,2026-12-17
 HPS,,Financial Services,Asset Management,,,32110806.0,32110806.0,0.49,-0.052,fred_seed,2000-01-01
-HQ,,Technology,Software - Infrastructure,,,54556325.0,54556325.0,0.071100004,,fred_seed,2000-01-01
-HQH,,Financial Services,Asset Management,,,57192236.0,57192236.0,0.54,-0.421,fred_seed,2000-01-01
-HQI,,Industrials,Staffing & Employment Services,,,13913716.0,13913716.0,0.042600002,0.04,fred_seed,2000-01-01
-HQL,,Financial Services,Asset Management,,,30408047.0,30408047.0,1.27,-0.608,fred_seed,2000-01-01
+HQ,Horizon Quantum Holdings Ltd.,Technology,Software - Infrastructure,Singapore,EQUITY,34811740.0,18842118.0,0.0743,,yahoo,2026-12-17
+HQH,Abrdn Healthcare Investors,Financial Services,Asset Management,United States,EQUITY,58787805.0,57192236.0,,-0.047,yahoo,2026-12-17
+HQI,"HireQuest, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,13913716.0,5186785.0,0.051799998,0.04,yahoo,2026-12-17
+HQL,Abrdn Life Sciences Investors,Financial Services,Asset Management,United States,EQUITY,31309211.0,30408047.0,,-0.057,yahoo,2026-12-17
 HQWWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HQY,,Healthcare,Health Information Services,,,81834279.0,81834279.0,0.0866,0.087,fred_seed,2000-01-01
-HR,,Real Estate,REIT - Healthcare Facilities,,,338539907.0,338539907.0,0.09689999,-0.036,fred_seed,2000-01-01
-HRB,,Consumer Cyclical,Personal Services,,,121553093.0,121553093.0,0.1658,0.102,fred_seed,2000-01-01
-HRI,,Industrials,Rental & Leasing Services,,,33463396.0,33463396.0,0.119899996,0.046,fred_seed,2000-01-01
-HRL,,Consumer Defensive,Packaged Foods,,,550380112.0,550380112.0,0.0766,-0.026,fred_seed,2000-01-01
-HRMY,,Healthcare,Biotechnology,,,58723199.0,58723199.0,0.1311,0.123,fred_seed,2000-01-01
-HROW,,Healthcare,Drug Manufacturers - Specialty & Generic,,,37533160.0,37533160.0,0.2226,0.386,fred_seed,2000-01-01
-HRTG,,Financial Services,Insurance - Property & Casualty,,,29632416.0,29632416.0,0.0275,0.032,fred_seed,2000-01-01
-HRTX,,Healthcare,Biotechnology,,,190273587.0,190273587.0,0.2403,-0.078,fred_seed,2000-01-01
-HRZN,,Financial Services,Asset Management,,,65134487.0,65134487.0,0.048699997,-0.086,fred_seed,2000-01-01
-HSAI,,Consumer Cyclical,Auto Parts,,,157206846.0,157206846.0,0.0679,0.343,fred_seed,2000-01-01
-HSBC,,Financial Services,Banks - Diversified,,,3415134289.0,3415134289.0,2.13,0.06,fred_seed,2000-01-01
-HSCS,,Healthcare,Medical Devices,,,5759319.0,5759319.0,0.0032,0.105,fred_seed,2000-01-01
+HQY,"HealthEquity, Inc.",Healthcare,Health Information Services,United States,EQUITY,81834279.0,80218052.0,0.081599995,0.087,yahoo,2026-12-17
+HR,Healthcare Realty Trust Incorporated,Real Estate,REIT - Healthcare Facilities,United States,EQUITY,338539907.0,336251377.0,0.0825,-0.036,yahoo,2026-12-17
+HRB,"H&R Block, Inc.",Consumer Cyclical,Personal Services,United States,EQUITY,121553093.0,113815023.0,0.1716,0.102,yahoo,2026-12-17
+HRI,Herc Holdings Inc.,Industrials,Rental & Leasing Services,United States,EQUITY,33463396.0,30640424.0,0.1183,0.046,yahoo,2026-12-17
+HRL,Hormel Foods Corporation,Consumer Defensive,Packaged Foods,United States,EQUITY,550380112.0,290875889.0,0.0746,-0.026,yahoo,2026-12-17
+HRMY,"Harmony Biosciences Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,58723199.0,52584863.0,0.1714,0.123,yahoo,2026-12-17
+HROW,"Harrow, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,37533160.0,28282737.0,0.2223,0.386,yahoo,2026-12-17
+HRTG,"Heritage Insurance Holdings, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,29632416.0,22568947.0,0.021,0.032,yahoo,2026-12-17
+HRTX,"Heron Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,190273587.0,147157592.0,0.2209,-0.078,yahoo,2026-12-17
+HRZN,Horizon Technology Finance Corporation,Financial Services,Asset Management,United States,EQUITY,65134487.0,65134487.0,0.0431,-0.086,yahoo,2026-12-17
+HSAI,Hesai Group,Consumer Cyclical,Auto Parts,China,EQUITY,129048180.0,126509289.0,0.0692,0.343,yahoo,2026-12-17
+HSBC,HSBC Holdings plc,Financial Services,Banks - Diversified,United Kingdom,EQUITY,3413974289.0,13543835608.0,,0.06,yahoo,2026-12-17
+HSCS,HeartSciences Inc.,Healthcare,Medical Devices,United States,EQUITY,6109419.0,4319115.0,0.0015,1.329,yahoo,2026-12-17
 HSCSW,,n/a,n/a,,,,,,0.105,fred_seed,2000-01-01
-HSDT,,Financial Services,Asset Management,,,62886574.0,62886574.0,0.0717,3.821,fred_seed,2000-01-01
-HSHP,,Industrials,Marine Shipping,,,47170000.0,47170000.0,0.0437,0.652,fred_seed,2000-01-01
-HSIC,,Healthcare,Medical Distribution,,,110538542.0,110538542.0,0.1117,0.04,fred_seed,2000-01-01
+HSDT,Solana Company,Financial Services,Asset Management,United States,EQUITY,62886574.0,43130757.0,0.0664,3.821,yahoo,2026-12-17
+HSHP,Himalaya Shipping Ltd.,Industrials,Marine Shipping,Bermuda,EQUITY,47170000.0,34324194.0,0.0479,0.652,yahoo,2026-12-17
+HSIC,"Henry Schein, Inc.",Healthcare,Medical Distribution,United States,EQUITY,110538542.0,90825098.0,0.113800004,0.04,yahoo,2026-12-17
 HSII,,n/a,n/a,,,20794941.0,20794941.0,,,fred_seed,2000-01-01
-HSLV,,Basic Materials,Silver,,,204798418.0,204798418.0,9.34,,fred_seed,2000-01-01
+HSLV,Highlander Silver Corp.,Basic Materials,Silver,Canada,EQUITY,204798418.0,151485294.0,,,yahoo,2026-12-17
 HSON,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HSPO,,n/a,n/a,,,2404235.0,2404235.0,,,fred_seed,2000-01-01
 HSPOU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -3728,84 +3728,84 @@ HSPOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HSPT,,n/a,n/a,,,5860689.0,5860689.0,,,fred_seed,2000-01-01
 HSPTR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HSPTU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HST,,Real Estate,REIT - Hotel & Motel,,,685156063.0,685156063.0,0.088599995,0.014,fred_seed,2000-01-01
-HSTM,,Healthcare,Health Information Services,,,30632969.0,30632969.0,0.0598,0.089,fred_seed,2000-01-01
-HSY,,Consumer Defensive,Confectioners,,,200980389.0,200980389.0,0.088999994,0.03,fred_seed,2000-01-01
-HTB,,Financial Services,Banks - Regional,,,15816410.0,15816410.0,0.1088,0.05,fred_seed,2000-01-01
+HST,"Host Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel,United States,EQUITY,685156063.0,675378886.0,0.082399994,0.014,yahoo,2026-12-17
+HSTM,"HealthStream, Inc.",Healthcare,Health Information Services,United States,EQUITY,30632969.0,21973335.0,0.062,0.089,yahoo,2026-12-17
+HSY,The Hershey Company,Consumer Defensive,Confectioners,United States,EQUITY,146366875.0,90869263.0,0.0883,0.03,yahoo,2026-12-17
+HTB,"HomeTrust Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,15816410.0,13867214.0,0.105900005,0.05,yahoo,2026-12-17
 HTBI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HTBK,,n/a,n/a,,,61593284.0,61593284.0,,,fred_seed,2000-01-01
-HTCO,,Industrials,Marine Shipping,,,9063024.0,9063024.0,0.020299999,0.383,fred_seed,2000-01-01
-HTCR,,Technology,Software - Application,,,1553308.0,1553308.0,0.0163,-0.869,fred_seed,2000-01-01
-HTD,,Financial Services,Asset Management,,,35431825.0,35431825.0,0.00059999997,0.055,fred_seed,2000-01-01
+HTCO,High-Trend International Group,Industrials,Marine Shipping,Singapore,EQUITY,8963024.0,4192287.0,0.0173,0.383,yahoo,2026-12-17
+HTCR,"HeartCore Enterprises, Inc.",Technology,Software - Application,Japan,EQUITY,1553308.0,698352.0,0.0239,-0.869,yahoo,2026-12-17
+HTD,John Hancock Tax-Advantaged Dividend Income Fund,Financial Services,Asset Management,United States,EQUITY,35431824.0,35431825.0,0.0004,0.055,yahoo,2026-12-17
 HTFC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HTFL,,Healthcare,Health Information Services,,,87887561.0,87887561.0,0.0955,0.574,fred_seed,2000-01-01
-HTGC,,Financial Services,Asset Management,,,189548796.0,189548796.0,0.051799998,0.015,fred_seed,2000-01-01
-HTH,,Financial Services,Financial Conglomerates,,,56789014.0,56789014.0,0.0652,-0.1,fred_seed,2000-01-01
-HTHT,,Consumer Cyclical,Lodging,,,315405987.0,315405987.0,0.049099997,0.113,fred_seed,2000-01-01
+HTFL,"Heartflow, Inc.",Healthcare,Health Information Services,United States,EQUITY,87887561.0,72314764.0,0.0951,0.574,yahoo,2026-12-17
+HTGC,"Hercules Capital, Inc.",Financial Services,Asset Management,United States,EQUITY,189548796.0,174015442.0,0.0506,0.015,yahoo,2026-12-17
+HTH,Hilltop Holdings Inc.,Financial Services,Financial Conglomerates,United States,EQUITY,56789014.0,37705634.0,0.0735,-0.1,yahoo,2026-12-17
+HTHT,H World Group Limited,Consumer Cyclical,Lodging,China,EQUITY,315405987.0,190953862.0,0.0494,0.113,yahoo,2026-12-17
 HTIA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HTIBP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HTLD,,Industrials,Trucking,,,76960659.0,76960659.0,0.0766,-0.087,fred_seed,2000-01-01
+HTLD,"Heartland Express, Inc.",Industrials,Trucking,United States,EQUITY,76960659.0,50323036.0,0.0804,-0.087,yahoo,2026-12-17
 HTLF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HTLFP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HTLM,,Consumer Cyclical,Specialty Retail,,,97187500.0,97187500.0,0.0050999997,0.031,fred_seed,2000-01-01
-HTO,,Utilities,Utilities - Regulated Water,,,48318991.0,48318991.0,0.0875,0.04,fred_seed,2000-01-01
+HTLM,HomesToLife Ltd.,Consumer Cyclical,Specialty Retail,Singapore,EQUITY,97187500.0,10791200.0,0.0023,0.031,yahoo,2026-12-17
+HTO,H2O America,Utilities,Utilities - Regulated Water,United States,EQUITY,48318991.0,42952201.0,0.0829,0.04,yahoo,2026-12-17
 HTOEU,,Utilities,Utilities - Regulated Water,,,,,,0.04,fred_seed,2000-01-01
-HTOO,,Utilities,Utilities - Renewable,,,7516259.0,7516259.0,0.0029,-0.057,fred_seed,2000-01-01
+HTOO,Fusion Fuel Green PLC,Utilities,Utilities - Renewable,Ireland,EQUITY,7516259.0,2907711.0,0.0027,-0.057,yahoo,2026-12-17
 HTOOW,,n/a,n/a,,,,,,-0.057,fred_seed,2000-01-01
-HTT,,Financial Services,Credit Services,,,155283504.0,155283504.0,0.0037,0.147,fred_seed,2000-01-01
-HTZ,,Industrials,Rental & Leasing Services,,,357465791.0,357465791.0,0.6831,0.056,fred_seed,2000-01-01
+HTT,High Templar Tech Limited,Financial Services,Credit Services,China,EQUITY,91792332.0,88597795.0,0.0034999999,0.147,yahoo,2026-12-17
+HTZ,"Hertz Global Holdings, Inc.",Industrials,Rental & Leasing Services,United States,EQUITY,357465791.0,171644349.0,0.6707,0.056,yahoo,2026-12-17
 HTZWW,,n/a,n/a,,,,,,0.056,fred_seed,2000-01-01
-HUBB,,Industrials,Electrical Equipment & Parts,,,52835035.0,52835035.0,0.0623,0.246,fred_seed,2000-01-01
-HUBC,,Technology,Software - Infrastructure,,,964994.0,964994.0,0.0379,0.195,fred_seed,2000-01-01
+HUBB,Hubbell Incorporated,Industrials,Electrical Equipment & Parts,United States,EQUITY,52835035.0,52558708.0,0.0699,0.246,yahoo,2026-12-17
+HUBC,HUB Cyber Security Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,964994.0,72263.0,0.1031,0.195,yahoo,2026-12-17
 HUBCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HUBCZ,,n/a,n/a,,,,,,0.195,fred_seed,2000-01-01
-HUBG,,Industrials,Integrated Freight & Logistics,,,61153510.0,61153510.0,0.0941,-0.053,fred_seed,2000-01-01
-HUBS,,Technology,Software - Application,,,48836461.0,48836461.0,0.097399995,0.171,fred_seed,2000-01-01
-HUCK,,Technology,Software - Application,,,47036161.0,47036161.0,0.1664,-0.037,fred_seed,2000-01-01
+HUBG,"Hub Group, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,60578607.0,58754458.0,0.0941,-0.053,yahoo,2026-12-17
+HUBS,"HubSpot, Inc.",Technology,Software - Application,United States,EQUITY,48836461.0,44181858.0,0.0846,0.171,yahoo,2026-12-17
+HUCK,"Huckleberry.ai, Inc.",Technology,Software - Application,United States,EQUITY,45555528.0,39172027.0,0.1665,-0.459,yahoo,2026-12-17
 HUDA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HUDAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HUDI,,Basic Materials,Steel,,,1789898.0,1789898.0,0.020399999,-0.165,fred_seed,2000-01-01
-HUHU,,Industrials,Specialty Industrial Machinery,,,26785848.0,26785848.0,0.0874,0.086,fred_seed,2000-01-01
-HUIZ,,Financial Services,Insurance Brokers,,,10106076.0,10106076.0,0.0621,-0.093,fred_seed,2000-01-01
-HUM,,Healthcare,Healthcare Plans,,,120103250.0,120103250.0,0.026600001,0.261,fred_seed,2000-01-01
-HUMA,,Healthcare,Biotechnology,,,277798105.0,277798105.0,0.1011,0.365,fred_seed,2000-01-01
+HUDI,"Huadi International Group Co., Ltd.",Basic Materials,Steel,China,EQUITY,1789897.0,528909.0,0.020299999,-0.165,yahoo,2026-12-17
+HUHU,HUHUTECH International Group Inc.,Industrials,Specialty Industrial Machinery,China,EQUITY,27493749.0,8245755.0,0.024600001,0.086,yahoo,2026-12-17
+HUIZ,Huize Holding Limited,Financial Services,Insurance Brokers,China,EQUITY,8600164.0,4081598.0,0.045700002,-0.093,yahoo,2026-12-17
+HUM,Humana Inc.,Healthcare,Healthcare Plans,United States,EQUITY,120103250.0,119870250.0,0.0318,0.261,yahoo,2026-12-17
+HUMA,"Humacyte, Inc.",Healthcare,Biotechnology,United States,EQUITY,277798105.0,250790573.0,0.0955,0.365,yahoo,2026-12-17
 HUMAW,,n/a,n/a,,,,,,0.349,fred_seed,2000-01-01
-HUN,,Basic Materials,Chemicals,,,175334351.0,175334351.0,0.0715,0.176,fred_seed,2000-01-01
-HURA,,Healthcare,Biotechnology,,,65758417.0,65758417.0,0.12060001,,fred_seed,2000-01-01
-HURC,,Industrials,Specialty Industrial Machinery,,,6476322.0,6476322.0,0.0064,0.032,fred_seed,2000-01-01
-HURN,,Industrials,Consulting Services,,,15780750.0,15780750.0,0.0466,0.116,fred_seed,2000-01-01
+HUN,Huntsman Corporation,Basic Materials,Chemicals,United States,EQUITY,175334351.0,164805523.0,0.088,0.176,yahoo,2026-12-17
+HURA,"TuHURA Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,65758417.0,41807886.0,0.12020001,,yahoo,2026-12-17
+HURC,"Hurco Companies, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,6476322.0,5431238.0,0.0062,0.032,yahoo,2026-12-17
+HURN,Huron Consulting Group Inc.,Industrials,Consulting Services,United States,EQUITY,15780750.0,14452754.0,0.0557,0.116,yahoo,2026-12-17
 HUSA,,n/a,n/a,,,36918282.0,36918282.0,,,fred_seed,2000-01-01
-HUT,,Financial Services,Capital Markets,,,120037556.0,120037556.0,0.1895,-0.149,fred_seed,2000-01-01
-HUYA,,Communication Services,Entertainment,,,222243692.0,222243692.0,0.02,0.038,fred_seed,2000-01-01
+HUT,Hut 8 Corp.,Financial Services,Capital Markets,United States,EQUITY,120037556.0,98297554.0,0.16389999,-0.149,yahoo,2026-12-17
+HUYA,HUYA Inc.,Communication Services,Entertainment,China,EQUITY,71857175.0,71997839.0,0.026400002,0.038,yahoo,2026-12-17
 HVII,,Financial Services,Shell Companies,,,26023333.0,26023333.0,0.0028,,fred_seed,2000-01-01
 HVIIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HVIIU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HVMC,,Financial Services,Shell Companies,,,29410000.0,29410000.0,0.0001,,fred_seed,2000-01-01
+HVMC,Highview Merger Corp.,Financial Services,Shell Companies,United States,EQUITY,23660000.0,19880278.0,0.0001,,yahoo,2026-12-17
 HVMCU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 HVMCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HVT,,Consumer Cyclical,Home Improvement Retail,,,15593626.0,15593626.0,0.0,0.045,fred_seed,2000-01-01
+HVT,"Haverty Furniture Companies, Inc.",Consumer Cyclical,Home Improvement Retail,United States,EQUITY,14383650.0,14440633.0,0.0,0.045,yahoo,2026-12-17
 HVT.A,"Haverty Furniture Companies, Inc.",Consumer Cyclical,Home Improvement Retail,United States,EQUITY,1209976.0,14440633.0,0.00029999999,0.045,yahoo,2026-12-12
-HWBK,,Financial Services,Banks - Regional,,,7315290.0,7315290.0,0.0319,0.122,fred_seed,2000-01-01
-HWC,,Financial Services,Banks - Regional,,,79504489.0,79504489.0,0.096,0.086,fred_seed,2000-01-01
+HWBK,"Hawthorn Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,7315290.0,5996563.0,0.0388,0.122,yahoo,2026-12-17
+HWC,Hancock Whitney Corporation,Financial Services,Banks - Regional,United States,EQUITY,79508535.0,78984325.0,0.0884,0.086,yahoo,2026-12-17
 HWCPZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HWH,,n/a,n/a,,,7726400.0,7726400.0,,,fred_seed,2000-01-01
-HWKN,,Basic Materials,Specialty Chemicals,,,20792062.0,20792062.0,0.0771,0.119,fred_seed,2000-01-01
-HWM,,Industrials,Aerospace & Defense,,,397660490.0,397660490.0,0.0292,0.294,fred_seed,2000-01-01
-HXHX,,Industrials,Integrated Freight & Logistics,,,867777.0,867777.0,0.0081,-0.065,fred_seed,2000-01-01
-HXL,,Industrials,Aerospace & Defense,,,75701918.0,75701918.0,0.0695,0.088,fred_seed,2000-01-01
-HY,,Industrials,Farm & Heavy Construction Machinery,,,17945324.0,17945324.0,0.0734,-0.155,fred_seed,2000-01-01
-HYAC,,Financial Services,Shell Companies,,,35937500.0,35937500.0,0.01,,fred_seed,2000-01-01
+HWKN,"Hawkins, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,20792062.0,19914637.0,0.079,0.119,yahoo,2026-12-17
+HWM,Howmet Aerospace Inc.,Industrials,Aerospace & Defense,United States,EQUITY,397660490.0,394089499.0,0.0274,0.294,yahoo,2026-12-17
+HXHX,Haoxin Holdings Limited,Industrials,Integrated Freight & Logistics,China,EQUITY,601115.0,137225.0,0.0058,-0.065,yahoo,2026-12-17
+HXL,Hexcel Corporation,Industrials,Aerospace & Defense,United States,EQUITY,75701918.0,74911590.0,0.0775,0.088,yahoo,2026-12-17
+HY,"Hyster-Yale, Inc.",Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,14504547.0,10659164.0,0.21700001,-0.155,yahoo,2026-12-17
+HYAC,Haymaker Acquisition Corp V,Financial Services,Shell Companies,United States,EQUITY,28750000.0,35937500.0,0.0,,yahoo,2026-12-17
 HYB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HYFM,,Industrials,Farm & Heavy Construction Machinery,,,13390298.0,13390298.0,0.0354,-0.508,fred_seed,2000-01-01
-HYFT,,Healthcare,Biotechnology,,,47574512.0,47574512.0,0.0231,0.213,fred_seed,2000-01-01
-HYI,,Financial Services,Asset Management,,,12814003.0,12814003.0,0.06,,fred_seed,2000-01-01
-HYLN,,Industrials,Electrical Equipment & Parts,,,178923821.0,178923821.0,0.1084,8.818,fred_seed,2000-01-01
-HYMC,,Basic Materials,Gold,,,93183554.0,93183554.0,0.2581,,fred_seed,2000-01-01
+HYFM,"Hydrofarm Holdings Group, Inc.",Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,13390298.0,11003477.0,0.035,-0.508,yahoo,2026-12-17
+HYFT,MindWalk Holdings Corp.,Healthcare,Biotechnology,United States,EQUITY,47861524.0,43373549.0,0.0211,-0.204,yahoo,2026-12-17
+HYI,Western Asset High Yield Opportunity Fund Inc.,Financial Services,Asset Management,United States,EQUITY,12814003.0,12814003.0,,,yahoo,2026-12-17
+HYLN,Hyliion Holdings Corp.,Industrials,Electrical Equipment & Parts,United States,EQUITY,178923821.0,124906719.0,0.1121,8.818,yahoo,2026-12-17
+HYMC,Hycroft Mining Holding Corporation,Basic Materials,Gold,United States,EQUITY,93183554.0,55056571.0,0.2757,,yahoo,2026-12-17
 HYMCL,,Basic Materials,Gold,,,,,,,fred_seed,2000-01-01
 HYMCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-HYNE,,Financial Services,Banks - Regional,,,7464296.0,7464296.0,0.0317,0.368,fred_seed,2000-01-01
-HYPD,,Healthcare,Biotechnology,,,15248009.0,15248009.0,0.077800006,1.679,fred_seed,2000-01-01
-HYPR,,Healthcare,Medical Devices,,,106048669.0,106048669.0,0.049000002,0.734,fred_seed,2000-01-01
+HYNE,"Hoyne Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,7464296.0,6593926.0,0.026600001,0.368,yahoo,2026-12-17
+HYPD,"Hyperion DeFi, Inc.",Healthcare,Biotechnology,United States,EQUITY,15248009.0,13699409.0,0.0683,1.679,yahoo,2026-12-17
+HYPR,"Hyperfine, Inc.",Healthcare,Medical Devices,United States,EQUITY,90993381.0,86562945.0,0.0381,0.734,yahoo,2026-12-17
 HYT,,Financial Services,Asset Management,,,195657576.0,195657576.0,0.0031,0.147,fred_seed,2000-01-01
 HYZN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HYZNW,,Consumer Cyclical,Auto Parts,,,,,,,fred_seed,2000-01-01
