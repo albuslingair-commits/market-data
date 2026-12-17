@@ -4097,291 +4097,291 @@ ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,United
 ISRL,,n/a,n/a,,,6352100.0,6352100.0,,,fred_seed,2000-01-01
 ISRLU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ISSC,,Industrials,Aerospace & Defense,,,17899173.0,17899173.0,0.0417,0.107,fred_seed,2000-01-01
-ISTR,,Financial Services,Banks - Regional,,,13731799.0,13731799.0,0.0097,0.54,fred_seed,2000-01-01
-IT,,Technology,Information Technology Services,,,63081351.0,63081351.0,0.13949999,-0.013,fred_seed,2000-01-01
+ISTR,Investar Holding Corporation,Financial Services,Banks - Regional,United States,EQUITY,13731799.0,12471357.0,0.015800001,0.54,yahoo,2026-12-17
+IT,"Gartner, Inc.",Technology,Information Technology Services,United States,EQUITY,63081351.0,57269666.0,0.1417,-0.013,yahoo,2026-12-17
 ITCI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITG,,Industrials,Engineering & Construction,,,48465158.0,48465158.0,0.0838,0.493,fred_seed,2000-01-01
+ITG,"ITG, Inc.",Industrials,Engineering & Construction,United States,EQUITY,48465158.0,22235814.0,0.082399994,0.493,yahoo,2026-12-17
 ITGR,,Healthcare,Medical Devices,,,33997337.0,33997337.0,0.119899996,-0.039,fred_seed,2000-01-01
-ITHA,,Financial Services,Shell Companies,,,30666668.0,30666668.0,0.0001,,fred_seed,2000-01-01
+ITHA,ITHAX Acquisition Corp III,Financial Services,Shell Companies,United States,EQUITY,23000000.0,23000000.0,0.0001,,yahoo,2026-12-17
 ITHAU,,Financial Services,Shell Companies,,,,,1.96,,fred_seed,2000-01-01
 ITHAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITIC,,Financial Services,Insurance - Specialty,,,1888721.0,1888721.0,0.079,0.122,fred_seed,2000-01-01
-ITOC,,Healthcare,Medical Devices,,,7315625.0,7315625.0,0.00059999997,0.495,fred_seed,2000-01-01
+ITIC,Investors Title Company,Financial Services,Insurance - Specialty,United States,EQUITY,1888721.0,1513319.0,0.090100005,0.122,yahoo,2026-12-17
+ITOC,iTonic Holdings Ltd.,Healthcare,Medical Devices,China,EQUITY,6836375.0,6712013.0,0.0011,0.495,yahoo,2026-12-17
 ITOS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITP,,Basic Materials,Paper & Paper Products,,,499136.0,499136.0,0.0075,0.375,fred_seed,2000-01-01
-ITRG,,Basic Materials,Gold,,,203129414.0,203129414.0,0.027999999,0.024,fred_seed,2000-01-01
-ITRI,,Technology,Scientific & Technical Instruments,,,43860429.0,43860429.0,0.1839,0.03,fred_seed,2000-01-01
+ITP,"IT Tech Packaging, Inc.",Basic Materials,Paper & Paper Products,China,EQUITY,499179.0,485631.0,0.015,-0.246,yahoo,2026-12-17
+ITRG,Integra Resources Corp.,Basic Materials,Gold,Canada,EQUITY,203129414.0,185552626.0,0.0294,0.024,yahoo,2026-12-17
+ITRI,"Itron, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,43860429.0,43120504.0,0.18540001,0.03,yahoo,2026-12-17
 ITRM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITRN,,Technology,Scientific & Technical Instruments,,,19835580.0,19835580.0,0.021300001,0.155,fred_seed,2000-01-01
-ITT,,Industrials,Specialty Industrial Machinery,,,89200000.0,89200000.0,0.067,0.442,fred_seed,2000-01-01
+ITRN,Ituran Location and Control Ltd.,Technology,Scientific & Technical Instruments,Israel,EQUITY,19835580.0,15457118.0,0.022,0.155,yahoo,2026-12-17
+ITT,ITT Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,89200000.0,88842308.0,0.0653,0.442,yahoo,2026-12-17
 ITUB,,Financial Services,Banks - Regional,,,11022025902.0,11022025902.0,0.0101,0.095,fred_seed,2000-01-01
-ITW,,Industrials,Specialty Industrial Machinery,,,284200000.0,284200000.0,0.0305,0.044,fred_seed,2000-01-01
-IVA,,Healthcare,Biotechnology,,,239102801.0,239102801.0,0.0477,-0.767,fred_seed,2000-01-01
+ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,284200000.0,257147002.0,0.031400003,0.044,yahoo,2026-12-17
+IVA,Inventiva S.A.,Healthcare,Biotechnology,France,EQUITY,239102801.0,179979355.0,0.0507,-0.767,yahoo,2026-12-17
 IVAC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IVAI,,Financial Services,Asset Management,,,25000000.0,25000000.0,2.92,,fred_seed,2000-01-01
+IVAI,Ives Ultra AI Opportunities Inc.,Financial Services,Asset Management,United States,EQUITY,25000000.0,25000000.0,,,yahoo,2026-12-17
 IVCA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IVCAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IVCAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IVDA,,Industrials,Security & Protection Services,,,13354739.0,13354739.0,0.0515,-0.017,fred_seed,2000-01-01
+IVDA,"Iveda Solutions, Inc.",Industrials,Security & Protection Services,United States,EQUITY,13354739.0,13323355.0,0.0471,-0.017,yahoo,2026-12-17
 IVDAW,,n/a,n/a,,,,,,-0.017,fred_seed,2000-01-01
-IVF,,Healthcare,Medical Devices,,,1192860.0,1192860.0,0.0061000003,0.265,fred_seed,2000-01-01
+IVF,"INVO Fertility, Inc.",Healthcare,Medical Devices,United States,EQUITY,1192860.0,1191059.0,0.0088,0.265,yahoo,2026-12-17
 IVP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IVR,,Real Estate,REIT - Mortgage,,,109103682.0,109103682.0,0.13260001,,fred_seed,2000-01-01
-IVT,,Real Estate,REIT - Retail,,,77978431.0,77978431.0,0.0863,0.17,fred_seed,2000-01-01
-IVVD,,Healthcare,Biotechnology,,,295632147.0,295632147.0,0.1365,0.177,fred_seed,2000-01-01
-IVZ,,Financial Services,Asset Management,,,439528938.0,439528938.0,0.043899998,0.142,fred_seed,2000-01-01
-IX,,Financial Services,Financial Conglomerates,,,1068124312.0,1068124312.0,0.0008,0.021,fred_seed,2000-01-01
-IXHL,,Healthcare,Drug Manufacturers - Specialty & Generic,,,12546030.0,12546030.0,0.030199999,,fred_seed,2000-01-01
-IZEA,,Communication Services,Advertising Agencies,,,17292162.0,17292162.0,0.0049,-0.233,fred_seed,2000-01-01
-IZM,,Technology,Electronics & Computer Distribution,,,2403622.0,2403622.0,0.0212,0.072,fred_seed,2000-01-01
+IVR,Invesco Mortgage Capital Inc.,Real Estate,REIT - Mortgage,United States,EQUITY,109103682.0,108818921.0,0.1445,,yahoo,2026-12-17
+IVT,InvenTrust Properties Corp.,Real Estate,REIT - Retail,United States,EQUITY,77978431.0,77261029.0,0.085200004,0.17,yahoo,2026-12-17
+IVVD,"Invivyd, Inc.",Healthcare,Biotechnology,United States,EQUITY,295632147.0,221724110.0,0.1175,0.177,yahoo,2026-12-17
+IVZ,Invesco Ltd.,Financial Services,Asset Management,United States,EQUITY,439528938.0,354559204.0,0.0471,0.142,yahoo,2026-12-17
+IX,ORIX Corporation,Financial Services,Financial Conglomerates,Japan,EQUITY,1068124312.0,1067839915.0,0.0008,0.021,yahoo,2026-12-17
+IXHL,Incannex Healthcare Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Australia,EQUITY,12546030.0,10510060.0,0.025,,yahoo,2026-12-17
+IZEA,"IZEA Worldwide, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,17292162.0,12885600.0,0.0087,-0.233,yahoo,2026-12-17
+IZM,ICZOOM Group Inc.,Technology,Electronics & Computer Distribution,China,EQUITY,1637722.0,1554278.0,0.0127,0.072,yahoo,2026-12-17
 IZTC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-J,,Industrials,Engineering & Construction,,,116151741.0,116151741.0,0.0372,0.494,fred_seed,2000-01-01
+J,Jacobs Solutions Inc.,Industrials,Engineering & Construction,United States,EQUITY,116151741.0,115260857.0,0.0322,0.494,yahoo,2026-12-17
 JAB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JABRR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JABRU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JABRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JACK,,Consumer Cyclical,Restaurants,,,19073616.0,19073616.0,0.286,-0.018,fred_seed,2000-01-01
+JACK,Jack in the Box Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,19295259.0,12543269.0,0.26049998,-0.005,yahoo,2026-12-17
 JACS,,Financial Services,Shell Companies,,,29590000.0,29590000.0,0.0001,,fred_seed,2000-01-01
-JAGU,,Energy,Uranium,,,20263777.0,20263777.0,0.0058,,fred_seed,2000-01-01
-JAGX,,Healthcare,Biotechnology,,,533839.0,533839.0,0.0321,-0.24,fred_seed,2000-01-01
-JAKK,,Consumer Cyclical,Leisure,,,11519192.0,11519192.0,0.0432,0.204,fred_seed,2000-01-01
+JAGU,Jaguar Uranium Corp.,Energy,Uranium,Canada,EQUITY,20263777.0,9334712.0,0.0077,,yahoo,2026-12-17
+JAGX,"Jaguar Health, Inc.",Healthcare,Biotechnology,United States,EQUITY,533839.0,532221.0,0.142,-0.24,yahoo,2026-12-17
+JAKK,"JAKKS Pacific, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,11519192.0,9127347.0,0.0531,0.204,yahoo,2026-12-17
 JAMF,,n/a,n/a,,,134076214.0,134076214.0,,,fred_seed,2000-01-01
-JAN,,Real Estate,REIT - Residential,,,264560496.0,264560496.0,0.0855,0.783,fred_seed,2000-01-01
-JANX,,Healthcare,Biotechnology,,,61183417.0,61183417.0,0.1166,-0.071,fred_seed,2000-01-01
+JAN,"Janus Living, Inc.",Real Estate,REIT - Residential,United States,EQUITY,264560496.0,111125612.0,0.0763,0.783,yahoo,2026-12-17
+JANX,"Janux Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,61183417.0,45545547.0,0.1225,-0.071,yahoo,2026-12-17
 JATT,,Financial Services,Shell Companies,,,7800000.0,7800000.0,0.0001,,fred_seed,2000-01-01
-JAZZ,,Healthcare,Biotechnology,,,64189052.0,64189052.0,0.0937,0.104,fred_seed,2000-01-01
+JAZZ,Jazz Pharmaceuticals plc,Healthcare,Biotechnology,Ireland,EQUITY,64189052.0,62260171.0,0.0881,0.104,yahoo,2026-12-17
 JBDI,,Consumer Cyclical,Specialty Retail,,,9514544.0,9514544.0,0.0108,0.109,fred_seed,2000-01-01
-JBGS,,Real Estate,REIT - Diversified,,,57798620.0,57798620.0,0.3028,0.073,fred_seed,2000-01-01
-JBHT,,Industrials,Integrated Freight & Logistics,,,93218722.0,93218722.0,0.049099997,0.204,fred_seed,2000-01-01
-JBI,,Industrials,Building Products & Equipment,,,131517297.0,131517297.0,0.045100003,-0.028,fred_seed,2000-01-01
-JBIO,,Healthcare,Biotechnology,,,69189448.0,69189448.0,0.1591,,fred_seed,2000-01-01
+JBGS,JBG SMITH Properties,Real Estate,REIT - Diversified,United States,EQUITY,57798620.0,53030812.0,0.2994,0.073,yahoo,2026-12-17
+JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,93218722.0,72536284.0,0.037100002,0.204,yahoo,2026-12-17
+JBI,"Janus International Group, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,131517297.0,125067689.0,0.0425,-0.028,yahoo,2026-12-17
+JBIO,"Jade Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,69189448.0,58350921.0,0.1733,,yahoo,2026-12-17
 JBK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JBL,,Technology,Electronic Components,,,102974470.0,102974470.0,0.0401,0.286,fred_seed,2000-01-01
-JBLU,,Industrials,Airlines,,,377351854.0,377351854.0,0.33540002,0.211,fred_seed,2000-01-01
-JBS,,Consumer Defensive,Packaged Foods,,,3289363694.0,3289363694.0,0.1731,0.006,fred_seed,2000-01-01
-JBSS,,Consumer Defensive,Packaged Foods,,,11693481.0,11693481.0,0.088199995,-0.035,fred_seed,2000-01-01
+JBL,Jabil Inc.,Technology,Electronic Components,United States,EQUITY,102641755.0,100832601.0,0.0402,0.286,yahoo,2026-12-17
+JBLU,JetBlue Airways Corporation,Industrials,Airlines,United States,EQUITY,377351854.0,337801606.0,0.325,0.211,yahoo,2026-12-17
+JBS,JBS N.V.,Consumer Defensive,Packaged Foods,Netherlands,EQUITY,776405057.0,296679967.0,0.18020001,0.006,yahoo,2026-12-17
+JBSS,"John B. Sanfilippo & Son, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,9096055.0,8956271.0,0.0934,-0.035,yahoo,2026-12-17
 JBT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JBTM,,Industrials,Specialty Industrial Machinery,,,51077880.0,51077880.0,0.0916,-0.007,fred_seed,2000-01-01
-JCAP,,Financial Services,Credit Services,,,56462853.0,56462853.0,0.0571,0.186,fred_seed,2000-01-01
-JCE,,Financial Services,Asset Management,,,17002678.0,17002678.0,0.0029,,fred_seed,2000-01-01
-JCI,,Industrials,Building Products & Equipment,,,600199736.0,600199736.0,0.0183,0.104,fred_seed,2000-01-01
-JCSE,,Industrials,Specialty Industrial Machinery,,,5542219.0,5542219.0,0.00090000004,2.205,fred_seed,2000-01-01
-JCTC,,Basic Materials,Lumber & Wood Production,,,3520113.0,3520113.0,0.010299999,-0.26,fred_seed,2000-01-01
-JD,,Consumer Cyclical,Internet Retail,,,1350500000.0,1350500000.0,0.015800001,0.035,fred_seed,2000-01-01
-JDZG,,Consumer Defensive,Education & Training Services,,,10381512.0,10381512.0,0.0336,-0.118,fred_seed,2000-01-01
-JEF,,Financial Services,Capital Markets,,,229669637.0,229669637.0,0.0423,0.085,fred_seed,2000-01-01
-JELD,,Industrials,Building Products & Equipment,,,86774941.0,86774941.0,0.13239999,-0.014,fred_seed,2000-01-01
-JEM,,Consumer Cyclical,Apparel Retail,,,10762341.0,10762341.0,0.002,-0.225,fred_seed,2000-01-01
-JENA,,Financial Services,Shell Companies,,,28975000.0,28975000.0,0.00059999997,,fred_seed,2000-01-01
+JBTM,JBT Marel Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,51077880.0,50551267.0,0.0991,-0.007,yahoo,2026-12-17
+JCAP,"Jefferson Capital, Inc.",Financial Services,Credit Services,United States,EQUITY,56462853.0,22246686.0,0.0499,0.186,yahoo,2026-12-17
+JCE,Nuveen Core Equity Alpha Fund,Financial Services,Asset Management,United States,EQUITY,17002678.0,17002678.0,0.0023,,yahoo,2026-12-17
+JCI,Johnson Controls International plc,Industrials,Building Products & Equipment,Ireland,EQUITY,600199736.0,598213075.0,0.0227,0.104,yahoo,2026-12-17
+JCSE,JE Cleantech Holdings Limited,Industrials,Specialty Industrial Machinery,Singapore,EQUITY,2159732.0,1387301.0,0.0015,2.205,yahoo,2026-12-17
+JCTC,Jewett-Cameron Trading Company Ltd.,Basic Materials,Lumber & Wood Production,United States,EQUITY,3520113.0,2656840.0,0.0109,-0.26,yahoo,2026-12-17
+JD,"JD.com, Inc.",Consumer Cyclical,Internet Retail,China,EQUITY,1350500000.0,1196898581.0,0.0168,0.035,yahoo,2026-12-17
+JDZG,JIADE Limited,Consumer Defensive,Education & Training Services,China,EQUITY,590199.0,263750.0,0.0174,-0.118,yahoo,2026-12-17
+JEF,Jefferies Financial Group Inc.,Financial Services,Capital Markets,United States,EQUITY,189090556.0,138982284.0,0.0417,0.085,yahoo,2026-12-17
+JELD,"JELD-WEN Holding, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,86774941.0,80279837.0,0.14840001,-0.014,yahoo,2026-12-17
+JEM,707 Cayman Holdings Limited,Consumer Cyclical,Apparel Retail,Hong Kong,EQUITY,10729816.0,136064.0,0.0013,-0.225,yahoo,2026-12-17
+JENA,Jena Acquisition Corporation II,Financial Services,Shell Companies,United States,EQUITY,23225000.0,21300102.0,0.00059999997,,yahoo,2026-12-17
 JEQ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JF,,Financial Services,Credit Services,,,18340154.0,18340154.0,0.001,,fred_seed,2000-01-01
+JF,J and Friends Holdings Limited,Financial Services,Credit Services,Hong Kong,EQUITY,17127596.0,10556776.0,0.001,,yahoo,2026-12-17
 JFB,,Real Estate,Real Estate - Development,,,20230403.0,20230403.0,0.2376,1.462,fred_seed,2000-01-01
 JFBR,,n/a,n/a,,,653078.0,653078.0,,,fred_seed,2000-01-01
 JFBRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JFIN,,Financial Services,Credit Services,,,52329546.0,52329546.0,0.011,-0.744,fred_seed,2000-01-01
-JFR,,Financial Services,Asset Management,,,160967425.0,160967425.0,0.00090000004,-0.061,fred_seed,2000-01-01
-JFU,,Technology,Information Technology Services,,,11773334.0,11773334.0,0.0018000001,-0.483,fred_seed,2000-01-01
-JG,,Technology,Software - Application,,,5733771.0,5733771.0,0.0023,0.172,fred_seed,2000-01-01
-JGH,,Financial Services,Asset Management,,,28125837.0,28125837.0,0.0037,,fred_seed,2000-01-01
+JFIN,Jiayin Group Inc.,Financial Services,Credit Services,China,EQUITY,25329546.0,16974868.0,0.0095999995,-0.744,yahoo,2026-12-17
+JFR,Nuveen Floating Rate Income Fund,Financial Services,Asset Management,United States,EQUITY,160967425.0,160967425.0,0.00090000004,-0.061,yahoo,2026-12-17
+JFU,9F Inc.,Technology,Information Technology Services,China,EQUITY,8715213.0,4622564.0,0.001,-0.483,yahoo,2026-12-17
+JG,Aurora Mobile Limited,Technology,Software - Application,China,EQUITY,4458754.0,2512251.0,0.0025,0.172,yahoo,2026-12-17
+JGH,Nuveen Global Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,28125837.0,28125837.0,0.0032,,yahoo,2026-12-17
 JHG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JHI,,Financial Services,Asset Management,,,8744547.0,8744547.0,0.003,0.022,fred_seed,2000-01-01
-JHS,,Financial Services,Asset Management,,,11646585.0,11646585.0,1.17,-0.013,fred_seed,2000-01-01
-JHX,,Basic Materials,Building Materials,,,581654349.0,581654349.0,0.0602,0.237,fred_seed,2000-01-01
-JILL,,Consumer Cyclical,Apparel Retail,,,14862977.0,14862977.0,0.105900005,0.005,fred_seed,2000-01-01
-JJSF,,Consumer Defensive,Packaged Foods,,,18650946.0,18650946.0,0.1252,-0.01,fred_seed,2000-01-01
-JKHY,,Technology,Information Technology Services,,,69618713.0,69618713.0,0.060399998,0.088,fred_seed,2000-01-01
-JKS,,Technology,Solar,,,52370188.0,52370188.0,0.072399996,-0.157,fred_seed,2000-01-01
-JL,,Consumer Cyclical,Apparel Manufacturing,,,3560701.0,3560701.0,0.0041,-0.026,fred_seed,2000-01-01
-JLHL,,Industrials,Building Products & Equipment,,,24448632.0,24448632.0,0.024400001,0.216,fred_seed,2000-01-01
-JLL,,Real Estate,Real Estate Services,,,45679322.0,45679322.0,0.0286,0.118,fred_seed,2000-01-01
-JLS,,Financial Services,Asset Management,,,5476627.0,5476627.0,0.003,,fred_seed,2000-01-01
+JHI,John Hancock Investors Trust,Financial Services,Asset Management,United States,EQUITY,8744547.0,8744547.0,0.0043,0.022,yahoo,2026-12-17
+JHS,John Hancock Income Securities Trust,Financial Services,Asset Management,United States,EQUITY,11646585.0,11646585.0,,-0.013,yahoo,2026-12-17
+JHX,James Hardie Industries plc,Basic Materials,Building Materials,Ireland,EQUITY,581654349.0,578158606.0,0.049200002,0.237,yahoo,2026-12-17
+JILL,"J.Jill, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,14721604.0,5451557.0,0.107700005,0.003,yahoo,2026-12-17
+JJSF,J&J Snack Foods Corp.,Consumer Defensive,Packaged Foods,United States,EQUITY,18650946.0,14691164.0,0.0952,-0.01,yahoo,2026-12-17
+JKHY,"Jack Henry & Associates, Inc.",Technology,Information Technology Services,United States,EQUITY,69618713.0,69259480.0,0.0514,0.088,yahoo,2026-12-17
+JKS,Jinko Holdings Limited,Technology,Solar,China,EQUITY,52370188.0,31231329.0,0.0842,-0.157,yahoo,2026-12-17
+JL,J-Long Group Limited,Consumer Cyclical,Apparel Manufacturing,Hong Kong,EQUITY,1451701.0,3560701.0,0.0044,-0.026,yahoo,2026-12-17
+JLHL,Julong Holding Limited,Industrials,Building Products & Equipment,China,EQUITY,14448632.0,3902793.0,0.009,0.216,yahoo,2026-12-17
+JLL,Jones Lang LaSalle Incorporated,Real Estate,Real Estate Services,United States,EQUITY,45679322.0,45066305.0,0.0269,0.118,yahoo,2026-12-17
+JLS,Nuveen Mortgage and Income Fund,Financial Services,Asset Management,United States,EQUITY,5476626.0,5476627.0,0.0062,,yahoo,2026-12-17
 JMG,,n/a,n/a,,,20312500.0,20312500.0,,,fred_seed,2000-01-01
-JMIA,,Consumer Cyclical,Internet Retail,,,133625841.0,133625841.0,0.040599998,0.331,fred_seed,2000-01-01
-JMKE,,Consumer Cyclical,Restaurants,,,317638900.0,317638900.0,3.41,0.1,fred_seed,2000-01-01
-JMM,,Financial Services,Asset Management,,,9462350.0,9462350.0,0.0042,-0.01,fred_seed,2000-01-01
-JMSB,,Financial Services,Banks - Regional,,,14111934.0,14111934.0,0.0404,0.156,fred_seed,2000-01-01
-JNJ,,Healthcare,Drug Manufacturers - General,,,2407310266.0,2407310266.0,0.0083,0.059,fred_seed,2000-01-01
+JMIA,Jumia Technologies AG,Consumer Cyclical,Internet Retail,Germany,EQUITY,133625841.0,104260818.0,0.0525,0.331,yahoo,2026-12-17
+JMKE,Jersey Mike's Subs Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,233405414.0,45985535.0,0.066700004,0.1,yahoo,2026-12-17
+JMM,Nuveen Multi-Market Income Fund,Financial Services,Asset Management,United States,EQUITY,9462350.0,9462350.0,0.0033000002,-0.01,yahoo,2026-12-17
+JMSB,"John Marshall Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,14111934.0,12254671.0,0.039,0.156,yahoo,2026-12-17
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,United States,EQUITY,2407310266.0,2403554862.0,0.0107,0.059,yahoo,2026-12-17
 JNPR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JNVR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JOB,,Industrials,Staffing & Employment Services,,,3662356.0,3662356.0,0.0046,-0.153,fred_seed,2000-01-01
-JOBY,,Industrials,Airports & Air Services,,,1016642259.0,1016642259.0,0.1975,1.44,fred_seed,2000-01-01
-JOE,,Real Estate,Real Estate - Diversified,,,56524851.0,56524851.0,0.0377,-0.03,fred_seed,2000-01-01
-JOF,,Financial Services,Asset Management,,,25500504.0,25500504.0,0.04,,fred_seed,2000-01-01
-JONE,,Financial Services,Shell Companies,,,27839000.0,27839000.0,0.01,,fred_seed,2000-01-01
+JOB,GEE Group Inc.,Industrials,Staffing & Employment Services,United States,EQUITY,3662356.0,2763733.0,0.0057,-0.153,yahoo,2026-12-17
+JOBY,"Joby Aviation, Inc.",Industrials,Airports & Air Services,United States,EQUITY,1016642259.0,697182762.0,0.1982,1.44,yahoo,2026-12-17
+JOE,The St. Joe Company,Real Estate,Real Estate - Diversified,United States,EQUITY,56524851.0,54396690.0,0.0388,-0.03,yahoo,2026-12-17
+JOF,"Japan Smaller Capitalization Fund, Inc.",Financial Services,Asset Management,Japan,EQUITY,25500504.0,25500504.0,,,yahoo,2026-12-17
+JONE,Jones Ventures INTL Acquisition1 Corp,Financial Services,Shell Companies,United States,EQUITY,21040500.0,17552490.0,0.0,,yahoo,2026-12-17
 JONER,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JONEU,,Financial Services,Shell Companies,,,,,220.64,,fred_seed,2000-01-01
-JOUT,,Consumer Cyclical,Leisure,,,10479670.0,10479670.0,0.1277,0.05,fred_seed,2000-01-01
-JOYY,,Communication Services,Internet Content & Information,,,47600888.0,47600888.0,0.0687,0.156,fred_seed,2000-01-01
+JOUT,Johnson Outdoors Inc.,Consumer Cyclical,Leisure,United States,EQUITY,9250313.0,5907778.0,0.1287,-0.235,yahoo,2026-12-17
+JOYY,JOYY Inc.,Communication Services,Internet Content & Information,Singapore,EQUITY,31275411.0,23432490.0,0.066199996,0.156,yahoo,2026-12-17
 JPC,,Financial Services,Asset Management,,,375880496.0,375880496.0,0.0057,,fred_seed,2000-01-01
 JPI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JPM,,Financial Services,Banks - Diversified,,,2655609509.0,2655609509.0,0.009,0.102,fred_seed,2000-01-01
-JQC,,Financial Services,Asset Management,,,147816679.0,147816679.0,0.003,-0.066,fred_seed,2000-01-01
-JRI,,Financial Services,Asset Management,,,36198277.0,36198277.0,0.003,,fred_seed,2000-01-01
-JRS,,Financial Services,Asset Management,,,28892471.0,28892471.0,0.0007,-0.064,fred_seed,2000-01-01
-JRSH,,Consumer Cyclical,Apparel Manufacturing,,,12699940.0,12699940.0,0.005,0.198,fred_seed,2000-01-01
-JRVR,,Financial Services,Insurance - Specialty,,,46249038.0,46249038.0,0.092700005,-0.145,fred_seed,2000-01-01
+JPM,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,United States,EQUITY,2655609509.0,2641508223.0,0.0098,0.102,yahoo,2026-12-17
+JQC,Nuveen Credit Strategies Income Fund,Financial Services,Asset Management,United States,EQUITY,147816679.0,147816679.0,0.0015,-0.066,yahoo,2026-12-17
+JRI,Nuveen Real Asset Income and Growth Fund,Financial Services,Asset Management,United States,EQUITY,36198277.0,36198277.0,0.0005,,yahoo,2026-12-17
+JRS,Nuveen Real Estate Income Fund,Financial Services,Asset Management,United States,EQUITY,28892471.0,28892471.0,0.00059999997,-0.064,yahoo,2026-12-17
+JRSH,"Jerash Holdings (US), Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,12699940.0,6348700.0,0.0034999999,0.198,yahoo,2026-12-17
+JRVR,"James River Group Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,46249038.0,40616368.0,0.0715,-0.145,yahoo,2026-12-17
 JSM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JSPR,,Healthcare,Biotechnology,,,1109133.0,1109133.0,0.23719999,,fred_seed,2000-01-01
+JSPR,"Jasper Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,1109133.0,1109133.0,0.2448,,yahoo,2026-12-17
 JSPRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JTAI,,Technology,Software - Application,,,3581713.0,3581713.0,0.060900003,0.236,fred_seed,2000-01-01
-JTTT,,Financial Services,Shell Companies,,,8859000.0,8859000.0,0.13,,fred_seed,2000-01-01
+JTAI,Jet.AI Inc.,Technology,Software - Application,United States,EQUITY,3581713.0,3485795.0,0.052699998,0.236,yahoo,2026-12-17
+JTTT,JATT III Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,8859000.0,8859000.0,0.0002,,yahoo,2026-12-17
 JUNE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JUNS,,Healthcare,Biotechnology,,,1318521.0,1318521.0,0.031,,fred_seed,2000-01-01
-JVA,,Consumer Defensive,Packaged Foods,,,5708600.0,5708600.0,0.0017,-0.093,fred_seed,2000-01-01
+JUNS,"Jupiter Neurosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,1318521.0,965803.0,0.0425,,yahoo,2026-12-17
+JVA,"Coffee Holding Co., Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,5708599.0,4566651.0,0.0050999997,-0.093,yahoo,2026-12-17
 JVSA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JVSAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JWEL,,Consumer Cyclical,Internet Retail,,,2376131.0,2376131.0,0.0045,-0.172,fred_seed,2000-01-01
+JWEL,Jowell Global Ltd.,Consumer Cyclical,Internet Retail,China,EQUITY,2376131.0,2034824.0,0.0042,-0.172,yahoo,2026-12-17
 JWN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JXG,,Consumer Cyclical,Apparel Manufacturing,,,21829877.0,21829877.0,0.0005,1.72,fred_seed,2000-01-01
-JXN,,Financial Services,Insurance - Life,,,66059174.0,66059174.0,0.0463,0.086,fred_seed,2000-01-01
-JYD,,Industrials,Integrated Freight & Logistics,,,8458900.0,8458900.0,0.0074,0.5,fred_seed,2000-01-01
-JYNT,,Healthcare,Medical Care Facilities,,,13689211.0,13689211.0,0.084300004,0.013,fred_seed,2000-01-01
-JZ,,Technology,Information Technology Services,,,2408313.0,2408313.0,0.1918,0.398,fred_seed,2000-01-01
-JZXN,,Consumer Cyclical,Auto & Truck Dealerships,,,51512759.0,51512759.0,0.0042,6.304,fred_seed,2000-01-01
+JXG,JX Luxventure Group Inc.,Consumer Cyclical,Apparel Manufacturing,China,EQUITY,21829877.0,11508552.0,0.00029999999,1.72,yahoo,2026-12-17
+JXN,Jackson Financial Inc.,Financial Services,Insurance - Life,United States,EQUITY,66059174.0,60396582.0,0.0511,0.086,yahoo,2026-12-17
+JYD,Jayud Global Logistics Limited,Industrials,Integrated Freight & Logistics,China,EQUITY,8350708.0,7958725.0,0.0061000003,0.5,yahoo,2026-12-17
+JYNT,The Joint Corp.,Healthcare,Medical Care Facilities,United States,EQUITY,13689211.0,5765150.0,0.090299994,0.013,yahoo,2026-12-17
+JZ,Jianzhi Education Technology Group Company Limited,Technology,Information Technology Services,China,EQUITY,2377874.0,1427437.0,0.0335,0.398,yahoo,2026-12-17
+JZXN,"Jiuzi Holdings, Inc.",Consumer Cyclical,Auto & Truck Dealerships,China,EQUITY,51512759.0,462184.0,0.0046,6.304,yahoo,2026-12-17
 K,,n/a,n/a,,,347932629.0,347932629.0,,,fred_seed,2000-01-01
-KAI,,Industrials,Specialty Industrial Machinery,,,11809757.0,11809757.0,0.1075,0.153,fred_seed,2000-01-01
-KALA,,Healthcare,Biotechnology,,,644660.0,644660.0,0.01,,fred_seed,2000-01-01
-KALU,,Basic Materials,Aluminum,,,16349886.0,16349886.0,0.064,0.44,fred_seed,2000-01-01
+KAI,Kadant Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,11809757.0,11668276.0,0.106300004,0.153,yahoo,2026-12-17
+KALA,"KALA BIO, Inc.",Healthcare,Biotechnology,United States,EQUITY,644660.0,642713.0,0.030299999,,yahoo,2026-12-17
+KALU,Kaiser Aluminum Corporation,Basic Materials,Aluminum,United States,EQUITY,16349886.0,16000150.0,0.0637,0.44,yahoo,2026-12-17
 KALV,,Healthcare,Biotechnology,,,53240888.0,53240888.0,0.1437,,fred_seed,2000-01-01
-KAPA,,Healthcare,Biotechnology,,,5604961.0,5604961.0,0.0159,,fred_seed,2000-01-01
+KAPA,"Kairos Pharma, Ltd.",Healthcare,Biotechnology,United States,EQUITY,5604961.0,2632890.0,0.023599999,,yahoo,2026-12-17
 KAR,,n/a,n/a,,,106303638.0,106303638.0,,,fred_seed,2000-01-01
-KARD,,Healthcare,Biotechnology,,,93597398.0,93597398.0,0.0721,,fred_seed,2000-01-01
-KARO,,Technology,Software - Application,,,30893300.0,30893300.0,0.015700001,0.22,fred_seed,2000-01-01
+KARD,"Kardigan, Inc.",Healthcare,Biotechnology,United States,EQUITY,93597398.0,51852023.0,0.0785,,yahoo,2026-12-17
+KARO,Karooooo Ltd.,Technology,Software - Application,Singapore,EQUITY,30893300.0,10946423.0,0.0146,0.22,yahoo,2026-12-17
 KAVL,,Consumer Defensive,Tobacco,,,19535402.0,19535402.0,0.1074,-0.612,fred_seed,2000-01-01
 KAZR,,Industrials,Engineering & Construction,,,17942094.0,17942094.0,0.0622,0.121,fred_seed,2000-01-01
-KB,,Financial Services,Banks - Regional,,,347146111.0,347146111.0,0.0014,0.022,fred_seed,2000-01-01
-KBDC,,Financial Services,Asset Management,,,65804559.0,65804559.0,0.0084,,fred_seed,2000-01-01
-KBH,,Consumer Cyclical,Residential Construction,,,60762736.0,60762736.0,0.2152,-0.2,fred_seed,2000-01-01
-KBON,,Financial Services,Shell Companies,,,44015000.0,44015000.0,0.0,,fred_seed,2000-01-01
+KB,KB Financial Group Inc.,Financial Services,Banks - Regional,South Korea,EQUITY,347146111.0,1358508031.0,0.0013,0.022,yahoo,2026-12-17
+KBDC,"Kayne Anderson BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,65804559.0,65804559.0,0.0053,,yahoo,2026-12-17
+KBH,KB Home,Consumer Cyclical,Residential Construction,United States,EQUITY,60762736.0,57908710.0,0.22629999,-0.2,yahoo,2026-12-17
+KBON,Karbon Capital Partners Corp.,Financial Services,Shell Companies,United States,EQUITY,35390000.0,29167420.0,0.0,,yahoo,2026-12-17
 KBONU,,Financial Services,Shell Companies,,,,,0.06,,fred_seed,2000-01-01
 KBONW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KBR,,Industrials,Engineering & Construction,,,126108987.0,126108987.0,0.0829,0.05,fred_seed,2000-01-01
-KBSX,,Consumer Cyclical,Leisure,,,45146583.0,45146583.0,0.0081,0.02,fred_seed,2000-01-01
-KC,,Technology,Software - Application,,,307457002.0,307457002.0,0.0377,0.404,fred_seed,2000-01-01
-KCHV,,Financial Services,Shell Companies,,,13128518.0,13128518.0,0.0002,,fred_seed,2000-01-01
+KBR,"KBR, Inc.",Industrials,Engineering & Construction,United States,EQUITY,126108987.0,124483442.0,0.0871,0.05,yahoo,2026-12-17
+KBSX,FST Corp.,Consumer Cyclical,Leisure,Taiwan,EQUITY,45146583.0,26116223.0,0.008,0.02,yahoo,2026-12-17
+KC,Kingsoft Cloud Holdings Limited,Technology,Software - Application,China,EQUITY,307457002.0,171450828.0,0.0618,0.404,yahoo,2026-12-17
+KCHV,Kochav Defense Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,13128517.0,21249855.0,0.0002,,yahoo,2026-12-17
 KCHVR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KCHVU,,Financial Services,Shell Companies,,,,,0.61,,fred_seed,2000-01-01
-KD,,Technology,Information Technology Services,,,217828178.0,217828178.0,0.1126,-0.019,fred_seed,2000-01-01
-KDK,,Technology,Software - Infrastructure,,,204083603.0,204083603.0,0.0859,2.856,fred_seed,2000-01-01
+KD,"Kyndryl Holdings, Inc.",Technology,Information Technology Services,United States,EQUITY,217828178.0,200794014.0,0.0998,-0.019,yahoo,2026-12-17
+KDK,"Kodiak AI, Inc.",Technology,Software - Infrastructure,United States,EQUITY,206977661.0,135340082.0,0.1082,2.856,yahoo,2026-12-17
 KDKRW,,n/a,n/a,,,,,,2.856,fred_seed,2000-01-01
 KDLY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KDLYW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KDP,,Consumer Defensive,Beverages - Non-Alcoholic,,,1427615017.0,1427615017.0,0.0557,0.706,fred_seed,2000-01-01
-KE,,Industrials,Electrical Equipment & Parts,,,23976241.0,23976241.0,0.066300005,0.069,fred_seed,2000-01-01
-KEEL,,Technology,Information Technology Services,,,617883881.0,617883881.0,0.18100001,-0.594,fred_seed,2000-01-01
-KELYA,,Industrials,Staffing & Employment Services,,,34841186.0,34841186.0,0.043899998,-0.008,fred_seed,2000-01-01
-KELYB,,Industrials,Staffing & Employment Services,,,34841186.0,34841186.0,0.0018000001,-0.008,fred_seed,2000-01-01
-KEN,,Utilities,Utilities - Independent Power Producers,,,52108397.0,52108397.0,0.0029,0.934,fred_seed,2000-01-01
-KEP,,Utilities,Utilities - Regulated Electric,,,1283928154.0,1283928154.0,0.0053,-0.026,fred_seed,2000-01-01
-KEQU,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,2895347.0,2895347.0,0.015700001,-0.067,fred_seed,2000-01-01
-KEX,,Industrials,Marine Shipping,,,52000000.0,52000000.0,0.0585,0.122,fred_seed,2000-01-01
-KEY,,Financial Services,Banks - Regional,,,1055979769.0,1055979769.0,0.0,0.115,fred_seed,2000-01-01
-KEYS,,Technology,Scientific & Technical Instruments,,,169900000.0,169900000.0,0.0178,0.405,fred_seed,2000-01-01
-KEYY,,Financial Services,Shell Companies,,,38333333.0,38333333.0,0.01,,fred_seed,2000-01-01
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,1427615017.0,1354932958.0,0.0479,0.706,yahoo,2026-12-17
+KE,"Kimball Electronics, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,23976241.0,23364367.0,0.0644,0.069,yahoo,2026-12-17
+KEEL,Keel Infrastructure Corp.,Technology,Information Technology Services,United States,EQUITY,617883881.0,590116179.0,0.1849,-0.594,yahoo,2026-12-17
+KELYA,"Kelly Services, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,31545145.0,29673193.0,0.045700002,-0.008,yahoo,2026-12-17
+KELYB,"Kelly Services, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,3296041.0,29673193.0,0.0050999997,-0.008,yahoo,2026-12-17
+KEN,Kenon Holdings Ltd.,Utilities,Utilities - Independent Power Producers,Singapore,EQUITY,52108397.0,19534279.0,0.0034999999,1.17,yahoo,2026-12-17
+KEP,Korea Electric Power Corporation,Utilities,Utilities - Regulated Electric,South Korea,EQUITY,1283928154.0,611368069.0,0.0068,-0.026,yahoo,2026-12-17
+KEQU,Kewaunee Scientific Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,2895347.0,2156483.0,0.0149,-0.069,yahoo,2026-12-17
+KEX,Kirby Corporation,Industrials,Marine Shipping,United States,EQUITY,52000000.0,51565280.0,0.0582,0.122,yahoo,2026-12-17
+KEY,KeyCorp,Financial Services,Banks - Regional,United States,EQUITY,1055979769.0,1051502415.0,0.0,0.115,yahoo,2026-12-17
+KEYS,"Keysight Technologies, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,169900000.0,168722593.0,0.0183,0.405,yahoo,2026-12-17
+KEYY,Keystone Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,28750000.0,24600033.0,0.0,,yahoo,2026-12-17
 KEYYU,,Financial Services,Shell Companies,,,,,5.43,,fred_seed,2000-01-01
 KEYYW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KF,,Financial Services,Asset Management,,,4158348.0,4158348.0,0.59,0.158,fred_seed,2000-01-01
-KFFB,,Financial Services,Banks - Regional,,,8086716.0,8086716.0,0.003,0.236,fred_seed,2000-01-01
-KFII,,Financial Services,Shell Companies,,,16950421.0,16950421.0,0.0001,,fred_seed,2000-01-01
+KF,"The Korea Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,4158348.0,4158348.0,,0.158,yahoo,2026-12-17
+KFFB,Kentucky First Federal Bancorp,Financial Services,Banks - Regional,United States,EQUITY,8086715.0,3011978.0,0.0028,0.236,yahoo,2026-12-17
+KFII,K&F Growth Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,16950420.0,2202538.0,0.0,,yahoo,2026-12-17
 KFIIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KFIIU,,Financial Services,Shell Companies,,,,,0.12,,fred_seed,2000-01-01
-KFRC,,Industrials,Staffing & Employment Services,,,17908000.0,17908000.0,0.096499994,0.075,fred_seed,2000-01-01
+KFRC,Kforce Inc.,Industrials,Staffing & Employment Services,United States,EQUITY,17908000.0,15489089.0,0.1004,0.075,yahoo,2026-12-17
 KFS,,n/a,n/a,,,28625744.0,28625744.0,,,fred_seed,2000-01-01
-KFY,,Industrials,Staffing & Employment Services,,,54558851.0,54558851.0,0.0364,0.068,fred_seed,2000-01-01
-KG,,Financial Services,Insurance - Reinsurance,,,8737137.0,8737137.0,0.0098,-0.728,fred_seed,2000-01-01
-KGC,,Basic Materials,Gold,,,1178038135.0,1178038135.0,2.18,-0.015,fred_seed,2000-01-01
-KGEI,,Energy,Oil & Gas E&P,,,35951495.0,35951495.0,6.31,0.209,fred_seed,2000-01-01
-KGS,,Energy,Oil & Gas Equipment & Services,,,101377475.0,101377475.0,0.088999994,0.245,fred_seed,2000-01-01
-KHC,,Consumer Defensive,Packaged Foods,,,1183828946.0,1183828946.0,0.1228,-0.02,fred_seed,2000-01-01
-KIDS,,Healthcare,Medical Devices,,,26110476.0,26110476.0,0.052199997,0.186,fred_seed,2000-01-01
-KIDZ,,Consumer Defensive,Education & Training Services,,,1025261.0,1025261.0,0.0698,-0.476,fred_seed,2000-01-01
+KFY,Korn Ferry,Industrials,Staffing & Employment Services,United States,EQUITY,54595122.0,54038252.0,0.0343,0.23,yahoo,2026-12-17
+KG,Kestrel Group Ltd,Financial Services,Insurance - Reinsurance,Bermuda,EQUITY,8737137.0,2518829.0,0.0219,-0.728,yahoo,2026-12-17
+KGC,Kinross Gold Corporation,Basic Materials,Gold,Canada,EQUITY,1172929029.0,1166576991.0,,-0.015,yahoo,2026-12-17
+KGEI,Kolibri Global Energy Inc.,Energy,Oil & Gas E&P,United States,EQUITY,35951495.0,22789653.0,,0.209,yahoo,2026-12-17
+KGS,"Kodiak Gas Services, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,101377475.0,100710411.0,0.11270001,0.245,yahoo,2026-12-17
+KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,United States,EQUITY,1183828946.0,854393027.0,0.13,-0.02,yahoo,2026-12-17
+KIDS,OrthoPediatrics Corp.,Healthcare,Medical Devices,United States,EQUITY,26110476.0,18308144.0,0.053000003,0.186,yahoo,2026-12-17
+KIDZ,KIDZ AI Inc.,Consumer Defensive,Education & Training Services,United States,EQUITY,1024389.0,1024020.0,0.4427,-0.476,yahoo,2026-12-17
 KIDZW,,n/a,n/a,,,,,,-0.476,fred_seed,2000-01-01
-KIM,,Real Estate,REIT - Retail,,,664488625.0,664488625.0,0.064899996,0.019,fred_seed,2000-01-01
+KIM,Kimco Realty Corporation,Real Estate,REIT - Retail,United States,EQUITY,664488625.0,647365965.0,0.0655,0.019,yahoo,2026-12-17
 KIND,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KINS,,Financial Services,Insurance - Property & Casualty,,,14481647.0,14481647.0,0.0152,0.214,fred_seed,2000-01-01
-KIO,,Financial Services,Asset Management,,,40985165.0,40985165.0,0.09,,fred_seed,2000-01-01
+KINS,"Kingstone Companies, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,14481647.0,11572574.0,0.020599999,0.214,yahoo,2026-12-17
+KIO,KKR Income Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,40985165.0,40985165.0,,,yahoo,2026-12-17
 KIRK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KITT,,Industrials,Aerospace & Defense,,,2643176.0,2643176.0,0.078099996,0.138,fred_seed,2000-01-01
+KITT,"Nauticus Robotics, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,2643176.0,2284233.0,0.1328,0.138,yahoo,2026-12-17
 KITTW,,n/a,n/a,,,,,,0.138,fred_seed,2000-01-01
-KKR,,Financial Services,Asset Management,,,892139534.0,892139534.0,0.0207,-0.283,fred_seed,2000-01-01
+KKR,KKR & Co. Inc.,Financial Services,Asset Management,United States,EQUITY,892139534.0,685769817.0,0.0189,-0.283,yahoo,2026-12-17
 KKRS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KKRT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KLAC,,Technology,Semiconductor Equipment & Materials,,,1302962435.0,1302962435.0,0.0179,0.289,fred_seed,2000-01-01
-KLAR,,Financial Services,Credit Services,,,380350154.0,380350154.0,7.06,0.117,fred_seed,2000-01-01
-KLC,,Consumer Defensive,Education & Training Services,,,118560651.0,118560651.0,0.1174,-0.017,fred_seed,2000-01-01
+KLAC,KLA Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,1302962435.0,1300056829.0,0.02,0.289,yahoo,2026-12-17
+KLAR,Klarna Group plc,Financial Services,Credit Services,United Kingdom,EQUITY,380350154.0,212083246.0,,0.117,yahoo,2026-12-17
+KLC,"KinderCare Learning Companies, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,118560651.0,30784273.0,0.1099,-0.017,yahoo,2026-12-17
 KLG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KLIC,,Technology,Semiconductor Equipment & Materials,,,52882698.0,52882698.0,0.051999997,1.311,fred_seed,2000-01-01
-KLRA,,Healthcare,Biotechnology,,,129850481.0,129850481.0,0.0668,,fred_seed,2000-01-01
-KLRS,,Healthcare,Biotechnology,,,23804981.0,23804981.0,0.0513,,fred_seed,2000-01-01
+KLIC,"Kulicke and Soffa Industries, Inc.",Technology,Semiconductor Equipment & Materials,Singapore,EQUITY,52882698.0,51019641.0,0.0571,1.311,yahoo,2026-12-17
+KLRA,"Kailera Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,129850481.0,58684626.0,0.0681,,yahoo,2026-12-17
+KLRS,"Kalaris Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,23804981.0,5895065.0,0.0521,,yahoo,2026-12-17
 KLTO,,n/a,n/a,,,108088661.0,108088661.0,,,fred_seed,2000-01-01
 KLTOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KLTR,,Technology,Software - Application,,,154082280.0,154082280.0,0.0156,0.077,fred_seed,2000-01-01
-KLXE,,Energy,Oil & Gas Equipment & Services,,,105717389.0,105717389.0,0.033800002,0.113,fred_seed,2000-01-01
+KLTR,"Kaltura, Inc.",Technology,Software - Application,United States,EQUITY,154082280.0,92270633.0,0.0163,0.077,yahoo,2026-12-17
+KLXE,"KLX Energy Services Holdings, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,105715889.0,41913773.0,0.0346,0.113,yahoo,2026-12-17
 KLXER,,n/a,n/a,,,,,,0.113,fred_seed,2000-01-01
-KMB,,Consumer Defensive,Household & Personal Products,,,613675314.0,613675314.0,0.0467,-0.004,fred_seed,2000-01-01
-KMDA,,Healthcare,Drug Manufacturers - Specialty & Generic,,,57731999.0,57731999.0,0.0054,0.107,fred_seed,2000-01-01
-KMI,,Energy,Oil & Gas Midstream,,,2227715229.0,2227715229.0,0.0234,0.093,fred_seed,2000-01-01
+KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,United States,EQUITY,613675314.0,331915984.0,0.0358,-0.004,yahoo,2026-12-17
+KMDA,Kamada Ltd.,Healthcare,Drug Manufacturers - Specialty & Generic,Israel,EQUITY,57731999.0,32709348.0,0.0050999997,0.107,yahoo,2026-12-17
+KMI,"Kinder Morgan, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,2227715229.0,1940250856.0,0.024500001,0.093,yahoo,2026-12-17
 KMPB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KMPR,,Financial Services,Insurance - Property & Casualty,,,58923994.0,58923994.0,0.09729999,-0.12,fred_seed,2000-01-01
-KMRK,,Consumer Cyclical,Leisure,,,21100000.0,21100000.0,0.0034999999,-0.15,fred_seed,2000-01-01
-KMT,,Industrials,Tools & Accessories,,,77036573.0,77036573.0,0.0796,0.543,fred_seed,2000-01-01
-KMTS,,Healthcare,Medical Instruments & Supplies,,,59561795.0,59561795.0,0.1527,0.599,fred_seed,2000-01-01
-KMX,,Consumer Cyclical,Auto & Truck Dealerships,,,141942807.0,141942807.0,0.0794,0.177,fred_seed,2000-01-01
-KN,,Technology,Electronic Components,,,84720988.0,84720988.0,0.0716,0.203,fred_seed,2000-01-01
-KNDI,,Consumer Cyclical,Recreational Vehicles,,,10092537.0,10092537.0,0.0152,0.088,fred_seed,2000-01-01
-KNF,,Basic Materials,Building Materials,,,56763420.0,56763420.0,0.1074,0.06,fred_seed,2000-01-01
+KMPR,Kemper Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,58923994.0,58258153.0,0.099,-0.12,yahoo,2026-12-17
+KMRK,K-TECH Solutions Company Limited,Consumer Cyclical,Leisure,Hong Kong,EQUITY,63700000.0,4600011.0,0.00029999999,-0.15,yahoo,2026-12-17
+KMT,Kennametal Inc.,Industrials,Tools & Accessories,United States,EQUITY,77036573.0,76033557.0,0.088199995,0.543,yahoo,2026-12-17
+KMTS,"Kestra Medical Technologies, Ltd.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,60189581.0,34084758.0,0.16610001,0.5,yahoo,2026-12-17
+KMX,"CarMax, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,141942807.0,133182097.0,0.0765,0.177,yahoo,2026-12-17
+KN,Knowles Corporation,Technology,Electronic Components,United States,EQUITY,84720988.0,83450173.0,0.0762,0.203,yahoo,2026-12-17
+KNDI,"Kandi Technologies Group, Inc.",Consumer Cyclical,Recreational Vehicles,China,EQUITY,10092537.0,8292661.0,0.015800001,0.088,yahoo,2026-12-17
+KNF,Knife River Corporation,Basic Materials,Building Materials,United States,EQUITY,56753855.0,56500038.0,0.1033,0.06,yahoo,2026-12-17
 KNOP,,Energy,Oil & Gas Midstream,,,34553025.0,34553025.0,0.0054,-0.023,fred_seed,2000-01-01
 KNRX,,Technology,Software - Application,,,30423113.0,30423113.0,0.75,-0.052,fred_seed,2000-01-01
-KNSA,,Healthcare,Drug Manufacturers - Specialty & Generic,,,78571705.0,78571705.0,0.0999,0.581,fred_seed,2000-01-01
-KNSL,,Financial Services,Insurance - Property & Casualty,,,22509945.0,22509945.0,0.0929,-0.086,fred_seed,2000-01-01
-KNTK,,Energy,Oil & Gas Midstream,,,83473699.0,83473699.0,0.11,0.227,fred_seed,2000-01-01
+KNSA,"Kiniksa Pharmaceuticals International, plc",Healthcare,Drug Manufacturers - Specialty & Generic,United Kingdom,EQUITY,48836965.0,44565871.0,0.1034,0.581,yahoo,2026-12-17
+KNSL,"Kinsale Capital Group, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,22509945.0,21251189.0,0.1086,-0.086,yahoo,2026-12-17
+KNTK,Kinetik Holdings Inc.,Energy,Oil & Gas Midstream,United States,EQUITY,83473699.0,64664085.0,0.1082,0.227,yahoo,2026-12-17
 KNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KNX,,Industrials,Trucking,,,162777000.0,162777000.0,0.078200005,0.142,fred_seed,2000-01-01
-KO,,Consumer Defensive,Beverages - Non-Alcoholic,,,4301902335.0,4301902335.0,0.0139999995,0.074,fred_seed,2000-01-01
-KOD,,Healthcare,Biotechnology,,,65395553.0,65395553.0,0.1881,,fred_seed,2000-01-01
-KODK,,Industrials,Specialty Business Services,,,98100000.0,98100000.0,0.1047,0.026,fred_seed,2000-01-01
+KNX,Knight-Swift Transportation Holdings Inc.,Industrials,Trucking,United States,EQUITY,162777000.0,148807478.0,0.0783,0.142,yahoo,2026-12-17
+KO,The Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,4301902335.0,3873303805.0,0.0138,0.074,yahoo,2026-12-17
+KOD,Kodiak Sciences Inc.,Healthcare,Biotechnology,United States,EQUITY,65395553.0,39130931.0,0.1855,,yahoo,2026-12-17
+KODK,Eastman Kodak Company,Industrials,Specialty Business Services,United States,EQUITY,98100000.0,71651259.0,0.108,0.026,yahoo,2026-12-17
 KOF,,Consumer Defensive,Beverages - Non-Alcoholic,,,210083226.0,210083226.0,0.82,0.109,fred_seed,2000-01-01
-KOP,,Basic Materials,Specialty Chemicals,,,18796413.0,18796413.0,0.065799996,0.028,fred_seed,2000-01-01
-KOPN,,Industrials,Aerospace & Defense,,,186005614.0,186005614.0,0.1169,0.521,fred_seed,2000-01-01
+KOP,Koppers Holdings Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,18796413.0,16760386.0,0.081599995,0.028,yahoo,2026-12-17
+KOPN,Kopin Corporation,Industrials,Aerospace & Defense,United States,EQUITY,186005614.0,170632652.0,0.1278,0.521,yahoo,2026-12-17
 KORE,,n/a,n/a,,,17622180.0,17622180.0,,,fred_seed,2000-01-01
-KOS,,Energy,Oil & Gas E&P,,,595551401.0,595551401.0,0.048499998,0.318,fred_seed,2000-01-01
-KOSS,,Technology,Consumer Electronics,,,9466438.0,9466438.0,0.040900003,-0.24,fred_seed,2000-01-01
+KOS,Kosmos Energy Ltd.,Energy,Oil & Gas E&P,United States,EQUITY,595551401.0,581669098.0,0.0674,0.318,yahoo,2026-12-17
+KOSS,Koss Corporation,Technology,Consumer Electronics,United States,EQUITY,9466438.0,5508426.0,0.0615,-0.24,yahoo,2026-12-17
 KOYN,,Financial Services,Shell Companies,,,31557917.0,31557917.0,0.0001,,fred_seed,2000-01-01
 KOYNU,,Financial Services,Shell Companies,,,,,15.06,,fred_seed,2000-01-01
 KOYNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KPET,,Financial Services,Shell Companies,,,28985000.0,28985000.0,0.0,,fred_seed,2000-01-01
-KPLT,,Technology,Software - Infrastructure,,,84849055.0,84849055.0,0.0162,0.701,fred_seed,2000-01-01
+KPET,KPET Ultra Paceline Corporation,Financial Services,Shell Companies,United States,EQUITY,23235000.0,21199919.0,0.0,,yahoo,2026-12-17
+KPLT,"Katapult Holdings, Inc.",Technology,Software - Infrastructure,United States,EQUITY,84849055.0,72284607.0,0.0150999995,0.701,yahoo,2026-12-17
 KPLTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KPRX,,Healthcare,Biotechnology,,,4431940.0,4431940.0,0.0068,,fred_seed,2000-01-01
+KPRX,"Kiora Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,4424387.0,3852350.0,0.0062,,yahoo,2026-12-17
 KPTI,,n/a,n/a,,,22681460.0,22681460.0,,-0.119,fred_seed,2000-01-01
-KR,,Consumer Defensive,Grocery Stores,,,583000000.0,583000000.0,0.0504,0.03,fred_seed,2000-01-01
+KR,The Kroger Co.,Consumer Defensive,Grocery Stores,United States,EQUITY,582895608.0,580295894.0,0.048,0.03,yahoo,2026-12-17
 KRAQ,,Financial Services,Shell Companies,,,43125000.0,43125000.0,0.01,,fred_seed,2000-01-01
 KRAQU,,Financial Services,Shell Companies,,,,,3.36,,fred_seed,2000-01-01
 KRAQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KRC,,Real Estate,REIT - Office,,,116308988.0,116308988.0,0.16360001,-0.029,fred_seed,2000-01-01
-KREF,,Real Estate,REIT - Mortgage,,,57306245.0,57306245.0,0.15630001,-0.233,fred_seed,2000-01-01
-KRG,,Real Estate,REIT - Retail,,,197966711.0,197966711.0,0.0883,-0.072,fred_seed,2000-01-01
-KRKR,,Communication Services,Advertising Agencies,,,1973810.0,1973810.0,0.00029999999,0.337,fred_seed,2000-01-01
-KRMD,,Healthcare,Medical Instruments & Supplies,,,43375176.0,43375176.0,0.0234,0.112,fred_seed,2000-01-01
-KRMN,,Industrials,Aerospace & Defense,,,132533708.0,132533708.0,0.1399,0.656,fred_seed,2000-01-01
-KRNT,,Industrials,Specialty Industrial Machinery,,,42966569.0,42966569.0,0.0172,0.098,fred_seed,2000-01-01
-KRNY,,Financial Services,Banks - Regional,,,63223449.0,63223449.0,0.0484,0.019,fred_seed,2000-01-01
-KRO,,Basic Materials,Specialty Chemicals,,,115097516.0,115097516.0,0.059499998,0.184,fred_seed,2000-01-01
+KRC,Kilroy Realty Corporation,Real Estate,REIT - Office,United States,EQUITY,116308988.0,104619935.0,0.16389999,-0.029,yahoo,2026-12-17
+KREF,KKR Real Estate Finance Trust Inc.,Real Estate,REIT - Mortgage,United States,EQUITY,57306245.0,40341304.0,0.1296,-0.233,yahoo,2026-12-17
+KRG,Kite Realty Group Trust,Real Estate,REIT - Retail,United States,EQUITY,197966711.0,196345364.0,0.0729,-0.072,yahoo,2026-12-17
+KRKR,36Kr Holdings Inc.,Communication Services,Advertising Agencies,China,EQUITY,1781645.0,1508831.0,0.0005,0.337,yahoo,2026-12-17
+KRMD,"KORU Medical Systems, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,43375176.0,30692708.0,0.0241,0.112,yahoo,2026-12-17
+KRMN,Karman Holdings Inc.,Industrials,Aerospace & Defense,United States,EQUITY,132533708.0,124284810.0,0.1437,0.656,yahoo,2026-12-17
+KRNT,Kornit Digital Ltd.,Industrials,Specialty Industrial Machinery,Israel,EQUITY,42966569.0,38651009.0,0.0184,0.098,yahoo,2026-12-17
+KRNY,Kearny Financial Corp.,Financial Services,Banks - Regional,United States,EQUITY,63223449.0,60117281.0,0.049099997,0.019,yahoo,2026-12-17
+KRO,"Kronos Worldwide, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,115097516.0,21495612.0,0.0721,0.184,yahoo,2026-12-17
 KRON,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KROS,,Healthcare,Biotechnology,,,19624374.0,19624374.0,0.063200004,1.805,fred_seed,2000-01-01
+KROS,"Keros Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,19624374.0,17486102.0,0.0553,1.805,yahoo,2026-12-17
 KRP,,Energy,Oil & Gas E&P,,,105451405.0,105451405.0,0.04,0.289,fred_seed,2000-01-01
-KRRO,,Healthcare,Biotechnology,,,13725646.0,13725646.0,0.1511,,fred_seed,2000-01-01
-KRSA,,Healthcare,Biotechnology,,,45541358.0,45541358.0,1.49,,fred_seed,2000-01-01
-KRSP,,Financial Services,Shell Companies,,,46002601.0,46002601.0,0.0008,,fred_seed,2000-01-01
-KRT,,Consumer Cyclical,Packaging & Containers,,,20004228.0,20004228.0,0.0716,0.082,fred_seed,2000-01-01
-KRUS,,Consumer Cyclical,Restaurants,,,12153715.0,12153715.0,0.2139,0.119,fred_seed,2000-01-01
-KRYS,,Healthcare,Biotechnology,,,29633472.0,29633472.0,0.16360001,0.302,fred_seed,2000-01-01
-KSCP,,Industrials,Security & Protection Services,,,31905273.0,31905273.0,0.1012,1.772,fred_seed,2000-01-01
-KSPI,,Technology,Software - Infrastructure,,,190027266.0,190027266.0,0.0082,-0.031,fred_seed,2000-01-01
-KSS,,Consumer Cyclical,Department Stores,,,110965048.0,110965048.0,0.3489,0.018,fred_seed,2000-01-01
-KT,,Communication Services,Telecom Services,,,473444258.0,473444258.0,0.0092,-0.018,fred_seed,2000-01-01
-KTB,,Consumer Cyclical,Apparel Manufacturing,,,54611990.0,54611990.0,0.1855,0.028,fred_seed,2000-01-01
-KTCC,,Technology,Computer Hardware,,,11065887.0,11065887.0,0.0052,-0.001,fred_seed,2000-01-01
+KRRO,"Korro Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,13725646.0,9747268.0,0.13350001,,yahoo,2026-12-17
+KRSA,"Korsana Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,45541358.0,25137008.0,0.020499999,,yahoo,2026-12-17
+KRSP,Rice Acquisition Corporation 3,Financial Services,Shell Companies,United States,EQUITY,34502500.0,29299976.0,0.0007,,yahoo,2026-12-17
+KRT,Karat Packaging Inc.,Consumer Cyclical,Packaging & Containers,United States,EQUITY,20004228.0,8515200.0,0.0678,0.082,yahoo,2026-12-17
+KRUS,"Kura Sushi USA, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,11153695.0,6786027.0,0.2439,0.119,yahoo,2026-12-17
+KRYS,"Krystal Biotech, Inc.",Healthcare,Biotechnology,United States,EQUITY,29633472.0,23668847.0,0.1633,0.302,yahoo,2026-12-17
+KSCP,"Knightscope, Inc.",Industrials,Security & Protection Services,United States,EQUITY,31615178.0,29889179.0,0.087,1.772,yahoo,2026-12-17
+KSPI,Joint Stock Company Kaspi.kz,Technology,Software - Infrastructure,Kazakhstan,EQUITY,190027266.0,105265604.0,0.0081,-0.031,yahoo,2026-12-17
+KSS,Kohl's Corporation,Consumer Cyclical,Department Stores,United States,EQUITY,110965048.0,109248419.0,0.32729998,0.018,yahoo,2026-12-17
+KT,KT Corporation,Communication Services,Telecom Services,South Korea,EQUITY,473444258.0,418728305.0,0.013300001,-0.018,yahoo,2026-12-17
+KTB,"Kontoor Brands, Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,54611990.0,53674302.0,0.1912,0.028,yahoo,2026-12-17
+KTCC,Key Tronic Corporation,Technology,Computer Hardware,United States,EQUITY,11065887.0,10052916.0,0.0034999999,-0.001,yahoo,2026-12-17
 KTF,,Financial Services,Asset Management,,,39172838.0,39172838.0,0.85,-0.028,fred_seed,2000-01-01
 KTH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
