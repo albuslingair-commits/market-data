@@ -3806,224 +3806,224 @@ HYMCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HYNE,"Hoyne Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,7464296.0,6593926.0,0.026600001,0.368,yahoo,2026-12-17
 HYPD,"Hyperion DeFi, Inc.",Healthcare,Biotechnology,United States,EQUITY,15248009.0,13699409.0,0.0683,1.679,yahoo,2026-12-17
 HYPR,"Hyperfine, Inc.",Healthcare,Medical Devices,United States,EQUITY,90993381.0,86562945.0,0.0381,0.734,yahoo,2026-12-17
-HYT,,Financial Services,Asset Management,,,195657576.0,195657576.0,0.0031,0.147,fred_seed,2000-01-01
+HYT,"BlackRock Corporate High Yield Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,195657576.0,195657576.0,0.0002,0.147,yahoo,2026-12-17
 HYZN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 HYZNW,,Consumer Cyclical,Auto Parts,,,,,,,fred_seed,2000-01-01
-HZN,,Utilities,Utilities - Regulated Gas,,,136724804.0,136724804.0,0.22219999,0.083,fred_seed,2000-01-01
+HZN,Bright Horizon Energy Corporation,Utilities,Utilities - Regulated Gas,United States,EQUITY,136724804.0,76094735.0,0.0555,0.083,yahoo,2026-12-17
 HZO,,Consumer Cyclical,Specialty Retail,,,22451229.0,22451229.0,0.0919,-0.058,fred_seed,2000-01-01
-IA,,Industrials,Aerospace & Defense,,,17899173.0,17899173.0,0.0551,0.107,fred_seed,2000-01-01
+IA,"Innovative Aerosystems, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,17899173.0,17067398.0,0.056799997,0.107,yahoo,2026-12-17
 IAC,,n/a,n/a,,,74387496.0,74387496.0,,,fred_seed,2000-01-01
-IACO,,Financial Services,Shell Companies,,,43750000.0,43750000.0,0.01,,fred_seed,2000-01-01
+IACO,Idea Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,35000000.0,32700062.0,,,yahoo,2026-12-17
 IACOU,,Financial Services,Shell Companies,,,,,0.04,,fred_seed,2000-01-01
 IACOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IACQ,,Financial Services,Shell Companies,,,32271549.0,32271549.0,0.0,,fred_seed,2000-01-01
+IACQ,Irenic Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,25958252.0,32271549.0,0.0,,yahoo,2026-12-17
 IACQU,,Financial Services,Shell Companies,,,22000000.0,22000000.0,0.8,,fred_seed,2000-01-01
 IACQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IAE,,Financial Services,Asset Management,,,10750335.0,10750335.0,0.1,,fred_seed,2000-01-01
-IAF,,Financial Services,Asset Management,,,9582373.0,9582373.0,0.09,0.102,fred_seed,2000-01-01
-IAG,,Basic Materials,Gold,,,566700000.0,566700000.0,1.78,0.212,fred_seed,2000-01-01
-IAM,,Healthcare,Biotechnology,,,48933878.0,48933878.0,1.86,1.419,fred_seed,2000-01-01
-IART,,Healthcare,Medical Devices,,,77800976.0,77800976.0,0.1594,0.023,fred_seed,2000-01-01
+IAF,Abrdn Australia Equity Fund Inc,Financial Services,Asset Management,Australia,EQUITY,9582373.0,9582373.0,,0.102,yahoo,2026-12-17
+IAG,IAMGOLD Corporation,Basic Materials,Gold,Canada,EQUITY,563204322.0,565451016.0,,0.212,yahoo,2026-12-17
+IAM,"Iambic Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,48933878.0,1169343.0,,1.419,yahoo,2026-12-17
+IART,Integra LifeSciences Holdings Corporation,Healthcare,Medical Devices,United States,EQUITY,77800976.0,59176200.0,0.16409999,0.023,yahoo,2026-12-17
 IAS,,Communication Services,Advertising Agencies,,,167854529.0,167854529.0,0.081599995,0.156,fred_seed,2000-01-01
-IAUX,,Basic Materials,Gold,,,868227720.0,868227720.0,0.1181,0.022,fred_seed,2000-01-01
-IBAC,,Financial Services,Shell Companies,,,4890843.0,4890843.0,0.0005,,fred_seed,2000-01-01
+IAUX,i-80 Gold Corp.,Basic Materials,Gold,United States,EQUITY,868227720.0,749428121.0,0.1189,0.022,yahoo,2026-12-17
+IBAC,IB Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,4890843.0,1036761.0,0.0005,,yahoo,2026-12-17
 IBACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IBCP,,Financial Services,Banks - Regional,,,22078490.0,22078490.0,0.033099998,0.198,fred_seed,2000-01-01
-IBEX,,Technology,Information Technology Services,,,13333839.0,13333839.0,0.0123000005,0.159,fred_seed,2000-01-01
-IBG,,Consumer Defensive,Beverages - Wineries & Distilleries,,,4220522.0,4220522.0,0.0089,0.482,fred_seed,2000-01-01
-IBIO,,Healthcare,Biotechnology,,,68658133.0,68658133.0,0.0596,9.75,fred_seed,2000-01-01
-IBKR,,Financial Services,Capital Markets,,,453103799.0,453103799.0,0.04,0.135,fred_seed,2000-01-01
-IBM,,Technology,Information Technology Services,,,945120805.0,945120805.0,0.0211,0.047,fred_seed,2000-01-01
-IBN,,Financial Services,Banks - Regional,,,3593070615.0,3593070615.0,0.011,0.158,fred_seed,2000-01-01
+IBCP,Independent Bank Corporation,Financial Services,Banks - Regional,United States,EQUITY,22078490.0,21498488.0,0.031600002,0.198,yahoo,2026-12-17
+IBEX,IBEX Limited,Technology,Information Technology Services,United States,EQUITY,13333839.0,10924814.0,0.012,0.159,yahoo,2026-12-17
+IBG,Innovation Beverage Group Limited,Consumer Defensive,Beverages - Wineries & Distilleries,Australia,EQUITY,4220522.0,4016038.0,0.0084,0.482,yahoo,2026-12-17
+IBIO,"iBio, Inc.",Healthcare,Biotechnology,United States,EQUITY,68658133.0,52376848.0,0.043,9.75,yahoo,2026-12-17
+IBKR,"Interactive Brokers Group, Inc.",Financial Services,Capital Markets,United States,EQUITY,453103399.0,439261478.0,0.043,0.135,yahoo,2026-12-17
+IBM,International Business Machines Corporation,Technology,Information Technology Services,United States,EQUITY,945120805.0,943202210.0,0.0207,0.047,yahoo,2026-12-17
+IBN,ICICI Bank Limited,Financial Services,Banks - Regional,India,EQUITY,3593601975.0,3572954887.0,0.0108,0.158,yahoo,2026-12-17
 IBO,,Healthcare,Biotechnology,,,8640000.0,8640000.0,0.0248,0.167,fred_seed,2000-01-01
-IBOC,,Financial Services,Banks - Regional,,,62148364.0,62148364.0,0.050300002,0.051,fred_seed,2000-01-01
-IBP,,Consumer Cyclical,Residential Construction,,,28015022.0,28015022.0,0.0858,0.039,fred_seed,2000-01-01
-IBRX,,Healthcare,Biotechnology,,,1063826073.0,1063826073.0,0.2922,0.523,fred_seed,2000-01-01
-IBTA,,Technology,Software - Application,,,23547238.0,23547238.0,0.20729999,0.175,fred_seed,2000-01-01
+IBOC,International Bancshares Corporation,Financial Services,Banks - Regional,United States,EQUITY,62148364.0,56206980.0,0.050300002,0.051,yahoo,2026-12-17
+IBP,"Installed Building Products, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,28015022.0,22704179.0,0.089499995,0.039,yahoo,2026-12-17
+IBRX,"ImmunityBio, Inc.",Healthcare,Biotechnology,United States,EQUITY,1063826073.0,410849629.0,0.2868,0.523,yahoo,2026-12-17
+IBTA,"Ibotta, Inc.",Technology,Software - Application,United States,EQUITY,20469814.0,10405192.0,0.2805,0.175,yahoo,2026-12-17
 IBTX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ICAD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ICCC,,Healthcare,Biotechnology,,,9091361.0,9091361.0,0.002,0.46,fred_seed,2000-01-01
+ICCC,ImmuCell Corporation,Healthcare,Biotechnology,United States,EQUITY,9091361.0,6025027.0,0.0027,0.46,yahoo,2026-12-17
 ICCH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ICCM,,Healthcare,Medical Devices,,,5563265.0,5563265.0,0.0139,-0.031,fred_seed,2000-01-01
+ICCM,IceCure Medical Ltd,Healthcare,Medical Devices,Israel,EQUITY,9229933.0,4338123.0,0.0066000004,-0.031,yahoo,2026-12-17
 ICCT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ICE,,Financial Services,Financial Data & Stock Exchanges,,,558858412.0,558858412.0,0.0111,0.147,fred_seed,2000-01-01
-ICFI,,Industrials,Consulting Services,,,17942455.0,17942455.0,0.024600001,0.011,fred_seed,2000-01-01
-ICG,,Technology,Computer Hardware,,,61190794.0,61190794.0,0.0046,-0.871,fred_seed,2000-01-01
-ICHR,,Technology,Semiconductor Equipment & Materials,,,37576306.0,37576306.0,0.1175,0.374,fred_seed,2000-01-01
-ICL,,Basic Materials,Agricultural Inputs,,,1290718361.0,1290718361.0,0.0044,0.031,fred_seed,2000-01-01
+ICE,"Intercontinental Exchange, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,558858412.0,555203478.0,0.0123000005,0.147,yahoo,2026-12-17
+ICFI,"ICF International, Inc.",Industrials,Consulting Services,United States,EQUITY,17942455.0,17635639.0,0.0309,0.011,yahoo,2026-12-17
+ICG,Intchains Group Limited,Technology,Computer Hardware,China,EQUITY,29194674.0,22071519.0,0.0021,-0.871,yahoo,2026-12-17
+ICHR,"Ichor Holdings, Ltd.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,37576306.0,36851083.0,0.1187,0.374,yahoo,2026-12-17
+ICL,ICL Group Ltd,Basic Materials,Agricultural Inputs,Israel,EQUITY,1290718361.0,723127561.0,0.0047,0.031,yahoo,2026-12-17
 ICLK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ICLR,,Healthcare,Diagnostics & Research,,,74916724.0,74916724.0,0.0368,-0.029,fred_seed,2000-01-01
-ICMB,,Financial Services,Asset Management,,,14432472.0,14432472.0,0.1161,-0.279,fred_seed,2000-01-01
-ICON,,Industrials,Marine Shipping,,,3621833.0,3621833.0,0.0037,0.302,fred_seed,2000-01-01
-ICU,,Healthcare,Biotechnology,,,5326826.0,5326826.0,0.0414,2.47,fred_seed,2000-01-01
+ICLR,ICON Public Limited Company,Healthcare,Diagnostics & Research,Ireland,EQUITY,74916724.0,74868028.0,0.038399998,-0.029,yahoo,2026-12-17
+ICMB,"Investcorp Credit Management BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,14432472.0,14432472.0,0.031600002,-0.279,yahoo,2026-12-17
+ICON,Icon Energy Corp.,Industrials,Marine Shipping,Greece,EQUITY,3621833.0,3619841.0,0.0073,0.302,yahoo,2026-12-17
+ICU,SeaStar Medical Holding Corporation,Healthcare,Biotechnology,United States,EQUITY,5326826.0,5247285.0,0.0344,2.47,yahoo,2026-12-17
 ICUCW,,n/a,n/a,,,,,,2.47,fred_seed,2000-01-01
-ICUI,,Healthcare,Medical Instruments & Supplies,,,25010099.0,25010099.0,0.0783,0.044,fred_seed,2000-01-01
-IDA,,Utilities,Utilities - Regulated Electric,,,58887379.0,58887379.0,0.0943,0.159,fred_seed,2000-01-01
-IDAC,,Financial Services,Shell Companies,,,21200000.0,21200000.0,0.01,,fred_seed,2000-01-01
+ICUI,"ICU Medical, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,25010099.0,24559167.0,0.075100005,0.044,yahoo,2026-12-17
+IDA,"IDACORP, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,58887379.0,58628863.0,0.096099995,0.159,yahoo,2026-12-17
+IDAC,Iron Dome Acquisition I Corp.,Financial Services,Shell Companies,United States,EQUITY,15900000.0,14549984.0,,,yahoo,2026-12-17
 IDACU,,Financial Services,Shell Companies,,,,,1.08,,fred_seed,2000-01-01
 IDACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IDAI,,Technology,Software - Application,,,5684927.0,5684927.0,0.0257,0.366,fred_seed,2000-01-01
-IDCC,,Technology,Software - Application,,,25753242.0,25753242.0,0.1236,0.175,fred_seed,2000-01-01
-IDE,,Financial Services,Asset Management,,,15161336.0,15161336.0,0.0014,,fred_seed,2000-01-01
-IDN,,Technology,Software - Application,,,20418350.0,20418350.0,0.0616,-0.046,fred_seed,2000-01-01
-IDR,,Basic Materials,Gold,,,15830504.0,15830504.0,0.0773,0.076,fred_seed,2000-01-01
-IDT,,Communication Services,Telecom Services,,,24852326.0,24852326.0,0.053400002,0.077,fred_seed,2000-01-01
-IDXX,,Healthcare,Diagnostics & Research,,,78786265.0,78786265.0,0.031400003,0.099,fred_seed,2000-01-01
-IDYA,,Healthcare,Biotechnology,,,96694575.0,96694575.0,0.1005,-0.951,fred_seed,2000-01-01
-IE,,Basic Materials,Copper,,,159626671.0,159626671.0,0.0832,0.299,fred_seed,2000-01-01
-IEAG,,Financial Services,Shell Companies,,,43520000.0,43520000.0,0.0001,,fred_seed,2000-01-01
+IDAI,T Stamp Inc.,Technology,Software - Application,United States,EQUITY,5684927.0,5330358.0,0.0255,0.366,yahoo,2026-12-17
+IDCC,"InterDigital, Inc.",Technology,Software - Application,United States,EQUITY,25753242.0,25226846.0,0.121700004,0.175,yahoo,2026-12-17
+IDE,"Voya Infrastructure, Industrials and Materials Fund",Financial Services,Asset Management,United States,EQUITY,15161336.0,15161336.0,0.0011,,yahoo,2026-12-17
+IDN,"Intellicheck, Inc.",Technology,Software - Application,United States,EQUITY,20418350.0,19708404.0,0.0584,-0.046,yahoo,2026-12-17
+IDR,"Idaho Strategic Resources, Inc.",Basic Materials,Gold,United States,EQUITY,15830504.0,14950486.0,0.082200006,0.076,yahoo,2026-12-17
+IDT,IDT Corporation,Communication Services,Telecom Services,United States,EQUITY,23277961.0,20508604.0,0.0511,0.077,yahoo,2026-12-17
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,78786265.0,78516816.0,0.0309,0.099,yahoo,2026-12-17
+IDYA,"IDEAYA Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,96694575.0,90838752.0,0.105299994,-0.951,yahoo,2026-12-17
+IE,Ivanhoe Electric Inc.,Basic Materials,Copper,United States,EQUITY,159626671.0,127474667.0,0.09060001,0.299,yahoo,2026-12-17
+IEAG,Infinite Eagle Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,34895000.0,32250061.0,0.0001,,yahoo,2026-12-17
 IEAGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IEAGU,,Financial Services,Shell Companies,,,,,0.61,,fred_seed,2000-01-01
 IEP,,Energy,Oil & Gas Refining & Marketing,,,756961276.0,756961276.0,0.1011,0.182,fred_seed,2000-01-01
-IESC,,Industrials,Engineering & Construction,,,39911931.0,39911931.0,0.1103,0.548,fred_seed,2000-01-01
-IEX,,Industrials,Specialty Industrial Machinery,,,73452801.0,73452801.0,0.0306,0.083,fred_seed,2000-01-01
-IFBD,,Technology,Software - Application,,,8188575.0,8188575.0,0.0106,-0.458,fred_seed,2000-01-01
-IFF,,Basic Materials,Specialty Chemicals,,,250391293.0,250391293.0,0.075100005,0.039,fred_seed,2000-01-01
-IFN,,Financial Services,Asset Management,,,43309222.0,43309222.0,0.0043,-0.124,fred_seed,2000-01-01
-IFRX,,Healthcare,Biotechnology,,,147368221.0,147368221.0,0.0963,,fred_seed,2000-01-01
-IFS,,Financial Services,Banks - Regional,,,109610000.0,109610000.0,0.0127,0.035,fred_seed,2000-01-01
-IGA,,Financial Services,Asset Management,,,15341392.0,15341392.0,0.0002,-0.141,fred_seed,2000-01-01
-IGAC,,Financial Services,Shell Companies,,,23870000.0,23870000.0,0.00029999999,,fred_seed,2000-01-01
+IESC,"IES Holdings, Inc.",Industrials,Engineering & Construction,United States,EQUITY,39911931.0,18619315.0,0.115200005,0.548,yahoo,2026-12-17
+IEX,IDEX Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,73452801.0,73266231.0,0.031400003,0.083,yahoo,2026-12-17
+IFBD,"Infobird Co., Ltd",Technology,Software - Application,China,EQUITY,8188574.0,8186773.0,0.0082,-0.458,yahoo,2026-12-17
+IFF,International Flavors & Fragrances Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,250391293.0,249737772.0,0.069699995,0.039,yahoo,2026-12-17
+IFN,"Aberdeen India Fund, Inc.",Financial Services,Asset Management,Singapore,EQUITY,43309222.0,43309222.0,0.0042,-0.124,yahoo,2026-12-17
+IFRX,InflaRx N.V.,Healthcare,Biotechnology,Germany,EQUITY,147368221.0,88118828.0,0.090100005,,yahoo,2026-12-17
+IFS,Intercorp Financial Services Inc.,Financial Services,Banks - Regional,Peru,EQUITY,109610000.0,28070205.0,0.018,0.035,yahoo,2026-12-17
+IGA,Voya Global Advantage and Premium Opportunity Fund,Financial Services,Asset Management,United States,EQUITY,15341392.0,15341392.0,0.0016,-0.141,yahoo,2026-12-17
+IGAC,Invest Green Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,18120000.0,16290082.0,0.00029999999,,yahoo,2026-12-17
 IGACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IGACU,,Financial Services,Shell Companies,,,,,1.38,,fred_seed,2000-01-01
-IGC,,Healthcare,Biotechnology,,,116687169.0,116687169.0,0.0136,0.717,fred_seed,2000-01-01
-IGD,,Financial Services,Asset Management,,,78966925.0,78966925.0,0.0053,-0.128,fred_seed,2000-01-01
-IGI,,Financial Services,Asset Management,,,5993651.0,5993651.0,0.0029,,fred_seed,2000-01-01
-IGIC,,Financial Services,Insurance - Diversified,,,42323154.0,42323154.0,0.015800001,0.089,fred_seed,2000-01-01
+IGC,"IGC Pharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,11668717.0,11553080.0,0.0117,0.717,yahoo,2026-12-17
+IGD,Voya Global Equity Dividend and Premium Opportunity Fund,Financial Services,Asset Management,United States,EQUITY,78966925.0,78966925.0,0.008,-0.128,yahoo,2026-12-17
+IGI,Western Asset Investment Grade Opportunity Trust Inc.,Financial Services,Asset Management,United States,EQUITY,5993650.0,5993651.0,0.0011999999,,yahoo,2026-12-17
+IGIC,International General Insurance Holdings Ltd.,Financial Services,Insurance - Diversified,Jordan,EQUITY,42323154.0,13168147.0,0.018099999,0.089,yahoo,2026-12-17
 IGMS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IGR,,Financial Services,Asset Management,,,50586524.0,50586524.0,0.06,-0.231,fred_seed,2000-01-01
+IGR,CBRE Global Real Estate Income Fund,Financial Services,Asset Management,United States,EQUITY,50586524.0,50586524.0,,-0.231,yahoo,2026-12-17
 IGT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IH,,Consumer Defensive,Education & Training Services,,,51118406.0,51118406.0,0.26,-0.134,fred_seed,2000-01-01
+IH,iHuman Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,22318406.0,14072897.0,0.0001,-0.134,yahoo,2026-12-17
 IHD,,Financial Services,Asset Management,,,17735861.0,17735861.0,0.0011999999,,fred_seed,2000-01-01
-IHG,,Consumer Cyclical,Lodging,,,144819962.0,144819962.0,0.0044,0.056,fred_seed,2000-01-01
-IHRT,,Communication Services,Broadcasting,,,154817909.0,154817909.0,0.08140001,0.033,fred_seed,2000-01-01
-IHS,,Real Estate,Real Estate Services,,,338340734.0,338340734.0,0.0139,0.214,fred_seed,2000-01-01
-IHT,,Real Estate,REIT - Hotel & Motel,,,11224569.0,11224569.0,0.0008,0.021,fred_seed,2000-01-01
-IIF,,Financial Services,Asset Management,,,9386661.0,9386661.0,0.0070999996,-0.387,fred_seed,2000-01-01
-III,,Technology,Information Technology Services,,,47610271.0,47610271.0,0.032,0.044,fred_seed,2000-01-01
-IIIN,,Industrials,Metal Fabrication,,,19353638.0,19353638.0,0.043,0.179,fred_seed,2000-01-01
-IIIV,,Technology,Software - Infrastructure,,,17399114.0,17399114.0,0.4919,0.01,fred_seed,2000-01-01
-IIM,,Financial Services,Asset Management,,,47136280.0,47136280.0,0.0007,-0.027,fred_seed,2000-01-01
+IHG,InterContinental Hotels Group PLC,Consumer Cyclical,Lodging,United Kingdom,EQUITY,144685553.0,835823353.0,0.0064,0.056,yahoo,2026-12-17
+IHRT,"iHeartMedia, Inc.",Communication Services,Broadcasting,United States,EQUITY,133727868.0,144812576.0,0.0717,0.033,yahoo,2026-12-17
+IHS,IHS Holding Limited,Real Estate,Real Estate Services,United Kingdom,EQUITY,338340734.0,107511236.0,0.0174,0.214,yahoo,2026-12-17
+IHT,InnSuites Hospitality Trust,Real Estate,REIT - Hotel & Motel,United States,EQUITY,11224569.0,3308442.0,0.0185,0.021,yahoo,2026-12-17
+IIF,"Morgan Stanley India Investment Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,9386661.0,9386661.0,0.0067000003,-0.387,yahoo,2026-12-17
+III,"Information Services Group, Inc.",Technology,Information Technology Services,United States,EQUITY,47610271.0,34865001.0,0.0326,0.044,yahoo,2026-12-17
+IIIN,Insteel Industries Inc.,Industrials,Metal Fabrication,United States,EQUITY,19353638.0,18427953.0,0.0429,0.179,yahoo,2026-12-17
+IIIV,"i3 Verticals, Inc.",Technology,Software - Infrastructure,United States,EQUITY,16836911.0,12891854.0,0.5008,0.01,yahoo,2026-12-17
+IIM,Invesco Value Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,47136280.0,47136280.0,0.0002,-0.027,yahoo,2026-12-17
 IINN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IINNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IIPR,,Real Estate,REIT - Industrial,,,27570861.0,27570861.0,0.2032,0.004,fred_seed,2000-01-01
+IIPR,"Innovative Industrial Properties, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,27570861.0,26987112.0,0.19639999,0.004,yahoo,2026-12-17
 IKNA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IKT,,Healthcare,Biotechnology,,,140269633.0,140269633.0,0.2241,,fred_seed,2000-01-01
-ILAG,,Industrials,Building Products & Equipment,,,2076974.0,2076974.0,0.0041,0.023,fred_seed,2000-01-01
+IKT,"Inhibikase Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,140269633.0,107518914.0,0.2226,,yahoo,2026-12-17
+ILAG,Intelligent Living Application Group Inc.,Industrials,Building Products & Equipment,Hong Kong,EQUITY,2076974.0,986480.0,0.0014,0.023,yahoo,2026-12-17
 ILLR,,Technology,Software - Application,,,43422559.0,43422559.0,0.0344,-0.216,fred_seed,2000-01-01
 ILLRW,,n/a,n/a,,,,,,-0.216,fred_seed,2000-01-01
-ILLU,,Financial Services,Shell Companies,,,31291667.0,31291667.0,0.0,,fred_seed,2000-01-01
+ILLU,Illumination Acquisition Corp I,Financial Services,Shell Companies,United States,EQUITY,23625000.0,31291667.0,0.0,,yahoo,2026-12-17
 ILLUU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 ILLUW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ILMN,,Healthcare,Diagnostics & Research,,,151200000.0,151200000.0,0.088,0.042,fred_seed,2000-01-01
-ILPT,,Real Estate,REIT - Industrial,,,66982830.0,66982830.0,0.020499999,0.053,fred_seed,2000-01-01
-IMA,,Healthcare,Biotechnology,,,12456281.0,12456281.0,0.0074,,fred_seed,2000-01-01
+ILMN,"Illumina, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,151200000.0,150740352.0,0.0792,0.042,yahoo,2026-12-17
+ILPT,Industrial Logistics Properties Trust,Real Estate,REIT - Industrial,United States,EQUITY,66982830.0,56353325.0,0.019,0.053,yahoo,2026-12-17
+IMA,"ImageneBio, Inc.",Healthcare,Biotechnology,United States,EQUITY,12456281.0,5620523.0,0.0066000004,,yahoo,2026-12-17
 IMAB,,n/a,n/a,,,115266054.0,115266054.0,,,fred_seed,2000-01-01
-IMAX,,Communication Services,Entertainment,,,55202901.0,55202901.0,0.21149999,0.637,fred_seed,2000-01-01
-IMC,,Basic Materials,Other Industrial Metals & Mining,,,105700000.0,105700000.0,2.2,,fred_seed,2000-01-01
-IMCC,,Healthcare,Drug Manufacturers - Specialty & Generic,,,614721.0,614721.0,0.0068,-0.675,fred_seed,2000-01-01
-IMCR,,Healthcare,Biotechnology,,,51681376.0,51681376.0,0.1649,-0.014,fred_seed,2000-01-01
-IMDX,,Healthcare,Diagnostics & Research,,,41053863.0,41053863.0,0.0721,1.15,fred_seed,2000-01-01
+IMAX,IMAX Corporation,Communication Services,Entertainment,Canada,EQUITY,55202901.0,42281006.0,0.2546,0.637,yahoo,2026-12-17
+IMC,IMC Rare Earths Ltd,Basic Materials,Other Industrial Metals & Mining,Brazil,EQUITY,105700000.0,9599674.0,,,yahoo,2026-12-17
+IMCC,IM Cannabis Corp.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,652390.0,9424.0,0.020599999,-0.675,yahoo,2026-12-17
+IMCR,Immunocore Holdings plc,Healthcare,Biotechnology,United Kingdom,EQUITY,51681376.0,45990740.0,0.16299999,-0.014,yahoo,2026-12-17
+IMDX,Insight Molecular Diagnostics Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,41053863.0,2721160.0,0.0401,1.15,yahoo,2026-12-17
 IMG,,n/a,n/a,,,15483547.0,15483547.0,,,fred_seed,2000-01-01
-IMKTA,,Consumer Defensive,Grocery Stores,,,18994376.0,18994376.0,0.118,0.004,fred_seed,2000-01-01
-IMMP,,Healthcare,Biotechnology,,,7370551.0,7370551.0,0.0306,6.335,fred_seed,2000-01-01
-IMMR,,Technology,Software - Application,,,33206041.0,33206041.0,0.107,0.008,fred_seed,2000-01-01
-IMMX,,Healthcare,Biotechnology,,,83812456.0,83812456.0,0.16299999,,fred_seed,2000-01-01
-IMNM,,Healthcare,Biotechnology,,,118072943.0,118072943.0,0.1522,,fred_seed,2000-01-01
-IMNN,,Healthcare,Biotechnology,,,6487286.0,6487286.0,0.054,,fred_seed,2000-01-01
-IMO,,Energy,Oil & Gas Integrated,,,472011797.0,472011797.0,0.1099,0.349,fred_seed,2000-01-01
-IMOS,,Technology,Semiconductors,,,34770906.0,34770906.0,0.004,0.367,fred_seed,2000-01-01
-IMPP,,Energy,Oil & Gas Midstream,,,45213658.0,45213658.0,0.1125,1.396,fred_seed,2000-01-01
+IMKTA,"Ingles Markets, Incorporated",Consumer Defensive,Grocery Stores,United States,EQUITY,14567261.0,13572241.0,0.119899996,0.004,yahoo,2026-12-17
+IMMP,Immutep Limited,Healthcare,Biotechnology,Australia,EQUITY,7370551.0,6865478.0,0.0149,6.335,yahoo,2026-12-17
+IMMR,Immersion Corporation,Technology,Software - Application,United States,EQUITY,33324280.0,27578174.0,0.1177,0.027,yahoo,2026-12-17
+IMMX,"Immix Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,83812456.0,68432870.0,0.1727,,yahoo,2026-12-17
+IMNM,"Immunome, Inc.",Healthcare,Biotechnology,United States,EQUITY,118072943.0,113151663.0,0.1717,,yahoo,2026-12-17
+IMNN,"Imunon, Inc.",Healthcare,Biotechnology,United States,EQUITY,6487286.0,5955653.0,0.0547,,yahoo,2026-12-17
+IMO,Imperial Oil Limited,Energy,Oil & Gas Integrated,Canada,EQUITY,472011797.0,151841475.0,0.1146,0.349,yahoo,2026-12-17
+IMOS,ChipMOS TECHNOLOGIES INC.,Technology,Semiconductors,Taiwan,EQUITY,34770906.0,27842874.0,0.0041,0.367,yahoo,2026-12-17
+IMPP,Imperial Petroleum Inc.,Energy,Oil & Gas Midstream,Greece,EQUITY,45213658.0,20279840.0,0.1121,0.639,yahoo,2026-12-17
 IMPPP,,Energy,Oil & Gas Midstream,,,,,0.0016,1.396,fred_seed,2000-01-01
-IMRN,,Healthcare,Biotechnology,,,8071202.0,8071202.0,0.0101,0.072,fred_seed,2000-01-01
-IMRX,,Healthcare,Biotechnology,,,64763155.0,64763155.0,0.2914,,fred_seed,2000-01-01
-IMSR,,Utilities,Utilities - Regulated Electric,,,105988406.0,105988406.0,0.1752,,fred_seed,2000-01-01
+IMRN,Immuron Limited,Healthcare,Biotechnology,Australia,EQUITY,8071202.0,6873516.0,0.0067000003,0.072,yahoo,2026-12-17
+IMRX,Immuneering Corporation,Healthcare,Biotechnology,United States,EQUITY,64763155.0,49238779.0,0.3018,,yahoo,2026-12-17
+IMSR,Terrestrial Energy Inc.,Utilities,Utilities - Regulated Electric,United States,EQUITY,82771719.0,62863843.0,0.22600001,,yahoo,2026-12-17
 IMSRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IMTE,,Technology,Electronic Components,,,3446434.0,3446434.0,0.0084,,fred_seed,2000-01-01
-IMTX,,Healthcare,Biotechnology,,,152266773.0,152266773.0,0.0342,0.335,fred_seed,2000-01-01
+IMTE,Integrated Media Technology Limited,Technology,Electronic Components,Australia,EQUITY,3446434.0,2888456.0,0.005,,yahoo,2026-12-17
+IMTX,Immatics N.V.,Healthcare,Biotechnology,Germany,EQUITY,152266773.0,86350487.0,0.0328,0.335,yahoo,2026-12-17
 IMTXW,,Healthcare,Biotechnology,,,,,,-0.386,fred_seed,2000-01-01
-IMUX,,Healthcare,Biotechnology,,,15880822.0,15880822.0,0.1341,,fred_seed,2000-01-01
-IMVT,,Healthcare,Biotechnology,,,206947758.0,206947758.0,0.18270001,,fred_seed,2000-01-01
-IMXI,,Technology,Software - Infrastructure,,,30219586.0,30219586.0,0.0789,-0.184,fred_seed,2000-01-01
-INAB,,Healthcare,Biotechnology,,,10808292.0,10808292.0,0.002,,fred_seed,2000-01-01
-INAC,,Financial Services,Shell Companies,,,14755000.0,14755000.0,0.0,,fred_seed,2000-01-01
+IMUX,"Immunic, Inc.",Healthcare,Biotechnology,United States,EQUITY,15880822.0,15748217.0,0.1346,,yahoo,2026-12-17
+IMVT,"Immunovant, Inc.",Healthcare,Biotechnology,United States,EQUITY,206947758.0,92321464.0,0.1765,,yahoo,2026-12-17
+IMXI,"International Money Express, Inc.",Technology,Software - Infrastructure,United States,EQUITY,30219586.0,28538168.0,0.0497,-0.184,yahoo,2026-12-17
+INAB,"IN8bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,10808292.0,8129349.0,0.0093,,yahoo,2026-12-17
+INAC,Indigo Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,14755000.0,11033346.0,0.0,,yahoo,2026-12-17
 INACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 INACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-INBK,,Financial Services,Banks - Regional,,,8733574.0,8733574.0,0.0166,,fred_seed,2000-01-01
+INBK,First Internet Bancorp,Financial Services,Banks - Regional,United States,EQUITY,8733574.0,7583537.0,0.0175,,yahoo,2026-12-17
 INBKZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-INBS,,Healthcare,Medical Devices,,,3316803.0,3316803.0,0.0050999997,0.252,fred_seed,2000-01-01
-INBX,,Healthcare,Biotechnology,,,14769076.0,14769076.0,0.3086,,fred_seed,2000-01-01
-INCR,,Healthcare,Drug Manufacturers - Specialty & Generic,,,12972984.0,12972984.0,0.0007,0.239,fred_seed,2000-01-01
-INCY,,Healthcare,Biotechnology,,,203832492.0,203832492.0,0.0809,0.14,fred_seed,2000-01-01
-INDB,,Financial Services,Banks - Regional,,,46342634.0,46342634.0,0.0535,0.245,fred_seed,2000-01-01
-INDI,,Technology,Semiconductors,,,243722438.0,243722438.0,0.277,0.309,fred_seed,2000-01-01
-INDO,,Energy,Oil & Gas E&P,,,15386840.0,15386840.0,0.0452,0.664,fred_seed,2000-01-01
-INDP,,Healthcare,Biotechnology,,,153602583.0,153602583.0,0.018,,fred_seed,2000-01-01
+INBS,Intelligent Bio Solutions Inc.,Healthcare,Medical Devices,United States,EQUITY,3316803.0,3226321.0,0.0104,0.252,yahoo,2026-12-17
+INBX,"Inhibrx Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,14769076.0,8083854.0,0.3194,,yahoo,2026-12-17
+INCR,InterCure Ltd.,Healthcare,Drug Manufacturers - Specialty & Generic,Israel,EQUITY,12972984.0,6652203.0,0.0007,0.239,yahoo,2026-12-17
+INCY,Incyte Corporation,Healthcare,Biotechnology,United States,EQUITY,203832492.0,171698300.0,0.073699996,0.14,yahoo,2026-12-17
+INDB,Independent Bank Corp.,Financial Services,Banks - Regional,United States,EQUITY,46342634.0,45739716.0,0.0561,0.245,yahoo,2026-12-17
+INDI,"indie Semiconductor, Inc.",Technology,Semiconductors,United States,EQUITY,229842291.0,226507279.0,0.2785,0.309,yahoo,2026-12-17
+INDO,Indonesia Energy Corporation Limited,Energy,Oil & Gas E&P,Indonesia,EQUITY,15386840.0,9922512.0,0.0344,0.664,yahoo,2026-12-17
+INDP,"Indaptus Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,153602583.0,51257182.0,0.0174,,yahoo,2026-12-17
 INDV,,Healthcare,Drug Manufacturers - Specialty & Generic,,,118035272.0,118035272.0,0.094799995,0.134,fred_seed,2000-01-01
-INEO,,Consumer Cyclical,Auto Parts,,,3354125.0,3354125.0,0.0004,-0.162,fred_seed,2000-01-01
+INEO,INNEOVA Holdings Limited,Consumer Cyclical,Auto Parts,Singapore,EQUITY,2554125.0,1723886.0,0.0047999998,-0.162,yahoo,2026-12-17
 INFA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 INFN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-INFQ,,Technology,Software - Infrastructure,,,226246945.0,226246945.0,4.4,0.251,fred_seed,2000-01-01
-INFU,,Healthcare,Medical Devices,,,20033488.0,20033488.0,0.0308,0.03,fred_seed,2000-01-01
-INFY,,Technology,Information Technology Services,,,4050660035.0,4050660035.0,0.0228,0.014,fred_seed,2000-01-01
-ING,,Financial Services,Banks - Diversified,,,2827410687.0,2827410687.0,0.0005,0.045,fred_seed,2000-01-01
-INGM,,Technology,Information Technology Services,,,229216995.0,229216995.0,0.2682,0.208,fred_seed,2000-01-01
-INGN,,Healthcare,Medical Devices,,,26002082.0,26002082.0,0.05,-0.024,fred_seed,2000-01-01
-INGR,,Consumer Defensive,Packaged Foods,,,62287538.0,62287538.0,0.0832,-0.013,fred_seed,2000-01-01
-INHD,,Basic Materials,Steel,,,3104581.0,3104581.0,0.0365,0.903,fred_seed,2000-01-01
-INIO,,Industrials,Specialty Industrial Machinery,,,750000000.0,750000000.0,0.1868,0.573,fred_seed,2000-01-01
-INKT,,Healthcare,Biotechnology,,,5133645.0,5133645.0,0.0185,,fred_seed,2000-01-01
-INLF,,Industrials,Specialty Industrial Machinery,,,527702.0,527702.0,0.6614,0.26,fred_seed,2000-01-01
-INLX,,Technology,Software - Application,,,4487324.0,4487324.0,0.0023,0.007,fred_seed,2000-01-01
+INFQ,"Infleqtion, Inc.",Technology,Software - Infrastructure,United States,EQUITY,226246945.0,197746617.0,,0.251,yahoo,2026-12-17
+INFU,"InfuSystem Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,20033488.0,18889776.0,0.0255,0.03,yahoo,2026-12-17
+INFY,Infosys Limited,Technology,Information Technology Services,India,EQUITY,4050660035.0,7776693087.0,0.0251,0.014,yahoo,2026-12-17
+ING,ING Groep N.V.,Financial Services,Banks - Diversified,Netherlands,EQUITY,2824860687.0,2843358756.0,0.0014,0.045,yahoo,2026-12-17
+INGM,Ingram Micro Holding Corporation,Technology,Information Technology Services,United States,EQUITY,229216995.0,89809392.0,0.2885,0.208,yahoo,2026-12-17
+INGN,"Inogen, Inc.",Healthcare,Medical Devices,United States,EQUITY,26002082.0,22590349.0,0.0498,-0.024,yahoo,2026-12-17
+INGR,Ingredion Incorporated,Consumer Defensive,Packaged Foods,United States,EQUITY,62287538.0,61839068.0,0.0855,-0.013,yahoo,2026-12-17
+INHD,Inno Holdings Inc.,Basic Materials,Steel,Hong Kong,EQUITY,3104581.0,2495451.0,0.0729,0.903,yahoo,2026-12-17
+INIO,Innio N.V.,Industrials,Specialty Industrial Machinery,Germany,EQUITY,750000000.0,414922500.0,0.2002,0.573,yahoo,2026-12-17
+INKT,"MiNK Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,5133645.0,2085903.0,0.0179,,yahoo,2026-12-17
+INLF,INLIF Limited,Industrials,Specialty Industrial Machinery,China,EQUITY,1306246.0,54752.0,0.148,0.26,yahoo,2026-12-17
+INLX,"Intellinetics, Inc.",Technology,Software - Application,United States,EQUITY,4487324.0,2945614.0,0.0034999999,0.007,yahoo,2026-12-17
 INM,,Healthcare,Drug Manufacturers - Specialty & Generic,,,549374.0,549374.0,0.0011999999,,fred_seed,2000-01-01
-INMB,,Healthcare,Biotechnology,,,30959079.0,30959079.0,0.091400005,,fred_seed,2000-01-01
-INMD,,Healthcare,Medical Devices,,,57544172.0,57544172.0,0.0548,-0.011,fred_seed,2000-01-01
-INN,,Real Estate,REIT - Hotel & Motel,,,135559161.0,135559161.0,0.0,0.048,fred_seed,2000-01-01
-INNV,,Healthcare,Medical Care Facilities,,,136456506.0,136456506.0,0.0466,0.121,fred_seed,2000-01-01
-INO,,Healthcare,Biotechnology,,,187306884.0,187306884.0,0.14729999,,fred_seed,2000-01-01
-INOD,,Technology,Information Technology Services,,,34412692.0,34412692.0,0.16440001,0.529,fred_seed,2000-01-01
-INR,,Energy,Oil & Gas E&P,,,106680907.0,106680907.0,0.1509,1.478,fred_seed,2000-01-01
-INSE,,Consumer Cyclical,Gambling,,,26366684.0,26366684.0,0.064899996,-0.288,fred_seed,2000-01-01
-INSG,,Technology,Communication Equipment,,,18486890.0,18486890.0,0.1545,-0.275,fred_seed,2000-01-01
+INMB,INmune Bio Inc.,Healthcare,Biotechnology,United States,EQUITY,30959079.0,27959763.0,0.0636,,yahoo,2026-12-17
+INMD,InMode Ltd.,Healthcare,Medical Devices,Israel,EQUITY,57544172.0,48019196.0,0.0545,-0.011,yahoo,2026-12-17
+INN,"Summit Hotel Properties, Inc.",Real Estate,REIT - Hotel & Motel,United States,EQUITY,135559161.0,100771374.0,0.0001,0.048,yahoo,2026-12-17
+INNV,InnovAge Holding Corp.,Healthcare,Medical Care Facilities,United States,EQUITY,136456506.0,34411602.0,0.033299997,0.121,yahoo,2026-12-17
+INO,"Inovio Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,187306884.0,163584467.0,0.1367,,yahoo,2026-12-17
+INOD,Innodata Inc.,Technology,Information Technology Services,United States,EQUITY,34412692.0,33105010.0,0.1495,0.529,yahoo,2026-12-17
+INR,"Infinity Natural Resources, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,63422258.0,20164547.0,0.14840001,1.478,yahoo,2026-12-17
+INSE,"Inspired Entertainment, Inc.",Consumer Cyclical,Gambling,United States,EQUITY,26366684.0,24579814.0,0.0727,-0.288,yahoo,2026-12-17
+INSG,Inseego Corp.,Technology,Communication Equipment,United States,EQUITY,18486890.0,14193310.0,0.15359999,-0.275,yahoo,2026-12-17
 INSI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-INSM,,Healthcare,Biotechnology,,,219750747.0,219750747.0,0.0747,2.684,fred_seed,2000-01-01
-INSP,,Healthcare,Medical Devices,,,28966119.0,28966119.0,0.17950001,-0.079,fred_seed,2000-01-01
-INSW,,Energy,Oil & Gas Midstream,,,51155347.0,51155347.0,0.0926,1.472,fred_seed,2000-01-01
-INTA,,Technology,Software - Application,,,76651377.0,76651377.0,0.0398,0.16,fred_seed,2000-01-01
-INTC,,Technology,Semiconductors,,,5315000000.0,5315000000.0,0.032,0.209,fred_seed,2000-01-01
-INTG,,Consumer Cyclical,Lodging,,,2148812.0,2148812.0,0.0805,-0.069,fred_seed,2000-01-01
-INTJ,,Industrials,Consulting Services,,,2137498.0,2137498.0,0.0064999997,0.89,fred_seed,2000-01-01
-INTR,,Financial Services,Banks - Regional,,,441543223.0,441543223.0,0.0631,0.2,fred_seed,2000-01-01
-INTS,,Healthcare,Biotechnology,,,3301175.0,3301175.0,0.0194,,fred_seed,2000-01-01
-INTT,,Technology,Semiconductor Equipment & Materials,,,12836167.0,12836167.0,0.0233,0.337,fred_seed,2000-01-01
-INTU,,Technology,Software - Application,,,263469358.0,263469358.0,0.0365,0.121,fred_seed,2000-01-01
-INTZ,,Technology,Software - Infrastructure,,,27599425.0,27599425.0,0.0161,0.363,fred_seed,2000-01-01
-INUV,,Technology,Software - Application,,,17862771.0,17862771.0,0.0143,-0.699,fred_seed,2000-01-01
+INSM,Insmed Incorporated,Healthcare,Biotechnology,United States,EQUITY,219750747.0,218044283.0,0.0594,2.684,yahoo,2026-12-17
+INSP,"Inspire Medical Systems, Inc.",Healthcare,Medical Devices,United States,EQUITY,28966119.0,28587821.0,0.19489999,-0.079,yahoo,2026-12-17
+INSW,"International Seaways, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,51155347.0,43760330.0,0.0941,1.472,yahoo,2026-12-17
+INTA,"Intapp, Inc.",Technology,Software - Application,United States,EQUITY,76651377.0,50898814.0,0.0397,0.16,yahoo,2026-12-17
+INTC,Intel Corporation,Technology,Semiconductors,United States,EQUITY,5315000000.0,4872419950.0,0.0337,0.209,yahoo,2026-12-17
+INTG,The InterGroup Corporation,Consumer Cyclical,Lodging,United States,EQUITY,2148812.0,605170.0,0.0789,-0.069,yahoo,2026-12-17
+INTJ,Intelligent Group Limited,Industrials,Consulting Services,Hong Kong,EQUITY,1462498.0,1087281.0,0.006,0.89,yahoo,2026-12-17
+INTR,"Inter & Co, Inc.",Financial Services,Banks - Regional,Brazil,EQUITY,325822548.0,246239825.0,0.0587,0.2,yahoo,2026-12-17
+INTS,"Intensity Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,3301175.0,3075243.0,0.0086,,yahoo,2026-12-17
+INTT,InTest Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,12836167.0,11789396.0,0.0242,0.337,yahoo,2026-12-17
+INTU,Intuit Inc.,Technology,Software - Application,United States,EQUITY,263469358.0,257705042.0,0.0309,0.121,yahoo,2026-12-17
+INTZ,Intrusion Inc.,Technology,Software - Infrastructure,United States,EQUITY,27599425.0,23029236.0,0.010199999,0.363,yahoo,2026-12-17
+INUV,"Inuvo, Inc.",Technology,Software - Application,United States,EQUITY,17862771.0,13862225.0,0.0155,-0.699,yahoo,2026-12-17
 INV,,Financial Services,Asset Management,,,104700186.0,104700186.0,0.1583,1.773,fred_seed,2000-01-01
-INVA,,Healthcare,Biotechnology,,,71081477.0,71081477.0,0.1408,-0.016,fred_seed,2000-01-01
-INVE,,Industrials,Building Products & Equipment,,,23859585.0,23859585.0,0.0093,-0.384,fred_seed,2000-01-01
-INVH,,Real Estate,REIT - Residential,,,576154556.0,576154556.0,0.040799998,0.013,fred_seed,2000-01-01
-INVX,,Energy,Oil & Gas Equipment & Services,,,70107908.0,70107908.0,0.0746,0.104,fred_seed,2000-01-01
-INVZ,,Consumer Cyclical,Auto Parts,,,14977310.0,14977310.0,0.0656,-0.208,fred_seed,2000-01-01
+INVA,"Innoviva, Inc.",Healthcare,Biotechnology,United States,EQUITY,71081477.0,66859948.0,0.141,-0.016,yahoo,2026-12-17
+INVE,"INVE Technologies, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,23859585.0,17906619.0,0.0156,-0.384,yahoo,2026-12-17
+INVH,Invitation Homes Inc.,Real Estate,REIT - Residential,United States,EQUITY,576154556.0,522186159.0,0.0423,0.013,yahoo,2026-12-17
+INVX,"Innovex International, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,70107908.0,51349135.0,0.0733,0.104,yahoo,2026-12-17
+INVZ,Innoviz Technologies Ltd.,Consumer Cyclical,Auto Parts,Israel,EQUITY,15002491.0,14508245.0,0.0704,-0.208,yahoo,2026-12-17
 INVZW,,n/a,n/a,,,,,,1.103,fred_seed,2000-01-01
 INZY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IOBT,,n/a,n/a,,,71948842.0,71948842.0,,,fred_seed,2000-01-01
-IOND,,Financial Services,Capital Markets,,,44996175.0,44996175.0,3.69,0.321,fred_seed,2000-01-01
-IONQ,,Technology,Computer Hardware,,,462881896.0,462881896.0,0.1145,3.36,fred_seed,2000-01-01
-IONR,,Basic Materials,Other Industrial Metals & Mining,,,77250000.0,77250000.0,0.0019,,fred_seed,2000-01-01
-IONS,,Healthcare,Biotechnology,,,166545100.0,166545100.0,0.1697,0.549,fred_seed,2000-01-01
-IOR,,Financial Services,Mortgage Finance,,,4066178.0,4066178.0,0.0068,,fred_seed,2000-01-01
-IOSP,,Basic Materials,Specialty Chemicals,,,24631595.0,24631595.0,0.0208,0.072,fred_seed,2000-01-01
-IOT,,Technology,Software - Infrastructure,,,585605209.0,585605209.0,0.0938,0.301,fred_seed,2000-01-01
-IOTR,,Communication Services,Telecom Services,,,4863874.0,4863874.0,0.0056,0.41,fred_seed,2000-01-01
-IOVA,,Healthcare,Biotechnology,,,462655151.0,462655151.0,0.1434,0.801,fred_seed,2000-01-01
-IP,,Consumer Cyclical,Packaging & Containers,,,529602540.0,529602540.0,0.1676,-0.004,fred_seed,2000-01-01
+IOND,Ionic Digital Inc.,Financial Services,Capital Markets,United States,EQUITY,44996175.0,30493008.0,,0.321,yahoo,2026-12-17
+IONQ,"IonQ, Inc.",Technology,Computer Hardware,United States,EQUITY,462881896.0,429504606.0,0.1285,3.36,yahoo,2026-12-17
+IONR,ioneer Ltd,Basic Materials,Other Industrial Metals & Mining,Australia,EQUITY,77250000.0,61592605.0,0.0021,,yahoo,2026-12-17
+IONS,"Ionis Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,166545100.0,165184427.0,0.1866,0.549,yahoo,2026-12-17
+IOR,"Income Opportunity Realty Investors, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,4066178.0,65425.0,0.006,,yahoo,2026-12-17
+IOSP,Innospec Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,24631595.0,24337986.0,0.0242,0.072,yahoo,2026-12-17
+IOT,Samsara Inc.,Technology,Software - Infrastructure,United States,EQUITY,383177586.0,372257472.0,0.0932,0.301,yahoo,2026-12-17
+IOTR,iOThree Limited,Communication Services,Telecom Services,Singapore,EQUITY,3032199.0,644074.0,0.0038,0.41,yahoo,2026-12-17
+IOVA,"Iovance Biotherapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,462655151.0,403916453.0,0.1488,0.801,yahoo,2026-12-17
+IP,International Paper Company,Consumer Cyclical,Packaging & Containers,United States,EQUITY,529602540.0,528167317.0,0.1709,-0.004,yahoo,2026-12-17
 IPA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPAR,,Consumer Defensive,Household & Personal Products,,,32027581.0,32027581.0,0.1016,-0.0,fred_seed,2000-01-01
+IPAR,"Interparfums, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,32027581.0,18051705.0,0.0937,-0.0,yahoo,2026-12-17
 IPCX,,n/a,n/a,,,34473333.0,34473333.0,,,fred_seed,2000-01-01
 IPCXR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPCXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPDN,,Industrials,Staffing & Employment Services,,,1384303.0,1384303.0,0.1191,-0.481,fred_seed,2000-01-01
+IPDN,"Professional Diversity Network, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,1630015.0,1285921.0,0.0462,-0.481,yahoo,2026-12-17
 IPEX,,n/a,n/a,,,11909375.0,11909375.0,,,fred_seed,2000-01-01
 IPEXR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPEXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -4031,69 +4031,69 @@ IPFX,,Financial Services,Shell Companies,,,33733333.0,33733333.0,0.5,,fred_seed,
 IPFXU,,Financial Services,Shell Companies,,,,,0.75,,fred_seed,2000-01-01
 IPFXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPG,,n/a,n/a,,,366266390.0,366266390.0,,,fred_seed,2000-01-01
-IPGP,,Technology,Semiconductor Equipment & Materials,,,42508140.0,42508140.0,0.2339,0.146,fred_seed,2000-01-01
-IPHA,,Healthcare,Biotechnology,,,111700347.0,111700347.0,0.0008,0.165,fred_seed,2000-01-01
-IPHX,,Financial Services,Shell Companies,,,38333333.0,38333333.0,0.01,,fred_seed,2000-01-01
+IPGP,IPG Photonics Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,42508140.0,27839431.0,0.2529,0.146,yahoo,2026-12-17
+IPHA,Innate Pharma S.A.,Healthcare,Biotechnology,France,EQUITY,111700347.0,68867239.0,0.0005,0.165,yahoo,2026-12-17
+IPHX,Inflection Point Acquisition Corp. VIII,Financial Services,Shell Companies,United States,EQUITY,28750000.0,38333333.0,0.0,,yahoo,2026-12-17
 IPHXU,,Financial Services,Shell Companies,,,,,5.13,,fred_seed,2000-01-01
 IPHXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPI,,Basic Materials,Agricultural Inputs,,,13364469.0,13364469.0,0.035,-0.013,fred_seed,2000-01-01
-IPM,,Technology,Software - Application,,,13035729.0,13035729.0,0.0043,0.755,fred_seed,2000-01-01
+IPI,"Intrepid Potash, Inc.",Basic Materials,Agricultural Inputs,United States,EQUITY,13364469.0,10544695.0,0.0385,-0.013,yahoo,2026-12-17
+IPM,Intelligent Protection Management Corp.,Technology,Software - Application,United States,EQUITY,9035729.0,5548873.0,0.0045,0.755,yahoo,2026-12-17
 IPOD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPODU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPODW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPSC,,Healthcare,Biotechnology,,,181597002.0,181597002.0,0.18370001,,fred_seed,2000-01-01
-IPST,,Financial Services,Capital Markets,,,995933.0,995933.0,0.0425,-0.428,fred_seed,2000-01-01
-IPVV,,Financial Services,Shell Companies,,,25696250.0,25696250.0,0.02,,fred_seed,2000-01-01
+IPSC,"Century Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,181597002.0,101736088.0,0.1822,,yahoo,2026-12-17
+IPST,"IP Strategy Holdings, Inc.",Financial Services,Capital Markets,United States,EQUITY,995933.0,972439.0,0.0321,-0.428,yahoo,2026-12-17
+IPVV,"InterPrivate Investment Partners V, Inc.",Financial Services,Shell Companies,United States,EQUITY,20665000.0,16682776.0,0.0,,yahoo,2026-12-17
 IPVVU,,Financial Services,Shell Companies,,,,,0.64,,fred_seed,2000-01-01
 IPVVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPW,,Consumer Cyclical,Internet Retail,,,802325.0,802325.0,0.0996,-0.676,fred_seed,2000-01-01
-IPWR,,Technology,Semiconductors,,,16565048.0,16565048.0,0.0199,-0.714,fred_seed,2000-01-01
-IPX,,Basic Materials,Other Industrial Metals & Mining,,,36224016.0,36224016.0,0.051999997,,fred_seed,2000-01-01
+IPW,iPower Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,802325.0,801771.0,0.1038,-0.676,yahoo,2026-12-17
+IPWR,Ideal Power Inc.,Technology,Semiconductors,United States,EQUITY,16565048.0,14411426.0,0.0187,-0.714,yahoo,2026-12-17
+IPX,IperionX Limited,Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,36224016.0,28331890.0,0.0494,,yahoo,2026-12-17
 IPXG,,Financial Services,Shell Companies,,,31331667.0,31331667.0,0.0027,,fred_seed,2000-01-01
 IPXGU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 IPXGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPXX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPXXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IQ,,Communication Services,Entertainment,,,965024735.0,965024735.0,0.1321,-0.101,fred_seed,2000-01-01
-IQI,,Financial Services,Asset Management,,,52908378.0,52908378.0,0.0034999999,-0.042,fred_seed,2000-01-01
-IQMX,,Technology,Computer Hardware,,,189496218.0,189496218.0,4.85,0.507,fred_seed,2000-01-01
+IQ,"iQIYI, Inc.",Communication Services,Entertainment,China,EQUITY,530582267.0,500821932.0,0.13949999,-0.101,yahoo,2026-12-17
+IQI,Invesco Quality Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,52908378.0,52908378.0,0.0007,-0.042,yahoo,2026-12-17
+IQMX,IQM Quantum Computers Oyj,Technology,Computer Hardware,Finland,EQUITY,200567413.0,124531230.0,,0.507,yahoo,2026-12-17
 IQMXW,,n/a,n/a,,,,,,0.507,fred_seed,2000-01-01
-IQST,,Communication Services,Telecom Services,,,11185234.0,11185234.0,0.0424,0.031,fred_seed,2000-01-01
-IQV,,Healthcare,Diagnostics & Research,,,164800000.0,164800000.0,0.0222,0.08,fred_seed,2000-01-01
-IR,,Industrials,Specialty Industrial Machinery,,,384019778.0,384019778.0,0.0442,0.056,fred_seed,2000-01-01
-IRAB,,Financial Services,Shell Companies,,,22904667.0,22904667.0,0.01,,fred_seed,2000-01-01
+IQST,iQSTEL Inc.,Communication Services,Telecom Services,United States,EQUITY,11185234.0,11139151.0,0.0372,0.031,yahoo,2026-12-17
+IQV,IQVIA Holdings Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,164800000.0,156444640.0,0.0218,0.08,yahoo,2026-12-17
+IR,Ingersoll Rand Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,384019778.0,382902280.0,0.045900002,0.056,yahoo,2026-12-17
+IRAB,Iris Acquisition Corp II,Financial Services,Shell Companies,United Arab Emirates,EQUITY,17288000.0,14688076.0,0.0,,yahoo,2026-12-17
 IRBT,,n/a,n/a,,,31826203.0,31826203.0,,,fred_seed,2000-01-01
-IRD,,Healthcare,Biotechnology,,,96654336.0,96654336.0,0.1167,-0.631,fred_seed,2000-01-01
-IRDM,,Communication Services,Telecom Services,,,105981552.0,105981552.0,0.0343,0.083,fred_seed,2000-01-01
-IREN,,Financial Services,Capital Markets,,,424357381.0,424357381.0,0.2827,-0.05,fred_seed,2000-01-01
-IRHO,,Financial Services,Shell Companies,,,29320000.0,29320000.0,0.0001,,fred_seed,2000-01-01
+IRD,"Opus Genetics, Inc.",Healthcare,Biotechnology,United States,EQUITY,96654336.0,63516397.0,0.1285,-0.631,yahoo,2026-12-17
+IRDM,Iridium Communications Inc.,Communication Services,Telecom Services,United States,EQUITY,105981552.0,94036242.0,0.0291,0.083,yahoo,2026-12-17
+IREN,IREN Limited,Financial Services,Capital Markets,Australia,EQUITY,424357381.0,408125711.0,0.3168,-0.05,yahoo,2026-12-17
+IRHO,Iron Horse Acquisitions Corp. II,Financial Services,Shell Companies,United States,EQUITY,29320000.0,16425064.0,0.0,,yahoo,2026-12-17
 IRHOR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IRHOU,,Financial Services,Shell Companies,,,,,7.13,,fred_seed,2000-01-01
-IRIX,,Healthcare,Medical Devices,,,17807470.0,17807470.0,0.0031,-0.186,fred_seed,2000-01-01
-IRLA,,Healthcare,Biotechnology,,,10841470.0,10841470.0,0.0155,,fred_seed,2000-01-01
-IRM,,Real Estate,REIT - Specialty,,,297833786.0,297833786.0,0.0324,0.135,fred_seed,2000-01-01
-IRMD,,Healthcare,Medical Devices,,,12788153.0,12788153.0,0.0769,0.142,fred_seed,2000-01-01
+IRIX,IRIDEX Corporation,Healthcare,Medical Devices,United States,EQUITY,17807470.0,10258705.0,0.0064999997,-0.186,yahoo,2026-12-17
+IRLA,IRulya Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,10841470.0,8660383.0,0.0387,,yahoo,2026-12-17
+IRM,Iron Mountain Incorporated,Real Estate,REIT - Specialty,United States,EQUITY,297833786.0,294968625.0,0.0306,0.135,yahoo,2026-12-17
+IRMD,IRADIMED CORPORATION,Healthcare,Medical Devices,United States,EQUITY,12788153.0,8515375.0,0.0731,0.142,yahoo,2026-12-17
 IROH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IROHU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IROHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IRON,,Healthcare,Biotechnology,,,45540842.0,45540842.0,0.1663,,fred_seed,2000-01-01
+IRON,"Disc Medicine, Inc.",Healthcare,Biotechnology,United States,EQUITY,45540842.0,40165656.0,0.1681,,yahoo,2026-12-17
 IROQ,,n/a,n/a,,,3351527.0,3351527.0,,,fred_seed,2000-01-01
-IRS,,Real Estate,Real Estate Services,,,84599499.0,84599499.0,0.021,0.103,fred_seed,2000-01-01
-IRT,,Real Estate,REIT - Residential,,,235869729.0,235869729.0,0.1195,-0.031,fred_seed,2000-01-01
-IRTC,,Healthcare,Medical Devices,,,33618146.0,33618146.0,0.075100005,0.149,fred_seed,2000-01-01
-IRWD,,Healthcare,Drug Manufacturers - Specialty & Generic,,,165550760.0,165550760.0,0.095,0.09,fred_seed,2000-01-01
-ISBA,,Financial Services,Banks - Regional,,,8624378.0,8624378.0,0.03,0.179,fred_seed,2000-01-01
-ISD,,Financial Services,Asset Management,,,33344037.0,33344037.0,0.08,,fred_seed,2000-01-01
+IRS,IRSA Inversiones y Representaciones Sociedad Anónima,Real Estate,Real Estate Services,Argentina,EQUITY,84599499.0,21885518.0,0.024400001,0.103,yahoo,2026-12-17
+IRT,"Independence Realty Trust, Inc.",Real Estate,REIT - Residential,United States,EQUITY,235869729.0,233766368.0,0.1272,-0.031,yahoo,2026-12-17
+IRTC,"iRhythm Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,33618146.0,30003859.0,0.097399995,0.149,yahoo,2026-12-17
+IRWD,"Ironwood Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,165550760.0,136034715.0,0.112799995,0.09,yahoo,2026-12-17
+ISBA,Isabella Bank Corporation,Financial Services,Banks - Regional,United States,EQUITY,8624378.0,7126566.0,0.028499998,0.179,yahoo,2026-12-17
+ISD,"PGIM High Yield Bond Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,33344037.0,33344037.0,,,yahoo,2026-12-17
 ISDR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ISNR,,Financial Services,Shell Companies,,,22600000.0,22600000.0,0.01,,fred_seed,2000-01-01
+ISNR,Snow Rothschild Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,22600000.0,22600000.0,,,yahoo,2026-12-17
 ISNRU,,Financial Services,Shell Companies,,,,,10.93,,fred_seed,2000-01-01
 ISNRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ISOU,,Energy,Uranium,,,65665669.0,65665669.0,33.67,,fred_seed,2000-01-01
-ISPC,,Healthcare,Diagnostics & Research,,,964836.0,964836.0,0.0468,1.289,fred_seed,2000-01-01
+ISOU,IsoEnergy Ltd.,Energy,Uranium,Canada,EQUITY,65665669.0,42612942.0,,,yahoo,2026-12-17
+ISPC,iSpecimen Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,1204907.0,964836.0,0.0152,1.289,yahoo,2026-12-17
 ISPO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ISPOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ISPR,,Consumer Defensive,Tobacco,,,57766035.0,57766035.0,0.0294,-0.093,fred_seed,2000-01-01
-ISRG,,Healthcare,Medical Instruments & Supplies,,,346643718.0,346643718.0,0.020299999,0.217,fred_seed,2000-01-01
+ISPR,Ispire Technology Inc.,Consumer Defensive,Tobacco,United States,EQUITY,57766035.0,20071511.0,0.0305,-0.093,yahoo,2026-12-17
+ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,346643718.0,344619319.0,0.021300001,0.217,yahoo,2026-12-17
 ISRL,,n/a,n/a,,,6352100.0,6352100.0,,,fred_seed,2000-01-01
 ISRLU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ISSC,,Industrials,Aerospace & Defense,,,17899173.0,17899173.0,0.0417,0.107,fred_seed,2000-01-01
