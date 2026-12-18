@@ -1,36 +1,36 @@
 {
-  "generated_utc": "2026-12-17T22:52:45Z",
+  "generated_utc": "2026-12-18T13:09:33Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
     "^NYA": {
       "date": "2026-12-17",
       "close": 23028.5703,
-      "volume": 0,
-      "vol_status": "missing"
+      "volume": 5906370000,
+      "vol_status": "ok"
     },
     "^GSPC": {
       "date": "2026-12-17",
       "close": 7196.6001,
-      "volume": 3752076000,
-      "vol_status": "unsettled"
+      "volume": 5906370000,
+      "vol_status": "ok"
     },
     "^IXIC": {
       "date": "2026-12-17",
-      "close": 24420.1758,
-      "volume": 8404252000,
+      "close": 24420.1797,
+      "volume": 9652440000,
       "vol_status": "ok"
     },
     "SPY": {
       "date": "2026-12-17",
       "close": 719.14,
-      "volume": 74581650,
+      "volume": 75666100,
       "vol_status": "ok"
     },
     "QQQ": {
       "date": "2026-12-17",
       "close": 667.39,
-      "volume": 58032734,
+      "volume": 59438000,
       "vol_status": "ok"
     },
     "^VIX": {
@@ -41,8 +41,8 @@
     },
     "^RUT": {
       "date": "2026-12-17",
-      "close": 2667.8628,
-      "volume": 0,
+      "close": 2667.8601,
+      "volume": 5906370000,
       "vol_status": "unreliable"
     }
   },
@@ -61,9 +61,9 @@
       "last_date": "2026-12-17",
       "today": "no",
       "pct_change": 3.191,
-      "vol_symbol": "^GSPC",
-      "vol_status": "provisional",
-      "vol_vs_prev_pct": -38.26,
+      "vol_symbol": "^NYA",
+      "vol_status": "final",
+      "vol_vs_prev_pct": -2.81,
       "dd_last25_raw": 10,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
@@ -73,8 +73,8 @@
       "today": "no",
       "pct_change": 4.144,
       "vol_symbol": "^IXIC",
-      "vol_status": "provisional",
-      "vol_vs_prev_pct": -13.72,
+      "vol_status": "final",
+      "vol_vs_prev_pct": -0.91,
       "dd_last25_raw": 8,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
@@ -83,16 +83,16 @@
   "ticker_info": {
     "rows": 8581,
     "refreshed_this_run": 200,
-    "never_refreshed_from_yahoo": 5581
+    "never_refreshed_from_yahoo": 5381
   },
   "session_date": "2026-12-17",
-  "universe": 5870,
-  "fetched": 5856,
+  "universe": 5865,
+  "fetched": 5853,
   "fetch_failed": 0,
-  "priced_on_session": 5740,
-  "coverage_pct": 97.8,
-  "rs_rows": 5661,
-  "rs_rows_on_session": 5570,
+  "priced_on_session": 5852,
+  "coverage_pct": 99.8,
+  "rs_rows": 5652,
+  "rs_rows_on_session": 5652,
   "groups": {
     "ranked_industries": 91,
     "baskets": 7,
@@ -117,5 +117,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 612
+  "runtime_s": 653
 }

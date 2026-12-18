@@ -4385,311 +4385,311 @@ KTCC,Key Tronic Corporation,Technology,Computer Hardware,United States,EQUITY,11
 KTF,,Financial Services,Asset Management,,,39172838.0,39172838.0,0.85,-0.028,fred_seed,2000-01-01
 KTH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KTOS,,Industrials,Aerospace & Defense,,,188273508.0,188273508.0,0.057800002,0.357,fred_seed,2000-01-01
-KTTA,,Healthcare,Biotechnology,,,36752548.0,36752548.0,0.0064999997,,fred_seed,2000-01-01
+KTOS,"Kratos Defense & Security Solutions, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,188273508.0,185905027.0,0.061300002,0.357,yahoo,2026-12-18
+KTTA,Pasithea Therapeutics Corp.,Healthcare,Biotechnology,United States,EQUITY,36752548.0,21108091.0,0.0337,,yahoo,2026-12-18
 KTTAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KTWO,,Financial Services,Shell Companies,,,20041161.0,20041161.0,0.01,,fred_seed,2000-01-01
+KTWO,K2 Capital Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,14126875.0,12489050.0,0.0,,yahoo,2026-12-18
 KTWOR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KTWOU,,Financial Services,Shell Companies,,,,,4.48,,fred_seed,2000-01-01
 KUKE,,n/a,n/a,,,94256908.0,94256908.0,,,fred_seed,2000-01-01
-KULR,,Technology,Electronic Components,,,46280543.0,46280543.0,0.17930001,1.973,fred_seed,2000-01-01
-KURA,,Healthcare,Biotechnology,,,91878694.0,91878694.0,0.147,0.101,fred_seed,2000-01-01
-KUST,,Communication Services,Entertainment,,,650967.0,650967.0,0.15020001,0.567,fred_seed,2000-01-01
+KULR,"KULR Technology Group, Inc.",Technology,Electronic Components,United States,EQUITY,46280543.0,42936311.0,0.21200001,1.973,yahoo,2026-12-18
+KURA,"Kura Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,92942006.0,75560119.0,0.154,0.101,yahoo,2026-12-18
+KUST,"Kustom Entertainment, Inc.",Communication Services,Entertainment,United States,EQUITY,650967.0,625618.0,0.1475,0.567,yahoo,2026-12-18
 KVAC,,n/a,n/a,,,5506521.0,5506521.0,,,fred_seed,2000-01-01
 KVACU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KVACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KVHI,,Communication Services,Telecom Services,,,18173249.0,18173249.0,0.059899997,0.351,fred_seed,2000-01-01
+KVHI,"KVH Industries, Inc.",Communication Services,Telecom Services,United States,EQUITY,18173249.0,11563093.0,0.059299998,0.351,yahoo,2026-12-18
 KVUE,,Consumer Defensive,Household & Personal Products,,,1921768446.0,1921768446.0,0.0336,0.032,fred_seed,2000-01-01
-KVYO,,Technology,Software - Application,,,281562378.0,281562378.0,0.1333,0.246,fred_seed,2000-01-01
+KVYO,"Klaviyo, Inc.",Technology,Software - Application,United States,EQUITY,130150680.0,128564197.0,0.121400006,0.246,yahoo,2026-12-18
 KW,,n/a,n/a,,,139303275.0,139303275.0,,,fred_seed,2000-01-01
 KWE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KWESW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KWM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KWMWW,,n/a,n/a,,,,,,1079.59,fred_seed,2000-01-01
-KWR,,Basic Materials,Specialty Chemicals,,,17191961.0,17191961.0,0.1462,0.103,fred_seed,2000-01-01
-KWY,,Financial Services,Asset Management,,,28931000.0,28931000.0,0.0776,0.021,fred_seed,2000-01-01
-KXIN,,Consumer Cyclical,Auto & Truck Dealerships,,,45278552.0,45278552.0,0.024400001,6.021,fred_seed,2000-01-01
-KYIV,,Communication Services,Telecom Services,,,230883624.0,230883624.0,0.0538,0.175,fred_seed,2000-01-01
+KWR,Quaker Chemical Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,17191961.0,13374658.0,0.1588,0.103,yahoo,2026-12-18
+KWY,Kingsway Corporation,Financial Services,Asset Management,United States,EQUITY,28931000.0,14105598.0,0.0777,0.021,yahoo,2026-12-18
+KXIN,Kaixin Holdings,Consumer Cyclical,Auto & Truck Dealerships,China,EQUITY,42133884.0,42133957.0,0.0146,6.021,yahoo,2026-12-18
+KYIV,Kyivstar Group Ltd.,Communication Services,Telecom Services,United Arab Emirates,EQUITY,230883624.0,36342304.0,0.052199997,0.175,yahoo,2026-12-18
 KYIVW,,n/a,n/a,,,,,,0.175,fred_seed,2000-01-01
-KYMR,,Healthcare,Biotechnology,,,98755097.0,98755097.0,0.1145,,fred_seed,2000-01-01
-KYN,,Financial Services,Asset Management,,,169126038.0,169126038.0,0.001,,fred_seed,2000-01-01
-KYNB,,Healthcare,Biotechnology,,,4049985.0,4049985.0,0.012,0.638,fred_seed,2000-01-01
-KYTX,,Healthcare,Biotechnology,,,63221970.0,63221970.0,0.18129998,,fred_seed,2000-01-01
-KZIA,,Healthcare,Biotechnology,,,11426899.0,11426899.0,0.0939,-0.584,fred_seed,2000-01-01
+KYMR,"Kymera Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,98755097.0,66973007.0,0.0917,,yahoo,2026-12-18
+KYN,"Kayne Anderson Energy Infrastructure Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,169126038.0,169126038.0,0.0008,,yahoo,2026-12-18
+KYNB,"Kyntra Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,4049985.0,3551553.0,0.028299998,0.638,yahoo,2026-12-18
+KYTX,"Kyverna Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,63221970.0,38089972.0,0.1901,,yahoo,2026-12-18
+KZIA,Kazia Therapeutics Limited,Healthcare,Biotechnology,Australia,EQUITY,15491564.0,12174820.0,0.100600004,-0.584,yahoo,2026-12-18
 KZR,,n/a,n/a,,,7387701.0,7387701.0,,,fred_seed,2000-01-01
-L,,Financial Services,Insurance - Property & Casualty,,,202225230.0,202225230.0,0.0241,0.019,fred_seed,2000-01-01
+L,Loews Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,202225230.0,162479883.0,0.025799999,0.019,yahoo,2026-12-18
 LAAC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LAB,,Healthcare,Medical Devices,,,11300000.0,11300000.0,0.0085,-0.009,fred_seed,2000-01-01
-LABT,,Healthcare,Biotechnology,,,511433.0,511433.0,0.0188,,fred_seed,2000-01-01
-LAC,,Basic Materials,Other Industrial Metals & Mining,,,377334749.0,377334749.0,0.1361,,fred_seed,2000-01-01
-LAD,,Consumer Cyclical,Auto & Truck Dealerships,,,21620296.0,21620296.0,0.1225,0.028,fred_seed,2000-01-01
-LADR,,Real Estate,REIT - Mortgage,,,125992003.0,125992003.0,0.0541,0.964,fred_seed,2000-01-01
-LAES,,Technology,Semiconductors,,,226060616.0,226060616.0,0.0448,1.311,fred_seed,2000-01-01
-LAFA,,Financial Services,Shell Companies,,,15713333.0,15713333.0,0.01,,fred_seed,2000-01-01
+LABT,"Lakewood-Amedex Biotherapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,512000.0,457493.0,0.0214,,yahoo,2026-12-18
+LAC,Lithium Americas Corp.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,377334749.0,360418832.0,0.1466,,yahoo,2026-12-18
+LAD,"Lithia Motors, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,21620296.0,18841872.0,0.1289,0.028,yahoo,2026-12-18
+LADR,Ladder Capital Corp,Real Estate,REIT - Mortgage,United States,EQUITY,125992003.0,109776832.0,0.0651,0.964,yahoo,2026-12-18
+LAES,SEALSQ Corp,Technology,Semiconductors,Switzerland,EQUITY,250560816.0,214942496.0,0.0466,1.311,yahoo,2026-12-18
+LAFA,LaFayette Acquisition Corp.,Financial Services,Shell Companies,France,EQUITY,15713333.0,8276998.0,0.0,,yahoo,2026-12-18
 LAFAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LAFAU,,Financial Services,Shell Companies,,,13683333.0,13683333.0,1.5,,fred_seed,2000-01-01
-LAKE,,Consumer Cyclical,Apparel Manufacturing,,,9931346.0,9931346.0,0.1461,-0.045,fred_seed,2000-01-01
-LAMR,,Real Estate,REIT - Specialty,,,101580346.0,101580346.0,0.0753,0.066,fred_seed,2000-01-01
+LAKE,"Lakeland Industries, Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,9931999.0,8570620.0,0.14729999,0.017,yahoo,2026-12-18
+LAMR,Lamar Advertising Company,Real Estate,REIT - Specialty,United States,EQUITY,87160261.0,86389005.0,0.0689,0.066,yahoo,2026-12-18
 LANC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LAND,,Real Estate,REIT - Specialty,,,43292846.0,43292846.0,0.082200006,0.759,fred_seed,2000-01-01
+LAND,Gladstone Land Corporation,Real Estate,REIT - Specialty,United States,EQUITY,43292846.0,41684517.0,0.0937,0.759,yahoo,2026-12-18
 LANDM,,n/a,n/a,,,16453846.0,16453846.0,,,fred_seed,2000-01-01
 LANDO,,Real Estate,REIT - Specialty,,,,,0.43,0.759,fred_seed,2000-01-01
 LANDP,,Real Estate,REIT - Specialty,,,,,0.12,0.759,fred_seed,2000-01-01
-LANV,,Consumer Cyclical,Luxury Goods,,,139775805.0,139775805.0,0.0031,-0.129,fred_seed,2000-01-01
-LAR,,Basic Materials,Other Industrial Metals & Mining,,,164200000.0,164200000.0,0.0477,,fred_seed,2000-01-01
-LARK,,Financial Services,Banks - Regional,,,6409010.0,6409010.0,0.0150999995,0.1,fred_seed,2000-01-01
-LASE,,Industrials,Specialty Industrial Machinery,,,60679288.0,60679288.0,0.113000005,0.246,fred_seed,2000-01-01
-LASR,,Technology,Semiconductors,,,58234103.0,58234103.0,0.0375,0.105,fred_seed,2000-01-01
-LATA,,Financial Services,Shell Companies,,,23000000.0,23000000.0,0.0,,fred_seed,2000-01-01
+LANV,Lanvin Group Holdings Limited,Consumer Cyclical,Luxury Goods,China,EQUITY,116944667.0,26147733.0,0.0028,-0.129,yahoo,2026-12-18
+LAR,Lithium Argentina AG,Basic Materials,Other Industrial Metals & Mining,Switzerland,EQUITY,164200000.0,137292546.0,0.0551,,yahoo,2026-12-18
+LARK,"Landmark Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,6409010.0,5265322.0,0.0137,0.1,yahoo,2026-12-18
+LASE,LASE Corp.,Industrials,Specialty Industrial Machinery,United States,EQUITY,60679288.0,52863796.0,0.103199996,0.246,yahoo,2026-12-18
+LASR,"nLIGHT, Inc.",Technology,Semiconductors,United States,EQUITY,58234103.0,57134643.0,0.037100002,0.105,yahoo,2026-12-18
+LATA,Galata Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,17250000.0,15899900.0,0.0,,yahoo,2026-12-18
 LATAU,,Financial Services,Shell Companies,,,,,14.39,,fred_seed,2000-01-01
 LATAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LATG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LATGU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LAUR,,Consumer Defensive,Education & Training Services,,,135745894.0,135745894.0,0.0367,0.212,fred_seed,2000-01-01
-LAW,,Technology,Software - Application,,,65688129.0,65688129.0,0.0494,0.108,fred_seed,2000-01-01
-LAWR,,Industrials,Consulting Services,,,45960000.0,45960000.0,0.0229,0.112,fred_seed,2000-01-01
-LAZ,,Financial Services,Capital Markets,,,107314096.0,107314096.0,0.0855,0.091,fred_seed,2000-01-01
+LAUR,"Laureate Education, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,135745894.0,116093961.0,0.0352,0.212,yahoo,2026-12-18
+LAW,"CS Disco, Inc.",Technology,Software - Application,United States,EQUITY,65688129.0,28605210.0,0.044699997,0.108,yahoo,2026-12-18
+LAWR,"Robot Consulting Co., Ltd.",Industrials,Consulting Services,Japan,EQUITY,45960000.0,15359832.0,0.0229,0.112,yahoo,2026-12-18
+LAZ,"Lazard, Inc.",Financial Services,Capital Markets,United States,EQUITY,107314096.0,96705228.0,0.0747,0.091,yahoo,2026-12-18
 LAZR,,n/a,n/a,,,77859074.0,77859074.0,,,fred_seed,2000-01-01
-LB,,Energy,Oil & Gas E&P,,,29655809.0,29655809.0,0.1371,0.395,fred_seed,2000-01-01
-LBGJ,,Industrials,Specialty Industrial Machinery,,,9710426.0,9710426.0,0.0928,-0.096,fred_seed,2000-01-01
+LB,LandBridge Corporation,Energy,Oil & Gas E&P,United States,EQUITY,29655809.0,29399583.0,0.138,0.395,yahoo,2026-12-18
+LBGJ,Li Bang International Corporation Inc.,Industrials,Specialty Industrial Machinery,China,EQUITY,9621418.0,621417.0,0.0047999998,-0.096,yahoo,2026-12-18
 LBRDA,,Communication Services,Telecom Services,,,143861257.0,143861257.0,0.0315,,fred_seed,2000-01-01
 LBRDK,,Communication Services,Telecom Services,,,143497730.0,143497730.0,0.035,,fred_seed,2000-01-01
 LBRDP,,Communication Services,Telecom Services,,,,,0.26,,fred_seed,2000-01-01
-LBRT,,Energy,Oil & Gas Equipment & Services,,,163191416.0,163191416.0,0.1361,0.263,fred_seed,2000-01-01
-LBRX,,Healthcare,Biotechnology,,,32363040.0,32363040.0,0.2324,,fred_seed,2000-01-01
-LBTYA,,Communication Services,Telecom Services,,,332391697.0,332391697.0,0.0994,0.591,fred_seed,2000-01-01
-LBTYB,,Communication Services,Telecom Services,,,332391697.0,332391697.0,0.001,0.591,fred_seed,2000-01-01
-LBTYK,,Communication Services,Telecom Services,,,332391697.0,332391697.0,0.0841,0.591,fred_seed,2000-01-01
+LBRT,Liberty Energy Inc.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,163191416.0,159697488.0,0.148,0.263,yahoo,2026-12-18
+LBRX,LB Pharmaceuticals Inc,Healthcare,Biotechnology,United States,EQUITY,32363040.0,26566496.0,0.2324,,yahoo,2026-12-18
+LBTYA,Liberty Global Ltd.,Communication Services,Telecom Services,Bermuda,EQUITY,170729231.0,266029695.0,0.096599996,0.591,yahoo,2026-12-18
+LBTYB,Liberty Global Ltd.,Communication Services,Telecom Services,Bermuda,EQUITY,12968658.0,266029695.0,0.0005,0.591,yahoo,2026-12-18
+LBTYK,Liberty Global Ltd.,Communication Services,Telecom Services,Bermuda,EQUITY,148693808.0,266029695.0,0.0795,0.591,yahoo,2026-12-18
 LC,,n/a,n/a,,,115350925.0,115350925.0,,,fred_seed,2000-01-01
-LCCC,,Financial Services,Shell Companies,,,3822787.0,3822787.0,0.0001,,fred_seed,2000-01-01
+LCCC,Lakeshore Acquisition III Corp.,Financial Services,Shell Companies,United States,EQUITY,3822787.0,1420395.0,0.0001,,yahoo,2026-12-18
 LCCCR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LCCCU,,Financial Services,Shell Companies,,,,,0.0002,,fred_seed,2000-01-01
-LCFY,,Communication Services,Internet Content & Information,,,2244817.0,2244817.0,0.0084,0.006,fred_seed,2000-01-01
+LCFY,Locafy Limited,Communication Services,Internet Content & Information,Australia,EQUITY,2244817.0,1648436.0,0.0015,0.006,yahoo,2026-12-18
 LCFYW,,n/a,n/a,,,,,,0.006,fred_seed,2000-01-01
-LCID,,Consumer Cyclical,Auto Manufacturers,,,396252830.0,396252830.0,0.6138,0.041,fred_seed,2000-01-01
-LCII,,Consumer Cyclical,Recreational Vehicles,,,24312075.0,24312075.0,0.0887,-0.042,fred_seed,2000-01-01
-LCLN,,Financial Services,Capital Markets,,,36372399.0,36372399.0,0.0627,0.573,fred_seed,2000-01-01
-LCNB,,Financial Services,Banks - Regional,,,14262379.0,14262379.0,0.0088,0.04,fred_seed,2000-01-01
-LCTX,,Healthcare,Biotechnology,,,252954764.0,252954764.0,0.156,-0.61,fred_seed,2000-01-01
-LCU,,Basic Materials,Copper,,,15990627.0,15990627.0,0.00090000004,,fred_seed,2000-01-01
-LCUT,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,22984460.0,22984460.0,0.1162,0.034,fred_seed,2000-01-01
-LDI,,Financial Services,Mortgage Finance,,,543183505.0,543183505.0,0.2041,-0.307,fred_seed,2000-01-01
-LDOS,,Technology,Information Technology Services,,,121994697.0,121994697.0,0.0336,0.036,fred_seed,2000-01-01
+LCID,"Lucid Group, Inc.",Consumer Cyclical,Auto Manufacturers,United States,EQUITY,396252830.0,158667558.0,0.6405,0.041,yahoo,2026-12-18
+LCII,LCI Industries,Consumer Cyclical,Recreational Vehicles,United States,EQUITY,24312075.0,23432950.0,0.10609999,-0.042,yahoo,2026-12-18
+LCLN,"Lincoln International, Inc.",Financial Services,Capital Markets,United States,EQUITY,36372399.0,35440538.0,0.0951,0.573,yahoo,2026-12-18
+LCNB,LCNB Corp.,Financial Services,Banks - Regional,United States,EQUITY,14262379.0,13446873.0,0.007900001,0.04,yahoo,2026-12-18
+LCTX,"Lineage Cell Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,255109894.0,190525528.0,0.1454,-0.61,yahoo,2026-12-18
+LCU,Lion Copper Corp.,Basic Materials,Copper,United States,EQUITY,15990627.0,11381649.0,0.001,,yahoo,2026-12-18
+LCUT,"Lifetime Brands, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,22984460.0,11845041.0,0.105399996,0.034,yahoo,2026-12-18
+LDI,"loanDepot, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,234459586.0,111752817.0,0.2117,-0.307,yahoo,2026-12-18
+LDOS,"Leidos Holdings, Inc.",Technology,Information Technology Services,United States,EQUITY,121994697.0,121177333.0,0.0357,0.036,yahoo,2026-12-18
 LDP,,Financial Services,Asset Management,,,29079222.0,29079222.0,0.0008,,fred_seed,2000-01-01
 LDTC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LDTCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LDWY,,n/a,n/a,,,1773119.0,1773119.0,,,fred_seed,2000-01-01
-LE,,Consumer Cyclical,Apparel Retail,,,29331448.0,29331448.0,0.16209999,-0.059,fred_seed,2000-01-01
-LEA,,Consumer Cyclical,Auto Parts,,,48192039.0,48192039.0,0.1065,0.016,fred_seed,2000-01-01
-LECO,,Industrials,Tools & Accessories,,,54156967.0,54156967.0,0.021,0.151,fred_seed,2000-01-01
-LEDR,,Financial Services,Shell Companies,,,19755625.0,19755625.0,0.0,,fred_seed,2000-01-01
+LE,"Lands' End, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,29331448.0,10350481.0,0.16389999,-0.059,yahoo,2026-12-18
+LEA,Lear Corporation,Consumer Cyclical,Auto Parts,United States,EQUITY,48192039.0,47874453.0,0.1122,0.016,yahoo,2026-12-18
+LECO,"Lincoln Electric Holdings, Inc.",Industrials,Tools & Accessories,United States,EQUITY,54156967.0,53200013.0,0.023599999,0.151,yahoo,2026-12-18
+LEDR,Leader's Advantage Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,15843125.0,12909126.0,0.0,,yahoo,2026-12-18
 LEDRU,,Financial Services,Shell Companies,,,,,0.23,,fred_seed,2000-01-01
 LEDRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LEDS,,Technology,Semiconductors,,,8289153.0,8289153.0,0.0134000005,-0.515,fred_seed,2000-01-01
-LEE,,Communication Services,Publishing,,,22292044.0,22292044.0,0.0706,-0.108,fred_seed,2000-01-01
+LEDS,SemiLEDs Corporation,Technology,Semiconductors,Taiwan,EQUITY,8289153.0,3469591.0,0.0053,-0.515,yahoo,2026-12-18
+LEE,"Lee Enterprises, Incorporated",Communication Services,Publishing,United States,EQUITY,22776383.0,3696379.0,0.0708,-0.116,yahoo,2026-12-18
 LEG,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,136588995.0,136588995.0,0.1916,-0.055,fred_seed,2000-01-01
-LEGH,,Consumer Cyclical,Residential Construction,,,23783038.0,23783038.0,0.0493,0.722,fred_seed,2000-01-01
-LEGN,,Healthcare,Biotechnology,,,193969017.0,193969017.0,0.1571,0.32,fred_seed,2000-01-01
-LEGO,,Financial Services,Shell Companies,,,31266667.0,31266667.0,0.02,,fred_seed,2000-01-01
+LEGH,Legacy Housing Corporation,Consumer Cyclical,Residential Construction,United States,EQUITY,23783038.0,8258660.0,0.051799998,0.722,yahoo,2026-12-18
+LEGN,Legend Biotech Corporation,Healthcare,Biotechnology,United States,EQUITY,193969017.0,91000564.0,0.16290002,0.32,yahoo,2026-12-18
+LEGO,Legato Merger Corp. IV,Financial Services,Shell Companies,United States,EQUITY,31266667.0,22591105.0,0.0001,,yahoo,2026-12-18
 LEGT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LEN,,Consumer Cyclical,Residential Construction,,,237900239.0,237900239.0,0.0023,-0.087,fred_seed,2000-01-01
+LEN,Lennar Corporation,Consumer Cyclical,Residential Construction,United States,EQUITY,207876222.0,180717328.0,0.0022,-0.184,yahoo,2026-12-18
 LEN.B,Lennar Corporation,Consumer Cyclical,Residential Construction,United States,EQUITY,30024017.0,182564643.0,0.060599998,-0.087,yahoo,2026-12-12
-LENZ,,Healthcare,Biotechnology,,,31420583.0,31420583.0,0.3487,-0.729,fred_seed,2000-01-01
-LEO,,Financial Services,Asset Management,,,62290854.0,62290854.0,0.0022,0.01,fred_seed,2000-01-01
+LENZ,"LENZ Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,31420583.0,19914994.0,0.35689998,-0.729,yahoo,2026-12-18
+LEO,"BNY Mellon Strategic Municipals, Inc.",Financial Services,Asset Management,United States,EQUITY,62290854.0,62290854.0,0.0058,0.01,yahoo,2026-12-18
 LESL,,Consumer Cyclical,Specialty Retail,,,9365475.0,9365475.0,0.2755,-0.084,fred_seed,2000-01-01
-LEU,,Energy,Uranium,,,20618450.0,20618450.0,0.28260002,-0.259,fred_seed,2000-01-01
-LEVI,,Consumer Cyclical,Apparel Manufacturing,,,383469739.0,383469739.0,0.1011,0.043,fred_seed,2000-01-01
-LEXX,,Healthcare,Biotechnology,,,2106528.0,2106528.0,0.0716,-0.971,fred_seed,2000-01-01
+LEU,Centrus Energy Corp.,Energy,Uranium,United States,EQUITY,19899250.0,19847526.0,0.3056,-0.259,yahoo,2026-12-18
+LEVI,Levi Strauss & Co.,Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,99502081.0,97623726.0,0.1118,0.043,yahoo,2026-12-18
+LEXX,Lexaria Bioscience Corp.,Healthcare,Biotechnology,Canada,EQUITY,2106528.0,1885532.0,0.0466,-0.971,yahoo,2026-12-18
 LEXXW,,n/a,n/a,,,,,,-0.971,fred_seed,2000-01-01
-LFAC,,Financial Services,Shell Companies,,,19639167.0,19639167.0,0.05,,fred_seed,2000-01-01
+LFAC,Leapfrog Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,14847500.0,13393716.0,,,yahoo,2026-12-18
 LFACU,,Financial Services,Shell Companies,,,,,37.38,,fred_seed,2000-01-01
 LFACW,,n/a,n/a,,,7423750.0,7423750.0,,,fred_seed,2000-01-01
-LFCR,,Healthcare,Drug Manufacturers - Specialty & Generic,,,37905846.0,37905846.0,0.0504,-0.186,fred_seed,2000-01-01
+LFCR,"Lifecore Biomedical, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,37905846.0,19846743.0,0.1042,-0.186,yahoo,2026-12-18
 LFLY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LFMD,,Healthcare,Health Information Services,,,48333837.0,48333837.0,0.22,-0.065,fred_seed,2000-01-01
+LFMD,"LifeMD, Inc.",Healthcare,Health Information Services,United States,EQUITY,48333837.0,39601846.0,0.24360001,-0.065,yahoo,2026-12-18
 LFMDP,,Healthcare,Health Information Services,,,,,0.34,-0.065,fred_seed,2000-01-01
-LFS,,Consumer Defensive,Education & Training Services,,,26560660.0,26560660.0,0.0123000005,0.079,fred_seed,2000-01-01
-LFST,,Healthcare,Medical Care Facilities,,,379139848.0,379139848.0,0.0777,0.253,fred_seed,2000-01-01
-LFT,,Real Estate,REIT - Mortgage,,,5256364.0,5256364.0,0.0189,,fred_seed,2000-01-01
-LFTO,,Communication Services,Advertising Agencies,,,169444265.0,169444265.0,0.0584,0.323,fred_seed,2000-01-01
-LFUS,,Technology,Electronic Components,,,25403547.0,25403547.0,0.060900003,0.227,fred_seed,2000-01-01
-LFVN,,Consumer Defensive,Packaged Foods,,,12682221.0,12682221.0,0.0847,-0.22,fred_seed,2000-01-01
-LFWD,,Healthcare,Medical Devices,,,2838715.0,2838715.0,0.0523,-0.124,fred_seed,2000-01-01
+LFS,"Leifras Co., Ltd.",Consumer Defensive,Education & Training Services,Japan,EQUITY,26560660.0,5193929.0,0.0113,0.079,yahoo,2026-12-18
+LFST,"LifeStance Health Group, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,379139848.0,370560493.0,0.0911,0.253,yahoo,2026-12-18
+LFT,"Lument Finance Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,5256364.0,2973315.0,0.0224,,yahoo,2026-12-18
+LFTO,"Liftoff Mobile, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,169444265.0,49211698.0,0.0617,0.323,yahoo,2026-12-18
+LFUS,"Littelfuse, Inc.",Technology,Electronic Components,United States,EQUITY,25403547.0,25092100.0,0.059699997,0.227,yahoo,2026-12-18
+LFVN,LifeVantage Corporation,Consumer Defensive,Packaged Foods,United States,EQUITY,12682221.0,9294546.0,0.0458,-0.22,yahoo,2026-12-18
+LFWD,Lifeward Ltd.,Healthcare,Medical Devices,Israel,EQUITY,2851514.0,1570689.0,0.042,-0.124,yahoo,2026-12-18
 LGCB,,n/a,n/a,,,48481188.0,48481188.0,,,fred_seed,2000-01-01
-LGCL,,Technology,Software - Application,,,1302294.0,1302294.0,0.018,-0.366,fred_seed,2000-01-01
-LGCY,,Consumer Defensive,Education & Training Services,,,12846522.0,12846522.0,0.0076,0.031,fred_seed,2000-01-01
-LGHL,,Financial Services,Capital Markets,,,46144.0,46144.0,0.0493,,fred_seed,2000-01-01
+LGCL,Lucas GC Limited,Technology,Software - Application,China,EQUITY,1302294.0,338147.0,0.0115,-0.366,yahoo,2026-12-18
+LGCY,Legacy Education Inc.,Consumer Defensive,Education & Training Services,United States,EQUITY,12846522.0,8454553.0,0.0117999995,0.031,yahoo,2026-12-18
+LGHL,Lion Group Holding Ltd.,Financial Services,Capital Markets,Singapore,EQUITY,45878.0,22767.0,0.33009997,,yahoo,2026-12-18
 LGHLW,,Financial Services,Capital Markets,,,,,,,fred_seed,2000-01-01
-LGI,,Financial Services,Asset Management,,,13012942.0,13012942.0,0.0023,0.059,fred_seed,2000-01-01
-LGIH,,Consumer Cyclical,Residential Construction,,,23270358.0,23270358.0,0.2101,0.102,fred_seed,2000-01-01
-LGL,,Technology,Scientific & Technical Instruments,,,12613149.0,12613149.0,0.0026,0.321,fred_seed,2000-01-01
+LGI,"Lazard Global Total Return and Income Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,13027010.0,13012942.0,0.0029,0.059,yahoo,2026-12-18
+LGIH,"LGI Homes, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,23270358.0,20322934.0,0.19680001,0.102,yahoo,2026-12-18
+LGL,"The LGL Group, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,12613149.0,5445764.0,0.0027,0.321,yahoo,2026-12-18
 LGMK,,Healthcare,Health Information Services,,,899759.0,899759.0,0.0108,0.174,fred_seed,2000-01-01
-LGN,,Industrials,Engineering & Construction,,,77292198.0,77292198.0,0.0513,0.851,fred_seed,2000-01-01
-LGND,,Healthcare,Biotechnology,,,20002986.0,20002986.0,0.14770001,-0.318,fred_seed,2000-01-01
-LGO,,Basic Materials,Other Industrial Metals & Mining,,,115136000.0,115136000.0,5.88,0.05,fred_seed,2000-01-01
-LGPS,,Industrials,Conglomerates,,,23610870.0,23610870.0,0.0277,0.174,fred_seed,2000-01-01
+LGN,Legence Corp.,Industrials,Engineering & Construction,United States,EQUITY,77292198.0,57778256.0,0.0517,0.851,yahoo,2026-12-18
+LGND,Ligand Pharmaceuticals Incorporated,Healthcare,Biotechnology,United States,EQUITY,20002986.0,19556719.0,0.1552,-0.318,yahoo,2026-12-18
+LGO,Largo Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,115136000.0,78610255.0,,0.05,yahoo,2026-12-18
+LGPS,LogProstyle Inc.,Industrials,Conglomerates,Japan,EQUITY,23610870.0,5534388.0,0.026199998,0.174,yahoo,2026-12-18
 LGTY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LGVN,,Healthcare,Biotechnology,,,3373340.0,3373340.0,0.0574,-0.161,fred_seed,2000-01-01
-LH,,Healthcare,Diagnostics & Research,,,81200000.0,81200000.0,0.0293,0.069,fred_seed,2000-01-01
-LHAI,,Real Estate,Real Estate Services,,,18964500.0,18964500.0,0.0075,-0.144,fred_seed,2000-01-01
-LHSW,,Technology,Software - Infrastructure,,,3183233.0,3183233.0,0.0069999998,-0.147,fred_seed,2000-01-01
-LHX,,Industrials,Aerospace & Defense,,,186200733.0,186200733.0,0.0254,0.071,fred_seed,2000-01-01
-LI,,Consumer Cyclical,Auto Manufacturers,,,977274473.0,977274473.0,0.054,0.054,fred_seed,2000-01-01
-LICN,,Industrials,Specialty Business Services,,,338268.0,338268.0,0.0232,-0.28,fred_seed,2000-01-01
+LGVN,Longeveron Inc.,Healthcare,Biotechnology,United States,EQUITY,3234935.0,2295625.0,0.0372,-0.161,yahoo,2026-12-18
+LH,Labcorp Holdings Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,81200000.0,80819984.0,0.026400002,0.069,yahoo,2026-12-18
+LHAI,Linkhome Holdings Inc.,Real Estate,Real Estate Services,United States,EQUITY,18964500.0,15164583.0,0.005,-0.144,yahoo,2026-12-18
+LHSW,Lianhe Sowell International Group Ltd,Technology,Software - Infrastructure,China,EQUITY,2859795.0,326593.0,0.0076,-0.147,yahoo,2026-12-18
+LHX,"L3Harris Technologies, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,186200733.0,185193387.0,0.026600001,0.071,yahoo,2026-12-18
+LI,Li Auto Inc.,Consumer Cyclical,Auto Manufacturers,China,EQUITY,804674894.0,519121603.0,0.0511,0.054,yahoo,2026-12-18
+LICN,Lichen International Limited,Industrials,Specialty Business Services,China,EQUITY,1015707.0,162151.0,0.0056,-0.28,yahoo,2026-12-18
 LICY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LIDR,,Technology,Software - Infrastructure,,,46808204.0,46808204.0,0.0429,9.12,fred_seed,2000-01-01
+LIDR,"AEye, Inc.",Technology,Software - Infrastructure,United States,EQUITY,46808204.0,41583472.0,0.0448,9.12,yahoo,2026-12-18
 LIDRW,,n/a,n/a,,,,,,8.182,fred_seed,2000-01-01
-LIEN,,Financial Services,Asset Management,,,22820590.0,22820590.0,0.0064,0.025,fred_seed,2000-01-01
-LIF,,Technology,Software - Application,,,81755320.0,81755320.0,0.1042,0.399,fred_seed,2000-01-01
-LIFE,,Financial Services,Insurance Brokers,,,65015199.0,65015199.0,0.0679,1.508,fred_seed,2000-01-01
-LII,,Industrials,Building Products & Equipment,,,34208431.0,34208431.0,0.089499995,0.102,fred_seed,2000-01-01
-LILA,,Communication Services,Telecom Services,,,186300000.0,186300000.0,0.0159,0.004,fred_seed,2000-01-01
-LILAK,,Communication Services,Telecom Services,,,186300000.0,186300000.0,0.0612,0.004,fred_seed,2000-01-01
+LIEN,"Chicago Atlantic BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,22820590.0,22820590.0,0.0063,0.025,yahoo,2026-12-18
+LIF,"Life360, Inc.",Technology,Software - Application,United States,EQUITY,81755320.0,78506232.0,0.1016,0.399,yahoo,2026-12-18
+LIFE,Ethos Technologies Inc.,Financial Services,Insurance Brokers,United States,EQUITY,41983603.0,40009053.0,0.094,1.508,yahoo,2026-12-18
+LII,Lennox International Inc.,Industrials,Building Products & Equipment,United States,EQUITY,34208431.0,28648877.0,0.0765,0.102,yahoo,2026-12-18
+LILA,Liberty Latin America Ltd.,Communication Services,Telecom Services,Bermuda,EQUITY,36700000.0,127578240.0,0.0159,0.004,yahoo,2026-12-18
+LILAK,Liberty Latin America Ltd.,Communication Services,Telecom Services,Bermuda,EQUITY,147100000.0,127578240.0,0.0622,0.004,yahoo,2026-12-18
 LILAP,,Communication Services,Telecom Services,,,,,2.12,0.004,fred_seed,2000-01-01
 LILAV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LILKV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LILPV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LIME,,Industrials,Rental & Leasing Services,,,65339948.0,65339948.0,5.37,0.196,fred_seed,2000-01-01
-LIMN,,Healthcare,Biotechnology,,,1343249.0,1343249.0,0.0454,,fred_seed,2000-01-01
+LIME,"Neutron Holdings, Inc.",Industrials,Rental & Leasing Services,United States,EQUITY,65339948.0,37339820.0,0.051,0.196,yahoo,2026-12-18
+LIMN,"Liminatus Pharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,1473249.0,1023220.0,0.048499998,,yahoo,2026-12-18
 LIMNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LIN,,Basic Materials,Specialty Chemicals,,,459083779.0,459083779.0,0.0162,0.092,fred_seed,2000-01-01
-LINC,,Consumer Defensive,Education & Training Services,,,30781545.0,30781545.0,0.0941,0.126,fred_seed,2000-01-01
-LIND,,Consumer Cyclical,Travel Services,,,65661356.0,65661356.0,0.1028,0.121,fred_seed,2000-01-01
-LINE,,Real Estate,REIT - Industrial,,,227750422.0,227750422.0,0.0947,-0.012,fred_seed,2000-01-01
-LINK,,Technology,Electronic Components,,,15753409.0,15753409.0,0.0047999998,0.034,fred_seed,2000-01-01
-LION,,n/a,n/a,,,297857435.0,297857435.0,,,fred_seed,2000-01-01
+LIN,Linde plc,Basic Materials,Specialty Chemicals,United Kingdom,EQUITY,459083779.0,457573393.0,0.0156,0.092,yahoo,2026-12-18
+LINC,Lincoln Educational Services Corporation,Consumer Defensive,Education & Training Services,United States,EQUITY,30781545.0,25031552.0,0.0959,0.126,yahoo,2026-12-18
+LIND,"Lindblad Expeditions Holdings, Inc.",Consumer Cyclical,Travel Services,United States,EQUITY,65661356.0,50900623.0,0.113400005,0.121,yahoo,2026-12-18
+LINE,"Lineage, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,227750422.0,57636799.0,0.0678,-0.012,yahoo,2026-12-18
+LINK,"Interlink Electronics, Inc.",Technology,Electronic Components,United States,EQUITY,15753409.0,5778035.0,0.0124,0.034,yahoo,2026-12-18
+LION,Lionsgate Studios Corp.,n/a,n/a,,EQUITY,297857435.0,297857435.0,,,yahoo,2026-12-18
 LIPO,,Healthcare,Biotechnology,,,4620837.0,4620837.0,0.015700001,,fred_seed,2000-01-01
-LIQT,,Industrials,Pollution & Treatment Controls,,,32947841.0,32947841.0,0.0061000003,0.155,fred_seed,2000-01-01
+LIQT,"LiqTech International, Inc.",Industrials,Pollution & Treatment Controls,Denmark,EQUITY,32947841.0,25509207.0,0.0078,0.155,yahoo,2026-12-18
 LIS,LIS Technologies Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,74811408.0,,,,yahoo,2026-12-16
-LITB,,Consumer Cyclical,Internet Retail,,,19726582.0,19726582.0,0.0005,-0.035,fred_seed,2000-01-01
-LITE,,Technology,Communication Equipment,,,90684914.0,90684914.0,0.079,1.365,fred_seed,2000-01-01
+LITB,"LightInTheBox Holding Co., Ltd.",Consumer Cyclical,Internet Retail,Singapore,EQUITY,19726582.0,5441334.0,0.0008,-0.134,yahoo,2026-12-18
+LITE,Lumentum Holdings Inc.,Technology,Communication Equipment,United States,EQUITY,90684914.0,90224732.0,0.0749,1.365,yahoo,2026-12-18
 LITM,,n/a,n/a,,,26318335.0,26318335.0,,,fred_seed,2000-01-01
-LITS,,Healthcare,Biotechnology,,,29884653.0,29884653.0,0.0019,,fred_seed,2000-01-01
-LIVE,,Consumer Cyclical,Home Improvement Retail,,,3071656.0,3071656.0,0.0026,-0.032,fred_seed,2000-01-01
-LIVN,,Healthcare,Medical Devices,,,55086809.0,55086809.0,0.1328,0.099,fred_seed,2000-01-01
+LITS,"Lite Strategy, Inc.",Healthcare,Biotechnology,United States,EQUITY,29884653.0,27657350.0,0.0026,,yahoo,2026-12-18
+LIVE,Live Ventures Incorporated,Consumer Cyclical,Home Improvement Retail,United States,EQUITY,3057040.0,810972.0,0.0022,-0.037,yahoo,2026-12-18
+LIVN,LivaNova PLC,Healthcare,Medical Devices,United Kingdom,EQUITY,55086809.0,54821841.0,0.129,0.099,yahoo,2026-12-18
 LIXT,,n/a,n/a,,,17386450.0,17386450.0,,,fred_seed,2000-01-01
 LIXTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LKCO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LKFN,,Financial Services,Banks - Regional,,,24701150.0,24701150.0,0.0885,0.071,fred_seed,2000-01-01
-LKFT,,Healthcare,Biotechnology,,,63780322.0,63780322.0,0.040900003,-0.894,fred_seed,2000-01-01
-LKQ,,Consumer Cyclical,Auto Parts,,,252398077.0,252398077.0,0.09,-0.051,fred_seed,2000-01-01
-LKSP,,Financial Services,Shell Companies,,,15693333.0,15693333.0,0.13,,fred_seed,2000-01-01
+LKFN,Lakeland Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,24701150.0,23672347.0,0.0868,0.071,yahoo,2026-12-18
+LKFT,Lakefront Biotherapeutics NV,Healthcare,Biotechnology,Belgium,EQUITY,63780322.0,471483983.0,0.0372,-0.894,yahoo,2026-12-18
+LKQ,LKQ Corporation,Consumer Cyclical,Auto Parts,United States,EQUITY,252398077.0,250545475.0,0.102299996,-0.051,yahoo,2026-12-18
+LKSP,Lake Superior Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,11860000.0,7966720.0,,,yahoo,2026-12-18
 LKSPR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LKSPU,,Financial Services,Shell Companies,,,,,0.14,,fred_seed,2000-01-01
-LLY,,Healthcare,Drug Manufacturers - General,,,890745031.0,890745031.0,0.0083,0.386,fred_seed,2000-01-01
-LLYVA,,Communication Services,Entertainment,,,92005376.0,92005376.0,0.0638,0.716,fred_seed,2000-01-01
-LLYVK,,Communication Services,Entertainment,,,92005376.0,92005376.0,0.0364,0.716,fred_seed,2000-01-01
-LMAT,,Healthcare,Medical Instruments & Supplies,,,22880871.0,22880871.0,0.0913,0.113,fred_seed,2000-01-01
-LMB,,Industrials,Building Products & Equipment,,,11730205.0,11730205.0,0.0934,0.249,fred_seed,2000-01-01
+LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,United States,EQUITY,890745031.0,888473631.0,0.0089,0.386,yahoo,2026-12-18
+LLYVA,"Liberty Live Holdings, Inc.",Communication Services,Entertainment,United States,EQUITY,25573685.0,60043703.0,0.057600003,0.716,yahoo,2026-12-18
+LLYVK,"Liberty Live Holdings, Inc.",Communication Services,Entertainment,United States,EQUITY,63900740.0,60043703.0,0.036199998,0.716,yahoo,2026-12-18
+LMAT,"LeMaitre Vascular, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,22880871.0,21361352.0,0.088199995,0.113,yahoo,2026-12-18
+LMB,"Limbach Holdings, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,11730205.0,11074252.0,0.0919,0.249,yahoo,2026-12-18
 LMFA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LMND,,Financial Services,Insurance - Property & Casualty,,,77921214.0,77921214.0,0.1658,0.728,fred_seed,2000-01-01
-LMNR,,Consumer Defensive,Farm Products,,,18132007.0,18132007.0,0.1078,-0.077,fred_seed,2000-01-01
-LMRI,,Healthcare,Medical Devices,,,96122987.0,96122987.0,0.059299998,0.05,fred_seed,2000-01-01
-LMT,,Industrials,Aerospace & Defense,,,231004640.0,231004640.0,0.0146,0.113,fred_seed,2000-01-01
+LMND,"Lemonade, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,77921214.0,72241537.0,0.1736,0.728,yahoo,2026-12-18
+LMNR,Limoneira Company,Consumer Defensive,Farm Products,United States,EQUITY,18132007.0,16382268.0,0.106300004,-0.077,yahoo,2026-12-18
+LMRI,"Lumexa Imaging Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,96122987.0,22159232.0,0.0588,0.05,yahoo,2026-12-18
+LMT,Lockheed Martin Corporation,Industrials,Aerospace & Defense,United States,EQUITY,231004640.0,197518207.0,0.0165,0.113,yahoo,2026-12-18
 LNAI,,Healthcare,Biotechnology,,,5034452.0,5034452.0,0.026099999,,fred_seed,2000-01-01
-LNC,,Financial Services,Insurance - Life,,,190423066.0,190423066.0,0.0001,0.166,fred_seed,2000-01-01
-LND,,Consumer Defensive,Farm Products,,,99615457.0,99615457.0,0.0011999999,0.161,fred_seed,2000-01-01
-LNG,,Energy,Oil & Gas Midstream,,,204203914.0,204203914.0,0.0225,0.399,fred_seed,2000-01-01
+LNC,Lincoln National Corporation,Financial Services,Insurance - Life,United States,EQUITY,190423066.0,170582887.0,0.0002,0.166,yahoo,2026-12-18
+LND,BrasilAgro - Companhia Brasileira de Propriedades Agrícolas,Consumer Defensive,Farm Products,Brazil,EQUITY,99615457.0,45421660.0,0.0011999999,0.161,yahoo,2026-12-18
+LNG,"Cheniere Energy, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,204203914.0,202488601.0,0.0211,0.399,yahoo,2026-12-18
 LNKB,,n/a,n/a,,,37467596.0,37467596.0,,,fred_seed,2000-01-01
-LNKS,,Industrials,Electrical Equipment & Parts,,,1606613.0,1606613.0,0.0805,0.029,fred_seed,2000-01-01
-LNN,,Industrials,Farm & Heavy Construction Machinery,,,10188721.0,10188721.0,0.1393,0.052,fred_seed,2000-01-01
-LNSR,,Healthcare,Medical Devices,,,12294241.0,12294241.0,0.0348,-0.013,fred_seed,2000-01-01
-LNT,,Utilities,Utilities - Regulated Electric,,,259361652.0,259361652.0,0.107,0.062,fred_seed,2000-01-01
-LNTH,,Healthcare,Drug Manufacturers - Specialty & Generic,,,65401413.0,65401413.0,0.0656,0.015,fred_seed,2000-01-01
+LNKS,Linkers Industries Limited,Industrials,Electrical Equipment & Parts,Malaysia,EQUITY,1521351.0,1498032.0,0.0876,0.029,yahoo,2026-12-18
+LNN,Lindsay Corporation,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,10188721.0,10073011.0,0.1107,0.052,yahoo,2026-12-18
+LNSR,"LENSAR, Inc.",Healthcare,Medical Devices,United States,EQUITY,12294241.0,8885663.0,0.031600002,-0.013,yahoo,2026-12-18
+LNT,Alliant Energy Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,259361652.0,258752152.0,0.1066,0.062,yahoo,2026-12-18
+LNTH,"Lantheus Holdings, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,65401413.0,60422403.0,0.0682,0.015,yahoo,2026-12-18
 LNW,,n/a,n/a,,,81523883.0,81523883.0,,,fred_seed,2000-01-01
-LNZA,,Industrials,Waste Management,,,13089197.0,13089197.0,0.102,0.025,fred_seed,2000-01-01
+LNZA,"LanzaTech Global, Inc.",Industrials,Waste Management,United States,EQUITY,13089197.0,5857939.0,0.1033,0.025,yahoo,2026-12-18
 LNZAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LOAN,,Real Estate,REIT - Mortgage,,,11347523.0,11347523.0,0.0033000002,0.044,fred_seed,2000-01-01
-LOAR,,Industrials,Aerospace & Defense,,,93690471.0,93690471.0,0.17719999,0.39,fred_seed,2000-01-01
-LOB,,Financial Services,Banks - Regional,,,46377874.0,46377874.0,0.0808,0.007,fred_seed,2000-01-01
-LOBO,,Consumer Cyclical,Auto Manufacturers,,,1444194.0,1444194.0,0.0179,0.206,fred_seed,2000-01-01
-LOCL,,Consumer Defensive,Farm Products,,,23805046.0,23805046.0,0.02,0.015,fred_seed,2000-01-01
-LOCO,,Consumer Cyclical,Restaurants,,,30218346.0,30218346.0,0.0765,0.039,fred_seed,2000-01-01
-LODE,,Basic Materials,Other Precious Metals & Mining,,,76056705.0,76056705.0,0.1721,5.791,fred_seed,2000-01-01
+LOAN,"Manhattan Bridge Capital, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,11347523.0,8506898.0,0.0038,0.044,yahoo,2026-12-18
+LOAR,Loar Holdings Inc.,Industrials,Aerospace & Defense,United States,EQUITY,93690471.0,46087280.0,0.171,0.39,yahoo,2026-12-18
+LOB,"Live Oak Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,46377874.0,36303208.0,0.0799,0.007,yahoo,2026-12-18
+LOBO,Lobo Technologies Ltd.,Consumer Cyclical,Auto Manufacturers,China,EQUITY,21160033.0,1056356.0,0.0014,0.206,yahoo,2026-12-18
+LOCL,Local Bounti Corporation,Consumer Defensive,Farm Products,United States,EQUITY,23805046.0,813180.0,0.022,0.015,yahoo,2026-12-18
+LOCO,"El Pollo Loco Holdings, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,30218346.0,25503982.0,0.0842,0.039,yahoo,2026-12-18
+LODE,Comstock Inc.,Basic Materials,Other Precious Metals & Mining,United States,EQUITY,76056705.0,74002413.0,0.16770001,5.791,yahoo,2026-12-18
 LOGC,,Consumer Cyclical,Internet Retail,,,45753716.0,45753716.0,0.0845,0.0,fred_seed,2000-01-01
-LOGI,,Technology,Computer Hardware,,,141818544.0,141818544.0,0.051599998,0.028,fred_seed,2000-01-01
+LOGI,Logitech International S.A.,Technology,Computer Hardware,Switzerland,EQUITY,141818544.0,141516471.0,0.048499998,0.028,yahoo,2026-12-18
 LOKV,,n/a,n/a,,,28750000.0,28750000.0,,,fred_seed,2000-01-01
 LOKVU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LOKVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LOMA,,Basic Materials,Building Materials,,,116696630.0,116696630.0,0.0184,-0.032,fred_seed,2000-01-01
-LONA,,Healthcare,Biotechnology,,,13076348.0,13076348.0,0.0034999999,,fred_seed,2000-01-01
-LOOP,,Basic Materials,Specialty Chemicals,,,87551691.0,87551691.0,0.0179,,fred_seed,2000-01-01
-LOPE,,Consumer Defensive,Education & Training Services,,,25510517.0,25510517.0,0.1019,0.024,fred_seed,2000-01-01
-LOT,,Consumer Cyclical,Auto Manufacturers,,,646893910.0,646893910.0,0.0064999997,0.068,fred_seed,2000-01-01
+LOMA,Loma Negra Compañía Industrial Argentina Sociedad Anónima,Basic Materials,Building Materials,Argentina,EQUITY,117010005.0,50904237.0,0.0185,-0.032,yahoo,2026-12-18
+LONA,"LeonaBio, Inc.",Healthcare,Biotechnology,United States,EQUITY,13076348.0,7776766.0,0.0159,,yahoo,2026-12-18
+LOOP,"Loop Industries, Inc.",Basic Materials,Specialty Chemicals,Canada,EQUITY,87551691.0,25730084.0,0.0221,,yahoo,2026-12-18
+LOPE,"Grand Canyon Education, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,25510517.0,24583699.0,0.1069,0.024,yahoo,2026-12-18
+LOT,Lotus Technology Inc.,Consumer Cyclical,Auto Manufacturers,China,EQUITY,646893910.0,8189677.0,0.0124,0.068,yahoo,2026-12-18
 LOTWW,,n/a,n/a,,,,,,0.068,fred_seed,2000-01-01
-LOVE,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,14423433.0,14423433.0,0.2236,0.004,fred_seed,2000-01-01
-LOVI,,Financial Services,Shell Companies,,,28750000.0,28750000.0,0.0,,fred_seed,2000-01-01
+LOVE,The Lovesac Company,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,14200968.0,10196153.0,0.2237,-0.125,yahoo,2026-12-18
+LOVI,Live Oak Acquisition Corp. VI,Financial Services,Shell Companies,United States,EQUITY,23000000.0,28750000.0,0.0,,yahoo,2026-12-18
 LOVIU,,Financial Services,Shell Companies,,,,,0.11,,fred_seed,2000-01-01
 LOVIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LOW,,Consumer Cyclical,Home Improvement Retail,,,561047916.0,561047916.0,0.0223,0.093,fred_seed,2000-01-01
-LPA,,Real Estate,Real Estate - Development,,,31698635.0,31698635.0,0.015800001,0.193,fred_seed,2000-01-01
-LPAA,,Financial Services,Shell Companies,,,7523611.0,7523611.0,0.0005,,fred_seed,2000-01-01
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail,United States,EQUITY,561047916.0,559808000.0,0.021,0.093,yahoo,2026-12-18
+LPA,Logistic Properties of the Americas,Real Estate,Real Estate - Development,Costa Rica,EQUITY,31698635.0,5189568.0,0.0050999997,0.193,yahoo,2026-12-18
+LPAA,Launch One Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,7523610.0,714517.0,0.0005,,yahoo,2026-12-18
 LPAAU,,Financial Services,Shell Companies,,,,,0.01,,fred_seed,2000-01-01
 LPAAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LPBB,,Financial Services,Shell Companies,,,10427929.0,10427929.0,0.0004,,fred_seed,2000-01-01
+LPBB,Launch Two Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,10427928.0,7624172.0,0.00029999999,,yahoo,2026-12-18
 LPBBU,,Financial Services,Shell Companies,,,,,0.85,,fred_seed,2000-01-01
 LPBBW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LPCN,,Healthcare,Biotechnology,,,11073439.0,11073439.0,0.0232,18.988,fred_seed,2000-01-01
-LPCV,,Financial Services,Shell Companies,,,28750000.0,28750000.0,0.01,,fred_seed,2000-01-01
+LPCN,Lipocine Inc.,Healthcare,Biotechnology,United States,EQUITY,11073439.0,9653492.0,0.023599999,18.988,yahoo,2026-12-18
+LPCV,Launchpad Cadenza Acquisition Corp I,Financial Services,Shell Companies,United States,EQUITY,23000000.0,23000000.0,0.0,,yahoo,2026-12-18
 LPCVU,,Financial Services,Shell Companies,,,,,3.28,,fred_seed,2000-01-01
 LPCVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LPG,,Energy,Oil & Gas Midstream,,,42963277.0,42963277.0,0.0535,0.831,fred_seed,2000-01-01
-LPL,,Technology,Consumer Electronics,,,1000000000.0,1000000000.0,0.0106,-0.098,fred_seed,2000-01-01
-LPLA,,Financial Services,Capital Markets,,,77868413.0,77868413.0,0.0422,0.178,fred_seed,2000-01-01
+LPG,Dorian LPG Ltd.,Energy,Oil & Gas Midstream,United States,EQUITY,42963277.0,37032197.0,0.0592,0.831,yahoo,2026-12-18
+LPL,"LG Display Co., Ltd.",Technology,Consumer Electronics,South Korea,EQUITY,1000000000.0,622170000.0,0.0111,-0.098,yahoo,2026-12-18
+LPLA,LPL Financial Holdings Inc.,Financial Services,Capital Markets,United States,EQUITY,77868413.0,77319656.0,0.0395,0.178,yahoo,2026-12-18
 LPRO,,Financial Services,Credit Services,,,118322488.0,118322488.0,0.0202,-0.16,fred_seed,2000-01-01
 LPSN,,Technology,Software - Application,,,12337297.0,12337297.0,0.0546,-0.119,fred_seed,2000-01-01
-LPTH,,Technology,Electronic Components,,,70088026.0,70088026.0,0.19209999,0.379,fred_seed,2000-01-01
+LPTH,"LightPath Technologies, Inc.",Technology,Electronic Components,United States,EQUITY,70088026.0,69237858.0,0.19600001,0.379,yahoo,2026-12-18
 LPTX,,n/a,n/a,,,56651840.0,56651840.0,,,fred_seed,2000-01-01
-LPX,,Industrials,Building Products & Equipment,,,69927181.0,69927181.0,0.1183,0.042,fred_seed,2000-01-01
-LQDA,,Healthcare,Drug Manufacturers - Specialty & Generic,,,90106442.0,90106442.0,0.22530001,3.146,fred_seed,2000-01-01
-LQDT,,Consumer Cyclical,Internet Retail,,,31387628.0,31387628.0,0.0574,-0.099,fred_seed,2000-01-01
-LRCX,,Technology,Semiconductor Equipment & Materials,,,1249171000.0,1249171000.0,0.023599999,0.544,fred_seed,2000-01-01
-LRE,,Real Estate,Real Estate - Development,,,13641901.0,13641901.0,0.0257,0.038,fred_seed,2000-01-01
+LPX,Louisiana-Pacific Corporation,Industrials,Building Products & Equipment,United States,EQUITY,69927181.0,58504576.0,0.118599996,0.042,yahoo,2026-12-18
+LQDA,Liquidia Corporation,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,90106442.0,60518190.0,0.21049999,3.146,yahoo,2026-12-18
+LQDT,"Liquidity Services, Inc.",Consumer Cyclical,Internet Retail,United States,EQUITY,31387628.0,23794961.0,0.073699996,-0.099,yahoo,2026-12-18
+LRCX,Lam Research Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,1249171000.0,1244274250.0,0.025799999,0.544,yahoo,2026-12-18
+LRE,"Lead Real Estate Co., Ltd",Real Estate,Real Estate - Development,Japan,EQUITY,13641900.0,1226680.0,0.0257,0.038,yahoo,2026-12-18
 LRFC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LRHC,,Real Estate,Real Estate Services,,,569639.0,569639.0,0.0164,-0.256,fred_seed,2000-01-01
-LRMR,,Healthcare,Biotechnology,,,104634619.0,104634619.0,0.1718,,fred_seed,2000-01-01
-LRN,,Consumer Defensive,Education & Training Services,,,42048853.0,42048853.0,0.2384,0.03,fred_seed,2000-01-01
-LSAK,,Technology,Software - Infrastructure,,,86538774.0,86538774.0,0.0098,0.077,fred_seed,2000-01-01
+LRMR,"Larimar Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,104634619.0,51741819.0,0.1748,,yahoo,2026-12-18
+LRN,"Stride, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,42048853.0,37605039.0,0.2836,0.03,yahoo,2026-12-18
+LSAK,"Lesaka Technologies, Inc.",Technology,Software - Infrastructure,South Africa,EQUITY,86538774.0,55742419.0,0.013300001,0.077,yahoo,2026-12-18
 LSB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LSBK,,Financial Services,Banks - Regional,,,7718506.0,7718506.0,0.0049,-0.006,fred_seed,2000-01-01
+LSBK,"Lake Shore Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,7718506.0,5221205.0,0.0063,-0.006,yahoo,2026-12-18
 LSBPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LSCC,,Technology,Semiconductors,,,142225691.0,142225691.0,0.1082,1.183,fred_seed,2000-01-01
-LSE,,Energy,Oil & Gas Equipment & Services,,,17025000.0,17025000.0,0.0017,-0.256,fred_seed,2000-01-01
+LSCC,Lattice Semiconductor Corporation,Technology,Semiconductors,United States,EQUITY,142225691.0,141156154.0,0.105399996,1.183,yahoo,2026-12-18
+LSE,"Leishen Energy Holding Co., Ltd.",Energy,Oil & Gas Equipment & Services,China,EQUITY,4315000.0,1524929.0,0.0036000002,-0.256,yahoo,2026-12-18
 LSEA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LSEAW,,Real Estate,Real Estate - Development,,,,,,0.057,fred_seed,2000-01-01
-LSF,,Consumer Defensive,Packaged Foods,,,11256602.0,11256602.0,0.0145000005,2.253,fred_seed,2000-01-01
+LSF,"Laird Superfood, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,11256602.0,8697301.0,0.013099999,2.253,yahoo,2026-12-18
 LSH,,n/a,n/a,,,34427559.0,34427559.0,,,fred_seed,2000-01-01
-LSPD,,Technology,Software - Application,,,129102671.0,129102671.0,0.0531,0.015,fred_seed,2000-01-01
-LSTA,,Healthcare,Biotechnology,,,720271.0,720271.0,0.0277,,fred_seed,2000-01-01
-LSTR,,Industrials,Integrated Freight & Logistics,,,33708943.0,33708943.0,0.056700002,0.253,fred_seed,2000-01-01
-LTBR,,Industrials,Electrical Equipment & Parts,,,38764348.0,38764348.0,0.118,,fred_seed,2000-01-01
-LTC,,Real Estate,REIT - Healthcare Facilities,,,56191669.0,56191669.0,0.0766,0.692,fred_seed,2000-01-01
-LTGO,,Healthcare,Biotechnology,,,66299347.0,66299347.0,4.3,,fred_seed,2000-01-01
-LTGR,,Financial Services,Shell Companies,,,23000000.0,23000000.0,0.0,,fred_seed,2000-01-01
+LSPD,Lightspeed Commerce Inc.,Technology,Software - Application,Canada,EQUITY,129102671.0,84027791.0,0.055,0.015,yahoo,2026-12-18
+LSTA,"Lisata Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,720271.0,414509.0,0.018099999,,yahoo,2026-12-18
+LSTR,"Landstar System, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,33708943.0,31409319.0,0.0582,0.253,yahoo,2026-12-18
+LTBR,Lightbridge Corporation,Industrials,Electrical Equipment & Parts,United States,EQUITY,38764348.0,33819066.0,0.1144,,yahoo,2026-12-18
+LTC,"LTC Properties, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,56191669.0,55045359.0,0.076,0.692,yahoo,2026-12-18
+LTGO,"Latigo Biotherapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,66299347.0,21583752.0,0.024400001,,yahoo,2026-12-18
+LTGR,Long Table Growth Corp.,Financial Services,Shell Companies,United States,EQUITY,17250000.0,14449980.0,0.0,,yahoo,2026-12-18
 LTGRU,,Financial Services,Shell Companies,,,,,1.18,,fred_seed,2000-01-01
 LTGRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LTH,,Consumer Cyclical,Leisure,,,224603501.0,224603501.0,0.0652,0.142,fred_seed,2000-01-01
-LTM,,Industrials,Airlines,,,285233733.0,285233733.0,0.0176,0.18,fred_seed,2000-01-01
-LTRN,,Healthcare,Biotechnology,,,15886576.0,15886576.0,0.048,,fred_seed,2000-01-01
-LTRX,,Technology,Communication Equipment,,,46944209.0,46944209.0,0.0468,0.086,fred_seed,2000-01-01
+LTH,"Life Time Group Holdings, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,233103501.0,209487685.0,0.0582,0.142,yahoo,2026-12-18
+LTM,LATAM Airlines Group S.A.,Industrials,Airlines,Chile,EQUITY,285233733.0,175948391.0,0.0202,0.18,yahoo,2026-12-18
+LTRN,Lantern Pharma Inc.,Healthcare,Biotechnology,United States,EQUITY,15886576.0,13793361.0,0.0278,,yahoo,2026-12-18
+LTRX,"Lantronix, Inc.",Technology,Communication Equipment,United States,EQUITY,46944209.0,41542808.0,0.0507,0.086,yahoo,2026-12-18
 LTRY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LTRYW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LU,,Financial Services,Credit Services,,,86668889.0,86668889.0,4.91,-0.046,fred_seed,2000-01-01
-LUCD,,Healthcare,Medical Devices,,,194707560.0,194707560.0,0.09810001,-0.007,fred_seed,2000-01-01
-LUCK,,Consumer Cyclical,Leisure,,,136327195.0,136327195.0,0.2194,0.035,fred_seed,2000-01-01
-LUCY,,Healthcare,Medical Instruments & Supplies,,,8712263.0,8712263.0,0.013099999,0.511,fred_seed,2000-01-01
+LU,Lufax Holding Ltd,Financial Services,Credit Services,China,EQUITY,86669402.0,22671001.0,,-0.046,yahoo,2026-12-18
+LUCD,Lucid Diagnostics Inc.,Healthcare,Medical Devices,United States,EQUITY,194707560.0,144519739.0,0.090900004,-0.007,yahoo,2026-12-18
+LUCK,Lucky Strike Entertainment Corporation,Consumer Cyclical,Leisure,United States,EQUITY,80807758.0,11424219.0,0.2002,0.035,yahoo,2026-12-18
+LUCY,"Lucyd, Inc",Healthcare,Medical Instruments & Supplies,United States,EQUITY,8712263.0,7757225.0,0.024300002,0.511,yahoo,2026-12-18
 LUCYW,,n/a,n/a,,,,,,0.511,fred_seed,2000-01-01
-LUD,,Basic Materials,Steel,,,22690000.0,22690000.0,0.0056,-0.308,fred_seed,2000-01-01
-LULU,,Consumer Cyclical,Apparel Retail,,,115825986.0,115825986.0,0.1245,-0.043,fred_seed,2000-01-01
-LUMN,,Communication Services,Telecom Services,,,1031042677.0,1031042677.0,0.0651,-0.121,fred_seed,2000-01-01
+LUD,Luda Technology Group Limited,Basic Materials,Steel,Hong Kong,EQUITY,22690000.0,2689900.0,0.0052,-0.308,yahoo,2026-12-18
+LULU,lululemon athletica inc.,Consumer Cyclical,Apparel Retail,Canada,EQUITY,102801615.0,98931279.0,0.1228,-0.087,yahoo,2026-12-18
+LUMN,"Lumen Technologies, Inc.",Communication Services,Telecom Services,United States,EQUITY,1031042677.0,928505483.0,0.070300005,-0.121,yahoo,2026-12-18
 LUNA,,Technology,Scientific & Technical Instruments,,,34697019.0,34697019.0,0.0504,0.053,fred_seed,2000-01-01
-LUNG,,Healthcare,Medical Devices,,,43550665.0,43550665.0,0.0242,0.062,fred_seed,2000-01-01
-LUNR,,Industrials,Aerospace & Defense,,,177394607.0,177394607.0,0.2475,4.137,fred_seed,2000-01-01
-LUV,,Industrials,Airlines,,,489602380.0,489602380.0,0.053000003,0.212,fred_seed,2000-01-01
-LUXE,,Consumer Cyclical,Luxury Goods,,,139699831.0,139699831.0,0.1433,0.071,fred_seed,2000-01-01
+LUNG,Pulmonx Corporation,Healthcare,Medical Devices,United States,EQUITY,43550665.0,37729248.0,0.0198,0.062,yahoo,2026-12-18
+LUNR,"Intuitive Machines, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,177394607.0,135721066.0,0.244,4.137,yahoo,2026-12-18
+LUV,Southwest Airlines Co.,Industrials,Airlines,United States,EQUITY,489602380.0,484490931.0,0.0511,0.212,yahoo,2026-12-18
+LUXE,LuxExperience B.V.,Consumer Cyclical,Luxury Goods,Germany,EQUITY,139699831.0,23378566.0,0.1173,0.071,yahoo,2026-12-18
 LUXH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LUXHP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LVLU,,Consumer Cyclical,Apparel Retail,,,2895456.0,2895456.0,0.0032,-0.204,fred_seed,2000-01-01
+LVLU,"Lulu's Fashion Lounge Holdings, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,2895456.0,1346387.0,0.012200001,-0.204,yahoo,2026-12-18
 LVO,,Communication Services,Internet Content & Information,,,13853682.0,13853682.0,0.0231,-0.042,fred_seed,2000-01-01
 LVRO,,n/a,n/a,,,114972128.0,114972128.0,,,fred_seed,2000-01-01
 LVS,,Consumer Cyclical,Resorts & Casinos,,,626990133.0,626990133.0,0.19,-0.035,fred_seed,2000-01-01
