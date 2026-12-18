@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T21:54:48Z",
+  "generated_utc": "2026-12-18T22:54:29Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
@@ -18,19 +18,19 @@
     "^IXIC": {
       "date": "2026-12-18",
       "close": 24888.1797,
-      "volume": 12647875000,
+      "volume": 12719463000,
       "vol_status": "ok"
     },
     "SPY": {
       "date": "2026-12-18",
       "close": 727.39,
-      "volume": 91295989,
+      "volume": 99914002,
       "vol_status": "ok"
     },
     "QQQ": {
       "date": "2026-12-18",
       "close": 677.9,
-      "volume": 61390546,
+      "volume": 62632139,
       "vol_status": "ok"
     },
     "^VIX": {
@@ -74,7 +74,7 @@
       "pct_change": 1.916,
       "vol_symbol": "^IXIC",
       "vol_status": "provisional",
-      "vol_vs_prev_pct": 31.03,
+      "vol_vs_prev_pct": 31.77,
       "dd_last25_raw": 8,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
@@ -83,7 +83,7 @@
   "ticker_info": {
     "rows": 8582,
     "refreshed_this_run": 200,
-    "never_refreshed_from_yahoo": 5182
+    "never_refreshed_from_yahoo": 4982
   },
   "session_date": "2026-12-18",
   "universe": 5866,
@@ -109,7 +109,7 @@
       "Healthcare Plans": "BREAKING DOWN",
       "Communication Equipment": "BREAKING DOWN",
       "Travel Services": "RIPPING",
-      "Auto & Truck Dealerships": "BREAKING DOWN",
+      "Health Information Services": "BREAKING DOWN; FADING",
       "Advertising Agencies": "RIPPING"
     }
   },
@@ -118,5 +118,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 624
+  "runtime_s": 663
 }
