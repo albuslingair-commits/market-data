@@ -2879,6 +2879,7 @@ FFIC,,n/a,n/a,,,33883626.0,33883626.0,,,fred_seed,2000-01-01
 FFIE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FFIN,"First Financial Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,143160889.0,136975232.0,0.082399994,0.258,yahoo,2026-12-16
 FFIV,"F5, Inc.",Technology,Software - Infrastructure,United States,EQUITY,56936090.0,56501098.0,0.0328,0.133,yahoo,2026-12-16
+FFM,Fairmount Biotech Opportunities Corp,Financial Services,Shell Companies,United States,EQUITY,7800000.0,,,,yahoo,2026-12-18
 FFNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 FFR,FF EAI Robotics Ecosystem Inc.,Technology,Computer Hardware,United States,EQUITY,28424296.0,8822339.0,2.0384,,yahoo,2026-12-16
 FFTT,Masonglory Limited,Industrials,Engineering & Construction,Hong Kong,EQUITY,3481147.0,14177409.0,0.0086,0.21,yahoo,2026-12-16
@@ -4690,311 +4691,311 @@ LUXE,LuxExperience B.V.,Consumer Cyclical,Luxury Goods,Germany,EQUITY,139699831.
 LUXH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LUXHP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 LVLU,"Lulu's Fashion Lounge Holdings, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,2895456.0,1346387.0,0.012200001,-0.204,yahoo,2026-12-18
-LVO,,Communication Services,Internet Content & Information,,,13853682.0,13853682.0,0.0231,-0.042,fred_seed,2000-01-01
+LVO,"LiveOne, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,13853682.0,11606338.0,0.0217,-0.042,yahoo,2026-12-18
 LVRO,,n/a,n/a,,,114972128.0,114972128.0,,,fred_seed,2000-01-01
-LVS,,Consumer Cyclical,Resorts & Casinos,,,626990133.0,626990133.0,0.19,-0.035,fred_seed,2000-01-01
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,Resorts & Casinos,United States,EQUITY,626990133.0,270067959.0,0.19590001,-0.035,yahoo,2026-12-18
 LVTX,,n/a,n/a,,,26305296.0,26305296.0,,,fred_seed,2000-01-01
-LVWR,,Consumer Cyclical,Recreational Vehicles,,,205413649.0,205413649.0,0.1269,0.379,fred_seed,2000-01-01
-LW,,Consumer Defensive,Packaged Foods,,,137780447.0,137780447.0,0.0634,0.007,fred_seed,2000-01-01
-LWAC,,Financial Services,Shell Companies,,,30075000.0,30075000.0,0.01,,fred_seed,2000-01-01
+LVWR,"LiveWire Group, Inc.",Consumer Cyclical,Recreational Vehicles,United States,EQUITY,205413649.0,13600438.0,0.1607,0.379,yahoo,2026-12-18
+LW,"Lamb Weston Holdings, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,137780447.0,136397131.0,0.0631,0.007,yahoo,2026-12-18
+LWAC,LightWave Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,22168750.0,22168884.0,0.0,,yahoo,2026-12-18
 LWACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 LWACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LWAY,,Consumer Defensive,Packaged Foods,,,15108297.0,15108297.0,0.1349,0.186,fred_seed,2000-01-01
-LWLG,,Basic Materials,Specialty Chemicals,,,154542640.0,154542640.0,0.18620001,0.286,fred_seed,2000-01-01
-LX,,Financial Services,Credit Services,,,164788274.0,164788274.0,0.0639,-0.334,fred_seed,2000-01-01
-LXEH,,Consumer Defensive,Education & Training Services,,,26916667.0,26916667.0,0.0011999999,-0.008,fred_seed,2000-01-01
-LXEO,,Healthcare,Biotechnology,,,82788599.0,82788599.0,0.25100002,,fred_seed,2000-01-01
+LWAY,"Lifeway Foods, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,15108297.0,7616999.0,0.1421,0.186,yahoo,2026-12-18
+LWLG,"Lightwave Logic, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,154542640.0,152796308.0,0.19469999,0.286,yahoo,2026-12-18
+LX,LexinFintech Holdings Ltd.,Financial Services,Credit Services,China,EQUITY,129117160.0,109769477.0,0.0531,-0.334,yahoo,2026-12-18
+LXEH,"Lixiang Education Holding Co., Ltd.",Consumer Defensive,Education & Training Services,China,EQUITY,21871667.0,1548686.0,0.0011999999,-0.008,yahoo,2026-12-18
+LXEO,"Lexeo Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,82788599.0,46036612.0,0.2604,,yahoo,2026-12-18
 LXFR,,Industrials,Specialty Industrial Machinery,,,26759711.0,26759711.0,0.0172,-0.041,fred_seed,2000-01-01
 LXP,,Real Estate,REIT - Industrial,,,58961329.0,58961329.0,0.0001,0.045,fred_seed,2000-01-01
-LXRX,,Healthcare,Biotechnology,,,445234571.0,445234571.0,0.1084,-0.207,fred_seed,2000-01-01
-LXU,,Basic Materials,Chemicals,,,72002670.0,72002670.0,0.0645,0.02,fred_seed,2000-01-01
-LYB,,Basic Materials,Specialty Chemicals,,,323242496.0,323242496.0,0.0405,0.1,fred_seed,2000-01-01
-LYCA,,Healthcare,Biotechnology,,,57703731.0,57703731.0,1.21,,fred_seed,2000-01-01
-LYEL,,Healthcare,Biotechnology,,,32015715.0,32015715.0,0.0494,-0.8,fred_seed,2000-01-01
-LYFT,,Technology,Software - Application,,,377896271.0,377896271.0,0.21,0.081,fred_seed,2000-01-01
-LYG,,Financial Services,Banks - Regional,,,14180621471.0,14180621471.0,0.0022,0.098,fred_seed,2000-01-01
-LYNX,,Industrials,Aerospace & Defense,,,115949384.0,115949384.0,1.4,0.904,fred_seed,2000-01-01
+LXRX,"Lexicon Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,445234571.0,219233503.0,0.104499996,-0.207,yahoo,2026-12-18
+LXU,"LSB Industries, Inc.",Basic Materials,Chemicals,United States,EQUITY,72002670.0,59061630.0,0.066599995,0.02,yahoo,2026-12-18
+LYB,LyondellBasell Industries N.V.,Basic Materials,Specialty Chemicals,Netherlands,EQUITY,323242496.0,258878450.0,0.045,0.1,yahoo,2026-12-18
+LYCA,"Lycia Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,57703731.0,33859395.0,0.0148,,yahoo,2026-12-18
+LYEL,"Lyell Immunopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,32015715.0,9891019.0,0.0423,-0.8,yahoo,2026-12-18
+LYFT,"Lyft, Inc.",Technology,Software - Application,United States,EQUITY,377896271.0,362005733.0,0.2066,0.081,yahoo,2026-12-18
+LYG,Lloyds Banking Group plc,Financial Services,Banks - Regional,United Kingdom,EQUITY,14180621471.0,13541634920.0,0.0011,0.098,yahoo,2026-12-18
+LYNX,Lyntris Inc.,Industrials,Aerospace & Defense,United States,EQUITY,115949384.0,100837701.0,,0.904,yahoo,2026-12-18
 LYRA,,Healthcare,Biotechnology,,,1774882.0,1774882.0,0.028199999,-0.967,fred_seed,2000-01-01
 LYT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-LYTS,,Industrials,Business Equipment & Supplies,,,37321843.0,37321843.0,0.121800005,0.436,fred_seed,2000-01-01
-LYV,,Communication Services,Entertainment,,,235696543.0,235696543.0,0.1697,0.189,fred_seed,2000-01-01
-LZ,,Industrials,Specialty Business Services,,,165159174.0,165159174.0,0.0992,0.026,fred_seed,2000-01-01
-LZB,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,38947751.0,38947751.0,0.0683,0.007,fred_seed,2000-01-01
-LZM,,Basic Materials,Other Industrial Metals & Mining,,,90410891.0,90410891.0,0.21959999,0.716,fred_seed,2000-01-01
-LZMH,,Technology,Information Technology Services,,,9111286.0,9111286.0,0.0124,0.294,fred_seed,2000-01-01
-M,,Consumer Cyclical,Department Stores,,,259143698.0,259143698.0,0.1445,0.003,fred_seed,2000-01-01
-MA,,Financial Services,Credit Services,,,871176114.0,871176114.0,0.0088,0.14,fred_seed,2000-01-01
-MAA,,Real Estate,REIT - Residential,,,115993211.0,115993211.0,0.038,0.01,fred_seed,2000-01-01
-MAAS,,Technology,Information Technology Services,,,442220388.0,442220388.0,0.0014,,fred_seed,2000-01-01
-MAC,,Real Estate,REIT - Retail,,,283559375.0,283559375.0,0.1668,0.015,fred_seed,2000-01-01
+LYTS,LSI Industries Inc.,Industrials,Business Equipment & Supplies,United States,EQUITY,37321843.0,34572677.0,0.1325,0.436,yahoo,2026-12-18
+LYV,"Live Nation Entertainment, Inc.",Communication Services,Entertainment,United States,EQUITY,235696543.0,157614167.0,0.1723,0.189,yahoo,2026-12-18
+LZ,"LegalZoom.com, Inc.",Industrials,Specialty Business Services,United States,EQUITY,165159174.0,110712801.0,0.1103,0.026,yahoo,2026-12-18
+LZB,La-Z-Boy Incorporated,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,38947751.0,38009500.0,0.0943,0.007,yahoo,2026-12-18
+LZM,Lifezone Metals Limited,Basic Materials,Other Industrial Metals & Mining,Isle of Man,EQUITY,92077558.0,32945729.0,0.20030001,0.716,yahoo,2026-12-18
+LZMH,LZ Technology Holdings Limited,Technology,Information Technology Services,China,EQUITY,7986286.0,2098967.0,0.0084,0.294,yahoo,2026-12-18
+M,"Macy's, Inc.",Consumer Cyclical,Department Stores,United States,EQUITY,259143698.0,250397598.0,0.1331,0.003,yahoo,2026-12-18
+MA,Mastercard Incorporated,Financial Services,Credit Services,United States,EQUITY,864657109.0,863562035.0,0.0093,0.14,yahoo,2026-12-18
+MAA,"Mid-America Apartment Communities, Inc.",Real Estate,REIT - Residential,United States,EQUITY,115993211.0,101919755.0,0.037100002,0.01,yahoo,2026-12-18
+MAAS,Maase Inc.,Technology,Information Technology Services,China,EQUITY,435508910.0,217194595.0,0.002,,yahoo,2026-12-18
+MAC,The Macerich Company,Real Estate,REIT - Retail,United States,EQUITY,283559375.0,282830627.0,0.1555,0.015,yahoo,2026-12-18
 MACI,,Financial Services,Shell Companies,,,9545545.0,9545545.0,0.0007,,fred_seed,2000-01-01
 MACIU,,Financial Services,Shell Companies,,,,,1.08,,fred_seed,2000-01-01
 MACIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MAG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MAGH,,Industrials,Engineering & Construction,,,35000000.0,35000000.0,0.043,0.498,fred_seed,2000-01-01
-MAGN,,Consumer Defensive,Household & Personal Products,,,35850147.0,35850147.0,0.050300002,0.014,fred_seed,2000-01-01
-MAIA,,Healthcare,Biotechnology,,,61750308.0,61750308.0,0.0463,,fred_seed,2000-01-01
-MAIN,,Financial Services,Asset Management,,,93846603.0,93846603.0,0.0968,0.019,fred_seed,2000-01-01
-MAIR,,Industrials,Building Products & Equipment,,,592051474.0,592051474.0,0.0435,0.254,fred_seed,2000-01-01
-MAKO,,Basic Materials,Gold,,,87690077.0,87690077.0,1.71,0.84,fred_seed,2000-01-01
-MAMA,,Consumer Defensive,Packaged Foods,,,47147469.0,47147469.0,0.103999995,0.55,fred_seed,2000-01-01
+MAGH,Magnitude International Ltd,Industrials,Engineering & Construction,Singapore,EQUITY,35000000.0,13138650.0,0.0366,0.498,yahoo,2026-12-18
+MAGN,Magnera Corporation,Consumer Defensive,Household & Personal Products,United States,EQUITY,35850147.0,30306421.0,0.0436,0.014,yahoo,2026-12-18
+MAIA,"MAIA Biotechnology, Inc.",Healthcare,Biotechnology,United States,EQUITY,61767032.0,56021114.0,0.0297,,yahoo,2026-12-18
+MAIN,Main Street Capital Corporation,Financial Services,Asset Management,United States,EQUITY,93846603.0,90111508.0,0.0942,0.019,yahoo,2026-12-18
+MAIR,Madison Air Solutions Corporation,Industrials,Building Products & Equipment,United States,EQUITY,267671615.0,181090784.0,0.060100004,0.254,yahoo,2026-12-18
+MAKO,Mako Mining Corp.,Basic Materials,Gold,Canada,EQUITY,87690077.0,85154957.0,,0.84,yahoo,2026-12-18
+MAMA,"Mama's Creations, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,47299337.0,43257136.0,0.101,0.14,yahoo,2026-12-18
 MAMK,,Industrials,Conglomerates,,,16625000.0,16625000.0,0.0057,0.13,fred_seed,2000-01-01
-MAMO,,Consumer Cyclical,Recreational Vehicles,,,41640950.0,41640950.0,0.0013,-0.147,fred_seed,2000-01-01
-MAN,,Industrials,Staffing & Employment Services,,,46505570.0,46505570.0,0.1233,0.044,fred_seed,2000-01-01
-MANE,,Healthcare,Biotechnology,,,42195472.0,42195472.0,0.1294,,fred_seed,2000-01-01
-MANH,,Technology,Software - Application,,,58061893.0,58061893.0,0.051799998,0.11,fred_seed,2000-01-01
-MANU,,Communication Services,Entertainment,,,172491393.0,172491393.0,0.1079,0.041,fred_seed,2000-01-01
+MAMO,Massimo Group,Consumer Cyclical,Recreational Vehicles,United States,EQUITY,41640950.0,8870772.0,0.0013,-0.147,yahoo,2026-12-18
+MAN,ManpowerGroup Inc.,Industrials,Staffing & Employment Services,United States,EQUITY,46505570.0,45672655.0,0.129,0.044,yahoo,2026-12-18
+MANE,"Veradermics, Incorporated",Healthcare,Biotechnology,United States,EQUITY,42195472.0,33242859.0,0.123900004,,yahoo,2026-12-18
+MANH,"Manhattan Associates, Inc.",Technology,Software - Application,United States,EQUITY,58061893.0,57450501.0,0.0543,0.11,yahoo,2026-12-18
+MANU,Manchester,Communication Services,Entertainment,United Kingdom,EQUITY,56143220.0,38229180.0,0.1074,0.041,yahoo,2026-12-18
 MAPS,,Technology,Software - Application,,,113199207.0,113199207.0,0.0352,-0.088,fred_seed,2000-01-01
 MAPSW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MAR,,Consumer Cyclical,Lodging,,,257504397.0,257504397.0,0.0297,0.113,fred_seed,2000-01-01
-MARA,,Financial Services,Capital Markets,,,387406403.0,387406403.0,0.31239998,-0.349,fred_seed,2000-01-01
+MAR,"Marriott International, Inc.",Consumer Cyclical,Lodging,United States,EQUITY,257504397.0,217140583.0,0.0328,0.113,yahoo,2026-12-18
+MARA,"MARA Holdings, Inc.",Financial Services,Capital Markets,United States,EQUITY,387406403.0,379851978.0,0.39720002,-0.349,yahoo,2026-12-18
 MARPS,,Energy,Oil & Gas Midstream,,,2000000.0,2000000.0,0.014099999,0.445,fred_seed,2000-01-01
 MARX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MARXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MAS,,Industrials,Building Products & Equipment,,,192769103.0,192769103.0,0.051599998,0.026,fred_seed,2000-01-01
+MAS,Masco Corporation,Industrials,Building Products & Equipment,United States,EQUITY,192769103.0,191971039.0,0.050300002,0.026,yahoo,2026-12-18
 MASI,,n/a,n/a,,,52369086.0,52369086.0,,,fred_seed,2000-01-01
-MASK,,Technology,Software - Application,,,2705842.0,2705842.0,0.0621,0.138,fred_seed,2000-01-01
-MASS,,Healthcare,Medical Devices,,,41582397.0,41582397.0,0.128,0.353,fred_seed,2000-01-01
-MAT,,Consumer Cyclical,Leisure,,,285500000.0,285500000.0,0.1499,0.041,fred_seed,2000-01-01
-MATH,,Financial Services,Capital Markets,,,47537986.0,47537986.0,0.0011,0.011,fred_seed,2000-01-01
-MATV,,Basic Materials,Specialty Chemicals,,,55191997.0,55191997.0,0.0149,-0.028,fred_seed,2000-01-01
-MATW,,Industrials,Conglomerates,,,31213173.0,31213173.0,0.2383,-0.195,fred_seed,2000-01-01
-MATX,,Industrials,Marine Shipping,,,29636274.0,29636274.0,0.0716,0.265,fred_seed,2000-01-01
+MASK,3 E Network Technology Group Limited,Technology,Software - Application,Hong Kong,EQUITY,2705842.0,949763.0,0.026700001,0.138,yahoo,2026-12-18
+MASS,908 Devices Inc.,Healthcare,Medical Devices,United States,EQUITY,41582397.0,27990359.0,0.1277,0.353,yahoo,2026-12-18
+MAT,"Mattel, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,285500000.0,231783175.0,0.1559,0.041,yahoo,2026-12-18
+MATH,Metalpha Technology Holding Limited,Financial Services,Capital Markets,Hong Kong,EQUITY,47682152.0,27127428.0,0.0014,0.569,yahoo,2026-12-18
+MATV,"Mativ Holdings, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,55191997.0,50019403.0,0.013099999,-0.028,yahoo,2026-12-18
+MATW,Matthews International Corporation,Industrials,Conglomerates,United States,EQUITY,31213173.0,25586374.0,0.2401,-0.195,yahoo,2026-12-18
+MATX,"Matson, Inc.",Industrials,Marine Shipping,United States,EQUITY,29636274.0,28936265.0,0.0857,0.265,yahoo,2026-12-18
 MAV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MAX,,Communication Services,Internet Content & Information,,,58073805.0,58073805.0,0.12529999,0.227,fred_seed,2000-01-01
+MAX,"MediaAlpha, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,49773805.0,36470540.0,0.122,0.227,yahoo,2026-12-18
 MAXN,,n/a,n/a,,,16932760.0,16932760.0,,,fred_seed,2000-01-01
 MAYA,,n/a,n/a,,,11909375.0,11909375.0,,,fred_seed,2000-01-01
 MAYAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MAYS,,Real Estate,Real Estate Services,,,2015780.0,2015780.0,0.005,-0.06,fred_seed,2000-01-01
-MAZE,,Healthcare,Biotechnology,,,54683345.0,54683345.0,0.1325,,fred_seed,2000-01-01
-MB,,Consumer Cyclical,Restaurants,,,17155000.0,17155000.0,0.0082,-0.12,fred_seed,2000-01-01
-MBAI,,Technology,Software - Infrastructure,,,15345971.0,15345971.0,1.08,,fred_seed,2000-01-01
+MAYS,"J.W. Mays, Inc.",Real Estate,Real Estate Services,United States,EQUITY,2015780.0,493423.0,0.0046,0.058,yahoo,2026-12-18
+MAZE,"Maze Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,54683345.0,36252324.0,0.1387,,yahoo,2026-12-18
+MB,MasterBeef Group,Consumer Cyclical,Restaurants,Hong Kong,EQUITY,17155000.0,4690005.0,0.0072000003,-0.151,yahoo,2026-12-18
+MBAI,MBody AI Ltd.,Technology,Software - Infrastructure,Canada,EQUITY,15345971.0,10916417.0,,,yahoo,2026-12-18
 MBAV,,n/a,n/a,,,35937500.0,35937500.0,,,fred_seed,2000-01-01
 MBAVU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MBAVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MBBC,,Financial Services,Banks - Regional,,,2998889.0,2998889.0,0.0021,0.118,fred_seed,2000-01-01
-MBC,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,203546943.0,203546943.0,0.1191,0.483,fred_seed,2000-01-01
+MBBC,"Marathon Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,2998889.0,2153772.0,0.0027,0.118,yahoo,2026-12-18
+MBC,"MasterBrand, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,203546943.0,151998680.0,0.121700004,0.483,yahoo,2026-12-18
 MBCN,,n/a,n/a,,,8126758.0,8126758.0,,,fred_seed,2000-01-01
-MBGL,,Technology,Software - Infrastructure,,,294840885.0,294840885.0,3.29,0.074,fred_seed,2000-01-01
-MBI,,Financial Services,Insurance - Specialty,,,51018358.0,51018358.0,0.0577,0.467,fred_seed,2000-01-01
-MBIN,,Financial Services,Banks - Regional,,,45940371.0,45940371.0,0.0721,0.501,fred_seed,2000-01-01
+MBGL,"Mobility Global, Inc.",Technology,Software - Infrastructure,United States,EQUITY,295077160.0,294470139.0,,0.074,yahoo,2026-12-18
+MBI,MBIA Inc.,Financial Services,Insurance - Specialty,United States,EQUITY,51018358.0,41867195.0,0.0626,0.467,yahoo,2026-12-18
+MBIN,Merchants Bancorp,Financial Services,Banks - Regional,United States,EQUITY,45940371.0,28158232.0,0.0727,0.501,yahoo,2026-12-18
 MBINL,,Financial Services,Banks - Regional,,,,,0.27,0.501,fred_seed,2000-01-01
 MBINM,,Financial Services,Banks - Regional,,,,,1.49,0.501,fred_seed,2000-01-01
 MBINN,,Financial Services,Banks - Regional,,,,,0.97,0.501,fred_seed,2000-01-01
 MBINO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MBIO,,Healthcare,Biotechnology,,,7584078.0,7584078.0,0.0075,,fred_seed,2000-01-01
-MBLY,,Consumer Cyclical,Auto Parts,,,850171859.0,850171859.0,0.2157,-0.024,fred_seed,2000-01-01
+MBIO,"Mustang Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,6738693.0,5354587.0,0.0101,,yahoo,2026-12-18
+MBLY,Mobileye Global Inc.,Consumer Cyclical,Auto Parts,Israel,EQUITY,252403844.0,175841046.0,0.23020001,-0.024,yahoo,2026-12-18
 MBNKO,,Financial Services,Banks - Regional,,,,,0.13,0.042,fred_seed,2000-01-01
 MBNKP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MBOT,,Healthcare,Medical Devices,,,67164801.0,67164801.0,0.0857,,fred_seed,2000-01-01
-MBRX,,Healthcare,Biotechnology,,,1061533.0,1061533.0,0.0468,,fred_seed,2000-01-01
-MBUU,,Consumer Cyclical,Recreational Vehicles,,,19653313.0,19653313.0,0.058000002,0.299,fred_seed,2000-01-01
-MBVI,,Financial Services,Shell Companies,,,43125000.0,43125000.0,0.0001,,fred_seed,2000-01-01
+MBOT,Microbot Medical Inc.,Healthcare,Medical Devices,United States,EQUITY,67164801.0,67164801.0,0.0727,,yahoo,2026-12-18
+MBRX,"Moleculin Biotech, Inc.",Healthcare,Biotechnology,United States,EQUITY,1061533.0,925720.0,0.102,,yahoo,2026-12-18
+MBUU,"Malibu Boats, Inc.",Consumer Cyclical,Recreational Vehicles,United States,EQUITY,19653313.0,19125818.0,0.0653,0.299,yahoo,2026-12-18
+MBVI,M3-Brigade Acquisition Vi Corp.,Financial Services,Shell Companies,United States,EQUITY,34500000.0,34500000.0,0.0001,,yahoo,2026-12-18
 MBVIU,,Financial Services,Shell Companies,,,0.0,0.0,0.01,,fred_seed,2000-01-01
 MBVIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MBWM,,Financial Services,Banks - Regional,,,17288406.0,17288406.0,0.0306,0.166,fred_seed,2000-01-01
-MBX,,Healthcare,Biotechnology,,,49656265.0,49656265.0,0.1117,,fred_seed,2000-01-01
-MC,,Financial Services,Capital Markets,,,73851609.0,73851609.0,0.0718,0.192,fred_seed,2000-01-01
-MCAH,,Financial Services,Shell Companies,,,8661429.0,8661429.0,0.29,,fred_seed,2000-01-01
+MBWM,Mercantile Bank Corporation,Financial Services,Banks - Regional,United States,EQUITY,17288406.0,16840982.0,0.03,0.166,yahoo,2026-12-18
+MBX,"MBX Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,55711015.0,35772373.0,0.098900005,,yahoo,2026-12-18
+MC,Moelis & Company,Financial Services,Capital Markets,United States,EQUITY,73849305.0,73078384.0,0.0756,0.192,yahoo,2026-12-18
+MCAH,Mountain Crest Acquisition 6 Corp.,Financial Services,Shell Companies,United States,EQUITY,8661429.0,8661429.0,,,yahoo,2026-12-18
 MCAHR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MCAHU,,Financial Services,Shell Companies,,,,,0.25,,fred_seed,2000-01-01
-MCB,,Financial Services,Banks - Regional,,,12206091.0,12206091.0,0.0612,0.706,fred_seed,2000-01-01
-MCBS,,Financial Services,Banks - Regional,,,28781229.0,28781229.0,0.0405,0.247,fred_seed,2000-01-01
-MCD,,Consumer Cyclical,Restaurants,,,705784744.0,705784744.0,0.019,0.011,fred_seed,2000-01-01
-MCFT,,Consumer Cyclical,Recreational Vehicles,,,24167471.0,24167471.0,0.077800006,1.234,fred_seed,2000-01-01
-MCGA,,Financial Services,Shell Companies,,,23581251.0,23581251.0,0.0023,,fred_seed,2000-01-01
+MCB,Metropolitan Bank Holding Corp.,Financial Services,Banks - Regional,United States,EQUITY,12206091.0,11801215.0,0.063,0.706,yahoo,2026-12-18
+MCBS,"MetroCity Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,28781229.0,22027426.0,0.0399,0.247,yahoo,2026-12-18
+MCD,McDonald's Corporation,Consumer Cyclical,Restaurants,United States,EQUITY,705784744.0,704775472.0,0.0175,0.011,yahoo,2026-12-18
+MCFT,"MasterCraft Boat Holdings, Inc.",Consumer Cyclical,Recreational Vehicles,United States,EQUITY,24167471.0,17711373.0,0.0774,1.234,yahoo,2026-12-18
+MCGA,Yorkville Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,17831250.0,17479366.0,0.0021,,yahoo,2026-12-18
 MCGAU,,Financial Services,Shell Companies,,,,,0.14,,fred_seed,2000-01-01
 MCGAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MCHB,,Financial Services,Banks - Regional,,,221474752.0,221474752.0,0.123900004,0.27,fred_seed,2000-01-01
-MCHP,,Technology,Semiconductors,,,544223627.0,544223627.0,0.08930001,0.422,fred_seed,2000-01-01
+MCHB,Mechanics Bancorp,Financial Services,Banks - Regional,United States,EQUITY,220360304.0,49254958.0,0.14039999,0.27,yahoo,2026-12-18
+MCHP,Microchip Technology Incorporated,Technology,Semiconductors,United States,EQUITY,544223627.0,533948685.0,0.0949,0.422,yahoo,2026-12-18
 MCHPP,,Technology,Semiconductors,,,,,0.18,0.422,fred_seed,2000-01-01
-MCHX,,Communication Services,Advertising Agencies,,,44343670.0,44343670.0,0.001,0.051,fred_seed,2000-01-01
-MCI,,Financial Services,Asset Management,,,20587045.0,20587045.0,0.0015,-0.052,fred_seed,2000-01-01
-MCK,,Healthcare,Medical Distribution,,,115456664.0,115456664.0,0.0165,0.076,fred_seed,2000-01-01
-MCN,,Financial Services,Asset Management,,,20993470.0,20993470.0,0.16,,fred_seed,2000-01-01
-MCO,,Financial Services,Financial Data & Stock Exchanges,,,172424082.0,172424082.0,0.022,0.008,fred_seed,2000-01-01
+MCHX,"Marchex, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,39682743.0,17352759.0,0.0018000001,0.051,yahoo,2026-12-18
+MCI,Barings Corporate Investors,Financial Services,Asset Management,United States,EQUITY,20587045.0,20587045.0,0.00090000004,-0.052,yahoo,2026-12-18
+MCK,McKesson Corporation,Healthcare,Medical Distribution,United States,EQUITY,115456664.0,115270779.0,0.0164,0.076,yahoo,2026-12-18
+MCN,XAI Madison Equity Premium Income Fund,Financial Services,Asset Management,United States,EQUITY,21116722.0,20993470.0,,,yahoo,2026-12-18
+MCO,Moody's Corporation,Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,172424082.0,157821486.0,0.0247,0.008,yahoo,2026-12-18
 MCR,,n/a,n/a,,,41688435.0,41688435.0,,,fred_seed,2000-01-01
-MCRB,,Healthcare,Biotechnology,,,10195031.0,10195031.0,0.044899996,0.689,fred_seed,2000-01-01
-MCRI,,Consumer Cyclical,Resorts & Casinos,,,17635985.0,17635985.0,0.044499997,0.024,fred_seed,2000-01-01
-MCRP,,Technology,Computer Hardware,,,34888447.0,34888447.0,0.0023,0.8,fred_seed,2000-01-01
-MCS,,Communication Services,Entertainment,,,31091596.0,31091596.0,0.054,0.133,fred_seed,2000-01-01
+MCRB,"Seres Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,10195031.0,8987633.0,0.032899998,0.689,yahoo,2026-12-18
+MCRI,"Monarch Casino & Resort, Inc.",Consumer Cyclical,Resorts & Casinos,United States,EQUITY,17635985.0,11814699.0,0.0471,0.024,yahoo,2026-12-18
+MCRP,Micropolis AI Robotics,Technology,Computer Hardware,United Arab Emirates,EQUITY,34888447.0,9993447.0,0.0159,0.8,yahoo,2026-12-18
+MCS,The Marcus Corporation,Communication Services,Entertainment,United States,EQUITY,24107012.0,22573742.0,0.0616,0.133,yahoo,2026-12-18
 MCTA,,Healthcare,Medical Care Facilities,,,15178000.0,15178000.0,0.1145,-0.189,fred_seed,2000-01-01
 MCTR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MCVT,,n/a,n/a,,,82110600.0,82110600.0,,,fred_seed,2000-01-01
 MCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MCY,,Financial Services,Insurance - Property & Casualty,,,55388627.0,55388627.0,0.045500003,-0.128,fred_seed,2000-01-01
-MD,,Healthcare,Medical Care Facilities,,,78124716.0,78124716.0,0.069299996,0.017,fred_seed,2000-01-01
-MDA,,Industrials,Aerospace & Defense,,,162174747.0,162174747.0,3.72,0.215,fred_seed,2000-01-01
-MDAI,,Healthcare,Medical Devices,,,31823985.0,31823985.0,0.0773,-0.247,fred_seed,2000-01-01
+MCY,Mercury General Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,55388627.0,26551092.0,0.0421,-0.128,yahoo,2026-12-18
+MD,"Pediatrix Medical Group, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,78124716.0,74861214.0,0.0665,0.017,yahoo,2026-12-18
+MDA,MDA Space Ltd.,Industrials,Aerospace & Defense,Canada,EQUITY,162174747.0,144933950.0,,0.215,yahoo,2026-12-18
+MDAI,"Spectral AI, Inc.",Healthcare,Medical Devices,United States,EQUITY,32184928.0,27755316.0,0.0696,-0.247,yahoo,2026-12-18
 MDAIW,,n/a,n/a,,,,,,-0.247,fred_seed,2000-01-01
-MDB,,Technology,Software - Infrastructure,,,80508954.0,80508954.0,0.0342,0.244,fred_seed,2000-01-01
-MDBH,,Financial Services,Capital Markets,,,10712846.0,10712846.0,0.01,,fred_seed,2000-01-01
-MDCX,,Healthcare,Drug Manufacturers - General,,,2788106.0,2788106.0,0.026700001,,fred_seed,2000-01-01
+MDB,"MongoDB, Inc.",Technology,Software - Infrastructure,United States,EQUITY,80508954.0,78546951.0,0.0402,0.244,yahoo,2026-12-18
+MDBH,"MDB Capital Holdings, LLC",Financial Services,Capital Markets,United States,EQUITY,5712846.0,5069533.0,0.00059999997,,yahoo,2026-12-18
+MDCX,Medicus Pharma Ltd.,Healthcare,Drug Manufacturers - General,United States,EQUITY,2788106.0,1346717.0,0.0275,,yahoo,2026-12-18
 MDCXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MDGL,,Healthcare,Biotechnology,,,23229561.0,23229561.0,0.14029999,0.501,fred_seed,2000-01-01
-MDIA,,Communication Services,Broadcasting,,,84019858.0,84019858.0,0.0056,-0.192,fred_seed,2000-01-01
-MDLN,,Healthcare,Medical Instruments & Supplies,,,898277583.0,898277583.0,0.0773,0.104,fred_seed,2000-01-01
-MDLZ,,Consumer Defensive,Confectioners,,,1265838379.0,1265838379.0,0.028099999,0.023,fred_seed,2000-01-01
-MDRN,,Industrials,Waste Management,,,35203414.0,35203414.0,,,fred_seed,2000-01-01
-MDRR,,Real Estate,Real Estate Services,,,1628500.0,1628500.0,0.0105,-0.743,fred_seed,2000-01-01
+MDGL,"Madrigal Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,23229561.0,15804232.0,0.1591,0.501,yahoo,2026-12-18
+MDIA,MediaCo Holding Inc.,Communication Services,Broadcasting,United States,EQUITY,78606661.0,42851083.0,0.0032,-0.192,yahoo,2026-12-18
+MDLN,Medline Inc.,Healthcare,Medical Instruments & Supplies,United States,EQUITY,898277583.0,486565131.0,0.066599995,0.104,yahoo,2026-12-18
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners,United States,EQUITY,1265838379.0,1262572516.0,0.0297,0.023,yahoo,2026-12-18
+MDRN,Modern Mining Technology Corp.,Industrials,Waste Management,Canada,EQUITY,35203414.0,4359810.0,0.003,,yahoo,2026-12-18
+MDRR,"Medalist Diversified, Inc.",Real Estate,Real Estate Services,United States,EQUITY,1628500.0,636662.0,0.0093,-0.743,yahoo,2026-12-18
 MDRRP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MDT,,Healthcare,Medical Devices,,,1226395350.0,1226395350.0,0.0168,0.045,fred_seed,2000-01-01
-MDU,,Utilities,Utilities - Regulated Gas,,,213407857.0,213407857.0,0.1166,0.104,fred_seed,2000-01-01
+MDT,Medtronic plc,Healthcare,Medical Devices,Ireland,EQUITY,1226395350.0,1224077463.0,0.0159,0.045,yahoo,2026-12-18
+MDU,"MDU Resources Group, Inc.",Utilities,Utilities - Regulated Gas,United States,EQUITY,213407857.0,212157287.0,0.10479999,0.104,yahoo,2026-12-18
 MDV,,Real Estate,REIT - Industrial,,,10323670.0,10323670.0,0.0153,-0.011,fred_seed,2000-01-01
-MDWD,,Healthcare,Biotechnology,,,14390217.0,14390217.0,0.13229999,-0.342,fred_seed,2000-01-01
-MDXG,,Healthcare,Biotechnology,,,145925591.0,145925591.0,0.0767,-0.452,fred_seed,2000-01-01
-MDXH,,Healthcare,Diagnostics & Research,,,4770869.0,4770869.0,0.0162,-0.172,fred_seed,2000-01-01
+MDWD,MediWound Ltd.,Healthcare,Biotechnology,Israel,EQUITY,14390217.0,9262633.0,0.13270001,-0.342,yahoo,2026-12-18
+MDXG,"MiMedx Group, Inc.",Healthcare,Biotechnology,United States,EQUITY,145925591.0,107560294.0,0.0801,-0.452,yahoo,2026-12-18
+MDXH,MDxHealth SA,Healthcare,Diagnostics & Research,Belgium,EQUITY,4770869.0,2922149.0,0.0064,-0.172,yahoo,2026-12-18
 ME,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MEC,,Industrials,Metal Fabrication,,,25501050.0,25501050.0,0.1295,0.181,fred_seed,2000-01-01
-MED,,Consumer Cyclical,Personal Services,,,11182597.0,11182597.0,0.123500004,-0.194,fred_seed,2000-01-01
-MEDP,,Healthcare,Diagnostics & Research,,,27971686.0,27971686.0,0.059699997,0.085,fred_seed,2000-01-01
-MEDS,,Healthcare,Medical Distribution,,,5724857.0,5724857.0,0.11399999,-0.114,fred_seed,2000-01-01
+MEC,"Mayville Engineering Company, Inc.",Industrials,Metal Fabrication,United States,EQUITY,25501050.0,19660034.0,0.1247,0.181,yahoo,2026-12-18
+MED,"Medifast, Inc.",Consumer Cyclical,Personal Services,United States,EQUITY,11182597.0,8316498.0,0.1024,-0.194,yahoo,2026-12-18
+MEDP,"Medpace Holdings, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,27971686.0,22731470.0,0.0575,0.085,yahoo,2026-12-18
+MEDS,"DataMEDS AI, Inc.",Healthcare,Medical Distribution,United States,EQUITY,7744857.0,3589286.0,0.20979999,-0.114,yahoo,2026-12-18
 MEG,,n/a,n/a,,,36169781.0,36169781.0,,,fred_seed,2000-01-01
-MEGI,,Financial Services,Asset Management,,,52047534.0,52047534.0,0.00090000004,,fred_seed,2000-01-01
-MEGL,,Financial Services,Capital Markets,,,70421194.0,70421194.0,0.0052,-0.58,fred_seed,2000-01-01
+MEGI,NYLI CBRE Global Infrastructure Megatrends Term Fund,Financial Services,Asset Management,United States,EQUITY,52047534.0,52047534.0,0.0021,,yahoo,2026-12-18
+MEGL,Magic Empire Global Limited,Financial Services,Capital Markets,Hong Kong,EQUITY,791626.0,48285.0,0.0021,-0.58,yahoo,2026-12-18
 MEHA,,Consumer Defensive,Packaged Foods,,,64921095.0,64921095.0,0.0495,-0.029,fred_seed,2000-01-01
-MEI,,Technology,Electronic Components,,,35645053.0,35645053.0,0.0904,0.104,fred_seed,2000-01-01
+MEI,"Methode Electronics, Inc.",Technology,Electronic Components,United States,EQUITY,35693330.0,32375278.0,0.0924,0.081,yahoo,2026-12-18
 MEIP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MELI,,Consumer Cyclical,Internet Retail,,,50696802.0,50696802.0,0.0241,0.451,fred_seed,2000-01-01
-MENS,,Healthcare,Biotechnology,,,76027668.0,76027668.0,0.0052,,fred_seed,2000-01-01
-MEOH,,Basic Materials,Chemicals,,,77364263.0,77364263.0,3.14,0.496,fred_seed,2000-01-01
+MELI,"MercadoLibre, Inc.",Consumer Cyclical,Internet Retail,Uruguay,EQUITY,50696802.0,50581720.0,0.026800001,0.451,yahoo,2026-12-18
+MENS,Jyong Biotech Ltd.,Healthcare,Biotechnology,Taiwan,EQUITY,74233667.0,26944500.0,0.0056,,yahoo,2026-12-18
+MEOH,Methanex Corporation,Basic Materials,Chemicals,Canada,EQUITY,77364263.0,68619007.0,,0.496,yahoo,2026-12-18
 MERC,,Basic Materials,Paper & Paper Products,,,67018033.0,67018033.0,0.1325,-0.038,fred_seed,2000-01-01
 MESA,,n/a,n/a,,,41879859.0,41879859.0,,,fred_seed,2000-01-01
-MESH,,Financial Services,Shell Companies,,,43125000.0,43125000.0,0.00029999999,,fred_seed,2000-01-01
+MESH,Meshflow Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,34500000.0,31950019.0,0.0002,,yahoo,2026-12-18
 MESHU,,Financial Services,Shell Companies,,,,,2.56,,fred_seed,2000-01-01
 MESHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MESO,,Healthcare,Biotechnology,,,129854878.0,129854878.0,0.0377,3.907,fred_seed,2000-01-01
-MET,,Financial Services,Insurance - Life,,,628442143.0,628442143.0,0.0175,0.182,fred_seed,2000-01-01
-META,,Communication Services,Internet Content & Information,,,2556241253.0,2556241253.0,0.0271,0.261,fred_seed,2000-01-01
+MESO,Mesoblast Limited,Healthcare,Biotechnology,Australia,EQUITY,130084811.0,83204847.0,0.038900003,3.907,yahoo,2026-12-18
+MET,"MetLife, Inc.",Financial Services,Insurance - Life,United States,EQUITY,628442143.0,525742128.0,0.0217,0.182,yahoo,2026-12-18
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,2214472367.0,2211225371.0,0.026800001,0.261,yahoo,2026-12-18
 METAM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-METC,,Basic Materials,Coking Coal,,,63683153.0,63683153.0,0.8911,0.24,fred_seed,2000-01-01
-METCB,,Basic Materials,Coking Coal,,,63683153.0,63683153.0,0.0429,0.24,fred_seed,2000-01-01
+METC,"Ramaco Resources, Inc.",Basic Materials,Coking Coal,United States,EQUITY,51875261.0,43759879.0,0.7906,0.24,yahoo,2026-12-18
+METCB,"Ramaco Resources, Inc.",Basic Materials,Coking Coal,United States,EQUITY,11807892.0,43759879.0,0.0561,0.24,yahoo,2026-12-18
 METCI,,n/a,n/a,,,,,,0.24,fred_seed,2000-01-01
 METCZ,,n/a,n/a,,,,,,0.24,fred_seed,2000-01-01
-MEVO,,Financial Services,Shell Companies,,,40000000.0,40000000.0,0.0001,,fred_seed,2000-01-01
+MEVO,M Evo Global Acquisition Corp II,Financial Services,Shell Companies,United States,EQUITY,30000000.0,27370000.0,0.0001,,yahoo,2026-12-18
 MEVOU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 MEVOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MF,,Communication Services,Advertising Agencies,,,6368064.0,6368064.0,0.0171,-0.741,fred_seed,2000-01-01
-MFA,,Real Estate,REIT - Mortgage,,,101050200.0,101050200.0,0.060500003,,fred_seed,2000-01-01
+MF,MindForge Inc.,Communication Services,Advertising Agencies,China,EQUITY,6061683.0,3299870.0,0.0148,-0.741,yahoo,2026-12-18
+MFA,"MFA Financial, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,101050200.0,98571439.0,0.0672,,yahoo,2026-12-18
 MFAN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MFAO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MFC,,Financial Services,Insurance - Life,,,1647778527.0,1647778527.0,8.97,0.073,fred_seed,2000-01-01
-MFG,,Financial Services,Banks - Regional,,,12050163440.0,12050163440.0,0.001,0.178,fred_seed,2000-01-01
+MFC,Manulife Financial Corporation,Financial Services,Insurance - Life,Canada,EQUITY,1647778527.0,1649052349.0,,0.073,yahoo,2026-12-18
+MFG,"Mizuho Financial Group, Inc.",Financial Services,Banks - Regional,Japan,EQUITY,12050147750.0,12070999771.0,0.0011,0.178,yahoo,2026-12-18
 MFH,,n/a,n/a,,,69077039.0,69077039.0,,,fred_seed,2000-01-01
-MFI,,Technology,Software - Application,,,50176485.0,50176485.0,0.0004,-0.204,fred_seed,2000-01-01
-MFIC,,Financial Services,Asset Management,,,82372628.0,82372628.0,0.0254,-0.249,fred_seed,2000-01-01
+MFI,mF International Limited,Technology,Software - Application,Hong Kong,EQUITY,49045623.0,49045507.0,0.0004,-0.204,yahoo,2026-12-18
+MFIC,MidCap Financial Investment Corporation,Financial Services,Asset Management,United States,EQUITY,82372628.0,82372628.0,0.024400001,-0.249,yahoo,2026-12-18
 MFICL,,n/a,n/a,,,,,,0.158,fred_seed,2000-01-01
-MFIN,,Financial Services,Credit Services,,,22431169.0,22431169.0,0.0563,0.101,fred_seed,2000-01-01
-MFM,,Financial Services,Asset Management,,,41187631.0,41187631.0,0.12,0.002,fred_seed,2000-01-01
-MFP,,Industrials,Specialty Industrial Machinery,,,45171255.0,45171255.0,5.89,0.131,fred_seed,2000-01-01
+MFIN,Medallion Financial Corp.,Financial Services,Credit Services,United States,EQUITY,22431169.0,16411822.0,0.055999998,0.101,yahoo,2026-12-18
+MFM,Aberdeen Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,41187631.0,41187631.0,,0.002,yahoo,2026-12-18
+MFP,"Midera Food Processing, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,45171255.0,41758115.0,,0.131,yahoo,2026-12-18
 MFPVV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MG,,Industrials,Security & Protection Services,,,31867074.0,31867074.0,0.0241,0.046,fred_seed,2000-01-01
-MGA,,Consumer Cyclical,Auto Parts,,,258383499.0,258383499.0,0.0343,-0.039,fred_seed,2000-01-01
-MGEE,,Utilities,Utilities - Regulated Electric,,,37823515.0,37823515.0,0.0513,0.084,fred_seed,2000-01-01
-MGF,,Financial Services,Asset Management,,,6518039.0,6518039.0,0.64,-0.073,fred_seed,2000-01-01
+MG,"Mistras Group, Inc.",Industrials,Security & Protection Services,United States,EQUITY,31867074.0,20024632.0,0.028800001,0.046,yahoo,2026-12-18
+MGA,Magna International Inc.,Consumer Cyclical,Auto Parts,Canada,EQUITY,258383499.0,257980012.0,0.028299998,-0.039,yahoo,2026-12-18
+MGEE,"MGE Energy, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,37823515.0,37663522.0,0.0538,0.084,yahoo,2026-12-18
+MGF,Aberdeen Government Markets Income Fund,Financial Services,Asset Management,United States,EQUITY,6518039.0,6518039.0,,-0.073,yahoo,2026-12-18
 MGIC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MGIH,,Consumer Cyclical,Packaging & Containers,,,11250000.0,11250000.0,0.0124,-0.152,fred_seed,2000-01-01
-MGLD,,Financial Services,Asset Management,,,43026322.0,43026322.0,0.001,0.796,fred_seed,2000-01-01
-MGM,,Consumer Cyclical,Resorts & Casinos,,,253010547.0,253010547.0,0.1659,-0.009,fred_seed,2000-01-01
-MGN,,Industrials,Engineering & Construction,,,16233367.0,16233367.0,0.0029,-0.084,fred_seed,2000-01-01
-MGNI,,Communication Services,Advertising Agencies,,,143559468.0,143559468.0,0.0635,0.138,fred_seed,2000-01-01
-MGNX,,Healthcare,Biotechnology,,,63908946.0,63908946.0,0.0795,-0.648,fred_seed,2000-01-01
+MGIH,Millennium Group International Holdings Limited,Consumer Cyclical,Packaging & Containers,Hong Kong,EQUITY,11250000.0,1249988.0,0.0001,-0.152,yahoo,2026-12-18
+MGLD,"The Marygold Companies, Inc.",Financial Services,Asset Management,United States,EQUITY,42760282.0,10357823.0,0.001,0.796,yahoo,2026-12-18
+MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,United States,EQUITY,253010547.0,182428195.0,0.18059999,-0.009,yahoo,2026-12-18
+MGN,Megan Holdings Limited,Industrials,Engineering & Construction,Malaysia,EQUITY,16066700.0,1205868.0,0.0050999997,-0.084,yahoo,2026-12-18
+MGNI,"Magnite, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,143559468.0,141897049.0,0.0552,0.138,yahoo,2026-12-18
+MGNX,"MacroGenics, Inc.",Healthcare,Biotechnology,United States,EQUITY,63908946.0,55623151.0,0.0712,-0.648,yahoo,2026-12-18
 MGOL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MGPI,,n/a,n/a,,,21421868.0,21421868.0,,-0.099,fred_seed,2000-01-01
 MGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MGRB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MGRC,,Industrials,Rental & Leasing Services,,,24364345.0,24364345.0,0.055,0.071,fred_seed,2000-01-01
+MGRC,McGrath RentCorp,Industrials,Rental & Leasing Services,United States,EQUITY,24364345.0,24090733.0,0.048699997,0.071,yahoo,2026-12-18
 MGRD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MGRE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MGRM,,Healthcare,Medical Devices,,,40701235.0,40701235.0,0.0049,,fred_seed,2000-01-01
-MGRT,,Technology,Information Technology Services,,,13750000.0,13750000.0,0.0074,-0.903,fred_seed,2000-01-01
-MGRX,,Healthcare,Health Information Services,,,22224420.0,22224420.0,0.0117999995,-0.175,fred_seed,2000-01-01
-MGTX,,Healthcare,Biotechnology,,,97730540.0,97730540.0,0.096599996,10.741,fred_seed,2000-01-01
-MGX,,Healthcare,Biotechnology,,,37805669.0,37805669.0,0.048299998,-0.748,fred_seed,2000-01-01
-MGY,,Energy,Oil & Gas E&P,,,266311001.0,266311001.0,0.1041,0.582,fred_seed,2000-01-01
-MGYR,,Financial Services,Banks - Regional,,,6455383.0,6455383.0,0.0013,0.145,fred_seed,2000-01-01
-MH,,Consumer Defensive,Education & Training Services,,,191324797.0,191324797.0,0.1033,-0.055,fred_seed,2000-01-01
-MHD,,Financial Services,Asset Management,,,174699711.0,174699711.0,0.0018000001,2.493,fred_seed,2000-01-01
-MHF,,Financial Services,Asset Management,,,22223825.0,22223825.0,0.75,-0.001,fred_seed,2000-01-01
-MHH,,Industrials,Staffing & Employment Services,,,12029183.0,12029183.0,0.0089,-0.134,fred_seed,2000-01-01
+MGRT,Mega Fortune Company Limited,Technology,Information Technology Services,Hong Kong,EQUITY,13750000.0,2026888.0,0.0075,-0.903,yahoo,2026-12-18
+MGRX,"Mangoceuticals, Inc.",Healthcare,Health Information Services,United States,EQUITY,22224420.0,16086480.0,0.0014,-0.175,yahoo,2026-12-18
+MGTX,MeiraGTx Holdings plc,Healthcare,Biotechnology,United States,EQUITY,97730540.0,56276177.0,0.098000005,10.741,yahoo,2026-12-18
+MGX,"Metagenomi Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,37805669.0,25437922.0,0.0461,-0.748,yahoo,2026-12-18
+MGY,Magnolia Oil & Gas Corporation,Energy,Oil & Gas E&P,United States,EQUITY,266311001.0,264175187.0,0.102,0.582,yahoo,2026-12-18
+MGYR,"Magyar Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,6455383.0,5595394.0,0.0015,0.145,yahoo,2026-12-18
+MH,"McGraw Hill, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,191324797.0,25063548.0,0.1185,-0.055,yahoo,2026-12-18
+MHD,"BlackRock MuniHoldings Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,174699711.0,174699711.0,0.0002,2.493,yahoo,2026-12-18
+MHF,Western Asset Municipal High Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,22223825.0,22223825.0,,-0.001,yahoo,2026-12-18
+MHH,"Mastech Digital, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,12029183.0,3888554.0,0.0081,-0.134,yahoo,2026-12-18
 MHI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MHK,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,58133466.0,58133466.0,0.2573,0.01,fred_seed,2000-01-01
+MHK,"Mohawk Industries, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,58133466.0,44668011.0,0.24120001,0.01,yahoo,2026-12-18
 MHLA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MHLD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MHN,,n/a,n/a,,,30241638.0,30241638.0,,,fred_seed,2000-01-01
 MHNC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MHO,,Consumer Cyclical,Residential Construction,,,25031231.0,25031231.0,0.0636,-0.049,fred_seed,2000-01-01
+MHO,"M/I Homes, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,25031231.0,24469780.0,0.071100004,-0.049,yahoo,2026-12-18
 MHUA,,n/a,n/a,,,55904468.0,55904468.0,,,fred_seed,2000-01-01
-MI,,Communication Services,Internet Content & Information,,,85492497.0,85492497.0,0.0223,-0.647,fred_seed,2000-01-01
-MIAC,,Financial Services,Shell Companies,,,20125000.0,20125000.0,0.0004,,fred_seed,2000-01-01
+MI,NFT Limited,Communication Services,Internet Content & Information,Hong Kong,EQUITY,85492497.0,180128.0,0.0115,-0.647,yahoo,2026-12-18
+MIAC,Meridian3 Industrials Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,20125000.0,20125000.0,0.0002,,yahoo,2026-12-18
 MIACU,,Financial Services,Shell Companies,,,,,75.0,,fred_seed,2000-01-01
 MIACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MIAX,,Financial Services,Capital Markets,,,100056866.0,100056866.0,0.0888,0.107,fred_seed,2000-01-01
-MICC,,Consumer Defensive,Packaged Foods,,,603807595.0,603807595.0,10.29,0.042,fred_seed,2000-01-01
-MIDD,,Industrials,Specialty Industrial Machinery,,,43555491.0,43555491.0,0.0431,0.077,fred_seed,2000-01-01
+MIAX,"Miami International Holdings, Inc.",Financial Services,Capital Markets,United States,EQUITY,100056866.0,94103482.0,0.0602,0.107,yahoo,2026-12-18
+MICC,The Magnum Ice Cream Company N.V.,Consumer Defensive,Packaged Foods,Netherlands,EQUITY,603844095.0,489140428.0,,0.042,yahoo,2026-12-18
+MIDD,The Middleby Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,43555491.0,36022133.0,0.044699997,0.077,yahoo,2026-12-18
 MIDDV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MIGI,,n/a,n/a,,,5486730.0,5486730.0,,,fred_seed,2000-01-01
 MIMI,,Industrials,Engineering & Construction,,,14792621.0,14792621.0,0.0656,-0.324,fred_seed,2000-01-01
-MIN,,Financial Services,Asset Management,,,18966373.0,18966373.0,1.81,-0.023,fred_seed,2000-01-01
-MIND,,Technology,Scientific & Technical Instruments,,,9089055.0,9089055.0,0.0352,-0.585,fred_seed,2000-01-01
-MINE,,Basic Materials,Gold,,,84871303.0,84871303.0,1.09,,fred_seed,2000-01-01
-MIR,,Industrials,Specialty Industrial Machinery,,,245492127.0,245492127.0,0.1823,0.245,fred_seed,2000-01-01
-MIRA,,Healthcare,Drug Manufacturers - General,,,42022087.0,42022087.0,0.0126,,fred_seed,2000-01-01
-MIRM,,Healthcare,Biotechnology,,,65282044.0,65282044.0,0.1338,0.396,fred_seed,2000-01-01
-MIST,,Healthcare,Biotechnology,,,124498693.0,124498693.0,0.155,,fred_seed,2000-01-01
-MITK,,Technology,Software - Application,,,45122374.0,45122374.0,0.090900004,0.182,fred_seed,2000-01-01
+MIN,Aberdeen Intermediate Income Fund,Financial Services,Asset Management,United States,EQUITY,18966373.0,18966373.0,,-0.023,yahoo,2026-12-18
+MIND,"MIND Technology, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,8672556.0,8500926.0,0.0335,-0.71,yahoo,2026-12-18
+MINE,Mayfair Gold Corp.,Basic Materials,Gold,Canada,EQUITY,84871303.0,29442522.0,,,yahoo,2026-12-18
+MIR,"Mirion Technologies, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,239732572.0,226683928.0,0.1774,0.245,yahoo,2026-12-18
+MIRA,"MIRA Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - General,United States,EQUITY,42022087.0,38576276.0,0.0147,,yahoo,2026-12-18
+MIRM,"Mirum Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,65282044.0,56744458.0,0.1387,0.396,yahoo,2026-12-18
+MIST,Milestone Pharmaceuticals Inc.,Healthcare,Biotechnology,Canada,EQUITY,124498693.0,103202260.0,0.1699,,yahoo,2026-12-18
+MITK,"Mitek Systems, Inc.",Technology,Software - Application,United States,EQUITY,45471565.0,44168381.0,0.0952,0.061,yahoo,2026-12-18
 MITN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MITP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MITQ,,Technology,Communication Equipment,,,9952223.0,9952223.0,0.0077,0.092,fred_seed,2000-01-01
-MITT,,Real Estate,REIT - Mortgage,,,31803475.0,31803475.0,0.0004,-0.905,fred_seed,2000-01-01
-MIY,,Financial Services,Asset Management,,,28980707.0,28980707.0,0.0023999999,0.026,fred_seed,2000-01-01
-MKC,,Consumer Defensive,Packaged Foods,,,269064479.0,269064479.0,0.0,0.174,fred_seed,2000-01-01
+MITQ,"Moving iMage Technologies, Inc.",Technology,Communication Equipment,United States,EQUITY,9952223.0,6659331.0,0.010199999,0.092,yahoo,2026-12-18
+MITT,"TPG Mortgage Investment Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,31803475.0,30715478.0,0.0001,-0.905,yahoo,2026-12-18
+MIY,"BlackRock MuniYield Michigan Quality Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,28980707.0,28980707.0,0.003,0.026,yahoo,2026-12-18
+MKC,"McCormick & Company, Incorporated",Consumer Defensive,Packaged Foods,United States,EQUITY,254541615.0,265865302.0,,0.174,yahoo,2026-12-18
 MKC.V,"McCormick & Company, Incorporated",Consumer Defensive,Packaged Foods,United States,EQUITY,14522864.0,265838396.0,0.00029999999,0.174,yahoo,2026-12-12
-MKDW,,Consumer Cyclical,Auto Parts,,,1817720.0,1817720.0,0.019199999,0.129,fred_seed,2000-01-01
+MKDW,MKDWELL Tech Inc.,Consumer Cyclical,Auto Parts,Taiwan,EQUITY,1817720.0,1660420.0,0.0107,0.129,yahoo,2026-12-18
 MKDWW,,n/a,n/a,,,,,,0.129,fred_seed,2000-01-01
 MKFG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MKL,,Financial Services,Insurance - Property & Casualty,,,12229365.0,12229365.0,0.0191,-0.112,fred_seed,2000-01-01
-MKLY,,Financial Services,Shell Companies,,,24344353.0,24344353.0,0.02,,fred_seed,2000-01-01
+MKL,Markel Group Inc.,Financial Services,Insurance - Property & Casualty,United States,EQUITY,12229365.0,11990036.0,0.0167,-0.112,yahoo,2026-12-18
+MKLY,McKinley Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,17801250.0,15936300.0,0.0,,yahoo,2026-12-18
 MKLYR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MKLYU,,Financial Services,Shell Companies,,,,,0.6,,fred_seed,2000-01-01
-MKSI,,Technology,Scientific & Technical Instruments,,,67620475.0,67620475.0,0.087,0.43,fred_seed,2000-01-01
-MKTW,,Financial Services,Financial Data & Stock Exchanges,,,2708788.0,2708788.0,0.0317,-0.015,fred_seed,2000-01-01
-MKTX,,Financial Services,Capital Markets,,,35204675.0,35204675.0,0.1503,0.008,fred_seed,2000-01-01
-MKZR,,Real Estate,REIT - Diversified,,,2774688.0,2774688.0,0.0049,0.192,fred_seed,2000-01-01
+MKSI,MKS Inc.,Technology,Scientific & Technical Instruments,United States,EQUITY,67620475.0,67245181.0,0.081999995,0.43,yahoo,2026-12-18
+MKTW,"MarketWise, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,2708788.0,1673245.0,0.0238,-0.015,yahoo,2026-12-18
+MKTX,MarketAxess Holdings Inc.,Financial Services,Capital Markets,United States,EQUITY,35204675.0,35012810.0,0.16549999,0.008,yahoo,2026-12-18
+MKZR,"MacKenzie Realty Capital, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,2774688.0,2618945.0,0.0008,0.192,yahoo,2026-12-18
 ML,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MLAA,,Financial Services,Shell Companies,,,48980000.0,48980000.0,0.0,,fred_seed,2000-01-01
+MLAA,Mountain Lake Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,36980000.0,36470018.0,0.0,,yahoo,2026-12-18
 MLAAU,,Financial Services,Shell Companies,,,,,41.15,,fred_seed,2000-01-01
 MLAAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MLAB,,Technology,Scientific & Technical Instruments,,,5620520.0,5620520.0,0.0679,0.026,fred_seed,2000-01-01
+MLAB,"Mesa Laboratories, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,5620520.0,4968259.0,0.0718,0.026,yahoo,2026-12-18
 MLAC,,n/a,n/a,,,30992500.0,30992500.0,,,fred_seed,2000-01-01
 MLACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 MLACU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MLCI,,Financial Services,Asset Management,,,11490883.0,11490883.0,0.0046,0.144,fred_seed,2000-01-01
+MLCI,Mount Logan Capital Inc.,Financial Services,Asset Management,United States,EQUITY,11490883.0,9987761.0,0.0053,0.144,yahoo,2026-12-18
 MLCIL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MLCO,,Consumer Cyclical,Resorts & Casinos,,,357915552.0,357915552.0,0.052600004,-0.104,fred_seed,2000-01-01
+MLCO,Melco Resorts & Entertainment Limited,Consumer Cyclical,Resorts & Casinos,Hong Kong,EQUITY,357915552.0,117027648.0,0.0466,-0.104,yahoo,2026-12-18
 MLEC,,Healthcare,Biotechnology,,,726118.0,726118.0,0.0097,,fred_seed,2000-01-01
 MLECW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MLGO,,Technology,Software - Infrastructure,,,10941519.0,10941519.0,0.038900003,-0.273,fred_seed,2000-01-01
-MLI,,Industrials,Metal Fabrication,,,217974381.0,217974381.0,0.025899999,0.316,fred_seed,2000-01-01
-MLKN,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,68799795.0,68799795.0,0.057800002,-0.034,fred_seed,2000-01-01
-MLM,,Basic Materials,Building Materials,,,71118485.0,71118485.0,0.0537,0.283,fred_seed,2000-01-01
+MLGO,MicroAlgo Inc.,Technology,Software - Infrastructure,China,EQUITY,10941519.0,5807321.0,0.0382,-0.273,yahoo,2026-12-18
+MLI,"Mueller Industries, Inc.",Industrials,Metal Fabrication,United States,EQUITY,217974381.0,213093935.0,0.0276,0.316,yahoo,2026-12-18
+MLKN,"MillerKnoll, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,68799795.0,68320828.0,0.0652,-0.016,yahoo,2026-12-18
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,Building Materials,United States,EQUITY,71118485.0,59707524.0,0.0678,0.283,yahoo,2026-12-18
 MLNK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MLP,,Real Estate,Real Estate Services,,,19967808.0,19967808.0,0.0387,-0.151,fred_seed,2000-01-01
-MLPB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MLR,,Consumer Cyclical,Auto Parts,,,11303758.0,11303758.0,0.0494,0.188,fred_seed,2000-01-01
-MLSS,,Healthcare,Medical Instruments & Supplies,,,90611070.0,90611070.0,0.0014,-0.059,fred_seed,2000-01-01
-MLTX,,Healthcare,Biotechnology,,,85106685.0,85106685.0,0.0923,,fred_seed,2000-01-01
-MLYS,,Healthcare,Biotechnology,,,88557097.0,88557097.0,0.0949,,fred_seed,2000-01-01
-MMA,,Consumer Cyclical,Leisure,,,38063153.0,38063153.0,0.010199999,-0.155,fred_seed,2000-01-01
+MLP,"Maui Land & Pineapple Company, Inc.",Real Estate,Real Estate Services,United States,EQUITY,19967808.0,7503902.0,0.0402,-0.151,yahoo,2026-12-18
+MLPB,UBS ETRACS Alerian MLP Infrastructure Index ETN Series B,n/a,n/a,,ETF,,,,,yahoo,2026-12-18
+MLR,"Miller Industries, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,11303758.0,10713137.0,0.0423,0.188,yahoo,2026-12-18
+MLSS,Milestone Scientific Inc.,Healthcare,Medical Instruments & Supplies,United States,EQUITY,90611070.0,76405066.0,0.001,-0.059,yahoo,2026-12-18
+MLTX,MoonLake Immunotherapeutics,Healthcare,Biotechnology,Switzerland,EQUITY,85106685.0,54361895.0,0.1193,,yahoo,2026-12-18
+MLYS,"Mineralys Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,88557097.0,66746370.0,0.10520001,,yahoo,2026-12-18
+MMA,Mixed Martial Arts Group Limited,Consumer Cyclical,Leisure,Australia,EQUITY,38063153.0,21876783.0,0.0052,-0.155,yahoo,2026-12-18
 MMC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MMD,,Financial Services,Asset Management,,,18779453.0,18779453.0,0.22,0.07,fred_seed,2000-01-01
-MMED,,Healthcare,Medical Instruments & Supplies,,,281349931.0,281349931.0,0.333,0.093,fred_seed,2000-01-01
+MMD,NYLI MacKay DefinedTerm Muni Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,18779453.0,18779453.0,,0.07,yahoo,2026-12-18
+MMED,"MiniMed Group, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,281488914.0,281393208.0,0.41849998,0.093,yahoo,2026-12-18
 MMEDV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-MMI,,Real Estate,Real Estate Services,,,37951698.0,37951698.0,0.0692,0.075,fred_seed,2000-01-01
+MMI,"Marcus & Millichap, Inc.",Real Estate,Real Estate Services,United States,EQUITY,37951698.0,23187555.0,0.066300005,0.075,yahoo,2026-12-18
 MMLP,,Energy,Oil & Gas Midstream,,,39124686.0,39124686.0,0.0087,0.373,fred_seed,2000-01-01
-MMM,,Industrials,Conglomerates,,,516729574.0,516729574.0,0.0186,0.01,fred_seed,2000-01-01
-MMS,,Industrials,Specialty Business Services,,,52545106.0,52545106.0,0.098900005,-0.013,fred_seed,2000-01-01
-MMSI,,Healthcare,Medical Instruments & Supplies,,,59915044.0,59915044.0,0.0933,0.084,fred_seed,2000-01-01
+MMM,3M Company,Industrials,Conglomerates,United States,EQUITY,516729574.0,515902807.0,0.0217,0.01,yahoo,2026-12-18
+MMS,"Maximus, Inc.",Industrials,Specialty Business Services,United States,EQUITY,52545106.0,51726453.0,0.1162,-0.013,yahoo,2026-12-18
+MMSI,"Merit Medical Systems, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,59915044.0,58515429.0,0.0971,0.084,yahoo,2026-12-18
 MMT,,Financial Services,Asset Management,,,13668329.0,13668329.0,0.71,0.021,fred_seed,2000-01-01
 MMTX,,Financial Services,Shell Companies,,,8828100.0,8828100.0,0.0001,,fred_seed,2000-01-01
 MMTXU,,Financial Services,Shell Companies,,,7694100.0,7694100.0,0.0,,fred_seed,2000-01-01
