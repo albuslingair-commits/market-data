@@ -5276,291 +5276,291 @@ NCO,Southern Cross Acquisition I Corp.,Financial Services,Shell Companies,United
 NCOOR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NCOOU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 NCOOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NCPL,,Financial Services,Capital Markets,,,8082805.0,8082805.0,0.0615,-0.382,fred_seed,2000-01-01
+NCPL,Netcapital Inc.,Financial Services,Capital Markets,United States,EQUITY,8082805.0,4387760.0,0.114700004,-0.382,yahoo,2026-12-19
 NCPLW,,n/a,n/a,,,,,,-0.382,fred_seed,2000-01-01
-NCRA,,Consumer Defensive,Packaged Foods,,,2601612.0,2601612.0,0.026500002,0.427,fred_seed,2000-01-01
+NCRA,"Nocera, Inc.",Consumer Defensive,Packaged Foods,Taiwan,EQUITY,2601612.0,2208743.0,0.0143,0.427,yahoo,2026-12-19
 NCSM,,Energy,Oil & Gas Equipment & Services,,,2624523.0,2624523.0,0.048,0.052,fred_seed,2000-01-01
-NCT,,Industrials,Marine Shipping,,,3895462.0,3895462.0,0.0328,0.093,fred_seed,2000-01-01
-NCTY,,Financial Services,Capital Markets,,,18455311.0,18455311.0,0.0646,-0.808,fred_seed,2000-01-01
-NCV,,Financial Services,Asset Management,,,22593393.0,22593393.0,0.0016,-0.077,fred_seed,2000-01-01
-NCZ,,Financial Services,Asset Management,,,19028939.0,19028939.0,0.007900001,-0.078,fred_seed,2000-01-01
-NDAQ,,Financial Services,Financial Data & Stock Exchanges,,,554962751.0,554962751.0,0.023,0.126,fred_seed,2000-01-01
-NDLS,,Consumer Cyclical,Restaurants,,,5983722.0,5983722.0,0.0328,-0.01,fred_seed,2000-01-01
-NDMO,,Financial Services,Asset Management,,,60484217.0,60484217.0,0.0005,,fred_seed,2000-01-01
-NDRA,,Healthcare,Diagnostics & Research,,,1499838.0,1499838.0,0.0104,,fred_seed,2000-01-01
-NDSN,,Industrials,Specialty Industrial Machinery,,,55699366.0,55699366.0,0.0273,0.103,fred_seed,2000-01-01
-NE,,Energy,Oil & Gas Drilling,,,159661815.0,159661815.0,0.1248,-0.097,fred_seed,2000-01-01
-NEA,,Financial Services,Asset Management,,,302127505.0,302127505.0,0.0068,-0.014,fred_seed,2000-01-01
-NECB,,Financial Services,Banks - Regional,,,13770402.0,13770402.0,0.0106,-0.039,fred_seed,2000-01-01
-NEE,,Utilities,Utilities - Regulated Electric,,,2097306049.0,2097306049.0,0.0,0.016,fred_seed,2000-01-01
-NEGG,,Consumer Cyclical,Internet Retail,,,21007000.0,21007000.0,0.1538,0.15,fred_seed,2000-01-01
+NCT,Intercont (Cayman) Limited,Industrials,Marine Shipping,Singapore,EQUITY,2063864.0,38841.0,0.0121,0.093,yahoo,2026-12-19
+NCTY,The9 Limited,Financial Services,Capital Markets,China,EQUITY,17848810.0,4702442.0,0.043,-0.808,yahoo,2026-12-19
+NCV,Virtus Convertible & Income Fund,Financial Services,Asset Management,United States,EQUITY,22593393.0,22593393.0,0.0001,-0.077,yahoo,2026-12-19
+NCZ,Virtus Convertible & Income Fund II,Financial Services,Asset Management,United States,EQUITY,19028938.0,19028939.0,0.0002,-0.078,yahoo,2026-12-19
+NDAQ,"Nasdaq, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,554962751.0,492396250.0,0.0223,0.126,yahoo,2026-12-19
+NDLS,Noodles & Company,Consumer Cyclical,Restaurants,United States,EQUITY,5983722.0,3295834.0,0.040900003,-0.01,yahoo,2026-12-19
+NDMO,Nuveen Dynamic Municipal Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,60484217.0,60484217.0,0.00090000004,,yahoo,2026-12-19
+NDRA,ENDRA Life Sciences Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,1499912.0,1251450.0,0.0109,,yahoo,2026-12-19
+NDSN,Nordson Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,55435108.0,52231513.0,0.026099999,0.128,yahoo,2026-12-19
+NE,Noble Corporation plc,Energy,Oil & Gas Drilling,United States,EQUITY,159661815.0,125005621.0,0.1268,-0.097,yahoo,2026-12-19
+NEA,Nuveen AMT-Free Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,302127505.0,302127505.0,0.0052,-0.014,yahoo,2026-12-19
+NECB,"Northeast Community Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,13770402.0,11813947.0,0.0128,-0.039,yahoo,2026-12-19
+NEE,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,2097306049.0,2092712949.0,0.0,0.016,yahoo,2026-12-19
+NEGG,"Newegg Commerce, Inc.",Consumer Cyclical,Internet Retail,United States,EQUITY,21007000.0,1828239.0,0.1454,0.15,yahoo,2026-12-19
 NEHC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NEHCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NEM,,Basic Materials,Gold,,,1039193185.0,1039193185.0,0.0214,0.152,fred_seed,2000-01-01
+NEM,Newmont Corporation,Basic Materials,Gold,United States,EQUITY,1039193185.0,1036730297.0,0.0221,0.152,yahoo,2026-12-19
 NEN,,Real Estate,Real Estate Services,,,3464212.0,3464212.0,0.0001,0.022,fred_seed,2000-01-01
-NEO,,Healthcare,Diagnostics & Research,,,129389465.0,129389465.0,0.1184,0.114,fred_seed,2000-01-01
-NEOG,,Healthcare,Medical Devices,,,218306034.0,218306034.0,0.0634,0.065,fred_seed,2000-01-01
-NEON,,Technology,Electronic Components,,,16782923.0,16782923.0,0.0248,0.244,fred_seed,2000-01-01
-NEOV,,Industrials,Electrical Equipment & Parts,,,59103184.0,59103184.0,0.13340001,-0.581,fred_seed,2000-01-01
+NEO,"NeoGenomics, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,129389465.0,118111879.0,0.1144,0.114,yahoo,2026-12-19
+NEOG,Neogen Corporation,Healthcare,Medical Devices,United States,EQUITY,218306034.0,217245067.0,0.072,0.065,yahoo,2026-12-19
+NEON,Neonode Inc.,Technology,Electronic Components,Sweden,EQUITY,16782922.0,13112161.0,0.0208,0.244,yahoo,2026-12-19
+NEOV,NeoVolta Inc.,Industrials,Electrical Equipment & Parts,United States,EQUITY,69124477.0,50408515.0,0.14220001,-0.581,yahoo,2026-12-19
 NEOVW,,n/a,n/a,,,,,,-0.581,fred_seed,2000-01-01
 NEP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NEPH,,Industrials,Pollution & Treatment Controls,,,10870004.0,10870004.0,0.0049,0.18,fred_seed,2000-01-01
-NERV,,Healthcare,Biotechnology,,,49835241.0,49835241.0,0.054899998,,fred_seed,2000-01-01
-NESR,,Energy,Oil & Gas Equipment & Services,,,102123175.0,102123175.0,0.0589,0.709,fred_seed,2000-01-01
-NET,,Technology,Software - Infrastructure,,,358392255.0,358392255.0,0.0311,0.392,fred_seed,2000-01-01
+NEPH,"Nephros, Inc.",Industrials,Pollution & Treatment Controls,United States,EQUITY,10870004.0,8705243.0,0.0045,0.18,yahoo,2026-12-19
+NERV,"Minerva Neurosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,49835241.0,36387700.0,0.0542,,yahoo,2026-12-19
+NESR,National Energy Services Reunited Corp.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,102123175.0,73879990.0,0.0626,0.709,yahoo,2026-12-19
+NET,"Cloudflare, Inc.",Technology,Software - Infrastructure,United States,EQUITY,325093979.0,322864831.0,0.0349,0.392,yahoo,2026-12-19
 NETD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NETDU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NETDW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NEU,,Basic Materials,Specialty Chemicals,,,9196910.0,9196910.0,0.0792,0.038,fred_seed,2000-01-01
+NEU,NewMarket Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,9196910.0,7633619.0,0.081199996,0.038,yahoo,2026-12-19
 NEUE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NEUP,,Healthcare,Biotechnology,,,5411334.0,5411334.0,0.0056,,fred_seed,2000-01-01
-NEWP,,Basic Materials,Silver,,,185857061.0,185857061.0,0.0253,,fred_seed,2000-01-01
-NEWT,,Financial Services,Banks - Regional,,,28879001.0,28879001.0,0.1457,-0.161,fred_seed,2000-01-01
+NEUP,Neuphoria Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,5411334.0,5371994.0,0.0047,,yahoo,2026-12-19
+NEWP,New Pacific Metals Corp.,Basic Materials,Silver,Canada,EQUITY,185857061.0,73383802.0,0.028199999,,yahoo,2026-12-19
+NEWT,"NewtekOne, Inc.",Financial Services,Banks - Regional,United States,EQUITY,28879001.0,25034340.0,0.14930001,-0.161,yahoo,2026-12-19
 NEWTG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NEWTH,,n/a,n/a,,,,,,0.217,fred_seed,2000-01-01
 NEWTI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NEWTO,,n/a,n/a,,,,,,-0.161,fred_seed,2000-01-01
 NEWTP,,Financial Services,Banks - Regional,,,,,0.87,-0.161,fred_seed,2000-01-01
-NEXA,,Basic Materials,Other Industrial Metals & Mining,,,132438611.0,132438611.0,0.018099999,0.227,fred_seed,2000-01-01
-NEXM,,Basic Materials,Other Industrial Metals & Mining,,,35654164.0,35654164.0,0.68,,fred_seed,2000-01-01
-NEXN,,Communication Services,Advertising Agencies,,,56518272.0,56518272.0,0.044499997,0.086,fred_seed,2000-01-01
-NEXR,,Consumer Cyclical,Internet Retail,,,527533.0,527533.0,0.0286,0.491,fred_seed,2000-01-01
+NEXA,Nexa Resources S.A.,Basic Materials,Other Industrial Metals & Mining,Luxembourg,EQUITY,132438611.0,46783939.0,0.0276,0.227,yahoo,2026-12-19
+NEXM,NexMetals Mining Corp.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,35654164.0,24971107.0,,,yahoo,2026-12-19
+NEXN,Nexxen International Ltd.,Communication Services,Advertising Agencies,Israel,EQUITY,56518272.0,50504005.0,0.0444,0.086,yahoo,2026-12-19
+NEXR,Nexera Technologies Ltd,Consumer Cyclical,Internet Retail,Israel,EQUITY,527533.0,69678.0,0.040999997,0.491,yahoo,2026-12-19
 NEXRW,,n/a,n/a,,,,,,0.491,fred_seed,2000-01-01
-NEXT,,Energy,Oil & Gas Equipment & Services,,,268802281.0,268802281.0,0.15100001,,fred_seed,2000-01-01
+NEXT,NextDecade Corporation,Energy,Oil & Gas Equipment & Services,United States,EQUITY,268802281.0,132366307.0,0.15359999,,yahoo,2026-12-19
 NFBK,,Financial Services,Banks - Regional,,,41763997.0,41763997.0,0.04,0.245,fred_seed,2000-01-01
-NFE,,Energy,Oil & Gas Midstream,,,16321555.0,16321555.0,0.0705,0.412,fred_seed,2000-01-01
+NFE,New Fortress Energy Inc.,Energy,Oil & Gas Midstream,United States,EQUITY,16321555.0,12631578.0,0.088999994,0.412,yahoo,2026-12-19
 NFEGP,,Energy,Oil & Gas Midstream,,,,,1.05,0.412,fred_seed,2000-01-01
-NFG,,Energy,Oil & Gas Integrated,,,95070118.0,95070118.0,0.0691,0.003,fred_seed,2000-01-01
-NFGC,,Basic Materials,Gold,,,385930765.0,385930765.0,5.92,,fred_seed,2000-01-01
-NFJ,,Financial Services,Asset Management,,,94101764.0,94101764.0,0.0014,-0.248,fred_seed,2000-01-01
-NFLX,,Communication Services,Entertainment,,,4106325903.0,4106325903.0,0.0221,0.118,fred_seed,2000-01-01
-NG,,Basic Materials,Gold,,,438815994.0,438815994.0,0.1022,,fred_seed,2000-01-01
+NFG,National Fuel Gas Company,Energy,Oil & Gas Integrated,United States,EQUITY,95070118.0,93655475.0,0.0708,0.003,yahoo,2026-12-19
+NFGC,New Found Gold Corp.,Basic Materials,Gold,Canada,EQUITY,385930765.0,274209880.0,,,yahoo,2026-12-19
+NFJ,"Virtus Dividend, Interest & Premium Strategy Fund",Financial Services,Asset Management,United States,EQUITY,69725433.0,94101764.0,0.0011999999,-0.248,yahoo,2026-12-19
+NFLX,"Netflix, Inc.",Communication Services,Entertainment,United States,EQUITY,4106325903.0,4077417369.0,0.0226,0.118,yahoo,2026-12-19
+NG,NovaGold Corporation,Basic Materials,Gold,United States,EQUITY,438815994.0,330608358.0,0.123,,yahoo,2026-12-19
 NGD,,n/a,n/a,,,794484093.0,794484093.0,,,fred_seed,2000-01-01
-NGEN,,Healthcare,Biotechnology,,,107616412.0,107616412.0,7.78,,fred_seed,2000-01-01
-NGG,,Utilities,Utilities - Regulated Electric,,,1005396539.0,1005396539.0,0.0013,0.152,fred_seed,2000-01-01
+NGEN,NervGen Pharma Corp.,Healthcare,Biotechnology,Canada,EQUITY,107616412.0,95391188.0,,,yahoo,2026-12-19
+NGG,National Grid plc,Utilities,Utilities - Regulated Electric,United Kingdom,EQUITY,1005396539.0,5942071188.0,0.00090000004,0.152,yahoo,2026-12-19
 NGL,,Energy,Oil & Gas Midstream,,,124814289.0,124814289.0,0.0368,0.462,fred_seed,2000-01-01
-NGNE,,Healthcare,Biotechnology,,,20700905.0,20700905.0,0.3321,,fred_seed,2000-01-01
-NGS,,Energy,Oil & Gas Equipment & Services,,,12905548.0,12905548.0,0.043,0.411,fred_seed,2000-01-01
-NGVC,,Consumer Defensive,Grocery Stores,,,23046115.0,23046115.0,0.09729999,0.034,fred_seed,2000-01-01
-NGVT,,Basic Materials,Specialty Chemicals,,,33780725.0,33780725.0,0.0515,-0.084,fred_seed,2000-01-01
-NHC,,Healthcare,Medical Care Facilities,,,15664304.0,15664304.0,0.0579,0.066,fred_seed,2000-01-01
-NHI,,Real Estate,REIT - Healthcare Facilities,,,49110434.0,49110434.0,0.0476,0.263,fred_seed,2000-01-01
+NGNE,Neurogene Inc.,Healthcare,Biotechnology,United States,EQUITY,20700905.0,13366574.0,0.3401,,yahoo,2026-12-19
+NGS,"Natural Gas Services Group, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,12905548.0,12590653.0,0.0508,0.411,yahoo,2026-12-19
+NGVC,"Natural Grocers by Vitamin Cottage, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,23114289.0,9503209.0,0.0991,0.034,yahoo,2026-12-19
+NGVT,Ingevity Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,33780725.0,33560475.0,0.049099997,-0.084,yahoo,2026-12-19
+NHC,National HealthCare Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,15664304.0,12713776.0,0.057800002,0.066,yahoo,2026-12-19
+NHI,"National Health Investors, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,49110434.0,47919015.0,0.049200002,0.263,yahoo,2026-12-19
 NHIC,,n/a,n/a,,,27612763.0,27612763.0,,,fred_seed,2000-01-01
 NHICU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NHICW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NHIV,,Financial Services,Shell Companies,,,27474583.0,27474583.0,0.0,,fred_seed,2000-01-01
+NHIV,NewHold Investment Corp IV,Financial Services,Shell Companies,United States,EQUITY,20766250.0,18777504.0,0.0,,yahoo,2026-12-19
 NHIVU,,Financial Services,Shell Companies,,,,,198.75,,fred_seed,2000-01-01
 NHIVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NHP,,Real Estate,REIT - Healthcare Facilities,,,72962264.0,72962264.0,0.0419,0.198,fred_seed,2000-01-01
+NHP,"National Healthcare Properties, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,84096370.0,72758699.0,0.048600003,0.198,yahoo,2026-12-19
 NHPAP,,Real Estate,REIT - Healthcare Facilities,,,,,0.01,0.026,fred_seed,2000-01-01
 NHPBP,,Real Estate,REIT - Healthcare Facilities,,,,,0.06,0.026,fred_seed,2000-01-01
-NHS,,Financial Services,Asset Management,,,41855793.0,41855793.0,0.0061000003,0.029,fred_seed,2000-01-01
-NHTC,,Consumer Cyclical,Internet Retail,,,8492557.0,8492557.0,0.0025,-0.202,fred_seed,2000-01-01
-NI,,Utilities,Utilities - Regulated Gas,,,479668642.0,479668642.0,0.0513,0.06,fred_seed,2000-01-01
-NIC,,Financial Services,Banks - Regional,,,20789055.0,20789055.0,0.055,0.692,fred_seed,2000-01-01
-NICE,,Technology,Software - Application,,,57360209.0,57360209.0,0.0189,0.08,fred_seed,2000-01-01
-NICM,,Basic Materials,Other Industrial Metals & Mining,,,19139642.0,19139642.0,0.98,1.747,fred_seed,2000-01-01
-NIE,,Financial Services,Asset Management,,,27708965.0,27708965.0,0.00029999999,,fred_seed,2000-01-01
-NIKI,,Healthcare,Biotechnology,,,2958625.0,2958625.0,0.0047999998,,fred_seed,2000-01-01
-NIM,,Financial Services,Asset Management,,,12446597.0,12446597.0,0.0025,0.012,fred_seed,2000-01-01
-NINE,,Energy,Oil & Gas Equipment & Services,,,13949990.0,13949990.0,0.0217,0.076,fred_seed,2000-01-01
-NIO,,Consumer Cyclical,Auto Manufacturers,,,2505667022.0,2505667022.0,0.060399998,0.558,fred_seed,2000-01-01
+NHS,Neuberger Berman Income Funds - Neuberger High Yield Strategies Fund Inc.,Financial Services,Asset Management,United States,EQUITY,41855793.0,41855793.0,0.0081,0.029,yahoo,2026-12-19
+NHTC,Natural Health Trends Corp.,Consumer Cyclical,Internet Retail,United States,EQUITY,8492557.0,6845001.0,0.0047,-0.202,yahoo,2026-12-19
+NI,NiSource Inc.,Utilities,Utilities - Regulated Gas,United States,EQUITY,479668642.0,477855495.0,0.0495,0.06,yahoo,2026-12-19
+NIC,"Nicolet Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,20789055.0,19682869.0,0.0598,0.692,yahoo,2026-12-19
+NICE,NICE Ltd.,Technology,Software - Application,Israel,EQUITY,57360209.0,1443059319.0,0.0189,0.08,yahoo,2026-12-19
+NICM,Nicola Mining Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,19139642.0,14961267.0,,1.747,yahoo,2026-12-19
+NIE,Virtus Equity & Convertible Income Fund,Financial Services,Asset Management,United States,EQUITY,27708965.0,27708965.0,0.0011,,yahoo,2026-12-19
+NIKI,"Niki BioSolutions, Inc.",Healthcare,Biotechnology,United States,EQUITY,2958625.0,2958625.0,0.0055,,yahoo,2026-12-19
+NIM,Nuveen Select Maturities Municipal Fund,Financial Services,Asset Management,United States,EQUITY,12446597.0,12446597.0,0.0001,-0.036,yahoo,2026-12-19
+NINE,"Nine Energy Service, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,13949990.0,9331427.0,0.021300001,0.076,yahoo,2026-12-19
+NIO,NIO Inc.,Consumer Cyclical,Auto Manufacturers,China,EQUITY,2357167022.0,1902178596.0,0.0588,0.558,yahoo,2026-12-19
 NIOBW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NIPG,,Communication Services,Entertainment,,,9901776.0,9901776.0,0.9,0.423,fred_seed,2000-01-01
-NIQ,,n/a,n/a,,,295331516.0,295331516.0,,,fred_seed,2000-01-01
+NIPG,NIP Group Inc.,Communication Services,Entertainment,Sweden,EQUITY,11104292.0,701492.0,,0.423,yahoo,2026-12-19
+NIQ,NIQ Global Intelligence plc,n/a,n/a,,EQUITY,295331516.0,295331516.0,,,yahoo,2026-12-19
 NISN,,n/a,n/a,,,4798358.0,4798358.0,,,fred_seed,2000-01-01
 NITO,,n/a,n/a,,,2712884.0,2712884.0,,,fred_seed,2000-01-01
-NIU,,Consumer Cyclical,Auto Manufacturers,,,78436088.0,78436088.0,0.0099,0.012,fred_seed,2000-01-01
-NIVF,,Healthcare,Medical Care Facilities,,,525962.0,525962.0,0.019299999,-0.047,fred_seed,2000-01-01
+NIU,Niu Technologies,Consumer Cyclical,Auto Manufacturers,China,EQUITY,70825078.0,38524071.0,0.0128999995,0.012,yahoo,2026-12-19
+NIVF,NewGen Global Limited,Healthcare,Medical Care Facilities,Thailand,EQUITY,5635237.0,25947.0,0.0556,-0.047,yahoo,2026-12-19
 NIVFW,,n/a,n/a,,,,,,-0.047,fred_seed,2000-01-01
-NIXX,,Communication Services,Telecom Services,,,1475000.0,1475000.0,0.0027,-0.078,fred_seed,2000-01-01
+NIXX,"Nixxy, Inc.",Communication Services,Telecom Services,United States,EQUITY,1475000.0,1373526.0,0.0091,-0.078,yahoo,2026-12-19
 NIXXW,,n/a,n/a,,,,,,22.054,fred_seed,2000-01-01
-NJR,,Utilities,Utilities - Regulated Gas,,,101738563.0,101738563.0,0.0653,0.114,fred_seed,2000-01-01
-NKE,,Consumer Cyclical,Footwear & Accessories,,,1485308829.0,1485308829.0,0.0861,-0.043,fred_seed,2000-01-01
+NJR,New Jersey Resources Corporation,Utilities,Utilities - Regulated Gas,United States,EQUITY,101748615.0,101114906.0,0.0641,0.114,yahoo,2026-12-19
+NKE,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories,United States,EQUITY,1203921077.0,1179701460.0,0.089899994,-0.113,yahoo,2026-12-19
 NKGN,,Healthcare,Biotechnology,,,130602230.0,130602230.0,0.0521,,fred_seed,2000-01-01
 NKGNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NKLA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NKLR,,Utilities,Utilities - Regulated Electric,,,110559045.0,110559045.0,0.0672,,fred_seed,2000-01-01
-NKSH,,Financial Services,Banks - Regional,,,6370620.0,6370620.0,0.015800001,0.158,fred_seed,2000-01-01
-NKTR,,Healthcare,Biotechnology,,,34214683.0,34214683.0,0.2021,-0.204,fred_seed,2000-01-01
-NKTX,,Healthcare,Biotechnology,,,71704404.0,71704404.0,0.0924,,fred_seed,2000-01-01
-NKX,,Financial Services,Asset Management,,,56490342.0,56490342.0,0.0039,0.017,fred_seed,2000-01-01
-NL,,Industrials,Security & Protection Services,,,48898734.0,48898734.0,0.0109,0.101,fred_seed,2000-01-01
-NLOP,,Real Estate,REIT - Office,,,14814075.0,14814075.0,0.0624,-0.755,fred_seed,2000-01-01
+NKLR,Terra Innovatum Global N.V.,Utilities,Utilities - Regulated Electric,Italy,EQUITY,110559045.0,63086097.0,0.0615,,yahoo,2026-12-19
+NKSH,"National Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,6368410.0,6152167.0,0.0137,0.158,yahoo,2026-12-19
+NKTR,Nektar Therapeutics,Healthcare,Biotechnology,United States,EQUITY,34214683.0,28579183.0,0.1972,-0.204,yahoo,2026-12-19
+NKTX,"Nkarta, Inc.",Healthcare,Biotechnology,United States,EQUITY,71704404.0,60654038.0,0.0846,,yahoo,2026-12-19
+NKX,Nuveen California AMT-Free Quality Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,56490342.0,56490342.0,0.0038,0.017,yahoo,2026-12-19
+NL,"NLI Holdings, Inc.",Industrials,Security & Protection Services,United States,EQUITY,48898734.0,8311807.0,0.01,0.101,yahoo,2026-12-19
+NLOP,Net Lease Office Properties,Real Estate,REIT - Office,United States,EQUITY,14814075.0,14703562.0,0.0733,-0.755,yahoo,2026-12-19
 NLSP,,n/a,n/a,,,5206629.0,5206629.0,,,fred_seed,2000-01-01
 NLSPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NLST,,Technology,Electronics & Computer Distribution,,,388041589.0,388041589.0,0.0705,1.489,fred_seed,2000-01-01
-NLY,,Real Estate,REIT - Mortgage,,,787862972.0,787862972.0,0.0,,fred_seed,2000-01-01
-NMAD,,Industrials,Electrical Equipment & Parts,,,18419632.0,18419632.0,0.062,,fred_seed,2000-01-01
-NMAI,,Financial Services,Asset Management,,,33425646.0,33425646.0,0.0050999997,,fred_seed,2000-01-01
-NMAX,,Communication Services,Broadcasting,,,129200519.0,129200519.0,0.6273,0.525,fred_seed,2000-01-01
-NMCO,,Financial Services,Asset Management,,,59586047.0,59586047.0,0.0011,0.083,fred_seed,2000-01-01
-NMFC,,Financial Services,Asset Management,,,94452390.0,94452390.0,0.0363,-0.25,fred_seed,2000-01-01
+NLST,"Netlist, Inc.",Technology,Electronics & Computer Distribution,United States,EQUITY,388041589.0,378061159.0,0.0705,1.489,yahoo,2026-12-19
+NLY,"Annaly Capital Management, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,787862972.0,786452697.0,0.0001,,yahoo,2026-12-19
+NMAD,"NOMAD Power Solutions, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,19762649.0,18419632.0,0.0641,-0.276,yahoo,2026-12-19
+NMAI,Nuveen Multi-Asset Income Fund,Financial Services,Asset Management,United States,EQUITY,33425645.0,33425646.0,0.0028,,yahoo,2026-12-19
+NMAX,"Newsmax, Inc.",Communication Services,Broadcasting,United States,EQUITY,89961222.0,30984868.0,0.7428,0.525,yahoo,2026-12-19
+NMCO,Nuveen Municipal Credit Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,59586047.0,59586047.0,0.0015,0.083,yahoo,2026-12-19
+NMFC,New Mountain Finance Corporation,Financial Services,Asset Management,United States,EQUITY,94452390.0,94452390.0,0.0368,-0.25,yahoo,2026-12-19
 NMFCZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NMG,,Basic Materials,Other Industrial Metals & Mining,,,329160163.0,329160163.0,6.11,,fred_seed,2000-01-01
+NMG,Nouveau Monde Graphite Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,329160163.0,191995831.0,,,yahoo,2026-12-19
 NMHI,,Industrials,Farm & Heavy Construction Machinery,,,606629892.0,606629892.0,0.0,-0.962,fred_seed,2000-01-01
 NMHIW,,n/a,n/a,,,,,,-0.962,fred_seed,2000-01-01
-NMI,,Financial Services,Asset Management,,,12078260.0,12078260.0,0.0023999999,0.129,fred_seed,2000-01-01
-NMIH,,Financial Services,Insurance - Specialty,,,74558352.0,74558352.0,0.039300002,0.05,fred_seed,2000-01-01
-NML,,Financial Services,Asset Management,,,56658928.0,56658928.0,0.0007,,fred_seed,2000-01-01
+NMI,"Nuveen Municipal High Income Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,12078260.0,12078260.0,0.00090000004,0.129,yahoo,2026-12-19
+NMIH,"NMI Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,74558352.0,73391514.0,0.0342,0.05,yahoo,2026-12-19
+NML,Neuberger Berman Income Funds - Neuberger Energy Infrastructure and Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,56658928.0,56658928.0,0.0014,,yahoo,2026-12-19
 NMM,,Industrials,Marine Shipping,,,28758351.0,28758351.0,0.0294,0.245,fred_seed,2000-01-01
-NMP,,Financial Services,Shell Companies,,,15970834.0,15970834.0,0.0005,,fred_seed,2000-01-01
+NMP,NMP Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,12137500.0,10278509.0,0.0257,,yahoo,2026-12-19
 NMPAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NMPAU,,Financial Services,Shell Companies,,,,,0.25,,fred_seed,2000-01-01
-NMR,,Financial Services,Capital Markets,,,2922591081.0,2922591081.0,0.00029999999,0.179,fred_seed,2000-01-01
-NMRA,,Healthcare,Biotechnology,,,188694709.0,188694709.0,0.0585,,fred_seed,2000-01-01
-NMRK,,Real Estate,Real Estate Services,,,179494519.0,179494519.0,0.0444,0.127,fred_seed,2000-01-01
-NMS,,Financial Services,Asset Management,,,6409661.0,6409661.0,0.00090000004,,fred_seed,2000-01-01
-NMT,,Financial Services,Asset Management,,,10252893.0,10252893.0,0.0014,0.054,fred_seed,2000-01-01
-NMTC,,Healthcare,Medical Devices,,,9105763.0,9105763.0,0.0182,0.163,fred_seed,2000-01-01
-NMZ,,Financial Services,Asset Management,,,217525902.0,217525902.0,0.0295,-0.013,fred_seed,2000-01-01
-NN,,Technology,Software - Infrastructure,,,169981271.0,169981271.0,0.1776,0.784,fred_seed,2000-01-01
+NMR,"Nomura Holdings, Inc.",Financial Services,Capital Markets,Japan,EQUITY,2922591081.0,2786953629.0,0.0007,0.179,yahoo,2026-12-19
+NMRA,"Neumora Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,188694709.0,113113043.0,0.052399997,,yahoo,2026-12-19
+NMRK,"Newmark Group, Inc.",Real Estate,Real Estate Services,United States,EQUITY,158208986.0,155634313.0,0.0465,0.127,yahoo,2026-12-19
+NMS,Nuveen Minnesota Quality Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,6409661.0,6409661.0,0.0026,,yahoo,2026-12-19
+NMT,Nuveen Massachusetts Quality Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,10763305.0,10252893.0,0.0015,0.054,yahoo,2026-12-19
+NMTC,NeuroOne Medical Technologies Corporation,Healthcare,Medical Devices,United States,EQUITY,9688723.0,6663807.0,0.0136,-0.338,yahoo,2026-12-19
+NMZ,Nuveen Municipal High Income Opportunity Fund,Financial Services,Asset Management,United States,EQUITY,217525902.0,217525902.0,0.0308,-0.013,yahoo,2026-12-19
+NN,NextNav Inc.,Technology,Software - Infrastructure,United States,EQUITY,169981271.0,107725057.0,0.18290001,0.784,yahoo,2026-12-19
 NNAVW,,n/a,n/a,,,,,,-0.353,fred_seed,2000-01-01
-NNBR,,Industrials,Conglomerates,,,93744244.0,93744244.0,0.0646,0.262,fred_seed,2000-01-01
-NNDM,,Technology,Computer Hardware,,,198231571.0,198231571.0,0.0506,0.187,fred_seed,2000-01-01
-NNE,,Industrials,Specialty Industrial Machinery,,,53981209.0,53981209.0,0.36490002,,fred_seed,2000-01-01
-NNI,,Financial Services,Credit Services,,,35155324.0,35155324.0,0.0471,-0.108,fred_seed,2000-01-01
-NNN,,Real Estate,REIT - Retail,,,193949937.0,193949937.0,0.0557,0.085,fred_seed,2000-01-01
-NNNN,,Healthcare,Medical Instruments & Supplies,,,43891200.0,43891200.0,0.00059999997,0.739,fred_seed,2000-01-01
-NNOX,,Healthcare,Medical Devices,,,78747008.0,78747008.0,0.065799996,0.288,fred_seed,2000-01-01
-NNVC,,Healthcare,Biotechnology,,,25555000.0,25555000.0,0.0471,,fred_seed,2000-01-01
-NNY,,Financial Services,Asset Management,,,18886052.0,18886052.0,0.00059999997,0.049,fred_seed,2000-01-01
-NOA,,Energy,Oil & Gas Equipment & Services,,,26681999.0,26681999.0,4.61,0.303,fred_seed,2000-01-01
-NOAH,,Financial Services,Asset Management,,,68645763.0,68645763.0,0.0062,-0.196,fred_seed,2000-01-01
-NOC,,Industrials,Aerospace & Defense,,,142064489.0,142064489.0,0.0155,0.067,fred_seed,2000-01-01
-NODK,,Financial Services,Insurance - Property & Casualty,,,20309372.0,20309372.0,0.0113,-0.104,fred_seed,2000-01-01
-NOEM,,Financial Services,Shell Companies,,,3716465.0,3716465.0,0.07,,fred_seed,2000-01-01
+NNBR,"NN, Inc.",Industrials,Conglomerates,United States,EQUITY,93744244.0,76986523.0,0.053400002,0.262,yahoo,2026-12-19
+NNDM,Nano Dimension Ltd.,Technology,Computer Hardware,United States,EQUITY,198231571.0,183984668.0,0.077,0.187,yahoo,2026-12-19
+NNE,NANO Nuclear Energy Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,53981209.0,37238397.0,0.3561,,yahoo,2026-12-19
+NNI,"Nelnet, Inc.",Financial Services,Credit Services,United States,EQUITY,24538649.0,17993901.0,0.053000003,-0.108,yahoo,2026-12-19
+NNN,"NNN REIT, Inc.",Real Estate,REIT - Retail,United States,EQUITY,193949937.0,191432467.0,0.0538,0.085,yahoo,2026-12-19
+NNNN,Anbio Biotechnology,Healthcare,Medical Instruments & Supplies,Germany,EQUITY,43891200.0,39691251.0,0.0011,0.739,yahoo,2026-12-19
+NNOX,Nano-X Imaging Ltd.,Healthcare,Medical Devices,Israel,EQUITY,82644106.0,63089740.0,0.0721,0.288,yahoo,2026-12-19
+NNVC,"NanoViricides, Inc.",Healthcare,Biotechnology,United States,EQUITY,25555000.0,24919192.0,0.0305,,yahoo,2026-12-19
+NNY,Nuveen New York Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,18886052.0,18886052.0,0.0013,0.049,yahoo,2026-12-19
+NOA,North American Construction Group Ltd.,Energy,Oil & Gas Equipment & Services,Canada,EQUITY,26681999.0,20856785.0,,0.303,yahoo,2026-12-19
+NOAH,Noah Holdings Limited,Financial Services,Asset Management,Singapore,EQUITY,68810513.0,34307093.0,0.0082,-0.196,yahoo,2026-12-19
+NOC,Northrop Grumman Corporation,Industrials,Aerospace & Defense,United States,EQUITY,142064489.0,141592835.0,0.0152,0.067,yahoo,2026-12-19
+NODK,"NI Holdings, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,20309372.0,5838944.0,0.012200001,-0.104,yahoo,2026-12-19
+NOEM,CO2 Energy Transition Corp.,Financial Services,Shell Companies,United States,EQUITY,3716465.0,921460.0,0.0001,,yahoo,2026-12-19
 NOEMR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NOEMU,,Financial Services,Shell Companies,,,,,0.01,,fred_seed,2000-01-01
 NOEMW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NOG,,Energy,Oil & Gas E&P,,,105897210.0,105897210.0,0.2274,0.437,fred_seed,2000-01-01
-NOK,,Technology,Communication Equipment,,,5658935619.0,5658935619.0,0.0149,0.097,fred_seed,2000-01-01
+NOG,"Northern Oil and Gas, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,105897210.0,102370257.0,0.2319,0.437,yahoo,2026-12-19
+NOK,Nokia Oyj,Technology,Communication Equipment,Finland,EQUITY,5658935619.0,4511133707.0,0.0183,0.097,yahoo,2026-12-19
 NOM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NOMA,,Consumer Cyclical,Leisure,,,18254868.0,18254868.0,0.0017,1.229,fred_seed,2000-01-01
-NOMD,,Consumer Defensive,Packaged Foods,,,139827578.0,139827578.0,0.0167,0.023,fred_seed,2000-01-01
-NORD,,Healthcare,Biotechnology,,,20143896.0,20143896.0,0.001,,fred_seed,2000-01-01
+NOMA,Nomadar Corp.,Consumer Cyclical,Leisure,United States,EQUITY,15754868.0,6425531.0,0.014400001,1.229,yahoo,2026-12-19
+NOMD,Nomad Foods Limited,Consumer Defensive,Packaged Foods,United Kingdom,EQUITY,139827578.0,113685414.0,0.0177,0.023,yahoo,2026-12-19
+NORD,Nordicus Partners Corporation,Healthcare,Biotechnology,United States,EQUITY,20143896.0,7187141.0,0.0018000001,,yahoo,2026-12-19
 NOTE,,Technology,Information Technology Services,,,66887348.0,66887348.0,0.00059999997,-0.168,fred_seed,2000-01-01
 NOTV,,n/a,n/a,,,34888147.0,34888147.0,,,fred_seed,2000-01-01
-NOV,,Energy,Oil & Gas Equipment & Services,,,356512491.0,356512491.0,0.1348,0.023,fred_seed,2000-01-01
+NOV,NOV Inc.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,356512491.0,354466109.0,0.1345,0.023,yahoo,2026-12-19
 NOVA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NOVT,,Technology,Scientific & Technical Instruments,,,37821859.0,37821859.0,0.1595,0.231,fred_seed,2000-01-01
+NOVT,Novanta Inc.,Technology,Scientific & Technical Instruments,United States,EQUITY,37821859.0,37541599.0,0.1582,0.231,yahoo,2026-12-19
 NOVTU,,Technology,Scientific & Technical Instruments,,,,,2.62,0.231,fred_seed,2000-01-01
-NOW,,Technology,Software - Application,,,1037917000.0,1037917000.0,0.0242,0.205,fred_seed,2000-01-01
-NP,,Financial Services,Insurance Brokers,,,137629018.0,137629018.0,0.071,0.343,fred_seed,2000-01-01
-NPAC,,Financial Services,Shell Companies,,,38390825.0,38390825.0,0.0001,,fred_seed,2000-01-01
+NOW,"ServiceNow, Inc.",Technology,Software - Application,United States,EQUITY,1037917000.0,1035280691.0,0.025,0.205,yahoo,2026-12-19
+NP,Neptune Insurance Holdings Inc.,Financial Services,Insurance Brokers,United States,EQUITY,94194018.0,49354966.0,0.082399994,0.343,yahoo,2026-12-19
+NPAC,New Providence Acquisition Corp. III,Financial Services,Shell Companies,United States,EQUITY,30887075.0,28075978.0,0.0001,,yahoo,2026-12-19
 NPACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 NPACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NPB,,Financial Services,Banks - Regional,,,34581842.0,34581842.0,0.0322,-0.133,fred_seed,2000-01-01
-NPCE,,Healthcare,Medical Devices,,,34451570.0,34451570.0,0.0286,-0.011,fred_seed,2000-01-01
-NPCT,,Financial Services,Asset Management,,,28755000.0,28755000.0,0.00090000004,,fred_seed,2000-01-01
+NPB,"Northpointe Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,34581842.0,13890143.0,0.0313,-0.133,yahoo,2026-12-19
+NPCE,"NeuroPace, Inc.",Healthcare,Medical Devices,United States,EQUITY,34451570.0,25340163.0,0.0373,-0.011,yahoo,2026-12-19
+NPCT,Nuveen Credit and Impact Bond Fund,Financial Services,Asset Management,United States,EQUITY,28755000.0,28755000.0,0.0005,,yahoo,2026-12-19
 NPFD,,Financial Services,Asset Management,,,24164141.0,24164141.0,0.00059999997,0.038,fred_seed,2000-01-01
-NPK,,Industrials,Aerospace & Defense,,,7138094.0,7138094.0,0.08189999,0.25,fred_seed,2000-01-01
-NPKI,,Industrials,Building Products & Equipment,,,83923121.0,83923121.0,0.0315,0.108,fred_seed,2000-01-01
-NPO,,Industrials,Specialty Industrial Machinery,,,21172633.0,21172633.0,0.0328,0.224,fred_seed,2000-01-01
-NPT,,Basic Materials,Chemicals,,,22185000.0,22185000.0,0.0008,-0.454,fred_seed,2000-01-01
-NPV,,Financial Services,Asset Management,,,19562720.0,19562720.0,0.0004,0.067,fred_seed,2000-01-01
-NPWR,,Industrials,Specialty Industrial Machinery,,,225102040.0,225102040.0,0.053400002,,fred_seed,2000-01-01
+NPK,"National Presto Industries, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,7138094.0,4816215.0,0.1008,0.25,yahoo,2026-12-19
+NPKI,NPK International Inc.,Industrials,Building Products & Equipment,United States,EQUITY,83923121.0,79674933.0,0.037,0.108,yahoo,2026-12-19
+NPO,Enpro Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,21172633.0,21024848.0,0.0287,0.224,yahoo,2026-12-19
+NPT,Texxon Holding Limited,Basic Materials,Chemicals,China,EQUITY,22185000.0,2689266.0,0.0017,-0.454,yahoo,2026-12-19
+NPV,Nuveen Virginia Quality Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,19562720.0,19562720.0,0.00029999999,0.067,yahoo,2026-12-19
+NPWR,NET Power Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,91700715.0,49986977.0,0.0505,,yahoo,2026-12-19
 NQP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NRC,,Healthcare,Health Information Services,,,21221538.0,21221538.0,0.4374,0.11,fred_seed,2000-01-01
-NRDS,,Communication Services,Internet Content & Information,,,63396771.0,63396771.0,0.16370001,0.114,fred_seed,2000-01-01
-NRDY,,Technology,Software - Application,,,8598829.0,8598829.0,0.0738,-0.103,fred_seed,2000-01-01
-NREF,,Real Estate,REIT - Mortgage,,,18848029.0,18848029.0,0.0655,-0.838,fred_seed,2000-01-01
-NRG,,Utilities,Utilities - Independent Power Producers,,,210021280.0,210021280.0,0.0381,0.24,fred_seed,2000-01-01
-NRGV,,Industrials,Electrical Equipment & Parts,,,184430566.0,184430566.0,0.2191,-0.608,fred_seed,2000-01-01
-NRIM,,Financial Services,Banks - Regional,,,22244766.0,22244766.0,0.056500003,-0.2,fred_seed,2000-01-01
-NRIX,,Healthcare,Biotechnology,,,109249814.0,109249814.0,0.1759,84.263,fred_seed,2000-01-01
-NRK,,Financial Services,Asset Management,,,87235304.0,87235304.0,0.0057,-0.009,fred_seed,2000-01-01
-NRO,,Financial Services,Asset Management,,,63361833.0,63361833.0,0.33,0.285,fred_seed,2000-01-01
-NRP,,Energy,Thermal Coal,,,13250412.0,13250412.0,0.033,-0.048,fred_seed,2000-01-01
-NRSN,,Healthcare,Biotechnology,,,3734795.0,3734795.0,0.0198,,fred_seed,2000-01-01
+NRC,NRC Health,Healthcare,Health Information Services,United States,EQUITY,21221538.0,10959863.0,0.4138,0.11,yahoo,2026-12-19
+NRDS,"NerdWallet, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,31711119.0,30051971.0,0.1599,0.114,yahoo,2026-12-19
+NRDY,Nerdy Inc.,Technology,Software - Application,United States,EQUITY,8598829.0,4444391.0,0.076,-0.103,yahoo,2026-12-19
+NREF,"NexPoint Real Estate Finance, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,18848029.0,11302786.0,0.075100005,-0.838,yahoo,2026-12-19
+NRG,"NRG Energy, Inc.",Utilities,Utilities - Independent Power Producers,United States,EQUITY,210021280.0,209067783.0,0.0395,0.24,yahoo,2026-12-19
+NRGV,"Energy Vault Holdings, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,184430566.0,149486507.0,0.20959999,-0.608,yahoo,2026-12-19
+NRIM,"Northrim BanCorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,22244766.0,21814997.0,0.053600002,-0.2,yahoo,2026-12-19
+NRIX,"Nurix Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,109249814.0,87201017.0,0.17959999,84.263,yahoo,2026-12-19
+NRK,Nuveen New York AMT-Free Quality Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,87235304.0,87235304.0,0.0046,-0.009,yahoo,2026-12-19
+NRO,Neuberger Berman Income Funds - Neuberger Real Estate Securities Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,63361833.0,63361833.0,,0.285,yahoo,2026-12-19
+NRP,Natural Resource Partners L.P.,Energy,Thermal Coal,United States,EQUITY,13250412.0,9973850.0,0.032899998,-0.048,yahoo,2026-12-19
+NRSN,NeuroSense Therapeutics Ltd.,Healthcare,Biotechnology,Israel,EQUITY,3734795.0,1483384.0,0.08979999,,yahoo,2026-12-19
 NRSNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NRT,,Energy,Oil & Gas E&P,,,9190590.0,9190590.0,0.0072000003,0.006,fred_seed,2000-01-01
+NRT,North European Oil Royalty Trust,Energy,Oil & Gas E&P,United States,EQUITY,9190590.0,9147302.0,0.0069999998,0.006,yahoo,2026-12-19
 NRUC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NRXP,,Healthcare,Biotechnology,,,44327982.0,44327982.0,0.2777,3.789,fred_seed,2000-01-01
+NRXP,"NRx Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,44327982.0,37833742.0,0.26209998,3.789,yahoo,2026-12-19
 NRXPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NRXS,,Healthcare,Biotechnology,,,14193209.0,14193209.0,0.040999997,1.499,fred_seed,2000-01-01
+NRXS,"NeurAxis, Inc.",Healthcare,Biotechnology,United States,EQUITY,14193209.0,10450744.0,0.0376,1.499,yahoo,2026-12-19
 NSA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NSAI,,Financial Services,Shell Companies,,,10231750.0,10231750.0,2.21,,fred_seed,2000-01-01
+NSAI,NorthStrive Acquisition Corp I. Class A Ordinary Shares,Financial Services,Shell Companies,United States,EQUITY,10231750.0,10231750.0,0.009,,yahoo,2026-12-19
 NSAIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NSAIU,,Financial Services,Shell Companies,,,,,4.07,,fred_seed,2000-01-01
 NSAIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NSC,,Industrials,Railroads,,,224616686.0,224616686.0,0.0269,0.136,fred_seed,2000-01-01
-NSIT,,Technology,Electronics & Computer Distribution,,,28810461.0,28810461.0,0.0514,0.218,fred_seed,2000-01-01
-NSLR,,Financial Services,Asset Management,,,26473222.0,26473222.0,0.020599999,-0.408,fred_seed,2000-01-01
+NSC,Norfolk Southern Corporation,Industrials,Railroads,United States,EQUITY,224616686.0,224255053.0,0.0321,0.136,yahoo,2026-12-19
+NSIT,"Insight Enterprises, Inc.",Technology,Electronics & Computer Distribution,United States,EQUITY,28810461.0,28409707.0,0.109,0.218,yahoo,2026-12-19
+NSLR,Neostellar Capital Corp.,Financial Services,Asset Management,United States,EQUITY,26473222.0,24002211.0,0.0224,-0.408,yahoo,2026-12-19
 NSLRL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NSP,,Industrials,Staffing & Employment Services,,,38096106.0,38096106.0,0.0808,0.017,fred_seed,2000-01-01
-NSPR,,Healthcare,Medical Devices,,,54127439.0,54127439.0,0.0031,-0.111,fred_seed,2000-01-01
-NSRX,,Healthcare,Drug Manufacturers - General,,,11713808.0,11713808.0,0.0085,,fred_seed,2000-01-01
-NSSC,,Industrials,Security & Protection Services,,,35768437.0,35768437.0,0.071,0.017,fred_seed,2000-01-01
-NSTR,,Industrials,Aerospace & Defense,,,41322854.0,41322854.0,0.0,0.438,fred_seed,2000-01-01
+NSP,"Insperity, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,38096106.0,35728433.0,0.0849,0.017,yahoo,2026-12-19
+NSPR,"InspireMD, Inc.",Healthcare,Medical Devices,United States,EQUITY,54127439.0,42827254.0,0.007900001,-0.111,yahoo,2026-12-19
+NSRX,Nasus Pharma Ltd.,Healthcare,Drug Manufacturers - General,Israel,EQUITY,11713808.0,4843824.0,0.0042,,yahoo,2026-12-19
+NSSC,"Napco Security Technologies, Inc.",Industrials,Security & Protection Services,United States,EQUITY,35768437.0,34946121.0,0.0744,0.017,yahoo,2026-12-19
+NSTR,"NorthStar Earth & Space Enterprises, Inc.",Industrials,Aerospace & Defense,Canada,EQUITY,41322854.0,548785.0,,0.438,yahoo,2026-12-19
 NSTS,,n/a,n/a,,,5253131.0,5253131.0,,,fred_seed,2000-01-01
-NSYS,,Healthcare,Medical Devices,,,2865782.0,2865782.0,0.00090000004,0.084,fred_seed,2000-01-01
-NTAP,,Technology,Software - Infrastructure,,,195447354.0,195447354.0,0.0437,0.349,fred_seed,2000-01-01
+NSYS,Nortech Systems Incorporated,Healthcare,Medical Devices,United States,EQUITY,2865782.0,1012395.0,0.00059999997,0.084,yahoo,2026-12-19
+NTAP,"NetApp, Inc.",Technology,Software - Infrastructure,United States,EQUITY,195447354.0,194503343.0,0.051799998,0.349,yahoo,2026-12-19
 NTAQ,,,,,NONE,,,,,yahoo,2026-12-16
-NTB,,Financial Services,Banks - Diversified,,,39554431.0,39554431.0,0.0179,0.057,fred_seed,2000-01-01
-NTCL,,Technology,Software - Application,,,958558.0,958558.0,0.005,0.74,fred_seed,2000-01-01
-NTCT,,Technology,Software - Infrastructure,,,71067586.0,71067586.0,0.0571,0.014,fred_seed,2000-01-01
-NTES,,Communication Services,Electronic Gaming & Multimedia,,,640229119.0,640229119.0,0.0073,-0.018,fred_seed,2000-01-01
-NTGR,,Technology,Communication Equipment,,,26253315.0,26253315.0,0.066,-0.093,fred_seed,2000-01-01
-NTH,,Basic Materials,Other Industrial Metals & Mining,,,,,,,fred_seed,2000-01-01
-NTHI,,Healthcare,Biotechnology,,,28850588.0,28850588.0,0.0728,,fred_seed,2000-01-01
-NTIC,,Basic Materials,Specialty Chemicals,,,9632281.0,9632281.0,0.003,0.186,fred_seed,2000-01-01
-NTIP,,Industrials,Specialty Business Services,,,22905681.0,22905681.0,0.0022,,fred_seed,2000-01-01
-NTLA,,Healthcare,Biotechnology,,,140358512.0,140358512.0,0.3962,-0.48,fred_seed,2000-01-01
-NTNX,,Technology,Software - Infrastructure,,,272590654.0,272590654.0,0.053000003,0.152,fred_seed,2000-01-01
-NTR,,Basic Materials,Agricultural Inputs,,,474130694.0,474130694.0,0.0159,0.012,fred_seed,2000-01-01
-NTRA,,Healthcare,Diagnostics & Research,,,145004521.0,145004521.0,0.0461,0.341,fred_seed,2000-01-01
-NTRB,,Healthcare,Biotechnology,,,12155683.0,12155683.0,0.0187,-0.297,fred_seed,2000-01-01
+NTB,The Bank of N.T. Butterfield & Son Limited,Financial Services,Banks - Diversified,Bermuda,EQUITY,39554431.0,38866579.0,0.020499999,0.057,yahoo,2026-12-19
+NTCL,NetClass Technology Inc,Technology,Software - Application,Singapore,EQUITY,1712067.0,92620.0,0.016900001,0.74,yahoo,2026-12-19
+NTCT,"NetScout Systems, Inc.",Technology,Software - Infrastructure,United States,EQUITY,71067586.0,67483648.0,0.0539,0.014,yahoo,2026-12-19
+NTES,"NetEase, Inc.",Communication Services,Electronic Gaming & Multimedia,China,EQUITY,640159626.0,1750677934.0,0.0075,-0.018,yahoo,2026-12-19
+NTGR,"NETGEAR, Inc.",Technology,Communication Equipment,United States,EQUITY,26253315.0,23908631.0,0.060700003,-0.093,yahoo,2026-12-19
+NTH,"Nth Cycle Holdings, Inc.",Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,59396754.0,,,2.69,yahoo,2026-12-19
+NTHI,"NeOnc Technologies Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,28850588.0,9454930.0,0.0678,,yahoo,2026-12-19
+NTIC,Northern Technologies International Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,9632281.0,7816789.0,0.0034999999,0.186,yahoo,2026-12-19
+NTIP,"Network-1 Technologies, Inc.",Industrials,Specialty Business Services,United States,EQUITY,22905681.0,12743118.0,0.0022,,yahoo,2026-12-19
+NTLA,"Intellia Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,140358512.0,134442401.0,0.38369998,-0.48,yahoo,2026-12-19
+NTNX,"Nutanix, Inc.",Technology,Software - Infrastructure,United States,EQUITY,272590654.0,254556056.0,0.051999997,0.152,yahoo,2026-12-19
+NTR,Nutrien Ltd.,Basic Materials,Agricultural Inputs,Canada,EQUITY,474130694.0,472798387.0,0.017,0.012,yahoo,2026-12-19
+NTRA,"Natera, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,145004521.0,141032847.0,0.039300002,0.341,yahoo,2026-12-19
+NTRB,Nutriband Inc.,Healthcare,Biotechnology,United States,EQUITY,12934281.0,6058288.0,0.0143,0.138,yahoo,2026-12-19
 NTRBW,,n/a,n/a,,,,,,-0.297,fred_seed,2000-01-01
-NTRP,,Consumer Cyclical,Travel Services,,,16337426.0,16337426.0,0.019299999,-0.278,fred_seed,2000-01-01
-NTRS,,Financial Services,Asset Management,,,181117806.0,181117806.0,0.0308,0.121,fred_seed,2000-01-01
+NTRP,"NextTrip, Inc.",Consumer Cyclical,Travel Services,United States,EQUITY,16337426.0,8355885.0,0.0215,-0.278,yahoo,2026-12-19
+NTRS,Northern Trust Corporation,Financial Services,Asset Management,United States,EQUITY,181117806.0,178015258.0,0.029000001,0.121,yahoo,2026-12-19
 NTRSO,,Financial Services,Asset Management,,,,,0.91,0.121,fred_seed,2000-01-01
-NTSK,,Technology,Software - Infrastructure,,,416578684.0,416578684.0,0.0837,0.267,fred_seed,2000-01-01
-NTST,,Real Estate,REIT - Retail,,,125632968.0,125632968.0,0.082100004,0.372,fred_seed,2000-01-01
-NTWK,,Technology,Software - Application,,,12016297.0,12016297.0,0.010199999,0.093,fred_seed,2000-01-01
-NTWO,,Financial Services,Shell Companies,,,9231295.0,9231295.0,0.0117,,fred_seed,2000-01-01
+NTSK,"Netskope, Inc.",Technology,Software - Infrastructure,United States,EQUITY,287600608.0,231409459.0,0.075500004,0.267,yahoo,2026-12-19
+NTST,NETSTREIT Corp.,Real Estate,REIT - Retail,United States,EQUITY,125632968.0,124964601.0,0.089499995,0.372,yahoo,2026-12-19
+NTWK,"NetSol Technologies, Inc.",Technology,Software - Application,United States,EQUITY,12016297.0,9216259.0,0.0123000005,0.093,yahoo,2026-12-19
+NTWO,Newbury Street II Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,3794909.0,5760605.0,0.001,,yahoo,2026-12-19
 NTWOU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 NTWOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NTZ,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,11014609.0,11014609.0,0.002,-0.238,fred_seed,2000-01-01
-NU,,Financial Services,Banks - Regional,,,4838534315.0,4838534315.0,0.0416,0.344,fred_seed,2000-01-01
-NUAI,,Technology,Software - Infrastructure,,,140569465.0,140569465.0,0.2552,-0.074,fred_seed,2000-01-01
+NU,Nu Holdings Ltd.,Financial Services,Banks - Regional,Brazil,EQUITY,3815933617.0,3733848546.0,0.034,0.344,yahoo,2026-12-19
+NUAI,"New Era Energy & Digital, Inc.",Technology,Software - Infrastructure,United States,EQUITY,140569465.0,111747102.0,0.2884,-0.074,yahoo,2026-12-19
 NUAIW,,n/a,n/a,,,,,,-0.074,fred_seed,2000-01-01
-NUCL,,Energy,Uranium,,,29683966.0,29683966.0,0.075500004,,fred_seed,2000-01-01
+NUCL,Eagle Nuclear Energy Corp.,Energy,Uranium,United States,EQUITY,29683966.0,12861592.0,0.0749,,yahoo,2026-12-19
 NUCLW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NUE,,Basic Materials,Steel,,,224944177.0,224944177.0,0.0256,0.32,fred_seed,2000-01-01
+NUE,Nucor Corporation,Basic Materials,Steel,United States,EQUITY,224944177.0,221803956.0,0.026400002,0.32,yahoo,2026-12-19
 NUKK,,n/a,n/a,,,25266106.0,25266106.0,,,fred_seed,2000-01-01
 NUKKW,,n/a,n/a,,,10978680797.0,10978680797.0,,,fred_seed,2000-01-01
-NUR,,Technology,Communication Equipment,,,17277629.0,17277629.0,0.02,0.716,fred_seed,2000-01-01
+NUR,Nuran Wireless Inc.,Technology,Communication Equipment,Canada,EQUITY,17277629.0,12927325.0,,0.716,yahoo,2026-12-19
 NURO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NUS,,Consumer Defensive,Household & Personal Products,,,48678057.0,48678057.0,0.0925,-0.146,fred_seed,2000-01-01
+NUS,"Nu Skin Enterprises, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,48678073.0,47317505.0,0.0862,-0.146,yahoo,2026-12-19
 NUTR,,n/a,n/a,,,19379168.0,19379168.0,,,fred_seed,2000-01-01
-NUTX,,Healthcare,Medical Care Facilities,,,6860794.0,6860794.0,0.2758,-0.187,fred_seed,2000-01-01
-NUV,,Financial Services,Asset Management,,,207541595.0,207541595.0,0.0008,0.062,fred_seed,2000-01-01
-NUVB,,Healthcare,Biotechnology,,,353017638.0,353017638.0,0.2898,2.426,fred_seed,2000-01-01
+NUTX,Nutex Health Inc.,Healthcare,Medical Care Facilities,United States,EQUITY,6860794.0,4089857.0,0.2943,-0.187,yahoo,2026-12-19
+NUV,"Nuveen Municipal Value Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,210054035.0,207541595.0,0.001,0.062,yahoo,2026-12-19
+NUVB,Nuvation Bio Inc.,Healthcare,Biotechnology,United States,EQUITY,352017638.0,265543397.0,0.264,2.426,yahoo,2026-12-19
 NUVL,,Healthcare,Biotechnology,,,79128241.0,79128241.0,0.0617,,fred_seed,2000-01-01
-NUW,,Financial Services,Asset Management,,,17951336.0,17951336.0,0.0052,,fred_seed,2000-01-01
-NUWE,,Healthcare,Medical Devices,,,540912.0,540912.0,0.069,-0.002,fred_seed,2000-01-01
-NVA,,Basic Materials,Other Industrial Metals & Mining,,,38194368.0,38194368.0,0.09020001,,fred_seed,2000-01-01
+NUW,Nuveen AMT-Free Municipal Value Fund,Financial Services,Asset Management,United States,EQUITY,17951336.0,17951336.0,0.0022,,yahoo,2026-12-19
+NUWE,"Nuwellis, Inc.",Healthcare,Medical Devices,United States,EQUITY,540912.0,513758.0,0.0671,-0.002,yahoo,2026-12-19
+NVA,Nova Minerals Corp,Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,38199368.0,35278228.0,0.099,,yahoo,2026-12-19
 NVAWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NVAX,,Healthcare,Biotechnology,,,165009009.0,165009009.0,0.3174,-0.03,fred_seed,2000-01-01
-NVCR,,Healthcare,Medical Devices,,,116915959.0,116915959.0,0.1398,0.157,fred_seed,2000-01-01
-NVCT,,Healthcare,Biotechnology,,,34388908.0,34388908.0,0.1062,,fred_seed,2000-01-01
-NVDA,,Technology,Semiconductors,,,24147000000.0,24147000000.0,0.013200001,1.032,fred_seed,2000-01-01
-NVEC,,Technology,Semiconductors,,,4844079.0,4844079.0,0.14829999,-0.081,fred_seed,2000-01-01
+NVAX,"Novavax, Inc.",Healthcare,Biotechnology,United States,EQUITY,165009009.0,146252435.0,0.3205,-0.03,yahoo,2026-12-19
+NVCR,NovoCure Limited,Healthcare,Medical Devices,Switzerland,EQUITY,116915959.0,97385148.0,0.1309,0.157,yahoo,2026-12-19
+NVCT,"Nuvectis Pharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,34388908.0,23010650.0,0.1102,,yahoo,2026-12-19
+NVDA,NVIDIA Corporation,Technology,Semiconductors,United States,EQUITY,24000000000.0,23082720000.0,0.014400001,1.032,yahoo,2026-12-19
+NVEC,NVE Corporation,Technology,Semiconductors,United States,EQUITY,4844079.0,4823589.0,0.1462,-0.081,yahoo,2026-12-19
 NVEE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NVFY,,n/a,n/a,,,37572522.0,37572522.0,,,fred_seed,2000-01-01
-NVG,,Financial Services,Asset Management,,,215821433.0,215821433.0,0.0034999999,-0.023,fred_seed,2000-01-01
-NVGS,,Energy,Oil & Gas Midstream,,,60831840.0,60831840.0,0.056799997,0.013,fred_seed,2000-01-01
-NVMI,,Technology,Semiconductor Equipment & Materials,,,31806161.0,31806161.0,0.0428,0.282,fred_seed,2000-01-01
+NVG,Nuveen AMT-Free Municipal Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,215821433.0,215821433.0,0.002,-0.023,yahoo,2026-12-19
+NVGS,Navigator Gas plc,Energy,Oil & Gas Midstream,United Kingdom,EQUITY,59737689.0,34710293.0,0.064,0.013,yahoo,2026-12-19
+NVMI,Nova Ltd.,Technology,Semiconductor Equipment & Materials,Israel,EQUITY,31806161.0,31736356.0,0.0428,0.282,yahoo,2026-12-19
 NVNI,,Technology,Software - Application,,,12220487.0,12220487.0,0.0214,-0.007,fred_seed,2000-01-01
 NVNIW,,n/a,n/a,,,,,,-0.007,fred_seed,2000-01-01
-NVNO,,Healthcare,Medical Devices,,,694826.0,694826.0,0.0422,,fred_seed,2000-01-01
-NVO,,Healthcare,Drug Manufacturers - General,,,4405146869.0,4405146869.0,0.0128,0.056,fred_seed,2000-01-01
-NVR,,Consumer Cyclical,Residential Construction,,,2645788.0,2645788.0,0.0958,-0.082,fred_seed,2000-01-01
-NVRI,,Industrials,Waste Management,,,28192502.0,28192502.0,6.09,-0.435,fred_seed,2000-01-01
+NVNO,enVVeno Medical Corporation,Healthcare,Medical Devices,United States,EQUITY,694826.0,638253.0,0.0379,,yahoo,2026-12-19
+NVO,Novo Nordisk A/S,Healthcare,Drug Manufacturers - General,Denmark,EQUITY,3328074869.0,3154153499.0,0.0117999995,0.056,yahoo,2026-12-19
+NVR,"NVR, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,2645788.0,2601815.0,0.103999995,-0.082,yahoo,2026-12-19
+NVRI,Enviri Corporation,Industrials,Waste Management,United States,EQUITY,28192502.0,26330128.0,,-0.435,yahoo,2026-12-19
 NVRO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NVS,,Healthcare,Drug Manufacturers - General,,,1888623572.0,1888623572.0,0.0029,0.047,fred_seed,2000-01-01
-NVST,,Healthcare,Medical Instruments & Supplies,,,160344938.0,160344938.0,0.0644,0.032,fred_seed,2000-01-01
+NVS,Novartis AG,Healthcare,Drug Manufacturers - General,Switzerland,EQUITY,1888623572.0,1844316463.0,0.0033000002,0.047,yahoo,2026-12-19
+NVST,Envista Holdings Corporation,Healthcare,Medical Instruments & Supplies,United States,EQUITY,160344938.0,151133121.0,0.099300005,0.032,yahoo,2026-12-19
 NVT,,Industrials,Electrical Equipment & Parts,,,161598060.0,161598060.0,0.0465,0.437,fred_seed,2000-01-01
 NVTS,,Technology,Semiconductors,,,269507528.0,269507528.0,0.2193,0.384,fred_seed,2000-01-01
 NVVE,,Consumer Cyclical,Specialty Retail,,,1907726.0,1907726.0,0.2725,-0.319,fred_seed,2000-01-01
