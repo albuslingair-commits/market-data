@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T21:58:00Z",
+  "generated_utc": "2026-12-21T22:57:14Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
@@ -18,19 +18,19 @@
     "^IXIC": {
       "date": "2026-12-21",
       "close": 25017.2832,
-      "volume": 7893922000,
+      "volume": 7944042000,
       "vol_status": "ok"
     },
     "SPY": {
       "date": "2026-12-21",
       "close": 731.48,
-      "volume": 46951293,
+      "volume": 49000745,
       "vol_status": "ok"
     },
     "QQQ": {
       "date": "2026-12-21",
       "close": 677.99,
-      "volume": 42647443,
+      "volume": 43133977,
       "vol_status": "ok"
     },
     "^VIX": {
@@ -74,7 +74,7 @@
       "pct_change": 0.519,
       "vol_symbol": "^IXIC",
       "vol_status": "provisional",
-      "vol_vs_prev_pct": -40.9,
+      "vol_vs_prev_pct": -40.53,
       "dd_last25_raw": 8,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
@@ -83,7 +83,7 @@
   "ticker_info": {
     "rows": 8582,
     "refreshed_this_run": 200,
-    "never_refreshed_from_yahoo": 4582
+    "never_refreshed_from_yahoo": 4382
   },
   "session_date": "2026-12-21",
   "universe": 5863,
@@ -115,5 +115,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 642
+  "runtime_s": 638
 }

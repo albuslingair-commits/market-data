@@ -5869,292 +5869,292 @@ OXLCO,,Financial Services,Asset Management,,,,,2.5,-0.329,fred_seed,2000-01-01
 OXLCP,,Financial Services,Asset Management,,,,,3.34,-0.102,fred_seed,2000-01-01
 OXLCZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OXM,"Oxford Industries, Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,14995659.0,14306459.0,0.53029996,-0.044,yahoo,2026-12-21
-OXSQ,,Financial Services,Asset Management,,,121267697.0,121267697.0,0.0475,-0.033,fred_seed,2000-01-01
+OXSQ,Oxford Square Capital Corp.,Financial Services,Asset Management,United States,EQUITY,121267697.0,121267697.0,0.033299997,-0.033,yahoo,2026-12-21
 OXSQG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OXSQH,,n/a,n/a,,,,,,-0.168,fred_seed,2000-01-01
-OXY,,Energy,Oil & Gas E&P,,,999894745.0,999894745.0,0.0001,0.19,fred_seed,2000-01-01
-OYSE,,Financial Services,Shell Companies,,,33914251.0,33914251.0,0.01,,fred_seed,2000-01-01
+OXY,Occidental Petroleum Corporation,Energy,Oil & Gas E&P,United States,EQUITY,999894745.0,995835172.0,0.0001,0.19,yahoo,2026-12-21
+OYSE,Oyster Enterprises II Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,26008000.0,25553031.0,0.0,,yahoo,2026-12-21
 OYSER,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OYSEU,,Financial Services,Shell Companies,,,,,2.74,,fred_seed,2000-01-01
 OZ,,Real Estate,Real Estate - Development,,,4061376.0,4061376.0,0.005,1.656,fred_seed,2000-01-01
-OZK,,Financial Services,Banks - Regional,,,107778115.0,107778115.0,0.17969999,-0.025,fred_seed,2000-01-01
+OZK,Bank OZK,Financial Services,Banks - Regional,United States,EQUITY,107778115.0,105320774.0,0.17719999,-0.025,yahoo,2026-12-21
 OZKAP,,Financial Services,Banks - Regional,,,,,0.35,-0.025,fred_seed,2000-01-01
-P,,Technology,Computer Hardware,,,333227251.0,333227251.0,0.0345,0.514,fred_seed,2000-01-01
+P,"Everpure, Inc.",Technology,Computer Hardware,United States,EQUITY,334615174.0,320571375.0,0.0373,0.514,yahoo,2026-12-21
 PAA,,Energy,Oil & Gas Midstream,,,707937400.0,707937400.0,0.0226,0.311,fred_seed,2000-01-01
-PAAC,,Financial Services,Shell Companies,,,17723333.0,17723333.0,0.001,,fred_seed,2000-01-01
+PAAC,Proem Acquisition Corp I,Financial Services,Shell Companies,United States,EQUITY,17723333.0,9810574.0,0.00090000004,,yahoo,2026-12-21
 PAACU,,Financial Services,Shell Companies,,,,,57.59,,fred_seed,2000-01-01
 PAACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PAAI,,Communication Services,Internet Content & Information,,,47610653.0,47610653.0,0.060500003,-0.31,fred_seed,2000-01-01
-PAAS,,Basic Materials,Gold,,,412322000.0,412322000.0,2.11,0.177,fred_seed,2000-01-01
-PAC,,Industrials,Airports & Air Services,,,59501820.0,59501820.0,0.0109,0.218,fred_seed,2000-01-01
-PACB,,Healthcare,Medical Devices,,,312926730.0,312926730.0,0.2042,0.055,fred_seed,2000-01-01
-PACH,,Financial Services,Shell Companies,,,31625000.0,31625000.0,0.0002,,fred_seed,2000-01-01
+PAAI,"Paradium.AI, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,47610653.0,13135303.0,0.074,-0.31,yahoo,2026-12-21
+PAAS,Pan American Silver Corp.,Basic Materials,Gold,Canada,EQUITY,412322216.0,412045744.0,,0.177,yahoo,2026-12-21
+PAC,"Grupo Aeroportuario del Pacífico, S.A.B. de C.V.",Industrials,Airports & Air Services,Mexico,EQUITY,51922658.0,5584375112.0,0.0109,0.218,yahoo,2026-12-21
+PACB,"Pacific Biosciences of California, Inc.",Healthcare,Medical Devices,United States,EQUITY,312926730.0,306455405.0,0.1992,0.055,yahoo,2026-12-21
+PACH,Pioneer Acquisition I Corp,Financial Services,Shell Companies,United States,EQUITY,25300000.0,25300000.0,0.0,,yahoo,2026-12-21
 PACHU,,Financial Services,Shell Companies,,,,,0.39,,fred_seed,2000-01-01
 PACHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PACK,,Consumer Cyclical,Packaging & Containers,,,85786446.0,85786446.0,0.038,0.023,fred_seed,2000-01-01
-PACS,,Healthcare,Medical Care Facilities,,,158723533.0,158723533.0,0.09,0.115,fred_seed,2000-01-01
-PAG,,Consumer Cyclical,Auto & Truck Dealerships,,,65661728.0,65661728.0,0.1333,0.045,fred_seed,2000-01-01
-PAGP,,Energy,Oil & Gas Midstream,,,198101249.0,198101249.0,0.044699997,0.311,fred_seed,2000-01-01
-PAGS,,Technology,Software - Infrastructure,,,274737385.0,274737385.0,0.1649,-0.007,fred_seed,2000-01-01
-PAHC,,Healthcare,Drug Manufacturers - Specialty & Generic,,,40601603.0,40601603.0,0.0704,0.063,fred_seed,2000-01-01
-PAI,,Financial Services,Asset Management,,,9510963.0,9510963.0,0.66,0.025,fred_seed,2000-01-01
-PAII,,Financial Services,Shell Companies,,,27266871.0,27266871.0,0.0,,fred_seed,2000-01-01
-PAL,,Industrials,Integrated Freight & Logistics,,,28063881.0,28063881.0,0.171,0.303,fred_seed,2000-01-01
-PALI,,Healthcare,Biotechnology,,,179477820.0,179477820.0,0.1611,,fred_seed,2000-01-01
-PALO,,Financial Services,Shell Companies,,,21091500.0,21091500.0,0.17,,fred_seed,2000-01-01
+PACK,Ranpak Holdings Corp.,Consumer Cyclical,Packaging & Containers,United States,EQUITY,85786446.0,42751675.0,0.0401,0.023,yahoo,2026-12-21
+PACS,"PACS Group, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,158723533.0,50997723.0,0.102299996,0.115,yahoo,2026-12-21
+PAG,"Penske Automotive Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,65661728.0,17530368.0,0.101,0.045,yahoo,2026-12-21
+PAGP,"Plains GP Holdings, L.P.",Energy,Oil & Gas Midstream,United States,EQUITY,198101249.0,192318674.0,0.0592,0.311,yahoo,2026-12-21
+PAGS,PagSeguro Digital Ltd.,Technology,Software - Infrastructure,Brazil,EQUITY,154277877.0,140154530.0,0.144,-0.007,yahoo,2026-12-21
+PAHC,Phibro Animal Health Corporation,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,21105569.0,20910232.0,0.074,0.063,yahoo,2026-12-21
+PAI,Western Asset Investment Grade Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,9510962.0,9510963.0,,0.025,yahoo,2026-12-21
+PAII,Pyrophyte Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,20041150.0,20041150.0,0.0,,yahoo,2026-12-21
+PAL,"Proficient Auto Logistics, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,28063881.0,23481049.0,0.1883,0.303,yahoo,2026-12-21
+PALI,"Palisade Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,179277820.0,138544107.0,0.1611,,yahoo,2026-12-21
+PALO,Paloma Acquisition Corp I,Financial Services,Shell Companies,United States,EQUITY,16979000.0,15264551.0,,,yahoo,2026-12-21
 PALOU,,Financial Services,Shell Companies,,,,,0.36,,fred_seed,2000-01-01
 PALOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PALT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PAM,,Industrials,Conglomerates,,,53603771.0,53603771.0,0.0188,0.337,fred_seed,2000-01-01
-PAMT,,Industrials,Trucking,,,20929073.0,20929073.0,0.015700001,0.082,fred_seed,2000-01-01
-PANL,,Industrials,Marine Shipping,,,65473772.0,65473772.0,0.0287,0.299,fred_seed,2000-01-01
-PANW,,Technology,Software - Infrastructure,,,821000000.0,821000000.0,0.024600001,0.392,fred_seed,2000-01-01
+PAM,Pampa Energía S.A.,Industrials,Conglomerates,Argentina,EQUITY,53603771.0,24912118.0,0.026400002,0.337,yahoo,2026-12-21
+PAMT,PAMT CORP,Industrials,Trucking,United States,EQUITY,20929073.0,4759690.0,0.0156,0.082,yahoo,2026-12-21
+PANL,Pangaea Logistics Solutions Ltd.,Industrials,Marine Shipping,United States,EQUITY,65473772.0,31307594.0,0.0273,0.299,yahoo,2026-12-21
+PANW,"Palo Alto Networks, Inc.",Technology,Software - Infrastructure,United States,EQUITY,821000000.0,815745600.0,0.029000001,0.392,yahoo,2026-12-21
 PAPL,,Financial Services,Mortgage Finance,,,25271197.0,25271197.0,0.0077,-0.167,fred_seed,2000-01-01
-PAR,,Technology,Software - Application,,,41370638.0,41370638.0,0.2568,0.15,fred_seed,2000-01-01
-PARA,,Technology,Software - Application,,,680187.0,680187.0,0.4704,0.647,fred_seed,2000-01-01
+PAR,PAR Technology Corporation,Technology,Software - Application,United States,EQUITY,41370638.0,34962740.0,0.2777,0.15,yahoo,2026-12-21
+PARA,"Parabolic Technologies, Inc.",Technology,Software - Application,United States,EQUITY,878395.0,679970.0,0.17979999,0.647,yahoo,2026-12-21
 PARAA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PARAW,,n/a,n/a,,,,,,0.647,fred_seed,2000-01-01
-PARK,,Healthcare,Medical Care Facilities,,,5535029.0,5535029.0,0.0047,0.06,fred_seed,2000-01-01
-PARR,,Energy,Oil & Gas Refining & Marketing,,,50076962.0,50076962.0,0.104399994,0.516,fred_seed,2000-01-01
+PARK,"Park Dental Partners, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,5535029.0,4673778.0,0.0101,0.06,yahoo,2026-12-21
+PARR,"Par Pacific Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,United States,EQUITY,50076962.0,48700847.0,0.1171,0.516,yahoo,2026-12-21
 PASG,,Healthcare,Biotechnology,,,536302.0,536302.0,0.025799999,,fred_seed,2000-01-01
-PASW,,Consumer Cyclical,Textile Manufacturing,,,2821675.0,2821675.0,0.0050999997,-0.474,fred_seed,2000-01-01
-PATH,,Technology,Software - Infrastructure,,,521155409.0,521155409.0,0.2366,0.122,fred_seed,2000-01-01
-PATK,,Consumer Cyclical,Recreational Vehicles,,,32118264.0,32118264.0,0.2251,-0.0,fred_seed,2000-01-01
-PAVM,,Healthcare,Medical Devices,,,7995918.0,7995918.0,0.0034,7.2,fred_seed,2000-01-01
+PASW,"Ping An Biomedical Co., Ltd.",Consumer Cyclical,Textile Manufacturing,Hong Kong,EQUITY,2821675.0,1866402.0,0.001,-0.474,yahoo,2026-12-21
+PATH,"UiPath, Inc.",Technology,Software - Infrastructure,United States,EQUITY,464710182.0,397181233.0,0.2298,0.122,yahoo,2026-12-21
+PATK,"Patrick Industries, Inc.",Consumer Cyclical,Recreational Vehicles,United States,EQUITY,32118264.0,30705060.0,0.2408,-0.0,yahoo,2026-12-21
+PAVM,PAVmed Inc.,Healthcare,Medical Devices,United States,EQUITY,7995918.0,3923146.0,0.0033000002,7.2,yahoo,2026-12-21
 PAVMZ,,Healthcare,Medical Devices,,,,,,-0.99,fred_seed,2000-01-01
-PAVS,,Consumer Cyclical,Footwear & Accessories,,,862973.0,862973.0,0.0182,707.98,fred_seed,2000-01-01
-PAX,,Financial Services,Asset Management,,,163180202.0,163180202.0,0.1155,0.206,fred_seed,2000-01-01
-PAXG,,Financial Services,Shell Companies,,,16092571.0,16092571.0,1.41,,fred_seed,2000-01-01
+PAVS,Paranovus Entertainment Technology Ltd.,Consumer Cyclical,Footwear & Accessories,United States,EQUITY,909897.0,10794.0,0.044499997,707.98,yahoo,2026-12-21
+PAX,Patria Investments Limited,Financial Services,Asset Management,United States,EQUITY,70234772.0,62857014.0,0.144,0.206,yahoo,2026-12-21
+PAXG,Pine Tree Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,11164000.0,11024055.0,,,yahoo,2026-12-21
 PAXGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PAXGU,,Financial Services,Shell Companies,,,,,0.02,,fred_seed,2000-01-01
-PAXS,,Financial Services,Asset Management,,,47152000.0,47152000.0,0.52,,fred_seed,2000-01-01
-PAY,,Technology,Software - Infrastructure,,,126111148.0,126111148.0,0.041199997,0.198,fred_seed,2000-01-01
-PAYC,,Technology,Software - Application,,,45034789.0,45034789.0,0.048499998,0.102,fred_seed,2000-01-01
-PAYO,,Technology,Software - Infrastructure,,,340918977.0,340918977.0,0.060300004,0.022,fred_seed,2000-01-01
-PAYP,,Technology,Software - Infrastructure,,,677343335.0,677343335.0,0.0201,0.277,fred_seed,2000-01-01
-PAYS,,Technology,Software - Infrastructure,,,56854334.0,56854334.0,0.0583,0.426,fred_seed,2000-01-01
-PAYX,,Technology,Software - Application,,,355980473.0,355980473.0,0.0631,0.059,fred_seed,2000-01-01
-PB,,Financial Services,Banks - Regional,,,119709312.0,119709312.0,0.0446,0.575,fred_seed,2000-01-01
-PBA,,Energy,Oil & Gas Midstream,,,581589000.0,581589000.0,8.02,0.217,fred_seed,2000-01-01
-PBAM,,Financial Services,Banks - Regional,,,5730094.0,5730094.0,1.75,0.154,fred_seed,2000-01-01
+PAXS,PIMCO Access Income Fund,Financial Services,Asset Management,United States,EQUITY,47152000.0,47152000.0,,,yahoo,2026-12-21
+PAY,"Paymentus Holdings, Inc.",Technology,Software - Infrastructure,United States,EQUITY,78633959.0,76419572.0,0.0395,0.198,yahoo,2026-12-21
+PAYC,"Paycom Software, Inc.",Technology,Software - Application,United States,EQUITY,45034789.0,37774511.0,0.0592,0.102,yahoo,2026-12-21
+PAYO,Payoneer Global Inc.,Technology,Software - Infrastructure,United States,EQUITY,340918977.0,277075080.0,0.0631,0.022,yahoo,2026-12-21
+PAYP,PayPay Corporation,Technology,Software - Infrastructure,Japan,EQUITY,677343335.0,253299188.0,0.0179,0.277,yahoo,2026-12-21
+PAYS,"Paysign, Inc.",Technology,Software - Infrastructure,United States,EQUITY,56854334.0,39452359.0,0.0876,0.426,yahoo,2026-12-21
+PAYX,"Paychex, Inc.",Technology,Software - Application,United States,EQUITY,355980473.0,319585029.0,0.0637,0.059,yahoo,2026-12-21
+PB,"Prosperity Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,119709312.0,115513501.0,0.0446,0.575,yahoo,2026-12-21
+PBA,Pembina Pipeline Corporation,Energy,Oil & Gas Midstream,Canada,EQUITY,581589000.0,580832934.0,,0.217,yahoo,2026-12-21
+PBAM,"Private Bancorp of America, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5730094.0,4130481.0,,0.154,yahoo,2026-12-21
 PBBK,,n/a,n/a,,,2640398.0,2640398.0,,,fred_seed,2000-01-01
-PBF,,Energy,Oil & Gas Refining & Marketing,,,121325133.0,121325133.0,0.1245,0.586,fred_seed,2000-01-01
-PBFS,,Financial Services,Banks - Regional,,,23887902.0,23887902.0,0.0121,0.197,fred_seed,2000-01-01
-PBH,,Healthcare,Drug Manufacturers - Specialty & Generic,,,47397106.0,47397106.0,0.0932,0.227,fred_seed,2000-01-01
-PBHC,,Financial Services,Banks - Regional,,,6278643.0,6278643.0,0.0018000001,0.236,fred_seed,2000-01-01
-PBI,,Industrials,Integrated Freight & Logistics,,,135554541.0,135554541.0,0.0001,-0.008,fred_seed,2000-01-01
+PBF,PBF Energy Inc.,Energy,Oil & Gas Refining & Marketing,United States,EQUITY,121325133.0,105300509.0,0.121300004,0.586,yahoo,2026-12-21
+PBFS,"Pioneer Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,24596587.0,7551374.0,0.012200001,0.197,yahoo,2026-12-21
+PBH,Prestige Consumer Healthcare Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,47397106.0,46719801.0,0.1089,0.227,yahoo,2026-12-21
+PBHC,"Pathfinder Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,4898360.0,3585921.0,0.0018000001,0.236,yahoo,2026-12-21
+PBI,Pitney Bowes Inc.,Industrials,Integrated Freight & Logistics,United States,EQUITY,135554541.0,133343646.0,0.0004,-0.008,yahoo,2026-12-21
 PBK,,Industrials,Engineering & Construction,,,3093921.0,3093921.0,0.0029,-0.781,fred_seed,2000-01-01
-PBLS,,Healthcare,Biotechnology,,,125257825.0,125257825.0,0.0879,,fred_seed,2000-01-01
-PBM,,Healthcare,Biotechnology,,,5318218.0,5318218.0,0.0087,,fred_seed,2000-01-01
+PBLS,"Parabilis Medicines, Inc.",Healthcare,Biotechnology,United States,EQUITY,123676615.0,83798738.0,0.0829,,yahoo,2026-12-21
+PBM,Psyence Biomedical Ltd.,Healthcare,Biotechnology,Canada,EQUITY,5318218.0,2610394.0,0.0058,,yahoo,2026-12-21
 PBMWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PBPB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PBR,,Energy,Oil & Gas Integrated,,,6444366381.0,6444366381.0,0.021300001,0.324,fred_seed,2000-01-01
-PBT,,Energy,Oil & Gas Midstream,,,50882300.0,50882300.0,,-0.316,fred_seed,2000-01-01
-PBYI,,Healthcare,Biotechnology,,,51698356.0,51698356.0,0.1029,0.011,fred_seed,2000-01-01
-PC,,Industrials,Specialty Business Services,,,3244445.0,3244445.0,0.0098,-0.079,fred_seed,2000-01-01
-PCAP,,Financial Services,Shell Companies,,,31680000.0,31680000.0,0.0011999999,,fred_seed,2000-01-01
+PBR,Petróleo Brasileiro S.A. - Petrobras,Energy,Oil & Gas Integrated,Brazil,EQUITY,3721115691.0,3941761140.0,0.021300001,0.324,yahoo,2026-12-21
+PBT,"PBT Land and Minerals, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,50882300.0,46608796.0,,-0.316,yahoo,2026-12-21
+PBYI,"Puma Biotechnology, Inc.",Healthcare,Biotechnology,United States,EQUITY,51698356.0,40437420.0,0.106000006,0.011,yahoo,2026-12-21
+PC,Premium Catering (Holdings) Limited,Industrials,Specialty Business Services,Singapore,EQUITY,3244445.0,888945.0,0.0885,-0.079,yahoo,2026-12-21
+PCAP,ProCap Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,25430000.0,25429853.0,0.0011999999,,yahoo,2026-12-21
 PCAPU,,Financial Services,Shell Companies,,,,,0.33,,fred_seed,2000-01-01
 PCAPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PCAR,,Industrials,Farm & Heavy Construction Machinery,,,526505329.0,526505329.0,0.0286,0.19,fred_seed,2000-01-01
-PCB,,Financial Services,Banks - Regional,,,14056981.0,14056981.0,0.0235,0.076,fred_seed,2000-01-01
-PCF,,Financial Services,Asset Management,,,18716450.0,18716450.0,0.0022,0.559,fred_seed,2000-01-01
-PCG,,Utilities,Utilities - Regulated Electric,,,2202429703.0,2202429703.0,0.0,-0.01,fred_seed,2000-01-01
+PCAR,PACCAR Inc,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,526505329.0,516264800.0,0.0295,0.19,yahoo,2026-12-21
+PCB,PCB Bancorp,Financial Services,Banks - Regional,United States,EQUITY,14056981.0,10283337.0,0.022,0.076,yahoo,2026-12-21
+PCF,High Income Securities Fund,Financial Services,Asset Management,United States,EQUITY,18716450.0,18716450.0,0.0011999999,0.559,yahoo,2026-12-21
+PCG,PG&E Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,2202429703.0,2195403952.0,0.0,-0.01,yahoo,2026-12-21
 PCH,,n/a,n/a,,,77416980.0,77416980.0,,,fred_seed,2000-01-01
 PCK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PCLA,,Communication Services,Telecom Services,,,9613805.0,9613805.0,0.0043,0.455,fred_seed,2000-01-01
-PCM,,Financial Services,Asset Management,,,12413000.0,12413000.0,1.52,-0.015,fred_seed,2000-01-01
-PCN,,Financial Services,Asset Management,,,75691000.0,75691000.0,0.54,0.271,fred_seed,2000-01-01
-PCOR,,Technology,Software - Application,,,149598774.0,149598774.0,0.1349,0.187,fred_seed,2000-01-01
-PCQ,,Financial Services,Asset Management,,,56184698.0,56184698.0,0.89,1.937,fred_seed,2000-01-01
+PCLA,PicoCELA Inc.,Communication Services,Telecom Services,Japan,EQUITY,9613805.0,788140.0,0.0043,0.184,yahoo,2026-12-21
+PCM,PCM Fund Inc.,Financial Services,Asset Management,United States,EQUITY,12413000.0,12413000.0,,-0.015,yahoo,2026-12-21
+PCN,PIMCO Corporate & Income Strategy Fund,Financial Services,Asset Management,United States,EQUITY,75691000.0,75691000.0,,0.271,yahoo,2026-12-21
+PCOR,"Procore Technologies, Inc.",Technology,Software - Application,United States,EQUITY,149598774.0,133898383.0,0.1303,0.187,yahoo,2026-12-21
+PCQ,PIMCO California Municipal Income Fund,Financial Services,Asset Management,United States,EQUITY,56184698.0,56184698.0,,1.937,yahoo,2026-12-21
 PCRX,,Healthcare,Drug Manufacturers - Specialty & Generic,,,39912226.0,39912226.0,0.1205,-0.016,fred_seed,2000-01-01
-PCSA,,Healthcare,Biotechnology,,,2798241.0,2798241.0,0.0081,,fred_seed,2000-01-01
+PCSA,"Processa Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,310916.0,280583.0,0.0207,,yahoo,2026-12-21
 PCSC,,n/a,n/a,,,10313492.0,10313492.0,,,fred_seed,2000-01-01
-PCT,,Industrials,Pollution & Treatment Controls,,,201002081.0,201002081.0,0.41,-0.033,fred_seed,2000-01-01
+PCT,"PureCycle Technologies, Inc.",Industrials,Pollution & Treatment Controls,United States,EQUITY,201002081.0,161541352.0,0.4305,-0.033,yahoo,2026-12-21
 PCTTU,,Industrials,Pollution & Treatment Controls,,,,,0.03,-0.033,fred_seed,2000-01-01
 PCTTW,,n/a,n/a,,,,,,-0.033,fred_seed,2000-01-01
-PCTY,,Technology,Software - Application,,,51963311.0,51963311.0,0.0495,0.107,fred_seed,2000-01-01
-PCVX,,Healthcare,Biotechnology,,,158299981.0,158299981.0,0.094799995,,fred_seed,2000-01-01
-PCYO,,Utilities,Utilities - Regulated Water,,,24129742.0,24129742.0,0.0199,0.176,fred_seed,2000-01-01
-PD,,Technology,Software - Application,,,78054292.0,78054292.0,0.104899995,0.012,fred_seed,2000-01-01
-PDC,,Technology,Software - Application,,,8114138.0,8114138.0,0.0014,-0.386,fred_seed,2000-01-01
-PDCC,,Financial Services,Asset Management,,,6935568.0,6935568.0,0.0052,,fred_seed,2000-01-01
+PCTY,Paylocity Holding Corporation,Technology,Software - Application,United States,EQUITY,51963311.0,41570129.0,0.049000002,0.107,yahoo,2026-12-21
+PCVX,"Vaxcyte, Inc.",Healthcare,Biotechnology,United States,EQUITY,158299981.0,145892428.0,0.09729999,,yahoo,2026-12-21
+PCYO,Pure Cycle Corporation,Utilities,Utilities - Regulated Water,United States,EQUITY,24129742.0,20521863.0,0.026099999,0.176,yahoo,2026-12-21
+PD,"PagerDuty, Inc.",Technology,Software - Application,United States,EQUITY,78054292.0,75794884.0,0.105299994,0.012,yahoo,2026-12-21
+PDC,Perpetuals.com Ltd,Technology,Software - Application,Japan,EQUITY,8114138.0,5288714.0,0.0531,-0.386,yahoo,2026-12-21
+PDCC,Pearl Diver Credit Company Inc.,Financial Services,Asset Management,United Kingdom,EQUITY,6935568.0,6935568.0,0.004,,yahoo,2026-12-21
 PDCO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PDD,,Consumer Cyclical,Internet Retail,,,1423396462.0,1423396462.0,0.0322,0.001,fred_seed,2000-01-01
-PDEX,,Healthcare,Medical Instruments & Supplies,,,3200001.0,3200001.0,0.3676,0.11,fred_seed,2000-01-01
-PDFS,,Technology,Software - Application,,,42251428.0,42251428.0,0.10520001,0.196,fred_seed,2000-01-01
-PDI,,Financial Services,Asset Management,,,476616492.0,476616492.0,0.42,,fred_seed,2000-01-01
-PDLB,,Financial Services,Banks - Regional,,,24188501.0,24188501.0,0.028199999,0.246,fred_seed,2000-01-01
-PDM,,Real Estate,REIT - Office,,,123824675.0,123824675.0,0.13,0.087,fred_seed,2000-01-01
-PDO,,Financial Services,Asset Management,,,144831000.0,144831000.0,0.59,,fred_seed,2000-01-01
+PDD,PDD Holdings Inc.,Consumer Cyclical,Internet Retail,Ireland,EQUITY,1423396462.0,754483613.0,0.0327,0.001,yahoo,2026-12-21
+PDEX,"Pro-Dex, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,3200001.0,1767649.0,0.3462,0.11,yahoo,2026-12-21
+PDFS,"PDF Solutions, Inc.",Technology,Software - Application,United States,EQUITY,42251428.0,34515614.0,0.1046,0.196,yahoo,2026-12-21
+PDI,PIMCO Dynamic Income Fund,Financial Services,Asset Management,United States,EQUITY,476616492.0,476616492.0,,,yahoo,2026-12-21
+PDLB,"Ponce Financial Group, Inc.",Financial Services,Banks - Regional,United States,EQUITY,24188501.0,19092468.0,0.025999999,0.246,yahoo,2026-12-21
+PDM,"Piedmont Realty Trust, Inc.",Real Estate,REIT - Office,United States,EQUITY,123824675.0,122195142.0,0.1342,0.087,yahoo,2026-12-21
+PDO,Pimco Dynamic Income Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,144831000.0,144831000.0,,,yahoo,2026-12-21
 PDPA,,Financial Services,Asset Management,,,,,1.82,,fred_seed,2000-01-01
-PDS,,Energy,Oil & Gas Drilling,,,12585648.0,12585648.0,3.16,0.15,fred_seed,2000-01-01
-PDSB,,Healthcare,Biotechnology,,,114856548.0,114856548.0,0.0295,,fred_seed,2000-01-01
-PDT,,Financial Services,Asset Management,,,49185225.0,49185225.0,0.43,0.032,fred_seed,2000-01-01
-PDX,,Financial Services,Asset Management,,,44706947.0,44706947.0,0.28,,fred_seed,2000-01-01
-PDYN,,Technology,Software - Infrastructure,,,51300000.0,51300000.0,0.1399,8.95,fred_seed,2000-01-01
+PDS,Precision Drilling Corporation,Energy,Oil & Gas Drilling,Canada,EQUITY,12585648.0,12263762.0,,0.15,yahoo,2026-12-21
+PDSB,PDS Biotechnology Corporation,Healthcare,Biotechnology,United States,EQUITY,116754365.0,84237455.0,0.048299998,,yahoo,2026-12-21
+PDT,John Hancock Premium Dividend Fund,Financial Services,Asset Management,United States,EQUITY,49185225.0,49185225.0,,0.032,yahoo,2026-12-21
+PDX,PIMCO Dynamic Income Strategy Fund,Financial Services,Asset Management,United States,EQUITY,44706947.0,44706947.0,,,yahoo,2026-12-21
+PDYN,Palladyne AI Corp.,Technology,Software - Infrastructure,United States,EQUITY,51300000.0,42631940.0,0.1437,8.95,yahoo,2026-12-21
 PDYNW,,n/a,n/a,,,,,,4.698,fred_seed,2000-01-01
-PEB,,Real Estate,REIT - Hotel & Motel,,,111694079.0,111694079.0,0.2675,0.01,fred_seed,2000-01-01
-PEBK,,Financial Services,Banks - Regional,,,5320835.0,5320835.0,0.0081,0.065,fred_seed,2000-01-01
-PEBO,,Financial Services,Banks - Regional,,,35959609.0,35959609.0,0.078099996,0.074,fred_seed,2000-01-01
-PECE,,Financial Services,Shell Companies,,,8437500.0,8437500.0,0.00029999999,,fred_seed,2000-01-01
+PEB,Pebblebrook Hotel Trust,Real Estate,REIT - Hotel & Motel,United States,EQUITY,111694079.0,108874920.0,0.2481,0.01,yahoo,2026-12-21
+PEBK,"Peoples Bancorp of North Carolina, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5320835.0,4553730.0,0.0081,0.065,yahoo,2026-12-21
+PEBO,Peoples Bancorp Inc.,Financial Services,Banks - Regional,United States,EQUITY,38928086.0,33948995.0,0.0748,0.074,yahoo,2026-12-21
+PECE,Peace Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,8437500.0,5733534.0,0.0001,,yahoo,2026-12-21
 PECER,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PECEU,,Financial Services,Shell Companies,,,,,12.24,,fred_seed,2000-01-01
 PECEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PECO,,Real Estate,REIT - Retail,,,129000000.0,129000000.0,0.0642,0.057,fred_seed,2000-01-01
-PED,,Energy,Oil & Gas E&P,,,13282934.0,13282934.0,0.0097,4.106,fred_seed,2000-01-01
-PEG,,Utilities,Utilities - Regulated Electric,,,498515417.0,498515417.0,0.0217,-0.064,fred_seed,2000-01-01
-PEGA,,Technology,Software - Application,,,163663545.0,163663545.0,0.134,0.031,fred_seed,2000-01-01
+PECO,"Phillips Edison & Company, Inc.",Real Estate,REIT - Retail,United States,EQUITY,129000000.0,128200200.0,0.0556,0.057,yahoo,2026-12-21
+PED,PEDEVCO Corp.,Energy,Oil & Gas E&P,United States,EQUITY,13282934.0,1298540.0,0.0083,4.106,yahoo,2026-12-21
+PEG,Public Service Enterprise Group Incorporated,Utilities,Utilities - Regulated Electric,United States,EQUITY,498515417.0,497169425.0,0.0228,-0.064,yahoo,2026-12-21
+PEGA,Pegasystems Inc.,Technology,Software - Application,United States,EQUITY,163663545.0,85185239.0,0.1528,0.031,yahoo,2026-12-21
 PELI,,n/a,n/a,,,11998750.0,11998750.0,,,fred_seed,2000-01-01
 PELIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PELIU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PEN,,Healthcare,Medical Devices,,,39414385.0,39414385.0,0.07,0.156,fred_seed,2000-01-01
-PENG,,Technology,Information Technology Services,,,60616641.0,60616641.0,0.1456,0.677,fred_seed,2000-01-01
-PENN,,Consumer Cyclical,Resorts & Casinos,,,134253794.0,134253794.0,0.15010001,0.071,fred_seed,2000-01-01
-PEO,,Financial Services,Asset Management,,,28028274.0,28028274.0,0.013200001,0.05,fred_seed,2000-01-01
-PEP,,Consumer Defensive,Beverages - Non-Alcoholic,,,1362741092.0,1362741092.0,0.0252,0.056,fred_seed,2000-01-01
-PEPG,,Healthcare,Biotechnology,,,94261282.0,94261282.0,0.053000003,,fred_seed,2000-01-01
+PEN,"Penumbra, Inc.",Healthcare,Medical Devices,United States,EQUITY,39414385.0,38297775.0,0.0705,0.156,yahoo,2026-12-21
+PENG,"Penguin Solutions, Inc.",Technology,Information Technology Services,United States,EQUITY,60616641.0,58598037.0,0.14649999,0.677,yahoo,2026-12-21
+PENN,"PENN Entertainment, Inc.",Consumer Cyclical,Resorts & Casinos,United States,EQUITY,134154874.0,125271243.0,0.1512,0.071,yahoo,2026-12-21
+PEO,"Adams Natural Resources Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,28028274.0,25836908.0,0.0150999995,0.05,yahoo,2026-12-21
+PEP,"PepsiCo, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,1362741092.0,1359702179.0,0.0241,0.056,yahoo,2026-12-21
+PEPG,PepGen Inc.,Healthcare,Biotechnology,United States,EQUITY,94261282.0,44386093.0,0.056900002,,yahoo,2026-12-21
 PERF,,Technology,Software - Application,,,101848671.0,101848671.0,0.0052,-0.0,fred_seed,2000-01-01
-PERI,,Communication Services,Advertising Agencies,,,32563149.0,32563149.0,0.0358,-0.178,fred_seed,2000-01-01
-PESI,,Industrials,Waste Management,,,21238007.0,21238007.0,0.1577,0.028,fred_seed,2000-01-01
+PERI,Perion Network Ltd.,Communication Services,Advertising Agencies,Israel,EQUITY,32563149.0,33236636.0,0.0347,-0.178,yahoo,2026-12-21
+PESI,"Perma-Fix Environmental Services, Inc.",Industrials,Waste Management,United States,EQUITY,21238007.0,19890031.0,0.1689,0.028,yahoo,2026-12-21
 PET,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PETS,,Healthcare,Pharmaceutical Retailers,,,22231281.0,22231281.0,0.0484,-0.194,fred_seed,2000-01-01
+PETS,"PetMed Express, Inc.",Healthcare,Pharmaceutical Retailers,United States,EQUITY,22231281.0,13474614.0,0.0617,-0.194,yahoo,2026-12-21
 PETWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PETZ,,Real Estate,Real Estate Services,,,10323268.0,10323268.0,0.0064999997,0.265,fred_seed,2000-01-01
+PETZ,"TDH Holdings, Inc.",Real Estate,Real Estate Services,China,EQUITY,10323268.0,3867096.0,0.0066000004,0.265,yahoo,2026-12-21
 PEV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PEW,,Industrials,Aerospace & Defense,,,29592652.0,29592652.0,0.112399995,-0.047,fred_seed,2000-01-01
-PFAI,,Consumer Defensive,Farm Products,,,11765100.0,11765100.0,0.0018000001,-0.033,fred_seed,2000-01-01
+PEW,GrabAGun Digital Holdings Inc.,Industrials,Aerospace & Defense,United States,EQUITY,29592652.0,19046127.0,0.1029,-0.047,yahoo,2026-12-21
+PFAI,Pinnacle Food Group Limited,Consumer Defensive,Farm Products,Canada,EQUITY,4070100.0,3566629.0,0.0017,0.322,yahoo,2026-12-21
 PFBC,,Financial Services,Banks - Regional,,,11853571.0,11853571.0,0.1282,-0.038,fred_seed,2000-01-01
 PFC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PFD,,Financial Services,Asset Management,,,12852557.0,12852557.0,0.49,0.012,fred_seed,2000-01-01
-PFE,,Healthcare,Drug Manufacturers - General,,,5699853733.0,5699853733.0,0.025899999,-0.004,fred_seed,2000-01-01
+PFE,Pfizer Inc.,Healthcare,Drug Manufacturers - General,United States,EQUITY,5699853733.0,5692557920.0,0.028399998,-0.004,yahoo,2026-12-21
 PFFL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PFG,,Financial Services,Asset Management,,,212376467.0,212376467.0,0.0484,0.254,fred_seed,2000-01-01
-PFGC,,Consumer Defensive,Food Distribution,,,157784532.0,157784532.0,0.0475,0.055,fred_seed,2000-01-01
+PFG,"Principal Financial Group, Inc.",Financial Services,Asset Management,United States,EQUITY,212376467.0,211057609.0,0.0514,0.254,yahoo,2026-12-21
+PFGC,Performance Food Group Company,Consumer Defensive,Food Distribution,United States,EQUITY,157784532.0,154508925.0,0.032,0.055,yahoo,2026-12-21
 PFH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PFIE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PFIS,,Financial Services,Banks - Regional,,,10012216.0,10012216.0,0.0347,0.139,fred_seed,2000-01-01
-PFL,,Financial Services,Asset Management,,,50329576.0,50329576.0,0.63,-0.092,fred_seed,2000-01-01
+PFIS,Peoples Financial Services Corp.,Financial Services,Banks - Regional,United States,EQUITY,10012216.0,9209136.0,0.0361,0.139,yahoo,2026-12-21
+PFL,PIMCO Income Strategy Fund,Financial Services,Asset Management,United States,EQUITY,50329576.0,50329576.0,,-0.092,yahoo,2026-12-21
 PFLA,,n/a,n/a,,,,,,-0.064,fred_seed,2000-01-01
-PFLT,,Financial Services,Asset Management,,,99217896.0,99217896.0,0.044699997,-0.064,fred_seed,2000-01-01
-PFN,,Financial Services,Asset Management,,,98819000.0,98819000.0,0.57,0.14,fred_seed,2000-01-01
+PFLT,PennantPark Floating Rate Capital Ltd.,Financial Services,Asset Management,United States,EQUITY,99217896.0,99217896.0,0.045900002,-0.064,yahoo,2026-12-21
+PFN,PIMCO Income Strategy Fund II,Financial Services,Asset Management,United States,EQUITY,98819000.0,98819000.0,,0.14,yahoo,2026-12-21
 PFO,,Financial Services,Asset Management,,,13077326.0,13077326.0,1.45,0.01,fred_seed,2000-01-01
-PFS,,Financial Services,Banks - Regional,,,130419220.0,130419220.0,0.0619,0.087,fred_seed,2000-01-01
-PFSA,,Healthcare,Medical Devices,,,785612.0,785612.0,0.017,,fred_seed,2000-01-01
-PFSI,,Financial Services,Mortgage Finance,,,51958163.0,51958163.0,0.1377,,fred_seed,2000-01-01
-PFX,,Financial Services,Asset Management,,,1931273.0,1931273.0,0.00090000004,0.048,fred_seed,2000-01-01
+PFS,"Provident Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,130419220.0,126441434.0,0.060100004,0.087,yahoo,2026-12-21
+PFSA,"Profusa, Inc.",Healthcare,Medical Devices,United States,EQUITY,785612.0,700371.0,0.0228,,yahoo,2026-12-21
+PFSI,"PennyMac Financial Services, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,51958163.0,27388187.0,0.1441,,yahoo,2026-12-21
+PFX,PhenixFIN Corporation,Financial Services,Asset Management,United States,EQUITY,1920284.0,1374194.0,0.0016,-0.122,yahoo,2026-12-21
 PFXNZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PG,,Consumer Defensive,Household & Personal Products,,,2317783143.0,2317783143.0,0.0117999995,0.04,fred_seed,2000-01-01
-PGAC,,Financial Services,Shell Companies,,,5136406.0,5136406.0,0.00059999997,,fred_seed,2000-01-01
+PG,The Procter & Gamble Company,Consumer Defensive,Household & Personal Products,United States,EQUITY,2317783143.0,2313564778.0,0.0121,0.04,yahoo,2026-12-21
+PGAC,Pantages Capital Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,2980156.0,2306760.0,0.0005,,yahoo,2026-12-21
 PGACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PGACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-PGC,,Financial Services,Banks - Regional,,,17736564.0,17736564.0,0.0695,0.199,fred_seed,2000-01-01
-PGEN,,Healthcare,Biotechnology,,,358549980.0,358549980.0,0.24360001,24.376,fred_seed,2000-01-01
+PGC,Peapack-Gladstone Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,17736564.0,16371391.0,0.0722,0.199,yahoo,2026-12-21
+PGEN,"Precigen, Inc.",Healthcare,Biotechnology,United States,EQUITY,358549980.0,195090630.0,0.2531,24.376,yahoo,2026-12-21
 PGHL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PGNY,,Healthcare,Healthcare Plans,,,73647334.0,73647334.0,0.0904,0.089,fred_seed,2000-01-01
-PGP,,Financial Services,Asset Management,,,11592000.0,11592000.0,0.28,0.061,fred_seed,2000-01-01
-PGR,,Financial Services,Insurance - Property & Casualty,,,577700000.0,577700000.0,0.0155,0.03,fred_seed,2000-01-01
+PGNY,"Progyny, Inc.",Healthcare,Healthcare Plans,United States,EQUITY,73647334.0,67226023.0,0.0857,0.089,yahoo,2026-12-21
+PGP,PIMCO Global StocksPLUS & Income Fund,Financial Services,Asset Management,United States,EQUITY,11592000.0,11592000.0,,0.061,yahoo,2026-12-21
+PGR,The Progressive Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,577300000.0,577160599.0,0.015,0.03,yahoo,2026-12-21
 PGRE,,n/a,n/a,,,238217788.0,238217788.0,,,fred_seed,2000-01-01
-PGY,,Technology,Software - Infrastructure,,,84027681.0,84027681.0,0.1329,0.115,fred_seed,2000-01-01
+PGY,Pagaya Technologies Ltd.,Technology,Software - Infrastructure,United States,EQUITY,72739104.0,71036161.0,0.1247,0.115,yahoo,2026-12-21
 PGYWW,,n/a,n/a,,,,,,0.115,fred_seed,2000-01-01
-PGZ,,Financial Services,Asset Management,,,6694110.0,6694110.0,0.0008,,fred_seed,2000-01-01
-PH,,Industrials,Specialty Industrial Machinery,,,126096795.0,126096795.0,0.014099999,0.179,fred_seed,2000-01-01
-PHAR,,Healthcare,Biotechnology,,,70778124.0,70778124.0,0.00029999999,0.208,fred_seed,2000-01-01
-PHAT,,Healthcare,Biotechnology,,,81291520.0,81291520.0,0.1254,0.711,fred_seed,2000-01-01
+PGZ,Principal Real Estate Income Fund,Financial Services,Asset Management,United States,EQUITY,6694109.0,6694110.0,0.0011,,yahoo,2026-12-21
+PH,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,126096795.0,125729853.0,0.0150999995,0.179,yahoo,2026-12-21
+PHAR,Pharming Group N.V.,Healthcare,Biotechnology,Netherlands,EQUITY,70778124.0,67318387.0,0.00029999999,0.208,yahoo,2026-12-21
+PHAT,"Phathom Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,81291520.0,65929033.0,0.1308,0.711,yahoo,2026-12-21
 PHD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PHG,,Healthcare,Medical Devices,,,977614000.0,977614000.0,1.23,0.021,fred_seed,2000-01-01
+PHG,Koninklijke Philips N.V.,Healthcare,Medical Devices,Netherlands,EQUITY,977614000.0,976998103.0,,0.021,yahoo,2026-12-21
 PHGE,,n/a,n/a,,,2700000.0,2700000.0,,,fred_seed,2000-01-01
 PHH,,n/a,n/a,,,33874404.0,33874404.0,,,fred_seed,2000-01-01
-PHI,,Communication Services,Telecom Services,,,216055775.0,216055775.0,0.013099999,0.01,fred_seed,2000-01-01
-PHIN,,Consumer Cyclical,Auto Parts,,,35959682.0,35959682.0,0.158,0.004,fred_seed,2000-01-01
-PHIO,,Healthcare,Biotechnology,,,11951632.0,11951632.0,0.0069,,fred_seed,2000-01-01
-PHK,,Financial Services,Asset Management,,,187189000.0,187189000.0,0.62,0.199,fred_seed,2000-01-01
+PHI,PLDT Inc.,Communication Services,Telecom Services,Philippines,EQUITY,216055775.0,82338856.0,0.0117999995,0.01,yahoo,2026-12-21
+PHIN,PHINIA Inc.,Consumer Cyclical,Auto Parts,United States,EQUITY,35959682.0,35226824.0,0.1458,0.004,yahoo,2026-12-21
+PHIO,Phio Pharmaceuticals Corp.,Healthcare,Biotechnology,United States,EQUITY,11951632.0,10150999.0,0.0031,,yahoo,2026-12-21
+PHK,PIMCO High Income Fund,Financial Services,Asset Management,United States,EQUITY,187189000.0,187189000.0,,0.199,yahoo,2026-12-21
 PHLT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PHM,,Consumer Cyclical,Residential Construction,,,184086754.0,184086754.0,0.0608,-0.098,fred_seed,2000-01-01
-PHOE,,Industrials,Engineering & Construction,,,21600000.0,21600000.0,0.0002,0.032,fred_seed,2000-01-01
-PHOS,,Basic Materials,Other Industrial Metals & Mining,,,19049466.0,19049466.0,0.41,,fred_seed,2000-01-01
-PHR,,Healthcare,Health Information Services,,,62471852.0,62471852.0,0.0634,0.073,fred_seed,2000-01-01
+PHM,"PulteGroup, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,184086754.0,182660082.0,0.0714,-0.098,yahoo,2026-12-21
+PHOE,Phoenix Asia Holdings Limited,Industrials,Engineering & Construction,Hong Kong,EQUITY,21600000.0,5500008.0,0.00029999999,0.032,yahoo,2026-12-21
+PHOS,First Phosphate Corp. American Depositary Shares,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,19061966.0,14708396.0,,,yahoo,2026-12-21
+PHR,"Phreesia, Inc.",Healthcare,Health Information Services,United States,EQUITY,62471852.0,49592655.0,0.0626,0.073,yahoo,2026-12-21
 PHT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PHUN,,Technology,Software - Application,,,20676345.0,20676345.0,0.026400002,0.083,fred_seed,2000-01-01
-PHVS,,Healthcare,Biotechnology,,,70791931.0,70791931.0,0.0375,,fred_seed,2000-01-01
+PHUN,"Phunware, Inc.",Technology,Software - Application,United States,EQUITY,20676345.0,19724199.0,0.0241,0.083,yahoo,2026-12-21
+PHVS,Pharvaris N.V.,Healthcare,Biotechnology,Switzerland,EQUITY,70791931.0,51567674.0,0.0399,,yahoo,2026-12-21
 PHX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PI,,Technology,Semiconductors,,,30859581.0,30859581.0,0.1033,0.167,fred_seed,2000-01-01
-PICS,,Technology,Software - Infrastructure,,,129587543.0,129587543.0,0.0714,0.794,fred_seed,2000-01-01
-PII,,Consumer Cyclical,Recreational Vehicles,,,56925967.0,56925967.0,0.1361,0.106,fred_seed,2000-01-01
-PIII,,Healthcare,Medical Care Facilities,,,4015604.0,4015604.0,0.0064,0.148,fred_seed,2000-01-01
+PI,"Impinj, Inc.",Technology,Semiconductors,United States,EQUITY,30859581.0,29917747.0,0.108100004,0.167,yahoo,2026-12-21
+PICS,PicS N.V.,Technology,Software - Infrastructure,Brazil,EQUITY,43135919.0,32631524.0,0.075,0.794,yahoo,2026-12-21
+PII,Polaris Inc.,Consumer Cyclical,Recreational Vehicles,United States,EQUITY,56925967.0,53618568.0,0.1668,0.106,yahoo,2026-12-21
+PIII,P3 Health Partners Inc.,Healthcare,Medical Care Facilities,United States,EQUITY,4015604.0,2396673.0,0.0095999995,0.148,yahoo,2026-12-21
 PIIIW,,n/a,n/a,,,,,,0.148,fred_seed,2000-01-01
-PIM,,Financial Services,Asset Management,,,48184341.0,48184341.0,0.0036000002,-0.195,fred_seed,2000-01-01
+PIM,Franklin Master Intermediate Income Trust,Financial Services,Asset Management,United States,EQUITY,48184341.0,48184341.0,0.0036000002,-0.195,yahoo,2026-12-21
 PINC,,n/a,n/a,,,82684436.0,82684436.0,,,fred_seed,2000-01-01
-PINE,,Real Estate,REIT - Retail,,,17940667.0,17940667.0,0.0323,0.405,fred_seed,2000-01-01
-PINS,,Communication Services,Internet Content & Information,,,573507840.0,573507840.0,0.0983,0.119,fred_seed,2000-01-01
-PIPR,,Financial Services,Capital Markets,,,70283998.0,70283998.0,0.0381,-0.076,fred_seed,2000-01-01
-PJT,,Financial Services,Capital Markets,,,25231586.0,25231586.0,0.0861,-0.139,fred_seed,2000-01-01
-PK,,Real Estate,REIT - Hotel & Motel,,,202082128.0,202082128.0,0.1723,-0.01,fred_seed,2000-01-01
-PKBK,,Financial Services,Banks - Regional,,,11778311.0,11778311.0,0.014400001,0.115,fred_seed,2000-01-01
-PKE,,Industrials,Aerospace & Defense,,,22031235.0,22031235.0,0.0758,0.269,fred_seed,2000-01-01
-PKG,,Consumer Cyclical,Packaging & Containers,,,89094661.0,89094661.0,0.0334,0.125,fred_seed,2000-01-01
-PKOH,,Industrials,Specialty Industrial Machinery,,,14469528.0,14469528.0,0.040700004,0.15,fred_seed,2000-01-01
+PINE,"Alpine Income Property Trust, Inc.",Real Estate,REIT - Retail,United States,EQUITY,17940667.0,16588658.0,0.03,0.405,yahoo,2026-12-21
+PINS,"Pinterest, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,500526454.0,493492026.0,0.1007,0.119,yahoo,2026-12-21
+PIPR,Piper Sandler Companies,Financial Services,Capital Markets,United States,EQUITY,70283998.0,64544931.0,0.039100002,-0.076,yahoo,2026-12-21
+PJT,PJT Partners Inc.,Financial Services,Capital Markets,United States,EQUITY,25231586.0,23400025.0,0.091000006,-0.139,yahoo,2026-12-21
+PK,Park Hotels & Resorts Inc.,Real Estate,REIT - Hotel & Motel,United States,EQUITY,202082128.0,193269326.0,0.16860001,-0.01,yahoo,2026-12-21
+PKBK,"Parke Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,11778311.0,9973403.0,0.0162,0.115,yahoo,2026-12-21
+PKE,Park Aerospace Corp.,Industrials,Aerospace & Defense,United States,EQUITY,22031235.0,20916014.0,0.0799,0.269,yahoo,2026-12-21
+PKG,Packaging Corporation of America,Consumer Cyclical,Packaging & Containers,United States,EQUITY,89094661.0,86972000.0,0.035,0.125,yahoo,2026-12-21
+PKOH,Park-Ohio Holdings Corp.,Industrials,Specialty Industrial Machinery,United States,EQUITY,14469528.0,9743788.0,0.035099998,0.15,yahoo,2026-12-21
 PKST,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PKX,,Basic Materials,Steel,,,302483116.0,302483116.0,0.0026,0.109,fred_seed,2000-01-01
-PL,,Industrials,Aerospace & Defense,,,363847989.0,363847989.0,0.1163,0.581,fred_seed,2000-01-01
-PLAB,,Technology,Semiconductor Equipment & Materials,,,58997167.0,58997167.0,0.0987,0.027,fred_seed,2000-01-01
-PLAG,,Industrials,Conglomerates,,,14489869.0,14489869.0,0.0135,690.82,fred_seed,2000-01-01
+PKX,POSCO Holdings Inc.,Basic Materials,Steel,South Korea,EQUITY,302483116.0,1147839402.0,0.0034,0.109,yahoo,2026-12-21
+PL,Planet Labs PBC,Industrials,Aerospace & Defense,United States,EQUITY,343610113.0,305180822.0,0.122,0.318,yahoo,2026-12-21
+PLAB,"Photronics, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,58757888.0,57358275.0,0.1101,0.021,yahoo,2026-12-21
+PLAG,Planet Green Holdings Corp.,Industrials,Conglomerates,United States,EQUITY,17489869.0,9703511.0,0.0248,690.82,yahoo,2026-12-21
 PLAO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PLAY,,Consumer Cyclical,Leisure,,,34830644.0,34830644.0,0.3616,-0.024,fred_seed,2000-01-01
-PLBC,,Financial Services,Banks - Regional,,,6940874.0,6940874.0,0.056500003,0.323,fred_seed,2000-01-01
-PLBL,,Consumer Cyclical,Department Stores,,,366387470.0,366387470.0,0.0581,-0.346,fred_seed,2000-01-01
-PLBY,,Consumer Cyclical,Apparel Manufacturing,,,117285934.0,117285934.0,0.0368,0.094,fred_seed,2000-01-01
+PLAY,"Dave & Buster's Entertainment, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,34881094.0,26328250.0,0.35189998,0.004,yahoo,2026-12-21
+PLBC,Plumas Bancorp,Financial Services,Banks - Regional,United States,EQUITY,6940874.0,6457650.0,0.0615,0.323,yahoo,2026-12-21
+PLBL,Polibeli Group Ltd,Consumer Cyclical,Department Stores,Singapore,EQUITY,319108190.0,6386134.0,0.0588,-0.346,yahoo,2026-12-21
+PLBY,"Playboy, Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,128863714.0,60460899.0,0.0452,0.094,yahoo,2026-12-21
 PLCE,,Consumer Cyclical,Apparel Manufacturing,,,22237067.0,22237067.0,0.4295,-0.189,fred_seed,2000-01-01
-PLCI,,Financial Services,Shell Companies,,,12120250.0,12120250.0,0.51,,fred_seed,2000-01-01
+PLCI,Pelican Acquisition II Corporation,Financial Services,Shell Companies,United States,EQUITY,12120250.0,4907368.0,,,yahoo,2026-12-21
 PLCIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PLCIU,,Financial Services,Shell Companies,,,,,44.55,,fred_seed,2000-01-01
-PLD,,Real Estate,REIT - Industrial,,,950513000.0,950513000.0,0.0209,0.102,fred_seed,2000-01-01
-PLG,,Basic Materials,Other Precious Metals & Mining,,,128029935.0,128029935.0,0.0947,,fred_seed,2000-01-01
-PLGO,,Financial Services,Insurance - Diversified,,,79345285.0,79345285.0,0.0356,0.229,fred_seed,2000-01-01
+PLD,"Prologis, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,950513000.0,945912517.0,0.0216,0.102,yahoo,2026-12-21
+PLG,Platinum Group Metals Ltd.,Basic Materials,Other Precious Metals & Mining,Canada,EQUITY,128029935.0,99593089.0,0.1069,,yahoo,2026-12-21
+PLGO,Pelagos Insurance Capital Limit,Financial Services,Insurance - Diversified,Bermuda,EQUITY,79345285.0,41746728.0,0.0462,0.229,yahoo,2026-12-21
 PLL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PLMJ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PLMJU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PLMJW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PLMK,,Financial Services,Shell Companies,,,10702491.0,10702491.0,0.05,,fred_seed,2000-01-01
+PLMK,Plum Acquisition Corp. IV,Financial Services,Shell Companies,United States,EQUITY,10702490.0,1848213.0,0.0,,yahoo,2026-12-21
 PLMKU,,Financial Services,Shell Companies,,,,,0.18,,fred_seed,2000-01-01
 PLMKW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PLMR,,Financial Services,Insurance - Property & Casualty,,,26294949.0,26294949.0,0.0287,0.58,fred_seed,2000-01-01
-PLNT,,Consumer Cyclical,Leisure,,,74252489.0,74252489.0,0.144,0.062,fred_seed,2000-01-01
-PLOW,,Consumer Cyclical,Auto Parts,,,23077046.0,23077046.0,0.0402,0.345,fred_seed,2000-01-01
-PLPC,,Industrials,Electrical Equipment & Parts,,,4880691.0,4880691.0,0.075100005,0.176,fred_seed,2000-01-01
-PLRX,,Healthcare,Biotechnology,,,61990635.0,61990635.0,0.0889,,fred_seed,2000-01-01
-PLRZ,,Healthcare,Biotechnology,,,2526685.0,2526685.0,0.0313,,fred_seed,2000-01-01
-PLSE,,Healthcare,Medical Instruments & Supplies,,,73548924.0,73548924.0,0.1201,3.593,fred_seed,2000-01-01
-PLSM,,Healthcare,Medical Devices,,,6502844.0,6502844.0,0.0001,0.52,fred_seed,2000-01-01
-PLTK,,Communication Services,Electronic Gaming & Multimedia,,,382674853.0,382674853.0,0.0872,-0.001,fred_seed,2000-01-01
-PLTR,,Technology,Software - Infrastructure,,,2409497474.0,2409497474.0,0.025,0.959,fred_seed,2000-01-01
+PLMR,"Palomar Holdings, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,26294949.0,25611017.0,0.0392,0.58,yahoo,2026-12-21
+PLNT,"Planet Fitness, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,74252489.0,63861596.0,0.1436,0.062,yahoo,2026-12-21
+PLOW,"Douglas Dynamics, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,23077046.0,22631890.0,0.0424,0.345,yahoo,2026-12-21
+PLPC,Preformed Line Products Company,Industrials,Electrical Equipment & Parts,United States,EQUITY,4880691.0,2558751.0,0.0729,0.176,yahoo,2026-12-21
+PLRX,"Pliant Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,61990635.0,55102236.0,0.0787,,yahoo,2026-12-21
+PLRZ,Polyrizon Ltd.,Healthcare,Biotechnology,Israel,EQUITY,2526685.0,1781260.0,0.028499998,,yahoo,2026-12-21
+PLSE,"Pulse Biosciences, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,73548924.0,22875186.0,0.116000004,3.593,yahoo,2026-12-21
+PLSM,Pulsenmore Ltd.,Healthcare,Medical Devices,Israel,EQUITY,6502844.0,3422252.0,0.001,0.52,yahoo,2026-12-21
+PLTK,Playtika Holding Corp.,Communication Services,Electronic Gaming & Multimedia,Israel,EQUITY,382674853.0,80005832.0,0.0842,-0.001,yahoo,2026-12-21
+PLTR,Palantir Technologies Inc.,Technology,Software - Infrastructure,United States,EQUITY,2306705341.0,2115032788.0,0.024500001,0.959,yahoo,2026-12-21
 PLTS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PLUG,,Industrials,Electrical Equipment & Parts,,,1398871823.0,1398871823.0,0.2425,0.133,fred_seed,2000-01-01
-PLUN,,Financial Services,Shell Companies,,,14071337.0,14071337.0,0.0002,,fred_seed,2000-01-01
-PLUR,,Healthcare,Biotechnology,,,14375922.0,14375922.0,0.0050999997,1.402,fred_seed,2000-01-01
-PLUS,,Technology,Software - Application,,,25978588.0,25978588.0,0.063200004,0.097,fred_seed,2000-01-01
-PLUT,,Financial Services,Capital Markets,,,15350000.0,15350000.0,0.0064999997,-0.204,fred_seed,2000-01-01
-PLX,,Healthcare,Biotechnology,,,84318923.0,84318923.0,0.041500002,0.228,fred_seed,2000-01-01
-PLXS,,Technology,Electronic Components,,,26563872.0,26563872.0,0.0462,0.348,fred_seed,2000-01-01
+PLUG,Plug Power Inc.,Industrials,Electrical Equipment & Parts,United States,EQUITY,1398871823.0,1334985347.0,0.2633,0.133,yahoo,2026-12-21
+PLUN,Plutonian Acquisition Corp II,Financial Services,Shell Companies,United States,EQUITY,11383837.0,10340041.0,0.0002,,yahoo,2026-12-21
+PLUR,Pluri Inc.,Healthcare,Biotechnology,Israel,EQUITY,14375922.0,7322088.0,0.0047,1.402,yahoo,2026-12-21
+PLUS,ePlus inc.,Technology,Software - Application,United States,EQUITY,25978588.0,25202189.0,0.0618,0.097,yahoo,2026-12-21
+PLUT,Plutus Financial Group Limited,Financial Services,Capital Markets,Hong Kong,EQUITY,15350000.0,5030042.0,0.0022,2.654,yahoo,2026-12-21
+PLX,"Protalix BioTherapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,84318923.0,81171298.0,0.0346,0.228,yahoo,2026-12-21
+PLXS,Plexus Corp.,Technology,Electronic Components,United States,EQUITY,26449272.0,26165680.0,0.0387,0.348,yahoo,2026-12-21
 PLYA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PLYM,,n/a,n/a,,,45041463.0,45041463.0,,,fred_seed,2000-01-01
-PLYX,,Healthcare,Biotechnology,,,49845993.0,49845993.0,0.0062,,fred_seed,2000-01-01
-PM,,Consumer Defensive,Tobacco,,,1558655629.0,1558655629.0,0.009,0.055,fred_seed,2000-01-01
-PMA,,Industrials,Engineering & Construction,,,225475000.0,225475000.0,0.00059999997,-0.623,fred_seed,2000-01-01
-PMAX,,Financial Services,Capital Markets,,,3661965.0,3661965.0,0.025899999,0.727,fred_seed,2000-01-01
-PMCB,,Healthcare,Biotechnology,,,566087.0,566087.0,0.009,,fred_seed,2000-01-01
-PMEC,,Industrials,Specialty Business Services,,,38692211.0,38692211.0,0.01,0.068,fred_seed,2000-01-01
+PLYX,"Polaryx Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,47343297.0,7168352.0,0.0066000004,,yahoo,2026-12-21
+PM,Philip Morris International Inc.,Consumer Defensive,Tobacco,United States,EQUITY,1558655629.0,1554992788.0,0.0082,0.055,yahoo,2026-12-21
+PMA,PMA Graphene Technology Group Inc.,Industrials,Engineering & Construction,Hong Kong,EQUITY,219475000.0,5543180.0,0.0004,-0.623,yahoo,2026-12-21
+PMAX,Powell Max Limited,Financial Services,Capital Markets,Hong Kong,EQUITY,821425.0,254277.0,0.0086,0.727,yahoo,2026-12-21
+PMCB,"PharmaCyte Biotech, Inc.",Healthcare,Biotechnology,United States,EQUITY,601847.0,529945.0,0.0348,,yahoo,2026-12-21
+PMEC,Primech Holdings Ltd.,Industrials,Specialty Business Services,Singapore,EQUITY,38692211.0,5254812.0,0.0029,0.068,yahoo,2026-12-21
 PMF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PMI,,Healthcare,Medical Devices,,,2661574.0,2661574.0,0.0231,-0.817,fred_seed,2000-01-01
-PML,,Financial Services,Asset Management,,,125502529.0,125502529.0,0.14,0.971,fred_seed,2000-01-01
-PMM,,Financial Services,Asset Management,,,42833397.0,42833397.0,0.0041,,fred_seed,2000-01-01
-PMN,,Healthcare,Biotechnology,,,8996862.0,8996862.0,0.033800002,,fred_seed,2000-01-01
+PMI,"Picard Medical, Inc.",Healthcare,Medical Devices,United States,EQUITY,2661574.0,1604716.0,0.0185,-0.817,yahoo,2026-12-21
+PML,PIMCO Municipal Income Fund II,Financial Services,Asset Management,United States,EQUITY,125502529.0,125502529.0,,0.971,yahoo,2026-12-21
+PMM,Franklin Managed Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,42833397.0,42833397.0,0.0025,,yahoo,2026-12-21
+PMN,"ProMIS Neurosciences, Inc.",Healthcare,Biotechnology,Canada,EQUITY,8996862.0,3908957.0,0.028800001,,yahoo,2026-12-21
 PMNT,,Consumer Cyclical,Apparel Manufacturing,,,53801641.0,53801641.0,0.035099998,-0.12,fred_seed,2000-01-01
-PMO,,Financial Services,Asset Management,,,28058263.0,28058263.0,0.0036000002,0.022,fred_seed,2000-01-01
-PMT,,Real Estate,REIT - Mortgage,,,87202362.0,87202362.0,0.1767,,fred_seed,2000-01-01
-PMTR,,Financial Services,Shell Companies,,,30825500.0,30825500.0,0.0,,fred_seed,2000-01-01
+PMO,Franklin Municipal Opportunities Trust,Financial Services,Asset Management,United States,EQUITY,27399462.0,28058263.0,0.0023999999,0.022,yahoo,2026-12-21
+PMT,PennyMac Mortgage Investment Trust,Real Estate,REIT - Mortgage,United States,EQUITY,87202362.0,71360309.0,0.1869,,yahoo,2026-12-21
+PMTR,Perimeter Acquisition Corp. I,Financial Services,Shell Companies,United States,EQUITY,24788000.0,23043294.0,0.0,,yahoo,2026-12-21
 PMTRU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 PMTRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-PMTS,,Financial Services,Credit Services,,,11632292.0,11632292.0,0.0592,0.148,fred_seed,2000-01-01
+PMTS,CPI Card Group Inc.,Financial Services,Credit Services,United States,EQUITY,11632292.0,8192391.0,0.0587,0.148,yahoo,2026-12-21
 PMTU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PMTV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 PMTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
