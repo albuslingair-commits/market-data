@@ -5521,7 +5521,7 @@ NTWK,"NetSol Technologies, Inc.",Technology,Software - Application,United States
 NTWO,Newbury Street II Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,3794909.0,5760605.0,0.001,,yahoo,2026-12-19
 NTWOU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 NTWOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NTZ,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,11014609.0,11014609.0,0.002,-0.238,fred_seed,2000-01-01
+NTZ,Natuzzi SpA,Consumer Cyclical,"Furnishings, Fixtures & Appliances",Italy,EQUITY,11014609.0,4670855.0,0.002,-0.238,yahoo,2026-12-21
 NU,Nu Holdings Ltd.,Financial Services,Banks - Regional,Brazil,EQUITY,3815933617.0,3733848546.0,0.034,0.344,yahoo,2026-12-19
 NUAI,"New Era Energy & Digital, Inc.",Technology,Software - Infrastructure,United States,EQUITY,140569465.0,111747102.0,0.2884,-0.074,yahoo,2026-12-19
 NUAIW,,n/a,n/a,,,,,,-0.074,fred_seed,2000-01-01
@@ -5561,69 +5561,69 @@ NVRI,Enviri Corporation,Industrials,Waste Management,United States,EQUITY,281925
 NVRO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NVS,Novartis AG,Healthcare,Drug Manufacturers - General,Switzerland,EQUITY,1888623572.0,1844316463.0,0.0033000002,0.047,yahoo,2026-12-19
 NVST,Envista Holdings Corporation,Healthcare,Medical Instruments & Supplies,United States,EQUITY,160344938.0,151133121.0,0.099300005,0.032,yahoo,2026-12-19
-NVT,,Industrials,Electrical Equipment & Parts,,,161598060.0,161598060.0,0.0465,0.437,fred_seed,2000-01-01
-NVTS,,Technology,Semiconductors,,,269507528.0,269507528.0,0.2193,0.384,fred_seed,2000-01-01
+NVT,nVent Electric plc,Industrials,Electrical Equipment & Parts,United Kingdom,EQUITY,161598060.0,160772294.0,0.047199998,0.437,yahoo,2026-12-21
+NVTS,Navitas Semiconductor Corporation,Technology,Semiconductors,United States,EQUITY,269507528.0,251237613.0,0.2039,0.384,yahoo,2026-12-21
 NVVE,,Consumer Cyclical,Specialty Retail,,,1907726.0,1907726.0,0.2725,-0.319,fred_seed,2000-01-01
 NVVEW,,n/a,n/a,,,,,,-0.167,fred_seed,2000-01-01
-NVX,,Industrials,Electrical Equipment & Parts,,,24948185.0,24948185.0,0.0159,,fred_seed,2000-01-01
-NWAX,,Financial Services,Shell Companies,,,49800000.0,49800000.0,0.002,,fred_seed,2000-01-01
-NWBI,,Financial Services,Banks - Regional,,,146581306.0,146581306.0,0.0709,0.283,fred_seed,2000-01-01
-NWCL,,Industrials,Specialty Industrial Machinery,,,281534950.0,281534950.0,5.12,0.456,fred_seed,2000-01-01
+NVX,NOVONIX Limited,Industrials,Electrical Equipment & Parts,Australia,EQUITY,24948185.0,21384024.0,0.0153,,yahoo,2026-12-21
+NWAX,New America Acquisition I Corp.,Financial Services,Shell Companies,United States,EQUITY,37300000.0,36550212.0,0.002,,yahoo,2026-12-21
+NWBI,"Northwest Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,146581306.0,145009954.0,0.0739,0.283,yahoo,2026-12-21
+NWCL,newcleo plc,Industrials,Specialty Industrial Machinery,United Kingdom,EQUITY,281534950.0,415420192.0,,0.456,yahoo,2026-12-21
 NWCLW,,n/a,n/a,,,,,,0.456,fred_seed,2000-01-01
 NWE,,Utilities,Utilities - Regulated Electric,,,61523538.0,61523538.0,0.043899998,0.095,fred_seed,2000-01-01
-NWFL,,Financial Services,Banks - Regional,,,10915280.0,10915280.0,0.013300001,0.314,fred_seed,2000-01-01
-NWG,,Financial Services,Banks - Regional,,,3945462311.0,3945462311.0,0.0002,0.044,fred_seed,2000-01-01
-NWGL,,Basic Materials,Lumber & Wood Production,,,706602.0,706602.0,0.01,-0.636,fred_seed,2000-01-01
-NWL,,Consumer Defensive,Household & Personal Products,,,426000000.0,426000000.0,0.14770001,0.037,fred_seed,2000-01-01
-NWN,,Utilities,Utilities - Regulated Gas,,,42186640.0,42186640.0,0.0648,0.08,fred_seed,2000-01-01
-NWPX,,Basic Materials,Steel,,,9630002.0,9630002.0,0.082600005,0.188,fred_seed,2000-01-01
-NWS,,Communication Services,Entertainment,,,536043489.0,536043489.0,0.0292,0.064,fred_seed,2000-01-01
-NWSA,,Communication Services,Entertainment,,,536043489.0,536043489.0,0.0286,0.064,fred_seed,2000-01-01
-NWTG,,Consumer Cyclical,Leisure,,,10175469.0,10175469.0,0.015800001,-0.47,fred_seed,2000-01-01
+NWFL,Norwood Financial Corp.,Financial Services,Banks - Regional,United States,EQUITY,10915280.0,9869933.0,0.014400001,0.314,yahoo,2026-12-21
+NWG,NatWest Group plc,Financial Services,Banks - Regional,United Kingdom,EQUITY,3945462311.0,3945791465.0,0.0004,0.044,yahoo,2026-12-21
+NWGL,CL Workshop Group Limited,Basic Materials,Lumber & Wood Production,Macau,EQUITY,1615143.0,147241.0,,-0.636,yahoo,2026-12-21
+NWL,Newell Brands Inc.,Consumer Defensive,Household & Personal Products,United States,EQUITY,426000000.0,419754840.0,0.1603,0.037,yahoo,2026-12-21
+NWN,Northwest Natural Holding Company,Utilities,Utilities - Regulated Gas,United States,EQUITY,42186640.0,41867287.0,0.067600004,0.08,yahoo,2026-12-21
+NWPX,"NWPX Infrastructure, Inc.",Basic Materials,Steel,United States,EQUITY,9630002.0,9368451.0,0.082600005,0.188,yahoo,2026-12-21
+NWS,News Corporation,Communication Services,Entertainment,United States,EQUITY,178431802.0,472816181.0,0.0286,0.064,yahoo,2026-12-21
+NWSA,News Corporation,Communication Services,Entertainment,United States,EQUITY,357183940.0,472816181.0,0.030199999,0.064,yahoo,2026-12-21
+NWTG,"Newton Golf Company, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,10175469.0,8992062.0,0.010199999,-0.47,yahoo,2026-12-21
 NWTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NWTNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NX,,Industrials,Building Products & Equipment,,,45826208.0,45826208.0,0.08,0.013,fred_seed,2000-01-01
-NXAT,,Industrials,Conglomerates,,,3236567.0,3236567.0,0.28,1079.59,fred_seed,2000-01-01
+NX,Quanex Building Products Corporation,Industrials,Building Products & Equipment,United States,EQUITY,45852258.0,39543244.0,0.0798,0.046,yahoo,2026-12-21
+NXAT,Nexus Advanced Technologies Inc.,Industrials,Conglomerates,Cayman Islands,EQUITY,3236567.0,1353790.0,,1079.59,yahoo,2026-12-21
 NXATW,,n/a,n/a,,,,,,1079.59,fred_seed,2000-01-01
-NXB,,Consumer Cyclical,Auto & Truck Dealerships,,,25142895.0,25142895.0,0.0043,1.107,fred_seed,2000-01-01
+NXB,NextBoat Inc.,Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,25142895.0,8960425.0,0.0055,1.107,yahoo,2026-12-21
 NXC,,n/a,n/a,,,6454025.0,6454025.0,,,fred_seed,2000-01-01
-NXDR,,Communication Services,Internet Content & Information,,,386785529.0,386785529.0,0.0189,0.143,fred_seed,2000-01-01
-NXDT,,Real Estate,REIT - Diversified,,,51259859.0,51259859.0,0.0271,-0.397,fred_seed,2000-01-01
-NXE,,Energy,Uranium,,,688034761.0,688034761.0,9.22,,fred_seed,2000-01-01
-NXG,,Financial Services,Asset Management,,,7332167.0,7332167.0,0.74,,fred_seed,2000-01-01
-NXGL,,Healthcare,Medical Instruments & Supplies,,,536112.0,536112.0,0.056399997,0.083,fred_seed,2000-01-01
+NXDR,"Nextdoor Holdings, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,259318686.0,238213472.0,0.0215,0.143,yahoo,2026-12-21
+NXDT,NexPoint Diversified Real Estate Trust,Real Estate,REIT - Diversified,United States,EQUITY,51259859.0,41290329.0,0.0297,-0.397,yahoo,2026-12-21
+NXE,NexGen Energy Ltd.,Energy,Uranium,Canada,EQUITY,688034761.0,632193860.0,,,yahoo,2026-12-21
+NXG,NXG NextGen Infrastructure Income Fund,Financial Services,Asset Management,United States,EQUITY,7332167.0,7332167.0,,,yahoo,2026-12-21
+NXGL,"NEXGEL, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,872021.0,405799.0,0.0257,0.083,yahoo,2026-12-21
 NXGLW,,n/a,n/a,,,,,,0.083,fred_seed,2000-01-01
-NXH,,Consumer Cyclical,Internet Retail,,,110017208.0,110017208.0,0.1758,0.98,fred_seed,2000-01-01
+NXH,"Neighborhood Intelligence, Inc.",Consumer Cyclical,Internet Retail,United States,EQUITY,110017208.0,104661570.0,0.19620001,0.98,yahoo,2026-12-21
 NXJ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NXL,,Healthcare,Medical Devices,,,1236560.0,1236560.0,0.0182,3.314,fred_seed,2000-01-01
+NXL,"Nexalin Technology, Inc.",Healthcare,Medical Devices,United States,EQUITY,1536560.0,1066323.0,0.0128999995,3.314,yahoo,2026-12-21
 NXLIW,,n/a,n/a,,,,,,3.314,fred_seed,2000-01-01
 NXN,,n/a,n/a,,,3924894.0,3924894.0,,,fred_seed,2000-01-01
-NXP,,Financial Services,Asset Management,,,63946129.0,63946129.0,0.0004,0.16,fred_seed,2000-01-01
-NXPI,,Technology,Semiconductors,,,252052988.0,252052988.0,0.0301,0.193,fred_seed,2000-01-01
-NXPL,,Technology,Software - Application,,,2745081.0,2745081.0,0.006,-0.237,fred_seed,2000-01-01
+NXP,Nuveen Select Tax-Free Income Portfolio,Financial Services,Asset Management,United States,EQUITY,63946129.0,63946129.0,0.0004,0.16,yahoo,2026-12-21
+NXPI,NXP Semiconductors N.V.,Technology,Semiconductors,Netherlands,EQUITY,252052988.0,251531238.0,0.032,0.193,yahoo,2026-12-21
+NXPL,NextPlat Corp,Technology,Software - Application,United States,EQUITY,2745081.0,1552783.0,0.0034999999,-0.237,yahoo,2026-12-21
 NXPLW,,n/a,n/a,,,,,,-0.322,fred_seed,2000-01-01
-NXRT,,Real Estate,REIT - Residential,,,25549813.0,25549813.0,0.1188,0.027,fred_seed,2000-01-01
-NXST,,Communication Services,Broadcasting,,,30821028.0,30821028.0,0.1084,0.78,fred_seed,2000-01-01
-NXT,,Technology,Solar,,,150575535.0,150575535.0,0.0979,0.225,fred_seed,2000-01-01
+NXRT,"NexPoint Residential Trust, Inc.",Real Estate,REIT - Residential,United States,EQUITY,25549813.0,21728072.0,0.1246,0.027,yahoo,2026-12-21
+NXST,"Nexstar Media Group, Inc.",Communication Services,Broadcasting,United States,EQUITY,30821028.0,28649070.0,0.0832,0.78,yahoo,2026-12-21
+NXT,Nextpower Inc.,Technology,Solar,United States,EQUITY,150575535.0,147966061.0,0.100600004,0.225,yahoo,2026-12-21
 NXTC,,Healthcare,Biotechnology,,,4579023.0,4579023.0,0.0253,,fred_seed,2000-01-01
-NXTS,,Basic Materials,Agricultural Inputs,,,666660.0,666660.0,0.0114,,fred_seed,2000-01-01
-NXTT,,Technology,Software - Application,,,2820947.0,2820947.0,0.0047,3.842,fred_seed,2000-01-01
+NXTS,Nexentis Technologies Inc.,Basic Materials,Agricultural Inputs,Israel,EQUITY,666660.0,516648.0,0.0072000003,,yahoo,2026-12-21
+NXTT,Next Technology Holding Inc.,Technology,Software - Application,Japan,EQUITY,16152556.0,2799649.0,0.0045,3.842,yahoo,2026-12-21
 NXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NXXT,,Utilities,Utilities - Renewable,,,2814340.0,2814340.0,0.0721,0.169,fred_seed,2000-01-01
-NYAX,,Technology,Software - Infrastructure,,,38118105.0,38118105.0,0.012200001,0.228,fred_seed,2000-01-01
-NYC,,Real Estate,Real Estate Services,,,3568650.0,3568650.0,0.0044,-0.42,fred_seed,2000-01-01
+NYAX,Nayax Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,38081587.0,16984623.0,0.0116,0.228,yahoo,2026-12-21
+NYC,American Strategic Investment Co.,Real Estate,Real Estate Services,United States,EQUITY,3568650.0,968496.0,0.003,-0.42,yahoo,2026-12-21
 NYMT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NYMTL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NYMTM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NYMTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 NYMTZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-NYT,,Communication Services,Publishing,,,159905346.0,159905346.0,0.1179,0.098,fred_seed,2000-01-01
-NYXH,,Healthcare,Medical Devices,,,101840217.0,101840217.0,0.0047999998,3.65,fred_seed,2000-01-01
-NZF,,Financial Services,Asset Management,,,196386986.0,196386986.0,0.0052,-0.018,fred_seed,2000-01-01
-O,,Real Estate,REIT - Retail,,,950997048.0,950997048.0,0.0546,0.102,fred_seed,2000-01-01
-OABI,,Healthcare,Biotechnology,,,145860318.0,145860318.0,0.066,0.783,fred_seed,2000-01-01
+NYT,The New York Times Company,Communication Services,Publishing,United States,EQUITY,159124622.0,131969882.0,0.123900004,0.098,yahoo,2026-12-21
+NYXH,Nyxoah SA,Healthcare,Medical Devices,Belgium,EQUITY,101840217.0,52550570.0,0.0036000002,3.65,yahoo,2026-12-21
+NZF,Nuveen Municipal Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,196386986.0,196386986.0,0.0049,-0.018,yahoo,2026-12-21
+O,Realty Income Corporation,Real Estate,REIT - Retail,United States,EQUITY,950997048.0,948971424.0,0.044099998,0.102,yahoo,2026-12-21
+OABI,"OmniAb, Inc.",Healthcare,Biotechnology,United States,EQUITY,145860318.0,118804688.0,0.0602,0.783,yahoo,2026-12-21
 OABIW,,n/a,n/a,,,,,,0.783,fred_seed,2000-01-01
-OACC,,Financial Services,Shell Companies,,,13251666.0,13251666.0,0.0001,,fred_seed,2000-01-01
+OACC,Oaktree Acquisition Corp. III Life Sciences,Financial Services,Shell Companies,United States,EQUITY,13250666.0,1976884.0,0.0,,yahoo,2026-12-21
 OACCU,,Financial Services,Shell Companies,,,,,0.0001,,fred_seed,2000-01-01
 OACCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OAKU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -5631,235 +5631,235 @@ OAKUR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OAKUU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OAKUW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OBA,,Financial Services,Shell Companies,,,31625000.0,31625000.0,0.04,,fred_seed,2000-01-01
-OBAI,,Technology,Software - Infrastructure,,,8994311.0,8994311.0,0.0423,-0.081,fred_seed,2000-01-01
+OBA,Oxley Bridge Acquisition Limited,Financial Services,Shell Companies,Canada,EQUITY,25300000.0,25300000.0,0.0,,yahoo,2026-12-21
+OBAI,"Our Bond, Inc.",Technology,Software - Infrastructure,United States,EQUITY,11843380.0,231974.0,0.0052,-0.081,yahoo,2026-12-21
 OBAWU,,Financial Services,Shell Companies,,,,,4.88,,fred_seed,2000-01-01
 OBAWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OBDC,,Financial Services,Asset Management,,,490029642.0,490029642.0,0.0286,-0.135,fred_seed,2000-01-01
-OBE,,Energy,Oil & Gas E&P,,,65795002.0,65795002.0,11.89,0.312,fred_seed,2000-01-01
-OBIO,,Healthcare,Biotechnology,,,78704957.0,78704957.0,0.048,-0.894,fred_seed,2000-01-01
-OBK,,Financial Services,Banks - Regional,,,30453334.0,30453334.0,0.0254,0.515,fred_seed,2000-01-01
+OBDC,Blue Owl Capital Corporation,Financial Services,Asset Management,United States,EQUITY,490029642.0,490029642.0,0.028499998,-0.135,yahoo,2026-12-21
+OBE,Obsidian Energy Ltd.,Energy,Oil & Gas E&P,Canada,EQUITY,65795002.0,58270028.0,,0.312,yahoo,2026-12-21
+OBIO,"Orchestra BioMed Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,78704957.0,47941550.0,0.0469,-0.894,yahoo,2026-12-21
+OBK,"Origin Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,30453334.0,28743684.0,0.0254,0.515,yahoo,2026-12-21
 OBLG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OBMT,,Financial Services,Banks - Regional,,,7965431.0,7965431.0,0.0249,-0.005,fred_seed,2000-01-01
-OBT,,Financial Services,Banks - Regional,,,13411153.0,13411153.0,0.0098,0.155,fred_seed,2000-01-01
-OBX,,Healthcare,Biotechnology,,,61774046.0,61774046.0,4.01,,fred_seed,2000-01-01
-OC,,Industrials,Building Products & Equipment,,,77127914.0,77127914.0,0.0359,-0.073,fred_seed,2000-01-01
-OCAC,,Financial Services,Shell Companies,,,15653333.0,15653333.0,0.00029999999,,fred_seed,2000-01-01
-OCC,,Technology,Communication Equipment,,,8842024.0,8842024.0,0.0684,0.22,fred_seed,2000-01-01
-OCCI,,Financial Services,Asset Management,,,29372401.0,29372401.0,0.0031,-0.272,fred_seed,2000-01-01
+OBMT,"Opportunity Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,7965431.0,7227844.0,0.024400001,-0.005,yahoo,2026-12-21
+OBT,"Orange County Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,13411153.0,11353212.0,0.010199999,0.155,yahoo,2026-12-21
+OBX,"Obsidian Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,61774046.0,42557994.0,,,yahoo,2026-12-21
+OC,Owens Corning,Industrials,Building Products & Equipment,United States,EQUITY,77127914.0,71660316.0,0.044299997,-0.073,yahoo,2026-12-21
+OCAC,Ocean Capital Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,15653333.0,10884858.0,0.0001,,yahoo,2026-12-21
+OCC,Optical Cable Corporation,Technology,Communication Equipment,United States,EQUITY,8842024.0,5927339.0,0.0643,0.22,yahoo,2026-12-21
+OCCI,"OFS Credit Company, Inc.",Financial Services,Asset Management,United States,EQUITY,29713430.0,29372401.0,0.0078,-0.319,yahoo,2026-12-21
 OCCIM,,Financial Services,Asset Management,,,,,4.85,-0.272,fred_seed,2000-01-01
 OCCIN,,Financial Services,Asset Management,,,,,0.82,-0.272,fred_seed,2000-01-01
 OCCIO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OCEA,,Healthcare,Biotechnology,,,232365143.0,232365143.0,0.0116,,fred_seed,2000-01-01
-OCFC,,Financial Services,Banks - Regional,,,96719970.0,96719970.0,0.053000003,0.829,fred_seed,2000-01-01
+OCFC,OceanFirst Financial Corp.,Financial Services,Banks - Regional,United States,EQUITY,96719970.0,86422663.0,0.0641,0.829,yahoo,2026-12-21
 OCFCP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OCFT,,n/a,n/a,,,38999355.0,38999355.0,,,fred_seed,2000-01-01
-OCG,,Consumer Cyclical,Internet Retail,,,1938312.0,1938312.0,0.0372,6.157,fred_seed,2000-01-01
-OCGN,,Healthcare,Biotechnology,,,339306603.0,339306603.0,0.3309,0.114,fred_seed,2000-01-01
-OCLT,,Financial Services,Shell Companies,,,16882250.0,16882250.0,0.01,,fred_seed,2000-01-01
+OCG,Oriental Culture Holding LTD,Consumer Cyclical,Internet Retail,Hong Kong,EQUITY,4618312.0,1938196.0,0.0401,6.157,yahoo,2026-12-21
+OCGN,"Ocugen, Inc.",Healthcare,Biotechnology,United States,EQUITY,339306603.0,334498628.0,0.33200002,0.114,yahoo,2026-12-21
+OCLT,OceanLight Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,16882250.0,16882250.0,0.0,,yahoo,2026-12-21
 OCLTR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OCLTU,,Financial Services,Shell Companies,,,,,0.03,,fred_seed,2000-01-01
 OCLTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OCS,,Healthcare,Biotechnology,,,55715506.0,55715506.0,0.031,-0.971,fred_seed,2000-01-01
+OCS,Oculis Holding AG,Healthcare,Biotechnology,Switzerland,EQUITY,55715506.0,45607020.0,0.0275,-0.971,yahoo,2026-12-21
 OCSAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OCSL,,Financial Services,Asset Management,,,88085523.0,88085523.0,0.0337,-0.118,fred_seed,2000-01-01
+OCSL,Oaktree Specialty Lending Corporation,Financial Services,Asset Management,United States,EQUITY,88085523.0,88085523.0,0.032899998,-0.118,yahoo,2026-12-21
 OCTO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OCTV,,Technology,Software - Application,,,268437788.0,268437788.0,1.69,0.056,fred_seed,2000-01-01
+OCTV,Octave Intelligence plc,Technology,Software - Application,United States,EQUITY,257412788.0,210004250.0,,0.056,yahoo,2026-12-21
 OCTVV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OCUL,,Healthcare,Biotechnology,,,220022840.0,220022840.0,0.1551,-0.115,fred_seed,2000-01-01
+OCUL,"Ocular Therapeutix, Inc.",Healthcare,Biotechnology,United States,EQUITY,220022840.0,182909387.0,0.162,-0.115,yahoo,2026-12-21
 OCX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ODC,,Basic Materials,Specialty Chemicals,,,14472433.0,14472433.0,0.0952,0.033,fred_seed,2000-01-01
-ODD,,Consumer Defensive,Household & Personal Products,,,46124554.0,46124554.0,0.1731,-0.02,fred_seed,2000-01-01
-ODFL,,Industrials,Trucking,,,206039886.0,206039886.0,0.0575,0.131,fred_seed,2000-01-01
+ODC,Oil-Dri Corporation of America,Basic Materials,Specialty Chemicals,United States,EQUITY,10223304.0,9731129.0,0.1011,0.062,yahoo,2026-12-21
+ODD,Oddity Tech Ltd.,Consumer Defensive,Household & Personal Products,Israel,EQUITY,34577554.0,28793396.0,0.21620001,-0.02,yahoo,2026-12-21
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,Trucking,United States,EQUITY,206039886.0,184432483.0,0.0633,0.131,yahoo,2026-12-21
 ODP,,n/a,n/a,,,30117856.0,30117856.0,,,fred_seed,2000-01-01
-ODTX,,Healthcare,Biotechnology,,,48067877.0,48067877.0,0.0825,,fred_seed,2000-01-01
+ODTX,"Odyssey Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,48067877.0,23687194.0,0.0801,,yahoo,2026-12-21
 ODV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ODVWZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ODYS,,Technology,Scientific & Technical Instruments,,,20244405.0,20244405.0,0.0042,1.846,fred_seed,2000-01-01
-OEC,,Basic Materials,Specialty Chemicals,,,56522699.0,56522699.0,0.0359,0.049,fred_seed,2000-01-01
-OESX,,Industrials,Electrical Equipment & Parts,,,4104551.0,4104551.0,0.032899998,0.089,fred_seed,2000-01-01
-OFAL,,Industrials,Engineering & Construction,,,930114.0,930114.0,0.0875,-0.996,fred_seed,2000-01-01
-OFG,,Financial Services,Banks - Regional,,,41860206.0,41860206.0,0.069699995,0.064,fred_seed,2000-01-01
-OFIX,,Healthcare,Medical Devices,,,40759801.0,40759801.0,0.060500003,0.011,fred_seed,2000-01-01
-OFLX,,Industrials,Specialty Industrial Machinery,,,10094322.0,10094322.0,0.0322,0.06,fred_seed,2000-01-01
-OFRM,,Consumer Defensive,Packaged Foods,,,42252755.0,42252755.0,0.2131,0.349,fred_seed,2000-01-01
-OFS,,Financial Services,Asset Management,,,13398079.0,13398079.0,0.052199997,-0.437,fred_seed,2000-01-01
+ODYS,Odysight.ai Inc.,Technology,Scientific & Technical Instruments,Israel,EQUITY,20244405.0,14700070.0,0.0031,1.846,yahoo,2026-12-21
+OEC,Orion S.A.,Basic Materials,Specialty Chemicals,Luxembourg,EQUITY,56522699.0,51277958.0,0.0387,0.049,yahoo,2026-12-21
+OESX,"Orion Energy Systems, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,4104551.0,3110921.0,0.03,0.089,yahoo,2026-12-21
+OFAL,OFA Group,Industrials,Engineering & Construction,United States,EQUITY,930114.0,717066.0,0.0228,-0.996,yahoo,2026-12-21
+OFG,OFG Bancorp,Financial Services,Banks - Regional,United States,EQUITY,41860206.0,41460441.0,0.0862,0.064,yahoo,2026-12-21
+OFIX,Orthofix Medical Inc.,Healthcare,Medical Devices,United States,EQUITY,40759801.0,40434130.0,0.066,0.011,yahoo,2026-12-21
+OFLX,"Omega Flex, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,10094322.0,3513833.0,0.048600003,0.06,yahoo,2026-12-21
+OFRM,"Once Upon A Farm, PBC",Consumer Defensive,Packaged Foods,United States,EQUITY,42252755.0,11407399.0,0.2057,0.349,yahoo,2026-12-21
+OFS,OFS Capital Corporation,Financial Services,Asset Management,United States,EQUITY,13398078.0,13398079.0,0.056999996,-0.437,yahoo,2026-12-21
 OFSSH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OFSSO,,n/a,n/a,,,,,,-0.437,fred_seed,2000-01-01
-OGC,,Basic Materials,Gold,,,220467223.0,220467223.0,4.55,0.46,fred_seed,2000-01-01
+OGC,OceanaGold Corporation,Basic Materials,Gold,Canada,EQUITY,220467223.0,219248039.0,,0.46,yahoo,2026-12-21
 OGCP,,Real Estate,REIT - Office,,,277163549.0,277163549.0,0.2,-0.024,fred_seed,2000-01-01
-OGE,,Utilities,Utilities - Regulated Electric,,,206725975.0,206725975.0,0.0641,0.132,fred_seed,2000-01-01
-OGEN,,Healthcare,Biotechnology,,,694147.0,694147.0,0.3698,,fred_seed,2000-01-01
-OGG,,Basic Materials,Gold,,,315861414.0,315861414.0,14.67,3.388,fred_seed,2000-01-01
+OGE,OGE Energy Corp.,Utilities,Utilities - Regulated Electric,United States,EQUITY,206725975.0,205607587.0,0.066599995,0.132,yahoo,2026-12-21
+OGEN,"Oragenics, Inc.",Healthcare,Biotechnology,United States,EQUITY,694147.0,680750.0,0.1476,,yahoo,2026-12-21
+OGG,Osisko Gold Group Inc.,Basic Materials,Gold,Canada,EQUITY,315861414.0,162270643.0,,3.388,yahoo,2026-12-21
 OGGWZ,,n/a,n/a,,,,,,3.388,fred_seed,2000-01-01
-OGI,,Healthcare,Drug Manufacturers - Specialty & Generic,,,141114081.0,141114081.0,8.39,0.494,fred_seed,2000-01-01
+OGI,Organigram Global Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,141114081.0,97439273.0,,0.373,yahoo,2026-12-21
 OGN,,Healthcare,Drug Manufacturers - General,,,262621584.0,262621584.0,0.08930001,-0.017,fred_seed,2000-01-01
-OGS,,Utilities,Utilities - Regulated Gas,,,62857151.0,62857151.0,0.099,0.032,fred_seed,2000-01-01
-OHAC,,Financial Services,Shell Companies,,,25063333.0,25063333.0,0.01,,fred_seed,2000-01-01
+OGS,"ONE Gas, Inc.",Utilities,Utilities - Regulated Gas,United States,EQUITY,62857151.0,62144351.0,0.0929,0.032,yahoo,2026-12-21
+OHAC,Oceanhawk Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,18930000.0,15755062.0,0.0,,yahoo,2026-12-21
 OHACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OHACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-OHI,,Real Estate,REIT - Healthcare Facilities,,,304327000.0,304327000.0,0.048600003,-0.006,fred_seed,2000-01-01
-OI,,Consumer Cyclical,Packaging & Containers,,,153942839.0,153942839.0,0.1626,-0.018,fred_seed,2000-01-01
-OIA,,Financial Services,Asset Management,,,47942465.0,47942465.0,0.002,0.015,fred_seed,2000-01-01
-OIG,,Financial Services,Insurance - Property & Casualty,,,99058193.0,99058193.0,2.96,0.58,fred_seed,2000-01-01
-OII,,Energy,Oil & Gas Equipment & Services,,,99529645.0,99529645.0,0.0954,0.056,fred_seed,2000-01-01
-OIM,,Financial Services,Shell Companies,,,36137500.0,36137500.0,0.01,,fred_seed,2000-01-01
+OHI,"Omega Healthcare Investors, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,304327000.0,303410976.0,0.0494,-0.006,yahoo,2026-12-21
+OI,"O-I Glass, Inc.",Consumer Cyclical,Packaging & Containers,United States,EQUITY,153942839.0,151944661.0,0.1683,-0.018,yahoo,2026-12-21
+OIA,Invesco Municipal Income Opportunities Trust,Financial Services,Asset Management,United States,EQUITY,47942465.0,47942465.0,0.0011999999,0.015,yahoo,2026-12-21
+OIG,Orion180 Insurance Group Inc.,Financial Services,Insurance - Property & Casualty,United States,EQUITY,39122933.0,29546087.0,0.0232,0.58,yahoo,2026-12-21
+OII,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,99529645.0,97950104.0,0.0785,0.056,yahoo,2026-12-21
+OIM,OneIM Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,28950000.0,24686972.0,0.0,,yahoo,2026-12-21
 OIMAU,,Financial Services,Shell Companies,,,,,2.44,,fred_seed,2000-01-01
 OIMAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OIO,,Industrials,Waste Management,,,348022108.0,348022108.0,0.0005,,fred_seed,2000-01-01
+OIO,OIO Group,Industrials,Waste Management,Singapore,EQUITY,348022108.0,348022108.0,0.0004,,yahoo,2026-12-21
 OIOWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OIS,,Energy,Oil & Gas Equipment & Services,,,59808160.0,59808160.0,0.0436,0.028,fred_seed,2000-01-01
-OKE,,Energy,Oil & Gas Midstream,,,630450437.0,630450437.0,0.044899996,0.443,fred_seed,2000-01-01
-OKLO,,Utilities,Utilities - Independent Power Producers,,,195289593.0,195289593.0,0.2336,,fred_seed,2000-01-01
-OKTA,,Technology,Software - Infrastructure,,,174964734.0,174964734.0,0.045100003,0.124,fred_seed,2000-01-01
-OKUR,,Healthcare,Biotechnology,,,41189621.0,41189621.0,0.0423,,fred_seed,2000-01-01
-OKYO,,Healthcare,Biotechnology,,,52479527.0,52479527.0,0.0016,,fred_seed,2000-01-01
-OLB,,Technology,Software - Infrastructure,,,31186644.0,31186644.0,0.0013,-0.514,fred_seed,2000-01-01
-OLED,,Technology,Electronic Components,,,45023810.0,45023810.0,0.1106,0.149,fred_seed,2000-01-01
-OLLI,,Consumer Defensive,Discount Stores,,,59402403.0,59402403.0,0.1354,0.091,fred_seed,2000-01-01
-OLMA,,Healthcare,Biotechnology,,,87606263.0,87606263.0,0.2484,,fred_seed,2000-01-01
-OLN,,Basic Materials,Chemicals,,,114005726.0,114005726.0,0.1378,0.02,fred_seed,2000-01-01
+OIS,"Oil States International, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,59808160.0,55004967.0,0.0396,0.028,yahoo,2026-12-21
+OKE,"ONEOK, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,630450437.0,628748221.0,0.045700002,0.443,yahoo,2026-12-21
+OKLO,Oklo Inc.,Utilities,Utilities - Independent Power Producers,United States,EQUITY,195289593.0,173438640.0,0.2079,,yahoo,2026-12-21
+OKTA,"Okta, Inc.",Technology,Software - Infrastructure,United States,EQUITY,167333173.0,166961847.0,0.048600003,0.124,yahoo,2026-12-21
+OKUR,"OnKure Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,40503094.0,15582350.0,0.0422,,yahoo,2026-12-21
+OKYO,OKYO Pharma Limited,Healthcare,Biotechnology,United Kingdom,EQUITY,52904257.0,22934603.0,0.0023999999,,yahoo,2026-12-21
+OLB,"The OLB Group, Inc.",Technology,Software - Infrastructure,United States,EQUITY,31199261.0,722283.0,0.0067000003,-0.514,yahoo,2026-12-21
+OLED,Universal Display Corporation,Technology,Electronic Components,United States,EQUITY,45023810.0,41179227.0,0.1028,0.149,yahoo,2026-12-21
+OLLI,"Ollie's Bargain Outlet Holdings, Inc.",Consumer Defensive,Discount Stores,United States,EQUITY,58640354.0,58387028.0,0.15529999,0.108,yahoo,2026-12-21
+OLMA,"Olema Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,87606263.0,59299803.0,0.2637,,yahoo,2026-12-21
+OLN,Olin Corporation,Basic Materials,Chemicals,United States,EQUITY,114005726.0,113422017.0,0.145,0.02,yahoo,2026-12-21
 OLO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OLOX,,Industrials,Building Products & Equipment,,,7684098.0,7684098.0,0.026199998,5.715,fred_seed,2000-01-01
-OLP,,Real Estate,REIT - Diversified,,,21906742.0,21906742.0,0.0226,0.074,fred_seed,2000-01-01
+OLOX,Olenox Industries Inc.,Industrials,Building Products & Equipment,United States,EQUITY,7684098.0,7453340.0,0.026500002,5.715,yahoo,2026-12-21
+OLP,"One Liberty Properties, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,21575742.0,18425761.0,0.0231,0.074,yahoo,2026-12-21
 OLPX,,Consumer Cyclical,Specialty Retail,,,672116988.0,672116988.0,0.0645,0.025,fred_seed,2000-01-01
-OM,,Healthcare,Medical Devices,,,18872597.0,18872597.0,0.0523,0.142,fred_seed,2000-01-01
-OMAB,,Industrials,Airports & Air Services,,,48271178.0,48271178.0,0.0093,0.238,fred_seed,2000-01-01
-OMC,,Communication Services,Advertising Agencies,,,272847468.0,272847468.0,0.088599995,0.591,fred_seed,2000-01-01
+OM,"Outset Medical, Inc.",Healthcare,Medical Devices,United States,EQUITY,18872597.0,14579647.0,0.0542,0.142,yahoo,2026-12-21
+OMAB,"Grupo Aeroportuario del Centro Norte, S.A.B. de C.V.",Industrials,Airports & Air Services,Mexico,EQUITY,42050428.0,33794652.0,0.0074,0.238,yahoo,2026-12-21
+OMC,Omnicom Group Inc.,Communication Services,Advertising Agencies,United States,EQUITY,272847468.0,270189934.0,0.0911,0.591,yahoo,2026-12-21
 OMCC,,Communication Services,Telecom Services,,,6817537.0,6817537.0,0.0172,0.015,fred_seed,2000-01-01
-OMCL,,Healthcare,Health Information Services,,,45995034.0,45995034.0,0.097600006,-0.009,fred_seed,2000-01-01
-OMDA,,Healthcare,Health Information Services,,,62037725.0,62037725.0,0.1456,0.342,fred_seed,2000-01-01
-OMER,,Healthcare,Biotechnology,,,74463571.0,74463571.0,0.19870001,,fred_seed,2000-01-01
+OMCL,"Omnicell, Inc.",Healthcare,Health Information Services,United States,EQUITY,45995034.0,44753168.0,0.099,-0.009,yahoo,2026-12-21
+OMDA,"Omada Health, Inc.",Healthcare,Health Information Services,United States,EQUITY,62037725.0,56193771.0,0.1566,0.342,yahoo,2026-12-21
+OMER,Omeros Corporation,Healthcare,Biotechnology,United States,EQUITY,74463571.0,70565403.0,0.20959999,,yahoo,2026-12-21
 OMEX,,Basic Materials,Other Industrial Metals & Mining,,,2347568.0,2347568.0,0.0825,0.786,fred_seed,2000-01-01
-OMF,,Financial Services,Credit Services,,,114461628.0,114461628.0,0.0373,-0.055,fred_seed,2000-01-01
+OMF,"OneMain Holdings, Inc.",Financial Services,Credit Services,United States,EQUITY,114461628.0,107092588.0,0.0387,-0.055,yahoo,2026-12-21
 OMGA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OMH,,Communication Services,Advertising Agencies,,,35328724.0,35328724.0,0.1242,,fred_seed,2000-01-01
 OMI,,n/a,n/a,,,77346594.0,77346594.0,,,fred_seed,2000-01-01
 OMIC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OMSE,,Energy,Oil & Gas Equipment & Services,,,42448704.0,42448704.0,0.00090000004,-0.194,fred_seed,2000-01-01
-OMSW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ON,,Technology,Semiconductors,,,389284489.0,389284489.0,0.1018,0.111,fred_seed,2000-01-01
-ONB,,Financial Services,Banks - Regional,,,378258000.0,378258000.0,0.0749,-0.0,fred_seed,2000-01-01
+OMSE,OMS Energy Technologies Inc.,Energy,Oil & Gas Equipment & Services,Singapore,EQUITY,42448704.0,15296815.0,0.00059999997,-0.194,yahoo,2026-12-21
+OMSW,Ohmyswift Limited,Communication Services,Advertising Agencies,Singapore,EQUITY,35311893.0,458020.0,0.1242,,yahoo,2026-12-21
+ON,ON Semiconductor Corporation,Technology,Semiconductors,United States,EQUITY,389284489.0,387653387.0,0.1029,0.111,yahoo,2026-12-21
+ONB,Old National Bancorp,Financial Services,Banks - Regional,United States,EQUITY,378258000.0,374861243.0,0.074200004,-0.0,yahoo,2026-12-21
 ONBPO,,Financial Services,Banks - Regional,,,,,1.93,-0.0,fred_seed,2000-01-01
 ONBPP,,Financial Services,Banks - Regional,,,,,2.41,-0.0,fred_seed,2000-01-01
-ONC,,Healthcare,Biotechnology,,,114226079.0,114226079.0,0.0209,0.338,fred_seed,2000-01-01
-ONCH,,Financial Services,Shell Companies,,,21541667.0,21541667.0,0.0001,,fred_seed,2000-01-01
+ONC,BeOne Medicines AG,Healthcare,Biotechnology,Switzerland,EQUITY,105375675.0,81360952.0,0.0208,0.338,yahoo,2026-12-21
+ONCH,1RT Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,17250000.0,16169072.0,0.0001,,yahoo,2026-12-21
 ONCHU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 ONCHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ONCO,,Healthcare,Biotechnology,,,820611.0,820611.0,0.1027,-0.661,fred_seed,2000-01-01
-ONCY,,Healthcare,Biotechnology,,,136140469.0,136140469.0,0.0572,,fred_seed,2000-01-01
-ONDS,,Technology,Communication Equipment,,,591522397.0,591522397.0,0.4255,15.586,fred_seed,2000-01-01
-ONEG,,Industrials,Engineering & Construction,,,16000000.0,16000000.0,0.0091,-0.117,fred_seed,2000-01-01
-ONEN,,Utilities,Utilities - Independent Power Producers,,,108354531.0,108354531.0,0.51,,fred_seed,2000-01-01
-ONEW,,Consumer Cyclical,Specialty Retail,,,16665619.0,16665619.0,0.0853,-0.074,fred_seed,2000-01-01
-ONFO,,Communication Services,Internet Content & Information,,,2499248.0,2499248.0,0.0729,-0.512,fred_seed,2000-01-01
+ONCO,"Onconetix, Inc.",Healthcare,Biotechnology,United States,EQUITY,1696471.0,820603.0,0.17860001,-0.661,yahoo,2026-12-21
+ONCY,Oncolytics Biotech Inc.,Healthcare,Biotechnology,United States,EQUITY,136140469.0,133932271.0,0.0296,,yahoo,2026-12-21
+ONDS,Ondas Inc.,Technology,Communication Equipment,United States,EQUITY,598261162.0,548403191.0,0.3959,15.586,yahoo,2026-12-21
+ONEG,OneConstruction Group Limited,Industrials,Engineering & Construction,Hong Kong,EQUITY,16000000.0,7000000.0,0.0095999995,-0.117,yahoo,2026-12-21
+ONEN,ONE Nuclear Energy Inc.,Utilities,Utilities - Independent Power Producers,United States,EQUITY,108354531.0,11049994.0,,,yahoo,2026-12-21
+ONEW,OneWater Marine Inc.,Consumer Cyclical,Specialty Retail,United States,EQUITY,16920058.0,11224428.0,0.0853,-0.074,yahoo,2026-12-21
+ONFO,"Onfolio Holdings, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,2499248.0,2474980.0,0.1154,-0.512,yahoo,2026-12-21
 ONFOW,,n/a,n/a,,,,,,-0.512,fred_seed,2000-01-01
-ONIT,,Financial Services,Mortgage Finance,,,8170520.0,8170520.0,0.0621,-0.008,fred_seed,2000-01-01
-ONL,,Real Estate,REIT - Office,,,57044714.0,57044714.0,0.0322,-0.039,fred_seed,2000-01-01
-ONMD,,Healthcare,Health Information Services,,,6201813.0,6201813.0,0.0373,4.78,fred_seed,2000-01-01
+ONIT,Onity Group Inc.,Financial Services,Mortgage Finance,United States,EQUITY,8170520.0,6147581.0,0.0631,-0.008,yahoo,2026-12-21
+ONL,Orion Properties Inc.,Real Estate,REIT - Office,United States,EQUITY,57044714.0,49673967.0,0.0318,-0.039,yahoo,2026-12-21
+ONMD,OneMedNet Corporation,Healthcare,Health Information Services,United States,EQUITY,6201813.0,2198667.0,0.0353,4.78,yahoo,2026-12-21
 ONMDW,,n/a,n/a,,,,,,4.78,fred_seed,2000-01-01
-ONON,,Consumer Cyclical,Footwear & Accessories,,,334524658.0,334524658.0,0.098500006,0.172,fred_seed,2000-01-01
-ONT,,Industrials,Waste Management,,,35149787.0,35149787.0,0.14770001,-0.097,fred_seed,2000-01-01
+ONON,On Holding AG,Consumer Cyclical,Footwear & Accessories,Switzerland,EQUITY,302025490.0,432450680.0,0.089099996,0.172,yahoo,2026-12-21
+ONT,"Onterris, Inc.",Industrials,Waste Management,United States,EQUITY,35149787.0,32385608.0,0.1254,-0.097,yahoo,2026-12-21
 ONTF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ONTO,,Technology,Semiconductor Equipment & Materials,,,49084327.0,49084327.0,0.074,0.878,fred_seed,2000-01-01
+ONTO,Onto Innovation Inc.,Technology,Semiconductor Equipment & Materials,United States,EQUITY,49084327.0,48723066.0,0.0746,0.878,yahoo,2026-12-21
 ONVO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OOMA,,Technology,Software - Application,,,27600000.0,27600000.0,0.0759,0.273,fred_seed,2000-01-01
+OOMA,"Ooma, Inc.",Technology,Software - Application,United States,EQUITY,27800000.0,25299668.0,0.0792,0.273,yahoo,2026-12-21
 OP,,n/a,n/a,,,31121477.0,31121477.0,,,fred_seed,2000-01-01
-OPAD,,Real Estate,Real Estate Services,,,5137774.0,5137774.0,0.1348,-0.412,fred_seed,2000-01-01
-OPAL,,Industrials,Engineering & Construction,,,30385724.0,30385724.0,0.1511,-0.046,fred_seed,2000-01-01
+OPAD,Offerpad Solutions Inc.,Real Estate,Real Estate Services,United States,EQUITY,5137774.0,4541381.0,0.1348,-0.412,yahoo,2026-12-21
+OPAL,OPAL Fuels Inc.,Industrials,Engineering & Construction,United States,EQUITY,30385724.0,16466935.0,0.23030001,-0.046,yahoo,2026-12-21
 OPAY,,Technology,Software - Infrastructure,,,210712089.0,210712089.0,,1.182,fred_seed,2000-01-01
-OPBK,,Financial Services,Banks - Regional,,,14932615.0,14932615.0,0.0076,0.112,fred_seed,2000-01-01
-OPCH,,Healthcare,Medical Care Facilities,,,149799704.0,149799704.0,0.0555,0.041,fred_seed,2000-01-01
-OPEN,,Real Estate,Real Estate Services,,,930238919.0,930238919.0,0.2768,0.117,fred_seed,2000-01-01
+OPBK,OP Bancorp,Financial Services,Banks - Regional,United States,EQUITY,14932615.0,12170081.0,0.0069999998,0.112,yahoo,2026-12-21
+OPCH,"Option Care Health, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,149799704.0,147729472.0,0.038,0.041,yahoo,2026-12-21
+OPEN,Opendoor Technologies Inc.,Real Estate,Real Estate Services,United States,EQUITY,930238919.0,903634086.0,0.2765,0.117,yahoo,2026-12-21
 OPENL,,n/a,n/a,,,,,,0.117,fred_seed,2000-01-01
 OPENW,,n/a,n/a,,,,,,0.117,fred_seed,2000-01-01
 OPENZ,,n/a,n/a,,,,,,0.117,fred_seed,2000-01-01
-OPFI,,Financial Services,Credit Services,,,84729541.0,84729541.0,0.0452,-0.11,fred_seed,2000-01-01
-OPHC,,Financial Services,Banks - Regional,,,15576859.0,15576859.0,0.0076,0.512,fred_seed,2000-01-01
-OPHI,,Healthcare,Biotechnology,,,3247796.0,3247796.0,0.133,-0.397,fred_seed,2000-01-01
-OPI,,Real Estate,REIT - Office,,,21953601.0,21953601.0,5.17,0.046,fred_seed,2000-01-01
-OPK,,Healthcare,Diagnostics & Research,,,742506477.0,742506477.0,0.0837,0.159,fred_seed,2000-01-01
-OPLN,,Consumer Cyclical,Auto & Truck Dealerships,,,121414234.0,121414234.0,0.0198,0.126,fred_seed,2000-01-01
-OPNW,,Technology,Information Technology Services,,,15615199.0,15615199.0,0.41,,fred_seed,2000-01-01
+OPFI,OppFi Inc.,Financial Services,Credit Services,United States,EQUITY,84729541.0,32967417.0,0.0473,-0.11,yahoo,2026-12-21
+OPHC,"OptimumBank Holdings, Inc.",Financial Services,Banks - Regional,United States,EQUITY,16131922.0,13197508.0,0.008,0.512,yahoo,2026-12-21
+OPHI,OptiPhi Computing Ltd.,Healthcare,Biotechnology,Israel,EQUITY,3247796.0,1106777.0,0.0069999998,-0.397,yahoo,2026-12-21
+OPI,Office Properties Income Trust,Real Estate,REIT - Office,United States,EQUITY,21953601.0,10711381.0,,0.046,yahoo,2026-12-21
+OPK,"OPKO Health, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,742506477.0,319916341.0,0.0876,0.159,yahoo,2026-12-21
+OPLN,"OPENLANE, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,121414234.0,111664671.0,0.0232,0.126,yahoo,2026-12-21
+OPNW,"OpenWorld, Inc.",Technology,Information Technology Services,Cayman Islands,EQUITY,1561520.0,15615199.0,0.0044,,yahoo,2026-12-21
 OPOF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OPP,,Financial Services,Asset Management,,,24990130.0,24990130.0,0.55,,fred_seed,2000-01-01
-OPRA,,Communication Services,Internet Content & Information,,,86950584.0,86950584.0,0.0467,0.246,fred_seed,2000-01-01
-OPRT,,Financial Services,Credit Services,,,46079819.0,46079819.0,0.0372,0.127,fred_seed,2000-01-01
-OPRX,,Healthcare,Health Information Services,,,18906823.0,18906823.0,0.0713,-0.171,fred_seed,2000-01-01
+OPP,"RiverNorth/DoubleLine Strategic Opportunity Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,24990130.0,24990130.0,,,yahoo,2026-12-21
+OPRA,Opera Limited,Communication Services,Internet Content & Information,Norway,EQUITY,86950584.0,34594181.0,0.0512,0.246,yahoo,2026-12-21
+OPRT,Oportun Financial Corporation,Financial Services,Credit Services,United States,EQUITY,46079819.0,32446644.0,0.0375,0.127,yahoo,2026-12-21
+OPRX,OptimizeRx Corporation,Healthcare,Health Information Services,United States,EQUITY,18906823.0,14557687.0,0.066199996,-0.171,yahoo,2026-12-21
 OPT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OPTH,,Healthcare,Drug Manufacturers - Specialty & Generic,,,5840153.0,5840153.0,0.34,-0.286,fred_seed,2000-01-01
+OPTH,Optimi Health Corp.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,5840153.0,4641388.0,,-0.286,yahoo,2026-12-21
 OPTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OPTT,,Industrials,Specialty Industrial Machinery,,,16821896.0,16821896.0,0.2594,0.441,fred_seed,2000-01-01
-OPTU,,Communication Services,Telecom Services,,,381431560.0,381431560.0,0.4365,-0.051,fred_seed,2000-01-01
-OPTX,,Technology,Electronic Components,,,40279878.0,40279878.0,0.2794,0.229,fred_seed,2000-01-01
+OPTT,"Ocean Power Technologies, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,3000000.0,1353573.0,0.0521,0.441,yahoo,2026-12-21
+OPTU,"Optimum Communications, Inc.",Communication Services,Telecom Services,United States,EQUITY,272565547.0,144410883.0,0.45200002,-0.051,yahoo,2026-12-21
+OPTX,"Syntec Optics Holdings, Inc.",Technology,Electronic Components,United States,EQUITY,40279878.0,10234311.0,0.22,0.229,yahoo,2026-12-21
 OPTXW,,n/a,n/a,,,,,,0.229,fred_seed,2000-01-01
-OPXS,,Industrials,Aerospace & Defense,,,6959873.0,6959873.0,0.0045,-0.124,fred_seed,2000-01-01
-OPY,,Financial Services,Capital Markets,,,10711205.0,10711205.0,0.0183,-0.104,fred_seed,2000-01-01
-OR,,Basic Materials,Gold,,,186404619.0,186404619.0,2.24,0.259,fred_seed,2000-01-01
-ORA,,Utilities,Utilities - Renewable,,,61502991.0,61502991.0,0.111,0.102,fred_seed,2000-01-01
-ORBS,,Consumer Cyclical,Packaging & Containers,,,382890063.0,382890063.0,0.1696,-0.983,fred_seed,2000-01-01
-ORC,,Real Estate,REIT - Mortgage,,,188601860.0,188601860.0,0.107700005,,fred_seed,2000-01-01
-ORCL,,Technology,Software - Infrastructure,,,3117708046.0,3117708046.0,0.026800001,0.296,fred_seed,2000-01-01
+OPXS,"Optex Systems Holdings, Inc",Industrials,Aerospace & Defense,United States,EQUITY,6992977.0,5031919.0,0.0047999998,0.415,yahoo,2026-12-21
+OPY,Oppenheimer Holdings Inc.,Financial Services,Capital Markets,United States,EQUITY,10611540.0,6077109.0,0.0238,-0.104,yahoo,2026-12-21
+OR,OR Royalties Inc.,Basic Materials,Gold,Canada,EQUITY,186406686.0,167404396.0,,0.259,yahoo,2026-12-21
+ORA,"Ormat Technologies, Inc.",Utilities,Utilities - Renewable,United States,EQUITY,69106230.0,61343083.0,0.1114,0.102,yahoo,2026-12-21
+ORBS,Eightco Holdings Inc.,Consumer Cyclical,Packaging & Containers,United States,EQUITY,382890063.0,266916492.0,0.1675,-0.983,yahoo,2026-12-21
+ORC,"Orchid Island Capital, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,176025760.0,192604246.0,0.1178,,yahoo,2026-12-21
+ORCL,Oracle Corporation,Technology,Software - Infrastructure,United States,EQUITY,3139447000.0,1974743557.0,0.025999999,0.376,yahoo,2026-12-21
 ORGN,,n/a,n/a,,,5503087.0,5503087.0,,,fred_seed,2000-01-01
 ORGNW,,n/a,n/a,,,,,,-0.912,fred_seed,2000-01-01
-ORGO,,Healthcare,Drug Manufacturers - Specialty & Generic,,,129801720.0,129801720.0,0.1807,-0.699,fred_seed,2000-01-01
-ORI,,Financial Services,Insurance - Property & Casualty,,,239808080.0,239808080.0,0.0589,0.001,fred_seed,2000-01-01
-ORIC,,Healthcare,Biotechnology,,,103931597.0,103931597.0,0.12189999,,fred_seed,2000-01-01
-ORIO,,Technology,Software - Infrastructure,,,23507119.0,23507119.0,0.0106,0.014,fred_seed,2000-01-01
-ORIQ,,Financial Services,Shell Companies,,,9032500.0,9032500.0,0.0004,,fred_seed,2000-01-01
+ORGO,Organogenesis Holdings Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,129801720.0,61026279.0,0.1732,-0.699,yahoo,2026-12-21
+ORI,Old Republic International Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,239808080.0,220947456.0,0.060399998,0.001,yahoo,2026-12-21
+ORIC,"ORIC Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,103931597.0,95594204.0,0.1142,,yahoo,2026-12-21
+ORIO,Orion Digital Corp.,Technology,Software - Infrastructure,Canada,EQUITY,23507119.0,18299352.0,0.010299999,0.014,yahoo,2026-12-21
+ORIQ,Origin Investment Corp I,Financial Services,Shell Companies,Singapore,EQUITY,9032500.0,9032500.0,0.00029999999,,yahoo,2026-12-21
 ORIQU,,Financial Services,Shell Companies,,,14180000.0,14180000.0,0.0,,fred_seed,2000-01-01
 ORIQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ORIS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ORKA,,Healthcare,Biotechnology,,,67822359.0,67822359.0,0.1559,,fred_seed,2000-01-01
-ORKT,,Technology,Software - Application,,,5839770.0,5839770.0,0.0232,-0.025,fred_seed,2000-01-01
+ORKA,"Oruka Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,78481044.0,62888282.0,0.1478,,yahoo,2026-12-21
+ORKT,Orangekloud Technology Inc.,Technology,Software - Application,Singapore,EQUITY,5022202.0,1947033.0,0.0217,-0.025,yahoo,2026-12-21
 ORLA,,Basic Materials,Gold,,,375312739.0,375312739.0,0.93,1.693,fred_seed,2000-01-01
-ORLY,,Consumer Cyclical,Auto Parts,,,802048733.0,802048733.0,0.030299999,0.088,fred_seed,2000-01-01
-ORMP,,Healthcare,Biotechnology,,,43485942.0,43485942.0,0.0401,,fred_seed,2000-01-01
-ORN,,Industrials,Engineering & Construction,,,40659250.0,40659250.0,0.0652,0.138,fred_seed,2000-01-01
-ORRF,,Financial Services,Banks - Regional,,,19670559.0,19670559.0,0.019199999,0.026,fred_seed,2000-01-01
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,802048733.0,796915621.0,0.0311,0.088,yahoo,2026-12-21
+ORMP,Oramed Pharmaceuticals Inc.,Healthcare,Biotechnology,United States,EQUITY,43485942.0,28069741.0,0.0398,,yahoo,2026-12-21
+ORN,"Orion Group Holdings, Inc.",Industrials,Engineering & Construction,United States,EQUITY,40659250.0,38357936.0,0.0672,0.138,yahoo,2026-12-21
+ORRF,"Orrstown Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,19670559.0,18770631.0,0.0208,0.026,yahoo,2026-12-21
 OS,,n/a,n/a,,,245839435.0,245839435.0,,,fred_seed,2000-01-01
-OSBC,,Financial Services,Banks - Regional,,,49440752.0,49440752.0,0.068,0.192,fred_seed,2000-01-01
-OSCR,,Healthcare,Healthcare Plans,,,310686000.0,310686000.0,0.0694,0.721,fred_seed,2000-01-01
-OSG,,Financial Services,Insurance - Specialty,,,45061214.0,45061214.0,0.0332,0.281,fred_seed,2000-01-01
-OSIS,,Technology,Electronic Components,,,15728156.0,15728156.0,0.2208,0.049,fred_seed,2000-01-01
-OSK,,Industrials,Farm & Heavy Construction Machinery,,,60972017.0,60972017.0,0.057800002,0.057,fred_seed,2000-01-01
-OSPN,,Technology,Software - Infrastructure,,,36894789.0,36894789.0,0.0967,0.12,fred_seed,2000-01-01
-OSPR,,Financial Services,Shell Companies,,,41016000.0,41016000.0,0.03,,fred_seed,2000-01-01
+OSBC,"Old Second Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,49440752.0,47730596.0,0.0695,0.192,yahoo,2026-12-21
+OSCR,"Oscar Health, Inc.",Healthcare,Healthcare Plans,United States,EQUITY,275510000.0,265702406.0,0.0738,0.721,yahoo,2026-12-21
+OSG,"Octave Specialty Group, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,45061214.0,42447213.0,0.0369,0.281,yahoo,2026-12-21
+OSIS,"OSI Systems, Inc.",Technology,Electronic Components,United States,EQUITY,15728156.0,14888272.0,0.2219,0.049,yahoo,2026-12-21
+OSK,Oshkosh Corporation,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,60972017.0,56536912.0,0.0458,0.057,yahoo,2026-12-21
+OSPN,OneSpan Inc.,Technology,Software - Infrastructure,United States,EQUITY,36894789.0,36146563.0,0.0995,0.12,yahoo,2026-12-21
+OSPR,Osprey Acquisition Corp. III,Financial Services,Shell Companies,United States,EQUITY,30762000.0,41016000.0,0.0,,yahoo,2026-12-21
 OSPRU,,Financial Services,Shell Companies,,,,,16.39,,fred_seed,2000-01-01
 OSPRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OSRH,,Healthcare,Biotechnology,,,35258692.0,35258692.0,0.0911,-0.164,fred_seed,2000-01-01
 OSRHW,,n/a,n/a,,,,,,-0.164,fred_seed,2000-01-01
-OSS,,Technology,Computer Hardware,,,25037445.0,25037445.0,0.1309,0.359,fred_seed,2000-01-01
-OST,,Technology,Electronic Components,,,5963920.0,5963920.0,0.023599999,-0.16,fred_seed,2000-01-01
-OSTX,,Healthcare,Biotechnology,,,52300709.0,52300709.0,0.0555,,fred_seed,2000-01-01
-OSUR,,Healthcare,Medical Instruments & Supplies,,,69047266.0,69047266.0,0.040599998,0.141,fred_seed,2000-01-01
-OSW,,Consumer Cyclical,Leisure,,,100104908.0,100104908.0,0.0627,0.07,fred_seed,2000-01-01
-OTAI,,Financial Services,Shell Companies,,,,,0.15,,fred_seed,2000-01-01
-OTEX,,Technology,Software - Application,,,241539906.0,241539906.0,0.0404,-0.04,fred_seed,2000-01-01
-OTF,,Financial Services,Asset Management,,,452612089.0,452612089.0,0.011,0.058,fred_seed,2000-01-01
-OTGA,,Financial Services,Shell Companies,,,29525000.0,29525000.0,0.01,,fred_seed,2000-01-01
+OSS,"One Stop Systems, Inc.",Technology,Computer Hardware,United States,EQUITY,25037445.0,21962596.0,0.1531,0.359,yahoo,2026-12-21
+OST,"Ostin Technology Group Co., Ltd.",Technology,Electronic Components,China,EQUITY,5963920.0,5029857.0,0.0296,-0.16,yahoo,2026-12-21
+OSTX,OS Therapies Incorporated,Healthcare,Biotechnology,United States,EQUITY,52300709.0,42682086.0,0.0348,,yahoo,2026-12-21
+OSUR,"OraSure Technologies, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,69047266.0,57012328.0,0.043899998,0.141,yahoo,2026-12-21
+OSW,OneSpaWorld Holdings Limited,Consumer Cyclical,Leisure,Bahamas,EQUITY,100104908.0,97695383.0,0.059499998,0.07,yahoo,2026-12-21
+OTAI,Starlink AI Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,,1402825.0,,,yahoo,2026-12-21
+OTEX,Open Text Corporation,Technology,Software - Application,Canada,EQUITY,241539906.0,231647306.0,0.057600003,-0.04,yahoo,2026-12-21
+OTF,Blue Owl Technology Finance Corp.,Financial Services,Asset Management,United States,EQUITY,452612089.0,452612089.0,0.01,0.058,yahoo,2026-12-21
+OTGA,OTG Acquisition Corp. I,Financial Services,Shell Companies,United States,EQUITY,23775000.0,19603419.0,0.0,,yahoo,2026-12-21
 OTGAU,,Financial Services,Shell Companies,,,,,0.65,,fred_seed,2000-01-01
 OTGAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OTH,,n/a,n/a,,,24999012.0,24999012.0,,,fred_seed,2000-01-01
-OTIS,,Industrials,Specialty Industrial Machinery,,,380710513.0,380710513.0,0.0525,0.061,fred_seed,2000-01-01
-OTLK,,Healthcare,Biotechnology,,,243447554.0,243447554.0,0.1545,-0.994,fred_seed,2000-01-01
-OTLY,,Consumer Defensive,Packaged Foods,,,31912576.0,31912576.0,0.051599998,0.091,fred_seed,2000-01-01
+OTIS,Otis Worldwide Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,380710513.0,380002391.0,0.045700002,0.061,yahoo,2026-12-21
+OTLK,"Outlook Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,243447554.0,179347607.0,0.1425,,yahoo,2026-12-21
+OTLY,Oatly Group AB (publ),Consumer Defensive,Packaged Foods,Sweden,EQUITY,31912576.0,10628483.0,0.081099994,0.091,yahoo,2026-12-21
 OTRK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OTTR,,Industrials,Conglomerates,,,41985580.0,41985580.0,0.1513,-0.016,fred_seed,2000-01-01
-OUST,,Technology,Electronic Components,,,72997169.0,72997169.0,0.0919,0.501,fred_seed,2000-01-01
+OTTR,Otter Tail Corporation,Industrials,Conglomerates,United States,EQUITY,41985580.0,41111440.0,0.1416,-0.016,yahoo,2026-12-21
+OUST,"Ouster, Inc.",Technology,Electronic Components,United States,EQUITY,72997169.0,70788275.0,0.1004,0.501,yahoo,2026-12-21
 OUSTW,,n/a,n/a,,,,,,0.501,fred_seed,2000-01-01
 OUSTZ,,n/a,n/a,,,,,,1.066,fred_seed,2000-01-01
-OUT,,Real Estate,REIT - Specialty,,,176167276.0,176167276.0,0.0588,0.093,fred_seed,2000-01-01
-OVBC,,Financial Services,Banks - Regional,,,4711002.0,4711002.0,0.0081,0.059,fred_seed,2000-01-01
-OVID,,Healthcare,Biotechnology,,,188731914.0,188731914.0,0.1229,,fred_seed,2000-01-01
-OVLY,,Financial Services,Banks - Regional,,,8419917.0,8419917.0,0.0083,0.018,fred_seed,2000-01-01
-OVV,,Energy,Oil & Gas E&P,,,268708063.0,268708063.0,0.0436,0.266,fred_seed,2000-01-01
-OWL,,Financial Services,Asset Management,,,692779154.0,692779154.0,0.1526,0.108,fred_seed,2000-01-01
-OWLS,,Technology,Software - Infrastructure,,,88333411.0,88333411.0,2.31,0.008,fred_seed,2000-01-01
-OWLT,,Healthcare,Medical Devices,,,29889307.0,29889307.0,0.023599999,-0.049,fred_seed,2000-01-01
-OXBR,,Financial Services,Insurance - Reinsurance,,,8178577.0,8178577.0,0.0069,-0.595,fred_seed,2000-01-01
+OUT,OUTFRONT Media Inc.,Real Estate,REIT - Specialty,United States,EQUITY,176167276.0,174166016.0,0.0546,0.093,yahoo,2026-12-21
+OVBC,Ohio Valley Banc Corp.,Financial Services,Banks - Regional,United States,EQUITY,4711001.0,3422589.0,0.0078,0.059,yahoo,2026-12-21
+OVID,Ovid Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,188731914.0,167322166.0,0.1362,,yahoo,2026-12-21
+OVLY,Oak Valley Bancorp,Financial Services,Banks - Regional,United States,EQUITY,8419917.0,7112096.0,0.0087,0.018,yahoo,2026-12-21
+OVV,Ovintiv Inc.,Energy,Oil & Gas E&P,United States,EQUITY,268708063.0,267289284.0,0.041199997,0.266,yahoo,2026-12-21
+OWL,Blue Owl Capital Inc.,Financial Services,Asset Management,United States,EQUITY,692779154.0,657419706.0,0.1522,0.108,yahoo,2026-12-21
+OWLS,Obook Holdings Inc.,Technology,Software - Infrastructure,Taiwan,EQUITY,37825411.0,14399292.0,,0.008,yahoo,2026-12-21
+OWLT,"Owlet, Inc.",Healthcare,Medical Devices,United States,EQUITY,29889307.0,16376351.0,0.0224,-0.049,yahoo,2026-12-21
+OXBR,Oxbridge Re Holdings Limited,Financial Services,Insurance - Reinsurance,Cayman Islands,EQUITY,8178577.0,6936006.0,0.0069999998,-0.595,yahoo,2026-12-21
 OXBRW,,n/a,n/a,,,,,,-0.595,fred_seed,2000-01-01
-OXLC,,Financial Services,Asset Management,,,98030246.0,98030246.0,0.048499998,-0.329,fred_seed,2000-01-01
+OXLC,Oxford Lane Capital Corp.,Financial Services,Asset Management,United States,EQUITY,98030246.0,98030246.0,0.037100002,-0.329,yahoo,2026-12-21
 OXLCG,,n/a,n/a,,,,,,0.345,fred_seed,2000-01-01
 OXLCI,,n/a,n/a,,,,,,0.207,fred_seed,2000-01-01
 OXLCL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -5868,7 +5868,7 @@ OXLCN,,Financial Services,Asset Management,,,,,3.25,-0.329,fred_seed,2000-01-01
 OXLCO,,Financial Services,Asset Management,,,,,2.5,-0.329,fred_seed,2000-01-01
 OXLCP,,Financial Services,Asset Management,,,,,3.34,-0.102,fred_seed,2000-01-01
 OXLCZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-OXM,,Consumer Cyclical,Apparel Manufacturing,,,14978274.0,14978274.0,0.48529997,-0.022,fred_seed,2000-01-01
+OXM,"Oxford Industries, Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,14995659.0,14306459.0,0.53029996,-0.044,yahoo,2026-12-21
 OXSQ,,Financial Services,Asset Management,,,121267697.0,121267697.0,0.0475,-0.033,fred_seed,2000-01-01
 OXSQG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OXSQH,,n/a,n/a,,,,,,-0.168,fred_seed,2000-01-01
