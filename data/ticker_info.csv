@@ -6455,130 +6455,130 @@ RBC,RBC Bearings Incorporated,Industrials,Tools & Accessories,United States,EQUI
 RBCAA,"Republic Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,17491679.0,8850447.0,0.0774,0.021,yahoo,2026-12-22
 RBKB,"Rhinebeck Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,15635966.0,12207264.0,0.044,0.094,yahoo,2026-12-22
 RBLX,Roblox Corporation,Communication Services,Electronic Gaming & Multimedia,United States,EQUITY,671330395.0,645623540.0,0.026199998,0.156,yahoo,2026-12-22
-RBNE,,Energy,Oil & Gas Midstream,,,1091992.0,1091992.0,0.0174,0.108,fred_seed,2000-01-01
+RBNE,Robin Energy Ltd.,Energy,Oil & Gas Midstream,Cyprus,EQUITY,1091858.0,1091894.0,0.0347,0.108,yahoo,2026-12-22
 RBOT,,Healthcare,Medical Devices,,,7131355.0,7131355.0,0.048699997,,fred_seed,2000-01-01
-RBRK,,Technology,Software - Infrastructure,,,209173762.0,209173762.0,0.0749,0.318,fred_seed,2000-01-01
-RC,,Real Estate,REIT - Mortgage,,,159105053.0,159105053.0,0.1285,-0.33,fred_seed,2000-01-01
-RCAT,,Industrials,Aerospace & Defense,,,152956952.0,152956952.0,0.2897,0.22,fred_seed,2000-01-01
+RBRK,"Rubrik, Inc.",Technology,Software - Infrastructure,United States,EQUITY,169919315.0,165567308.0,0.0735,0.318,yahoo,2026-12-22
+RC,Ready Capital Corporation,Real Estate,REIT - Mortgage,United States,EQUITY,15778801.0,14044212.0,0.134,-0.33,yahoo,2026-12-22
+RCAT,"Red Cat Holdings, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,152956952.0,140258466.0,0.2496,0.22,yahoo,2026-12-22
 RCB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RCBC,,Financial Services,Banks - Regional,,,14175784.0,14175784.0,2.21,0.396,fred_seed,2000-01-01
+RCBC,River City Bank,Financial Services,Banks - Regional,United States,EQUITY,14175784.0,7263246.0,,0.396,yahoo,2026-12-22
 RCD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RCEL,,Healthcare,Medical Devices,,,31687752.0,31687752.0,0.0701,0.531,fred_seed,2000-01-01
-RCG,,Financial Services,Asset Management,,,7015786.0,7015786.0,0.0017,-0.471,fred_seed,2000-01-01
-RCI,,Communication Services,Telecom Services,,,540225278.0,540225278.0,13.64,0.018,fred_seed,2000-01-01
-RCKT,,Healthcare,Biotechnology,,,111660283.0,111660283.0,0.18030001,,fred_seed,2000-01-01
+RCEL,"AVITA Medical, Inc.",Healthcare,Medical Devices,United States,EQUITY,31687752.0,30956771.0,0.0598,0.531,yahoo,2026-12-22
+RCG,"RENN Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,7015786.0,7015786.0,0.0022,-0.471,yahoo,2026-12-22
+RCI,Rogers Communications Inc.,Communication Services,Telecom Services,Canada,EQUITY,429076558.0,385045567.0,,0.018,yahoo,2026-12-22
+RCKT,"Rocket Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,111660283.0,89573879.0,0.1929,,yahoo,2026-12-22
 RCKTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RCKY,,Consumer Cyclical,Footwear & Accessories,,,7530767.0,7530767.0,0.0201,0.133,fred_seed,2000-01-01
-RCL,,Consumer Cyclical,Travel Services,,,267470925.0,267470925.0,0.0629,0.088,fred_seed,2000-01-01
-RCMT,,Industrials,Conglomerates,,,7131213.0,7131213.0,0.051599998,0.044,fred_seed,2000-01-01
-RCON,,Energy,Oil & Gas Equipment & Services,,,20963223.0,20963223.0,0.2394,0.026,fred_seed,2000-01-01
-RCS,,Financial Services,Asset Management,,,47346000.0,47346000.0,2.9,-0.089,fred_seed,2000-01-01
-RCT,,Technology,Software - Application,,,1400000.0,1400000.0,0.033299997,0.336,fred_seed,2000-01-01
-RCUS,,Healthcare,Biotechnology,,,143990614.0,143990614.0,0.1387,-0.654,fred_seed,2000-01-01
-RDAC,,Financial Services,Shell Companies,,,3435357.0,3435357.0,0.0138,,fred_seed,2000-01-01
+RCKY,"Rocky Brands, Inc.",Consumer Cyclical,Footwear & Accessories,United States,EQUITY,7530767.0,7237444.0,0.0207,0.133,yahoo,2026-12-22
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,Travel Services,United States,EQUITY,267470925.0,242927793.0,0.0515,0.088,yahoo,2026-12-22
+RCMT,"RCM Technologies, Inc.",Industrials,Conglomerates,United States,EQUITY,7131213.0,3926446.0,0.0545,0.044,yahoo,2026-12-22
+RCON,"Recon Technology, Ltd.",Energy,Oil & Gas Equipment & Services,China,EQUITY,353137.0,927900.0,0.2403,0.026,yahoo,2026-12-22
+RCS,"PIMCO Strategic Income Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,47346000.0,47346000.0,,-0.089,yahoo,2026-12-22
+RCT,RedCloud Holdings plc,Technology,Software - Application,United Kingdom,EQUITY,3609148.0,231803.0,0.0201,0.336,yahoo,2026-12-22
+RCUS,"Arcus Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,143990614.0,113005274.0,0.1522,-0.654,yahoo,2026-12-22
+RDAC,Rising Dragon Acquisition Corp.,Financial Services,Shell Companies,China,EQUITY,3435357.0,894120.0,0.0044,,yahoo,2026-12-22
 RDACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RDACU,,Financial Services,Shell Companies,,,,,21.0,,fred_seed,2000-01-01
-RDAG,,Financial Services,Shell Companies,,,37500000.0,37500000.0,0.0,,fred_seed,2000-01-01
+RDAG,Republic Digital Acquisition Company,Financial Services,Shell Companies,United States,EQUITY,30000000.0,27610875.0,0.0,,yahoo,2026-12-22
 RDAGU,,Financial Services,Shell Companies,,,,,0.01,,fred_seed,2000-01-01
 RDAGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RDCM,,Communication Services,Telecom Services,,,17056892.0,17056892.0,0.041300002,-0.236,fred_seed,2000-01-01
-RDDT,,Communication Services,Internet Content & Information,,,193093731.0,193093731.0,0.1475,0.53,fred_seed,2000-01-01
+RDCM,RADCOM Ltd.,Communication Services,Telecom Services,Israel,EQUITY,17056892.0,8547557.0,0.045100003,-0.236,yahoo,2026-12-22
+RDDT,"Reddit, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,146942127.0,141445020.0,0.1547,0.53,yahoo,2026-12-22
 RDFN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RDGT,,Healthcare,Pharmaceutical Retailers,,,3629540.0,3629540.0,0.060900003,0.214,fred_seed,2000-01-01
-RDHL,,Healthcare,Drug Manufacturers - Specialty & Generic,,,8887684.0,8887684.0,0.0037,,fred_seed,2000-01-01
-RDI,,Communication Services,Entertainment,,,22890127.0,22890127.0,0.0033000002,0.251,fred_seed,2000-01-01
-RDIB,,Communication Services,Entertainment,,,22890127.0,22890127.0,0.0175,0.251,fred_seed,2000-01-01
-RDN,,Financial Services,Insurance - Specialty,,,126437454.0,126437454.0,0.082600005,1.057,fred_seed,2000-01-01
-RDNT,,Healthcare,Diagnostics & Research,,,78774892.0,78774892.0,0.12979999,0.221,fred_seed,2000-01-01
-RDNW,,Consumer Cyclical,Auto & Truck Dealerships,,,39036418.0,39036418.0,0.1153,-0.131,fred_seed,2000-01-01
+RDGT,"Ridgetech, Inc.",Healthcare,Pharmaceutical Retailers,China,EQUITY,3629540.0,3614695.0,0.0546,0.214,yahoo,2026-12-22
+RDHL,RedHill Biopharma Ltd.,Healthcare,Drug Manufacturers - Specialty & Generic,Israel,EQUITY,8887684.0,4201118.0,0.0091,,yahoo,2026-12-22
+RDI,"Reading International, Inc.",Communication Services,Entertainment,United States,EQUITY,21209537.0,15443053.0,0.0016,0.251,yahoo,2026-12-22
+RDIB,"Reading International, Inc.",Communication Services,Entertainment,United States,EQUITY,1680590.0,15443053.0,0.0174,0.251,yahoo,2026-12-22
+RDN,Radian Group Inc.,Financial Services,Insurance - Specialty,United States,EQUITY,126437454.0,124127442.0,0.0784,1.057,yahoo,2026-12-22
+RDNT,"RadNet, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,78774892.0,65988939.0,0.1269,0.221,yahoo,2026-12-22
+RDNW,"RideNow Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,38986418.0,13830213.0,0.1234,-0.131,yahoo,2026-12-22
 RDUS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RDVT,,Technology,Software - Application,,,16051137.0,16051137.0,0.0401,0.202,fred_seed,2000-01-01
-RDW,,Industrials,Aerospace & Defense,,,250219316.0,250219316.0,0.20809999,0.054,fred_seed,2000-01-01
-RDWR,,Technology,Software - Infrastructure,,,42082490.0,42082490.0,0.0194,0.12,fred_seed,2000-01-01
-RDY,,Healthcare,Drug Manufacturers - Specialty & Generic,,,833671170.0,833671170.0,0.0346,-0.015,fred_seed,2000-01-01
-RDZN,,Technology,Software - Application,,,86118576.0,86118576.0,0.0275,0.286,fred_seed,2000-01-01
+RDVT,"Red Violet, Inc.",Technology,Software - Application,United States,EQUITY,16051137.0,14025805.0,0.0374,0.202,yahoo,2026-12-22
+RDW,Redwire Corporation,Industrials,Aerospace & Defense,United States,EQUITY,250219316.0,246290959.0,0.21100001,0.054,yahoo,2026-12-22
+RDWR,Radware Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,42082490.0,32191680.0,0.019299999,0.12,yahoo,2026-12-22
+RDY,Dr. Reddy's Laboratories Limited,Healthcare,Drug Manufacturers - Specialty & Generic,India,EQUITY,833692280.0,3593187867.0,0.0374,-0.015,yahoo,2026-12-22
+RDZN,"Roadzen, Inc.",Technology,Software - Application,United States,EQUITY,86118576.0,27877444.0,0.0373,0.286,yahoo,2026-12-22
 RDZNW,,n/a,n/a,,,,,,0.286,fred_seed,2000-01-01
-REA,,Basic Materials,Other Industrial Metals & Mining,,,20961020.0,20961020.0,0.0277,,fred_seed,2000-01-01
-REAL,,Consumer Cyclical,Luxury Goods,,,124713031.0,124713031.0,0.18010001,0.187,fred_seed,2000-01-01
-REAX,,Real Estate,Real Estate Services,,,37935794.0,37935794.0,1.91,0.28,fred_seed,2000-01-01
-REBN,,Consumer Cyclical,Restaurants,,,8620122.0,8620122.0,0.0145000005,2.446,fred_seed,2000-01-01
-RECT,,Consumer Cyclical,Specialty Retail,,,16482750.0,16482750.0,0.0014,0.235,fred_seed,2000-01-01
+REA,"Rare Earths Americas, Inc.",Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,20961020.0,9693004.0,0.0214,,yahoo,2026-12-22
+REAL,"The RealReal, Inc.",Consumer Cyclical,Luxury Goods,United States,EQUITY,124713031.0,104156582.0,0.1891,0.187,yahoo,2026-12-22
+REAX,Real REMAX Group Inc.,Real Estate,Real Estate Services,United States,EQUITY,37935794.0,28640386.0,,0.28,yahoo,2026-12-22
+REBN,"Reborn Coffee, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,8620122.0,6084082.0,0.0153,1.713,yahoo,2026-12-22
+RECT,Rectitude Holdings Ltd,Consumer Cyclical,Specialty Retail,Singapore,EQUITY,16482750.0,2347985.0,0.0011999999,0.235,yahoo,2026-12-22
 REE,,n/a,n/a,,,29124486.0,29124486.0,,,fred_seed,2000-01-01
-REED,,Consumer Defensive,Beverages - Non-Alcoholic,,,29278688.0,29278688.0,0.0087,-0.074,fred_seed,2000-01-01
-REF,,Consumer Cyclical,Apparel Retail,,,59079320.0,59079320.0,7.61,0.191,fred_seed,2000-01-01
-REFI,,Real Estate,REIT - Mortgage,,,25621819.0,25621819.0,0.089499995,-0.261,fred_seed,2000-01-01
+REED,"Reed's, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,29278688.0,22953613.0,0.008,-0.074,yahoo,2026-12-22
+REF,Reformation Inc.,Consumer Cyclical,Apparel Retail,United States,EQUITY,59079320.0,23132508.0,,0.191,yahoo,2026-12-22
+REFI,"Chicago Atlantic Real Estate Finance, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,25621819.0,22672491.0,0.0655,-0.261,yahoo,2026-12-22
 REFR,,Technology,Electronic Components,,,34867786.0,34867786.0,0.009,-0.786,fred_seed,2000-01-01
-REG,,Real Estate,REIT - Retail,,,183125078.0,183125078.0,0.0535,0.075,fred_seed,2000-01-01
+REG,Regency Centers Corporation,Real Estate,REIT - Retail,United States,EQUITY,183125078.0,164381394.0,0.053600002,0.075,yahoo,2026-12-22
 REGCO,,Real Estate,REIT - Retail,,,,,0.16,0.075,fred_seed,2000-01-01
 REGCP,,Real Estate,REIT - Retail,,,,,2.85,0.075,fred_seed,2000-01-01
-REGN,,Healthcare,Biotechnology,,,103447859.0,103447859.0,0.025,0.363,fred_seed,2000-01-01
-REI,,Energy,Oil & Gas E&P,,,260539607.0,260539607.0,0.0326,0.305,fred_seed,2000-01-01
-REKR,,Technology,Software - Application,,,137715291.0,137715291.0,0.0945,-0.232,fred_seed,2000-01-01
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,101630713.0,96278753.0,0.028099999,0.363,yahoo,2026-12-22
+REI,"Ring Energy, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,260539607.0,236840924.0,0.0324,0.305,yahoo,2026-12-22
+REKR,"Rekor Systems, Inc.",Technology,Software - Application,United States,EQUITY,137715291.0,133126618.0,0.105399996,-0.232,yahoo,2026-12-22
 RELI,,n/a,n/a,,,9865600.0,9865600.0,,,fred_seed,2000-01-01
 RELIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RELL,,Technology,Electronic Components,,,14876743.0,14876743.0,0.0725,0.189,fred_seed,2000-01-01
-RELX,,Industrials,Specialty Business Services,,,1732874425.0,1732874425.0,0.002,0.027,fred_seed,2000-01-01
-RELY,,Technology,Software - Infrastructure,,,214012570.0,214012570.0,0.0994,0.215,fred_seed,2000-01-01
+RELL,"Richardson Electronics, Ltd.",Technology,Electronic Components,United States,EQUITY,12841072.0,12387566.0,0.0728,0.189,yahoo,2026-12-22
+RELX,RELX PLC,Industrials,Specialty Business Services,United Kingdom,EQUITY,1732359678.0,6941386608.0,0.0025,0.027,yahoo,2026-12-22
+RELY,"Remitly Global, Inc.",Technology,Software - Infrastructure,United States,EQUITY,214012570.0,203219916.0,0.0963,0.215,yahoo,2026-12-22
 RENB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RENE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RENEU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RENEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RENT,,Consumer Cyclical,Apparel Retail,,,33929820.0,33929820.0,0.2941,0.208,fred_seed,2000-01-01
-RENX,,Real Estate,Real Estate - Development,,,3501979.0,3501979.0,0.0128999995,0.276,fred_seed,2000-01-01
-REPL,,Healthcare,Biotechnology,,,94800404.0,94800404.0,0.3474,,fred_seed,2000-01-01
-REPX,,Energy,Oil & Gas E&P,,,22121494.0,22121494.0,0.0581,0.883,fred_seed,2000-01-01
-RERE,,Consumer Cyclical,Internet Retail,,,221490868.0,221490868.0,0.0111,0.253,fred_seed,2000-01-01
-RES,,Energy,Oil & Gas Equipment & Services,,,221573553.0,221573553.0,0.38979998,0.046,fred_seed,2000-01-01
-RETO,,Basic Materials,Building Materials,,,296239.0,296239.0,0.3508,-0.082,fred_seed,2000-01-01
-REVB,,Healthcare,Biotechnology,,,683442.0,683442.0,0.0315,,fred_seed,2000-01-01
+RENT,"Rent the Runway, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,38035960.0,4533126.0,0.16690001,0.074,yahoo,2026-12-22
+RENX,RenX Enterprises Corp.,Real Estate,Real Estate - Development,United States,EQUITY,3501979.0,3210649.0,0.0134000005,0.276,yahoo,2026-12-22
+REPL,"Replimune Group, Inc.",Healthcare,Biotechnology,United States,EQUITY,94800404.0,65723224.0,0.32840002,,yahoo,2026-12-22
+REPX,"Riley Exploration Permian, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,22121494.0,16531171.0,0.056999996,0.883,yahoo,2026-12-22
+RERE,ATRenew Inc.,Consumer Cyclical,Internet Retail,China,EQUITY,132812930.0,131391551.0,0.012200001,0.253,yahoo,2026-12-22
+RES,"RPC, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,221573553.0,85658405.0,0.4097,0.046,yahoo,2026-12-22
+RETO,"ReTo Eco-Solutions, Inc.",Basic Materials,Building Materials,China,EQUITY,29112.0,224026.0,1.0155001,-0.082,yahoo,2026-12-22
+REVB,"Revelation Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,683442.0,579668.0,0.024400001,,yahoo,2026-12-22
 REVBW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 REVG,,n/a,n/a,,,48806145.0,48806145.0,,,fred_seed,2000-01-01
-REX,,Basic Materials,Chemicals,,,33175640.0,33175640.0,0.031400003,0.071,fred_seed,2000-01-01
-REXR,,Real Estate,REIT - Industrial,,,212136272.0,212136272.0,0.0738,-0.056,fred_seed,2000-01-01
-REYN,,Consumer Cyclical,Packaging & Containers,,,210879018.0,210879018.0,0.16549999,0.014,fred_seed,2000-01-01
-REZI,,Industrials,Industrial Distribution,,,152167728.0,152167728.0,0.0716,0.034,fred_seed,2000-01-01
-RF,,Financial Services,Banks - Regional,,,848847340.0,848847340.0,0.100200005,0.052,fred_seed,2000-01-01
+REX,REX American Resources Corporation,Basic Materials,Chemicals,United States,EQUITY,33175640.0,31044437.0,0.0354,0.071,yahoo,2026-12-22
+REXR,"Rexford Industrial Realty, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,212136272.0,210471002.0,0.0685,-0.056,yahoo,2026-12-22
+REYN,Reynolds Consumer Products Inc.,Consumer Cyclical,Packaging & Containers,United States,EQUITY,210879018.0,54493247.0,0.1273,0.014,yahoo,2026-12-22
+REZI,"Resideo Technologies, Inc.",Industrials,Industrial Distribution,United States,EQUITY,152167728.0,133548485.0,0.0736,0.034,yahoo,2026-12-22
+RF,Regions Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,848847340.0,845222762.0,0.1016,0.052,yahoo,2026-12-22
 RFAC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RFACU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RFACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RFAI,,Financial Services,Shell Companies,,,7510608.0,7510608.0,0.0022,,fred_seed,2000-01-01
+RFAI,RF Acquisition Corp II,Financial Services,Shell Companies,Singapore,EQUITY,7510608.0,3998122.0,0.0011999999,,yahoo,2026-12-22
 RFAIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RFAIU,,Financial Services,Shell Companies,,,,,0.08,,fred_seed,2000-01-01
-RFAM,,Financial Services,Shell Companies,,,13933333.0,13933333.0,0.0001,,fred_seed,2000-01-01
+RFAM,RF Acquisition Corp III,Financial Services,Shell Companies,Singapore,EQUITY,13933333.0,10349958.0,0.0001,,yahoo,2026-12-22
 RFAMR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RFAMU,,Financial Services,Shell Companies,,,,,13.1,,fred_seed,2000-01-01
-RFI,,Financial Services,Asset Management,,,26761638.0,26761638.0,0.00029999999,-0.489,fred_seed,2000-01-01
-RFIL,,Industrials,Electrical Equipment & Parts,,,10847761.0,10847761.0,0.073,0.211,fred_seed,2000-01-01
-RFL,,Real Estate,Real Estate Services,,,52176516.0,52176516.0,0.0068,-0.303,fred_seed,2000-01-01
-RFM,,Financial Services,Asset Management,,,6114699.0,6114699.0,0.22,,fred_seed,2000-01-01
-RFMZ,,Financial Services,Asset Management,,,24351757.0,24351757.0,0.22,,fred_seed,2000-01-01
-RGA,,Financial Services,Insurance - Reinsurance,,,65043000.0,65043000.0,0.0179,0.217,fred_seed,2000-01-01
-RGC,,Healthcare,Drug Manufacturers - Specialty & Generic,,,495884376.0,495884376.0,0.0055,,fred_seed,2000-01-01
-RGCO,,Utilities,Utilities - Regulated Gas,,,10444701.0,10444701.0,0.011,0.045,fred_seed,2000-01-01
-RGEN,,Healthcare,Medical Instruments & Supplies,,,63923738.0,63923738.0,0.1216,0.109,fred_seed,2000-01-01
+RFI,"Cohen & Steers Total Return Realty Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,26761638.0,26761638.0,0.0008,-0.489,yahoo,2026-12-22
+RFIL,"RF Industries, Ltd.",Industrials,Electrical Equipment & Parts,United States,EQUITY,10847761.0,8546625.0,0.0777,0.211,yahoo,2026-12-22
+RFL,"Rafael Holdings, Inc.",Real Estate,Real Estate Services,United States,EQUITY,51389353.0,31940898.0,0.0081,-0.158,yahoo,2026-12-22
+RFM,"RiverNorth Flexible Municipal Income Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,6114699.0,6114699.0,,,yahoo,2026-12-22
+RFMZ,"RiverNorth Flexible Municipal Income Fund II, Inc.",Financial Services,Asset Management,United States,EQUITY,24351756.0,24351757.0,,,yahoo,2026-12-22
+RGA,"Reinsurance Group of America, Incorporated",Financial Services,Insurance - Reinsurance,United States,EQUITY,65043000.0,64725961.0,0.022,0.217,yahoo,2026-12-22
+RGC,Regencell Bioscience Holdings Limited,Healthcare,Drug Manufacturers - Specialty & Generic,Hong Kong,EQUITY,495884376.0,55558885.0,0.0061000003,,yahoo,2026-12-22
+RGCO,"RGC Resources, Inc.",Utilities,Utilities - Regulated Gas,United States,EQUITY,10444701.0,8504389.0,0.0101,0.045,yahoo,2026-12-22
+RGEN,Repligen Corporation,Healthcare,Medical Instruments & Supplies,United States,EQUITY,63923738.0,60962151.0,0.1237,0.109,yahoo,2026-12-22
 RGF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RGLD,,Basic Materials,Gold,,,84544408.0,84544408.0,0.031,0.848,fred_seed,2000-01-01
+RGLD,"Royal Gold, Inc.",Basic Materials,Gold,United States,EQUITY,84544408.0,84240894.0,0.030299999,0.848,yahoo,2026-12-22
 RGLS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RGNT,,Healthcare,Medical Instruments & Supplies,,,7023921.0,7023921.0,0.0062,,fred_seed,2000-01-01
-RGNX,,Healthcare,Biotechnology,,,66122600.0,66122600.0,0.15609999,-0.692,fred_seed,2000-01-01
-RGP,,Industrials,Consulting Services,,,34701302.0,34701302.0,0.0253,-0.184,fred_seed,2000-01-01
-RGR,,Industrials,Aerospace & Defense,,,15978256.0,15978256.0,0.0669,0.165,fred_seed,2000-01-01
-RGS,,Consumer Cyclical,Personal Services,,,2518901.0,2518901.0,0.0202,-0.078,fred_seed,2000-01-01
-RGT,,Financial Services,Asset Management,,,6562853.0,6562853.0,0.0017,,fred_seed,2000-01-01
-RGTI,,Technology,Computer Hardware,,,342783018.0,342783018.0,0.2022,-0.275,fred_seed,2000-01-01
+RGNT,Regentis Biomaterials Ltd.,Healthcare,Medical Instruments & Supplies,Israel,EQUITY,7023921.0,4264574.0,0.0028,,yahoo,2026-12-22
+RGNX,REGENXBIO Inc.,Healthcare,Biotechnology,United States,EQUITY,66122600.0,56632684.0,0.1603,-0.692,yahoo,2026-12-22
+RGP,"Resources Connection, Inc.",Industrials,Consulting Services,United States,EQUITY,34701302.0,30185275.0,0.0257,-0.184,yahoo,2026-12-22
+RGR,"Sturm, Ruger & Company, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,15978256.0,11436117.0,0.0561,0.165,yahoo,2026-12-22
+RGS,Regis Corporation,Consumer Cyclical,Personal Services,United States,EQUITY,2518901.0,2271469.0,0.0224,-0.078,yahoo,2026-12-22
+RGT,"Royce Global Trust, Inc.",Financial Services,Asset Management,United States,EQUITY,6562853.0,6562853.0,0.0013,,yahoo,2026-12-22
+RGTI,"Rigetti Computing, Inc.",Technology,Computer Hardware,United States,EQUITY,342783018.0,336972846.0,0.20709999,-0.275,yahoo,2026-12-22
 RGTIW,,n/a,n/a,,,,,,-0.275,fred_seed,2000-01-01
-RH,,Consumer Cyclical,Specialty Retail,,,18933159.0,18933159.0,0.47529998,0.026,fred_seed,2000-01-01
+RH,RH,Consumer Cyclical,Specialty Retail,United States,EQUITY,18933791.0,15943577.0,0.512,0.029,yahoo,2026-12-22
 RHE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RHI,,Industrials,Staffing & Employment Services,,,102350326.0,102350326.0,0.2024,0.004,fred_seed,2000-01-01
-RHLD,,Industrials,Specialty Business Services,,,7819595.0,7819595.0,0.0696,3.215,fred_seed,2000-01-01
-RHP,,Real Estate,REIT - Hotel & Motel,,,68989808.0,68989808.0,0.056999996,0.107,fred_seed,2000-01-01
-RIBB,,Financial Services,Shell Companies,,,6283133.0,6283133.0,0.0001,,fred_seed,2000-01-01
+RHI,Robert Half Inc.,Industrials,Staffing & Employment Services,United States,EQUITY,102350326.0,90889088.0,0.1925,0.004,yahoo,2026-12-22
+RHLD,"Resolute Holdings Management, Inc.",Industrials,Specialty Business Services,United States,EQUITY,7819595.0,2735060.0,0.060500003,3.215,yahoo,2026-12-22
+RHP,"Ryman Hospitality Properties, Inc.",Real Estate,REIT - Hotel & Motel,United States,EQUITY,68989808.0,66989150.0,0.0636,0.107,yahoo,2026-12-22
+RIBB,Ribbon Acquisition Corp.,Financial Services,Shell Companies,Japan,EQUITY,5033133.0,2313127.0,0.0004,,yahoo,2026-12-22
 RIBBR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RIBBU,,Financial Services,Shell Companies,,,,,0.03,,fred_seed,2000-01-01
-RICK,,Consumer Cyclical,Restaurants,,,7644500.0,7644500.0,0.0912,0.039,fred_seed,2000-01-01
-RIG,,Energy,Oil & Gas Drilling,,,2174921983.0,2174921983.0,0.3068,-0.089,fred_seed,2000-01-01
-RIGL,,Healthcare,Biotechnology,,,18829972.0,18829972.0,0.1528,0.165,fred_seed,2000-01-01
-RILY,,Financial Services,Financial Conglomerates,,,40199755.0,40199755.0,0.2142,-0.945,fred_seed,2000-01-01
+RICK,"RCI Hospitality Holdings, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,7644500.0,6657366.0,0.088999994,0.007,yahoo,2026-12-22
+RIG,Transocean Ltd.,Energy,Oil & Gas Drilling,Switzerland,EQUITY,2188240733.0,975944090.0,0.32189998,-0.089,yahoo,2026-12-22
+RIGL,"Rigel Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,18829972.0,15121597.0,0.1478,0.165,yahoo,2026-12-22
+RILY,"BRC Group Holdings, Inc.",Financial Services,Financial Conglomerates,United States,EQUITY,40199755.0,28573182.0,0.19950001,-0.945,yahoo,2026-12-22
 RILYG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RILYK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RILYL,,Financial Services,Financial Conglomerates,,,,,0.34,-0.945,fred_seed,2000-01-01
@@ -6586,158 +6586,158 @@ RILYN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RILYP,,Financial Services,Financial Conglomerates,,,,,0.02,-0.945,fred_seed,2000-01-01
 RILYT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RILYZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RIME,,Technology,Consumer Electronics,,,4084898.0,4084898.0,0.0647,0.198,fred_seed,2000-01-01
-RIO,,Basic Materials,Other Industrial Metals & Mining,,,1626497685.0,1626497685.0,0.0057,0.155,fred_seed,2000-01-01
-RIOT,,Financial Services,Capital Markets,,,375183965.0,375183965.0,0.14479999,0.007,fred_seed,2000-01-01
-RITM,,Real Estate,REIT - Mortgage,,,558407031.0,558407031.0,0.066199996,0.576,fred_seed,2000-01-01
-RITR,,n/a,n/a,,,62443750.0,62443750.0,,,fred_seed,2000-01-01
-RIV,,Financial Services,Asset Management,,,30728059.0,30728059.0,0.002,,fred_seed,2000-01-01
-RIVN,,Consumer Cyclical,Auto Manufacturers,,,1459608638.0,1459608638.0,0.1552,0.383,fred_seed,2000-01-01
-RJET,,Industrials,Airlines,,,46750317.0,46750317.0,0.0468,0.343,fred_seed,2000-01-01
-RJF,,Financial Services,Asset Management,,,191128182.0,191128182.0,0.0326,0.153,fred_seed,2000-01-01
-RKDA,,Consumer Defensive,Packaged Foods,,,6065211.0,6065211.0,0.0394,0.243,fred_seed,2000-01-01
-RKLB,,Industrials,Aerospace & Defense,,,672972165.0,672972165.0,0.0723,0.727,fred_seed,2000-01-01
-RKT,,Financial Services,Mortgage Finance,,,2837896565.0,2837896565.0,0.0892,0.937,fred_seed,2000-01-01
-RKTO,,Technology,Software - Infrastructure,,,24897581.0,24897581.0,0.0234,,fred_seed,2000-01-01
-RL,,Consumer Cyclical,Apparel Manufacturing,,,59101709.0,59101709.0,0.0688,0.091,fred_seed,2000-01-01
-RLAY,,Healthcare,Biotechnology,,,220959470.0,220959470.0,0.2349,,fred_seed,2000-01-01
-RLGT,,Industrials,Integrated Freight & Logistics,,,46979624.0,46979624.0,0.0145000005,0.234,fred_seed,2000-01-01
-RLI,,Financial Services,Insurance - Property & Casualty,,,91732032.0,91732032.0,0.0908,-0.063,fred_seed,2000-01-01
-RLJ,,Real Estate,REIT - Hotel & Motel,,,152336663.0,152336663.0,0.077,0.074,fred_seed,2000-01-01
-RLMD,,Healthcare,Biotechnology,,,106694846.0,106694846.0,0.1424,,fred_seed,2000-01-01
-RLTY,,Financial Services,Asset Management,,,16722406.0,16722406.0,0.41,,fred_seed,2000-01-01
+RIME,"Algorhythm Holdings, Inc.",Technology,Consumer Electronics,United States,EQUITY,4107912.0,3244312.0,0.1258,0.198,yahoo,2026-12-22
+RIO,Rio Tinto Group,Basic Materials,Other Industrial Metals & Mining,United Kingdom,EQUITY,1254747447.0,1433516634.0,0.0094,0.155,yahoo,2026-12-22
+RIOT,"Riot Platforms, Inc.",Financial Services,Capital Markets,United States,EQUITY,375183965.0,349191220.0,0.1508,0.007,yahoo,2026-12-22
+RITM,Rithm Capital Corp.,Real Estate,REIT - Mortgage,United States,EQUITY,558407031.0,555950040.0,0.059499998,0.576,yahoo,2026-12-22
+RITR,Reitar Logtech Holdings Limited,Industrials,Engineering & Construction,Hong Kong,EQUITY,643459.0,69175.0,0.18450001,-0.095,yahoo,2026-12-22
+RIV,"RiverNorth Opportunities Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,30728059.0,30728059.0,0.00059999997,,yahoo,2026-12-22
+RIVN,"Rivian Automotive, Inc.",Consumer Cyclical,Auto Manufacturers,United States,EQUITY,1479891898.0,953022268.0,0.1503,0.383,yahoo,2026-12-22
+RJET,Republic Airways Holdings Inc.,Industrials,Airlines,United States,EQUITY,46750317.0,5225750.0,0.0444,0.343,yahoo,2026-12-22
+RJF,"Raymond James Financial, Inc.",Financial Services,Asset Management,United States,EQUITY,191128182.0,170587636.0,0.037100002,0.153,yahoo,2026-12-22
+RKDA,"Arcadia Biosciences, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,6065211.0,5585271.0,0.0097,0.243,yahoo,2026-12-22
+RKLB,Rocket Lab Corporation,Industrials,Aerospace & Defense,United States,EQUITY,632020915.0,590547703.0,0.0776,0.727,yahoo,2026-12-22
+RKT,"Rocket Companies, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,1913456820.0,742280226.0,0.088199995,0.937,yahoo,2026-12-22
+RKTO,Rocket One Inc.,Technology,Software - Infrastructure,United States,EQUITY,24897581.0,24344108.0,0.012999999,,yahoo,2026-12-22
+RL,Ralph Lauren Corporation,Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,37220433.0,36791996.0,0.078,0.091,yahoo,2026-12-22
+RLAY,"Relay Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,220959470.0,155020745.0,0.2468,,yahoo,2026-12-22
+RLGT,"Radiant Logistics, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,46979624.0,35764648.0,0.0152,0.234,yahoo,2026-12-22
+RLI,RLI Corp.,Financial Services,Insurance - Property & Casualty,United States,EQUITY,91732032.0,81615824.0,0.0884,-0.063,yahoo,2026-12-22
+RLJ,RLJ Lodging Trust,Real Estate,REIT - Hotel & Motel,United States,EQUITY,152336663.0,121614445.0,0.0708,0.074,yahoo,2026-12-22
+RLMD,"Relmada Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,106694846.0,88892811.0,0.144,,yahoo,2026-12-22
+RLTY,Cohen & Steers Real Estate Opportunities & Income Fund,Financial Services,Asset Management,United States,EQUITY,16722406.0,16722406.0,,,yahoo,2026-12-22
 RLX,,Consumer Defensive,Tobacco,,,1222254564.0,1222254564.0,0.0208,0.778,fred_seed,2000-01-01
 RLYB,,Healthcare,Biotechnology,,,3000000.0,3000000.0,0.0087,,fred_seed,2000-01-01
-RM,,Financial Services,Credit Services,,,8947424.0,8947424.0,0.0514,0.04,fred_seed,2000-01-01
+RM,Regional Management Corp.,Financial Services,Credit Services,United States,EQUITY,8947424.0,6363408.0,0.0573,0.04,yahoo,2026-12-22
 RMAX,,Real Estate,Real Estate Services,,,21317742.0,21317742.0,0.0829,-0.058,fred_seed,2000-01-01
-RMBI,,Financial Services,Banks - Regional,,,16034214.0,16034214.0,0.0297,0.593,fred_seed,2000-01-01
+RMBI,"Richmond Mutual Bancorporation, Inc.",Financial Services,Banks - Regional,United States,EQUITY,16037643.0,12736178.0,0.031400003,0.593,yahoo,2026-12-22
 RMBL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RMBS,,Technology,Semiconductors,,,107095985.0,107095985.0,0.048800003,0.223,fred_seed,2000-01-01
-RMCF,,Consumer Defensive,Confectioners,,,9601236.0,9601236.0,0.039300002,-0.025,fred_seed,2000-01-01
-RMCO,,Financial Services,Asset Management,,,15187167.0,15187167.0,0.00090000004,0.658,fred_seed,2000-01-01
+RMBS,Rambus Inc.,Technology,Semiconductors,United States,EQUITY,107095985.0,106250998.0,0.0544,0.223,yahoo,2026-12-22
+RMCF,"Rocky Mountain Chocolate Factory, Inc.",Consumer Defensive,Confectioners,United States,EQUITY,9601236.0,5897751.0,0.033299997,-0.025,yahoo,2026-12-22
+RMCO,Royalty Management Holding Corp,Financial Services,Asset Management,United States,EQUITY,15187167.0,7455988.0,0.0008,0.658,yahoo,2026-12-22
 RMCOW,,n/a,n/a,,,,,,0.658,fred_seed,2000-01-01
-RMD,,Healthcare,Medical Instruments & Supplies,,,140657071.0,140657071.0,0.090299994,0.059,fred_seed,2000-01-01
-RMI,,Financial Services,Asset Management,,,6374974.0,6374974.0,0.17,,fred_seed,2000-01-01
-RMIX,,Basic Materials,Building Materials,,,75379654.0,75379654.0,3.14,1.633,fred_seed,2000-01-01
-RML,,Basic Materials,Other Industrial Metals & Mining,,,2593514340.0,2593514340.0,3.35,,fred_seed,2000-01-01
-RMM,,Financial Services,Asset Management,,,19739628.0,19739628.0,0.29,,fred_seed,2000-01-01
-RMMZ,,Financial Services,Asset Management,,,8455000.0,8455000.0,0.001,,fred_seed,2000-01-01
-RMNI,,Technology,Software - Application,,,92696000.0,92696000.0,0.0538,0.083,fred_seed,2000-01-01
-RMR,,Real Estate,Real Estate Services,,,17204925.0,17204925.0,0.105,-0.042,fred_seed,2000-01-01
-RMSG,,Technology,Software - Application,,,16168670.0,16168670.0,0.2207,,fred_seed,2000-01-01
+RMD,ResMed Inc.,Healthcare,Medical Instruments & Supplies,United States,EQUITY,140657071.0,139776558.0,0.096599996,0.059,yahoo,2026-12-22
+RMI,"RiverNorth Opportunistic Municipal Income Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,6374974.0,6374974.0,,,yahoo,2026-12-22
+RMIX,"Suncrete, Inc.",Basic Materials,Building Materials,United States,EQUITY,52155365.0,42765893.0,,1.633,yahoo,2026-12-22
+RML,Resolution Minerals Ltd,Basic Materials,Other Industrial Metals & Mining,Australia,EQUITY,2606553403.0,9985774.0,,,yahoo,2026-12-22
+RMM,Rivernorth Managed Duration Municipal Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,19739628.0,19739628.0,,,yahoo,2026-12-22
+RMMZ,"RiverNorth Managed Duration Municipal Income Fund II, Inc.",Financial Services,Asset Management,United States,EQUITY,8455000.0,8455000.0,0.0002,,yahoo,2026-12-22
+RMNI,"Rimini Street, Inc.",Technology,Software - Application,United States,EQUITY,92696000.0,43159258.0,0.048,0.083,yahoo,2026-12-22
+RMR,The RMR Group Inc.,Real Estate,Real Estate Services,United States,EQUITY,16204925.0,13296310.0,0.10560001,-0.042,yahoo,2026-12-22
+RMSG,Real Messenger Corporation,Technology,Software - Application,United States,EQUITY,9830990.0,16168670.0,0.6865,,yahoo,2026-12-22
 RMSGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RMT,,Financial Services,Asset Management,,,54191506.0,54191506.0,0.0011,0.089,fred_seed,2000-01-01
-RMTI,,Healthcare,Drug Manufacturers - Specialty & Generic,,,3971968.0,3971968.0,0.0078,0.201,fred_seed,2000-01-01
-RMTX,,Healthcare,Biotechnology,,,3092543.0,3092543.0,,,fred_seed,2000-01-01
-RNA,,Healthcare,Biotechnology,,,21571507.0,21571507.0,17.02,0.242,fred_seed,2000-01-01
-RNAC,,Healthcare,Biotechnology,,,31625079.0,31625079.0,0.1464,,fred_seed,2000-01-01
+RMT,"Royce Micro-Cap Trust, Inc.",Financial Services,Asset Management,United States,EQUITY,54191506.0,54191506.0,0.0008,0.089,yahoo,2026-12-22
+RMTI,"Rockwell Medical, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,3971968.0,3530484.0,0.0232,0.201,yahoo,2026-12-22
+RMTX,"Remix Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,3094248.0,3092543.0,,41.408,yahoo,2026-12-22
+RNA,"Atrium Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,21571507.0,19474325.0,,0.242,yahoo,2026-12-22
+RNAC,"Cartesian Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,31625079.0,11585956.0,0.12020001,,yahoo,2026-12-22
 RNAM,,n/a,n/a,,,154478871.0,154478871.0,,,fred_seed,2000-01-01
-RNAQ,,Financial Services,Shell Companies,,,10981250.0,10981250.0,4.44,,fred_seed,2000-01-01
+RNAQ,Rainier Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,8825000.0,774788.0,0.00029999999,,yahoo,2026-12-22
 RNAQU,,Financial Services,Shell Companies,,,,,3.97,,fred_seed,2000-01-01
 RNAQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RNAZ,,Healthcare,Biotechnology,,,17303883.0,17303883.0,0.0034,,fred_seed,2000-01-01
-RNG,,Technology,Software - Application,,,84316901.0,84316901.0,0.1192,0.059,fred_seed,2000-01-01
-RNGR,,Energy,Oil & Gas Equipment & Services,,,23703577.0,23703577.0,0.0294,0.263,fred_seed,2000-01-01
-RNGT,,Financial Services,Shell Companies,,,31326668.0,31326668.0,0.01,,fred_seed,2000-01-01
+RNAZ,"TransCode Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,17303883.0,2527578.0,0.004,,yahoo,2026-12-22
+RNG,"RingCentral, Inc.",Technology,Software - Application,United States,EQUITY,74562363.0,73685744.0,0.1228,0.059,yahoo,2026-12-22
+RNGR,"Ranger Energy Services, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,23703577.0,19797702.0,0.028399998,0.263,yahoo,2026-12-22
+RNGT,Range Capital Acquisition Corp II,Financial Services,Shell Companies,United States,EQUITY,23660000.0,21930233.0,0.0,,yahoo,2026-12-22
 RNGTU,,Financial Services,Shell Companies,,,,,287.71,,fred_seed,2000-01-01
 RNGTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RNP,,Financial Services,Asset Management,,,48000079.0,48000079.0,0.0004,-0.009,fred_seed,2000-01-01
-RNR,,Financial Services,Insurance - Reinsurance,,,40409229.0,40409229.0,0.046,-0.471,fred_seed,2000-01-01
-RNST,,Financial Services,Banks - Regional,,,90169278.0,90169278.0,0.0624,0.002,fred_seed,2000-01-01
-RNTX,,Healthcare,Biotechnology,,,86267032.0,86267032.0,0.0091,,fred_seed,2000-01-01
-RNTZ,,Technology,Computer Hardware,,,60336487.0,60336487.0,0.00029999999,-0.01,fred_seed,2000-01-01
-RNW,,Utilities,Utilities - Renewable,,,364561156.0,364561156.0,0.0421,0.282,fred_seed,2000-01-01
+RNR,RenaissanceRe Holdings Ltd.,Financial Services,Insurance - Reinsurance,Bermuda,EQUITY,40409229.0,39358993.0,0.0507,-0.471,yahoo,2026-12-22
+RNST,Renasant Corporation,Financial Services,Banks - Regional,United States,EQUITY,89824509.0,88274821.0,0.0683,0.002,yahoo,2026-12-22
+RNTX,Rein Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,86267032.0,65041029.0,0.0047,,yahoo,2026-12-22
+RNTZ,Rantizo,Technology,Computer Hardware,Singapore,EQUITY,60336487.0,1063180.0,0.0002,-0.01,yahoo,2026-12-22
+RNW,ReNew Energy Global Plc,Utilities,Utilities - Renewable,United Kingdom,EQUITY,246197388.0,66554831.0,0.0379,0.282,yahoo,2026-12-22
 RNWWW,,n/a,n/a,,,,,,0.143,fred_seed,2000-01-01
-RNXT,,Healthcare,Biotechnology,,,48250592.0,48250592.0,0.0228,3.008,fred_seed,2000-01-01
-ROAD,,Industrials,Engineering & Construction,,,57443715.0,57443715.0,0.0678,0.218,fred_seed,2000-01-01
-ROC,,n/a,n/a,,,19592457.0,19592457.0,,,fred_seed,2000-01-01
-ROCK,,Industrials,Building Products & Equipment,,,29706414.0,29706414.0,0.1076,0.542,fred_seed,2000-01-01
-ROG,,Technology,Electronic Components,,,17795440.0,17795440.0,0.0352,0.093,fred_seed,2000-01-01
+RNXT,"RenovoRx, Inc.",Healthcare,Biotechnology,United States,EQUITY,48250592.0,42378977.0,0.012999999,3.008,yahoo,2026-12-22
+ROAD,"Construction Partners, Inc.",Industrials,Engineering & Construction,United States,EQUITY,48275597.0,47272731.0,0.0699,0.218,yahoo,2026-12-22
+ROC,Rank One Computing Corporation,n/a,n/a,,EQUITY,19592457.0,19592457.0,,,yahoo,2026-12-22
+ROCK,"Gibraltar Industries, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,29706414.0,29360037.0,0.1112,0.542,yahoo,2026-12-22
+ROG,Rogers Corporation,Technology,Electronic Components,United States,EQUITY,17795440.0,17677278.0,0.043,0.093,yahoo,2026-12-22
 ROIC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ROIV,,Healthcare,Biotechnology,,,724561460.0,724561460.0,0.098500006,21.356,fred_seed,2000-01-01
-ROK,,Industrials,Specialty Industrial Machinery,,,109758673.0,109758673.0,0.0326,0.007,fred_seed,2000-01-01
+ROIV,Roivant Sciences Ltd.,Healthcare,Biotechnology,United Kingdom,EQUITY,724561460.0,545036867.0,0.0872,21.356,yahoo,2026-12-22
+ROK,"Rockwell Automation, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,109758673.0,109372322.0,0.0374,0.007,yahoo,2026-12-22
 ROKU,,Communication Services,Entertainment,,,149101322.0,149101322.0,0.0743,0.241,fred_seed,2000-01-01
-ROL,,Consumer Cyclical,Personal Services,,,478045280.0,478045280.0,0.0805,0.062,fred_seed,2000-01-01
-ROLR,,Consumer Cyclical,Gambling,,,11043795.0,11043795.0,0.0094,-0.507,fred_seed,2000-01-01
-ROMA,,Industrials,Consulting Services,,,59564571.0,59564571.0,0.0143,-0.362,fred_seed,2000-01-01
-ROOT,,Financial Services,Insurance - Property & Casualty,,,15192249.0,15192249.0,0.1458,-0.017,fred_seed,2000-01-01
-ROP,,Technology,Software - Application,,,99036429.0,99036429.0,0.0594,0.076,fred_seed,2000-01-01
-ROST,,Consumer Cyclical,Apparel Retail,,,319453110.0,319453110.0,0.031600002,0.117,fred_seed,2000-01-01
-RPAY,,Technology,Software - Infrastructure,,,89732939.0,89732939.0,0.0561,0.974,fred_seed,2000-01-01
-RPC,,Financial Services,Asset Management,,,108981703.0,108981703.0,0.048600003,0.171,fred_seed,2000-01-01
-RPD,,Technology,Software - Infrastructure,,,68535768.0,68535768.0,0.1097,-0.025,fred_seed,2000-01-01
-RPGL,,Technology,Software - Application,,,7296003.0,7296003.0,0.0759,3.414,fred_seed,2000-01-01
+ROL,"Rollins, Inc.",Consumer Cyclical,Personal Services,United States,EQUITY,478045280.0,305757761.0,0.078,0.062,yahoo,2026-12-22
+ROLR,"High Roller Technologies, Inc.",Consumer Cyclical,Gambling,United States,EQUITY,11043795.0,4813328.0,0.0093,-0.507,yahoo,2026-12-22
+ROMA,Roma Green Finance Limited,Industrials,Consulting Services,Hong Kong,EQUITY,53493467.0,46546138.0,0.014099999,-0.362,yahoo,2026-12-22
+ROOT,"Root, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,13386013.0,12028311.0,0.1454,-0.017,yahoo,2026-12-22
+ROP,"Roper Technologies, Inc.",Technology,Software - Application,United States,EQUITY,99036429.0,98595717.0,0.056399997,0.076,yahoo,2026-12-22
+ROST,"Ross Stores, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,318041833.0,310869990.0,0.0336,0.117,yahoo,2026-12-22
+RPAY,Repay Holdings Corporation,Technology,Software - Infrastructure,United States,EQUITY,89732939.0,46850500.0,0.056399997,0.974,yahoo,2026-12-22
+RPC,"Ridgepost Capital, Inc",Financial Services,Asset Management,United States,EQUITY,82140955.0,59498561.0,0.0579,0.171,yahoo,2026-12-22
+RPD,"Rapid7, Inc.",Technology,Software - Infrastructure,United States,EQUITY,68535768.0,60120261.0,0.1126,-0.025,yahoo,2026-12-22
+RPGL,Republic Power Group Limited,Technology,Software - Application,Singapore,EQUITY,7044129.0,21546.0,0.0101,3.414,yahoo,2026-12-22
 RPID,,Healthcare,Medical Devices,,,50842314.0,50842314.0,0.0313,0.216,fred_seed,2000-01-01
-RPM,,Basic Materials,Specialty Chemicals,,,127533690.0,127533690.0,0.0452,0.048,fred_seed,2000-01-01
-RPRX,,Healthcare,Biotechnology,,,445265805.0,445265805.0,0.0271,0.133,fred_seed,2000-01-01
-RPT,,Real Estate,REIT - Mortgage,,,7909947.0,7909947.0,0.044299997,0.729,fred_seed,2000-01-01
+RPM,RPM International Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,127533690.0,125717610.0,0.0452,0.048,yahoo,2026-12-22
+RPRX,Royalty Pharma plc,Healthcare,Biotechnology,United States,EQUITY,445265805.0,417703852.0,0.0269,0.133,yahoo,2026-12-22
+RPT,Rithm Property Trust Inc.,Real Estate,REIT - Mortgage,United States,EQUITY,7909947.0,6181465.0,0.0468,0.729,yahoo,2026-12-22
 RPTX,,n/a,n/a,,,43108362.0,43108362.0,,,fred_seed,2000-01-01
-RQI,,Financial Services,Asset Management,,,147118193.0,147118193.0,0.0005,0.043,fred_seed,2000-01-01
-RR,,Industrials,Specialty Industrial Machinery,,,225101943.0,225101943.0,0.19209999,0.167,fred_seed,2000-01-01
-RRBI,,Financial Services,Banks - Regional,,,6584106.0,6584106.0,0.0749,0.097,fred_seed,2000-01-01
-RRC,,Energy,Oil & Gas E&P,,,233690809.0,233690809.0,0.0761,0.197,fred_seed,2000-01-01
-RREV,,Financial Services,Shell Companies,,,33333333.0,33333333.0,0.05,,fred_seed,2000-01-01
+RQI,"Cohen & Steers Quality Income Realty Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,147118193.0,147118193.0,0.0008,0.043,yahoo,2026-12-22
+RR,Richtech Robotics Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,185167097.0,182602696.0,0.1976,0.167,yahoo,2026-12-22
+RRBI,"Red River Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,6584106.0,5222645.0,0.0696,0.097,yahoo,2026-12-22
+RRC,Range Resources Corporation,Energy,Oil & Gas E&P,United States,EQUITY,233690809.0,229375053.0,0.0621,0.197,yahoo,2026-12-22
+RREV,RRE Ventures Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,25000000.0,33333333.0,0.0001,,yahoo,2026-12-22
 RREVU,,Financial Services,Shell Companies,,,,,3.72,,fred_seed,2000-01-01
 RREVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RRGB,,Consumer Cyclical,Restaurants,,,18990848.0,18990848.0,0.123500004,-0.125,fred_seed,2000-01-01
-RRR,,Consumer Cyclical,Resorts & Casinos,,,59636493.0,59636493.0,0.13260001,0.028,fred_seed,2000-01-01
-RRX,,Industrials,Specialty Industrial Machinery,,,66597222.0,66597222.0,0.0467,0.061,fred_seed,2000-01-01
-RS,,Basic Materials,Steel,,,50941910.0,50941910.0,0.035,0.428,fred_seed,2000-01-01
-RSF,,Financial Services,Asset Management,,,3464427.0,3464427.0,2.85,,fred_seed,2000-01-01
-RSG,,Industrials,Waste Management,,,304639653.0,304639653.0,0.024400001,0.082,fred_seed,2000-01-01
-RSI,,Consumer Cyclical,Gambling,,,114931862.0,114931862.0,0.099,0.388,fred_seed,2000-01-01
-RSKD,,Technology,Software - Application,,,133606673.0,133606673.0,0.0145000005,0.407,fred_seed,2000-01-01
+RRGB,"Red Robin Gourmet Burgers, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,18990848.0,14734239.0,0.1437,-0.125,yahoo,2026-12-22
+RRR,"Red Rock Resorts, Inc.",Consumer Cyclical,Resorts & Casinos,United States,EQUITY,59636493.0,47401009.0,0.11350001,0.028,yahoo,2026-12-22
+RRX,Regal Rexnord Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,66597222.0,62651337.0,0.0509,0.061,yahoo,2026-12-22
+RS,"Reliance, Inc.",Basic Materials,Steel,United States,EQUITY,50941910.0,50687200.0,0.033099998,0.428,yahoo,2026-12-22
+RSF,"RiverNorth Capital and Income Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,3464427.0,3464427.0,,,yahoo,2026-12-22
+RSG,"Republic Services, Inc.",Industrials,Waste Management,United States,EQUITY,304639653.0,303987724.0,0.0241,0.082,yahoo,2026-12-22
+RSI,"Rush Street Interactive, Inc.",Consumer Cyclical,Gambling,United States,EQUITY,114931862.0,113161911.0,0.1035,0.388,yahoo,2026-12-22
+RSKD,Riskified Ltd.,Technology,Software - Application,United States,EQUITY,112550023.0,90030857.0,0.0233,0.407,yahoo,2026-12-22
 RSLS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RSSS,,Technology,Software - Application,,,34935659.0,34935659.0,0.0015,-0.033,fred_seed,2000-01-01
-RSVR,,Communication Services,Entertainment,,,66011327.0,66011327.0,0.013300001,0.098,fred_seed,2000-01-01
+RSSS,"Research Solutions, Inc.",Technology,Software - Application,United States,EQUITY,34935659.0,26415031.0,0.0019,-0.033,yahoo,2026-12-22
+RSVR,"Reservoir Media, Inc.",Communication Services,Entertainment,United States,EQUITY,65998749.0,14403011.0,0.0143,0.098,yahoo,2026-12-22
 RSVRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RTAC,,Financial Services,Shell Companies,,,31161288.0,31161288.0,0.0036000002,,fred_seed,2000-01-01
+RTAC,Renatus Tactical Acquisition Corp I,Financial Services,Shell Companies,United States,EQUITY,24150000.0,24149998.0,0.0038,,yahoo,2026-12-22
 RTACU,,Financial Services,Shell Companies,,,,,0.01,,fred_seed,2000-01-01
 RTACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RTB,,Technology,Software - Application,,,14485845.0,14485845.0,4.05,6.089,fred_seed,2000-01-01
+RTB,"RTB Digital, Inc.",Technology,Software - Application,United States,EQUITY,14485845.0,4213932.0,0.0312,6.089,yahoo,2026-12-22
 RTC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RTO,,Industrials,Specialty Business Services,,,501127389.0,501127389.0,0.0117,0.067,fred_seed,2000-01-01
-RTSN,,Healthcare,Biotechnology,,,8894547.0,8894547.0,0.63,,fred_seed,2000-01-01
-RTX,,Industrials,Aerospace & Defense,,,1349440548.0,1349440548.0,0.0114,0.111,fred_seed,2000-01-01
-RUBI,,Energy,Oil & Gas Midstream,,,1572474.0,1572474.0,0.07,-0.058,fred_seed,2000-01-01
-RUM,,Communication Services,Internet Content & Information,,,400181038.0,400181038.0,0.2185,2.9,fred_seed,2000-01-01
+RTO,Rentokil Initial plc,Industrials,Specialty Business Services,United Kingdom,EQUITY,500174597.0,495656772.0,0.0084,0.067,yahoo,2026-12-22
+RTSN,"Retension Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,8894547.0,6092854.0,0.010199999,,yahoo,2026-12-22
+RTX,RTX Corporation,Industrials,Aerospace & Defense,United States,EQUITY,1349440548.0,1252388784.0,0.0134000005,0.111,yahoo,2026-12-22
+RUBI,Rubico Inc.,Energy,Oil & Gas Midstream,Greece,EQUITY,500486.0,37558.0,,-0.058,yahoo,2026-12-22
+RUM,RUM Group Inc.,Communication Services,Internet Content & Information,United States,EQUITY,276490561.0,14314476.0,0.2184,2.9,yahoo,2026-12-22
 RUMBW,,n/a,n/a,,,,,,2.9,fred_seed,2000-01-01
-RUN,,Technology,Solar,,,241960661.0,241960661.0,0.3422,0.517,fred_seed,2000-01-01
-RUSHA,,Consumer Cyclical,Auto & Truck Dealerships,,,116181223.0,116181223.0,0.1114,0.124,fred_seed,2000-01-01
-RUSHB,,Consumer Cyclical,Auto & Truck Dealerships,,,116181223.0,116181223.0,0.0647,0.124,fred_seed,2000-01-01
-RVI,,Financial Services,Asset Management,,,27247215.0,27247215.0,0.016900001,,fred_seed,2000-01-01
-RVII,,Financial Services,Asset Management,,,9066384.0,9066384.0,0.67,,fred_seed,2000-01-01
-RVLV,,Consumer Cyclical,Internet Retail,,,71095646.0,71095646.0,0.1165,0.204,fred_seed,2000-01-01
-RVMD,,Healthcare,Biotechnology,,,216292323.0,216292323.0,0.067,,fred_seed,2000-01-01
+RUN,Sunrun Inc.,Technology,Solar,United States,EQUITY,241960661.0,222136824.0,0.3469,0.517,yahoo,2026-12-22
+RUSHA,"Rush Enterprises, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,91177835.0,102204622.0,0.1086,0.124,yahoo,2026-12-22
+RUSHB,"Rush Enterprises, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,25003388.0,102204622.0,0.0638,0.124,yahoo,2026-12-22
+RVI,Robinhood Ventures Fund I,Financial Services,Asset Management,United States,EQUITY,27247215.0,27247215.0,0.0178,,yahoo,2026-12-22
+RVII,Robinhood Ventures Fund II,Financial Services,Asset Management,United States,EQUITY,9066384.0,9066384.0,,,yahoo,2026-12-22
+RVLV,"Revolve Group, Inc.",Consumer Cyclical,Internet Retail,United States,EQUITY,41071709.0,40804635.0,0.1216,0.204,yahoo,2026-12-22
+RVMD,"Revolution Medicines, Inc.",Healthcare,Biotechnology,United States,EQUITY,216292323.0,198115116.0,0.0783,,yahoo,2026-12-22
 RVMDW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RVNC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RVP,,Healthcare,Medical Instruments & Supplies,,,29937160.0,29937160.0,0.0017,0.401,fred_seed,2000-01-01
+RVP,"Retractable Technologies, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,29937159.0,12223043.0,0.0042,0.401,yahoo,2026-12-22
 RVPH,,Healthcare,Biotechnology,,,13110377.0,13110377.0,0.1495,,fred_seed,2000-01-01
 RVPHW,,Healthcare,Biotechnology,,,,,,,fred_seed,2000-01-01
-RVSB,,Financial Services,Banks - Regional,,,19482421.0,19482421.0,0.015700001,0.134,fred_seed,2000-01-01
-RVSN,,Industrials,Railroads,,,2770004.0,2770004.0,0.0313,3.283,fred_seed,2000-01-01
+RVSB,"Riverview Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,19482421.0,16786444.0,0.015700001,0.134,yahoo,2026-12-22
+RVSN,Rail Vision Ltd.,Industrials,Railroads,Israel,EQUITY,2770004.0,1892910.0,0.0273,3.283,yahoo,2026-12-22
 RVSNW,,n/a,n/a,,,,,,3.283,fred_seed,2000-01-01
-RVT,,Financial Services,Asset Management,,,124248724.0,124248724.0,0.0019,0.15,fred_seed,2000-01-01
-RVTY,,Healthcare,Diagnostics & Research,,,111638757.0,111638757.0,0.071,0.043,fred_seed,2000-01-01
+RVT,"Royce Small-Cap Trust, Inc.",Financial Services,Asset Management,United States,EQUITY,124248724.0,124248724.0,0.0023,0.15,yahoo,2026-12-22
+RVTY,"Revvity, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,111638757.0,111070516.0,0.078200005,0.043,yahoo,2026-12-22
 RVYL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RWAY,,Financial Services,Asset Management,,,41185187.0,41185187.0,0.1031,0.104,fred_seed,2000-01-01
+RWAY,Runway Growth Finance Corp.,Financial Services,Asset Management,United States,EQUITY,41185187.0,41185187.0,0.096999995,0.104,yahoo,2026-12-22
 RWAYI,,n/a,n/a,,,,,,0.104,fred_seed,2000-01-01
 RWAYL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RWAYM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RWAYZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RWT,,Real Estate,REIT - Mortgage,,,116893393.0,116893393.0,0.0001,-0.762,fred_seed,2000-01-01
+RWT,"Redwood Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,116893393.0,103022914.0,0.0001,-0.762,yahoo,2026-12-22
 RWTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RWTO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 RWTP,,n/a,n/a,,,,,,-0.762,fred_seed,2000-01-01
 RWTQ,,n/a,n/a,,,,,,-0.762,fred_seed,2000-01-01
 RWTS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-RXO,,Industrials,Trucking,,,164951056.0,164951056.0,0.16219999,0.317,fred_seed,2000-01-01
-RXRX,,Healthcare,Biotechnology,,,623367849.0,623367849.0,0.24219999,2.585,fred_seed,2000-01-01
-RXST,,Healthcare,Medical Devices,,,41929222.0,41929222.0,0.086,-0.19,fred_seed,2000-01-01
-RXT,,Technology,Software - Infrastructure,,,263048856.0,263048856.0,0.21149999,-0.093,fred_seed,2000-01-01
-RY,,Financial Services,Banks - Diversified,,,1375886721.0,1375886721.0,2.97,0.07,fred_seed,2000-01-01
-RYAAY,,Industrials,Airlines,,,517923916.0,517923916.0,0.0066000004,0.04,fred_seed,2000-01-01
-RYAM,,Basic Materials,Chemicals,,,67644208.0,67644208.0,0.078200005,0.084,fred_seed,2000-01-01
+RXO,"RXO, Inc.",Industrials,Trucking,United States,EQUITY,164989371.0,135335743.0,0.16610001,0.317,yahoo,2026-12-22
+RXRX,"Recursion Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,622759259.0,606755096.0,0.24059999,2.585,yahoo,2026-12-22
+RXST,"RxSight, Inc.",Healthcare,Medical Devices,United States,EQUITY,41929222.0,37368581.0,0.0801,-0.19,yahoo,2026-12-22
+RXT,"Rackspace Technology, Inc.",Technology,Software - Infrastructure,United States,EQUITY,263048856.0,85577684.0,0.2197,-0.093,yahoo,2026-12-22
+RY,Royal Bank of Canada,Financial Services,Banks - Diversified,Canada,EQUITY,1375886721.0,1374552111.0,,0.07,yahoo,2026-12-22
+RYAAY,Ryanair Holdings plc,Industrials,Airlines,Ireland,EQUITY,517923916.0,475313083.0,0.0052,0.04,yahoo,2026-12-22
+RYAM,Rayonier Advanced Materials Inc.,Basic Materials,Chemicals,United States,EQUITY,67644208.0,54693724.0,0.0854,0.084,yahoo,2026-12-22
 RYAN,,Financial Services,Insurance Brokers,,,119694115.0,119694115.0,0.1274,0.048,fred_seed,2000-01-01
 RYDE,,Technology,Software - Application,,,1201508.0,1201508.0,0.0066000004,-0.022,fred_seed,2000-01-01
 RYET,,Consumer Defensive,Education & Training Services,,,40180004.0,40180004.0,0.0019,1.762,fred_seed,2000-01-01
