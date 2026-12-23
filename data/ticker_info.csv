@@ -7040,305 +7040,305 @@ SLB,SLB N.V.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,14760296
 SLBT,SL Science Holding Limited,Healthcare,Biotechnology,Taiwan,EQUITY,560759757.0,560759757.0,0.0002,-0.076,yahoo,2026-12-22
 SLDB,Solid Biosciences Inc.,Healthcare,Biotechnology,United States,EQUITY,111610531.0,63247456.0,0.1453,,yahoo,2026-12-22
 SLDE,"Slide Insurance Holdings, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,117248652.0,64698979.0,0.0942,0.359,yahoo,2026-12-22
-SLDP,,Consumer Cyclical,Auto Parts,,,229188332.0,229188332.0,0.1368,-0.935,fred_seed,2000-01-01
+SLDP,"Solid Power, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,229188332.0,209001424.0,0.1412,-0.935,yahoo,2026-12-23
 SLDPW,,n/a,n/a,,,,,,-0.935,fred_seed,2000-01-01
 SLE,,Communication Services,Internet Content & Information,,,48673699.0,48673699.0,0.0233,0.078,fred_seed,2000-01-01
-SLF,,Financial Services,Insurance - Diversified,,,554695003.0,554695003.0,9.26,0.007,fred_seed,2000-01-01
-SLG,,Real Estate,REIT - Office,,,70940125.0,70940125.0,0.2535,0.273,fred_seed,2000-01-01
-SLGB,,Industrials,Integrated Freight & Logistics,,,49200000.0,49200000.0,0.0165,-0.307,fred_seed,2000-01-01
-SLGL,,Healthcare,Biotechnology,,,3529999.0,3529999.0,0.1378,-0.898,fred_seed,2000-01-01
-SLGN,,Consumer Cyclical,Packaging & Containers,,,105682020.0,105682020.0,0.1073,0.016,fred_seed,2000-01-01
-SLI,,Basic Materials,Other Industrial Metals & Mining,,,246784162.0,246784162.0,4.1,,fred_seed,2000-01-01
-SLM,,Financial Services,Credit Services,,,182821173.0,182821173.0,0.1079,-0.558,fred_seed,2000-01-01
+SLF,Sun Life Financial Inc.,Financial Services,Insurance - Diversified,Canada,EQUITY,553963148.0,554281528.0,,0.007,yahoo,2026-12-23
+SLG,SL Green Realty Corp.,Real Estate,REIT - Office,United States,EQUITY,70940125.0,66658179.0,0.24350001,0.273,yahoo,2026-12-23
+SLGB,Smart Logistics Global Limited,Industrials,Integrated Freight & Logistics,Hong Kong,EQUITY,29200000.0,8414550.0,0.0108,-0.307,yahoo,2026-12-23
+SLGL,Sol-Gel Technologies Ltd.,Healthcare,Biotechnology,Israel,EQUITY,3529999.0,118604.0,0.14310001,-0.898,yahoo,2026-12-23
+SLGN,Silgan Holdings Inc.,Consumer Cyclical,Packaging & Containers,United States,EQUITY,105682020.0,88605919.0,0.1093,0.016,yahoo,2026-12-23
+SLI,Standard Lithium Ltd.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,246784162.0,239163467.0,,,yahoo,2026-12-23
+SLM,SLM Corporation,Financial Services,Credit Services,United States,EQUITY,182821173.0,180612693.0,0.122200005,-0.558,yahoo,2026-12-23
 SLMBP,,Financial Services,Credit Services,,,,,1.62,-0.558,fred_seed,2000-01-01
-SLMT,,Technology,Software - Infrastructure,,,11009294.0,11009294.0,0.0295,9.298,fred_seed,2000-01-01
-SLN,,Healthcare,Biotechnology,,,62203024.0,62203024.0,0.0586,,fred_seed,2000-01-01
-SLND,,Industrials,Engineering & Construction,,,54515146.0,54515146.0,0.0216,0.096,fred_seed,2000-01-01
-SLNG,,Energy,Oil & Gas Integrated,,,18596301.0,18596301.0,0.0018000001,-0.27,fred_seed,2000-01-01
-SLNH,,Financial Services,Capital Markets,,,258827640.0,258827640.0,0.13149999,0.8,fred_seed,2000-01-01
+SLMT,Solmate Infrastructure Public Limited Company,Technology,Software - Infrastructure,Ireland,EQUITY,11009294.0,5041156.0,0.028399998,9.298,yahoo,2026-12-23
+SLN,Silence Therapeutics plc,Healthcare,Biotechnology,United Kingdom,EQUITY,63151331.0,53267560.0,0.045300003,,yahoo,2026-12-23
+SLND,"Southland Holdings, Inc.",Industrials,Engineering & Construction,United States,EQUITY,54515146.0,14429614.0,0.020499999,0.096,yahoo,2026-12-23
+SLNG,"Stabilis Solutions, Inc.",Energy,Oil & Gas Integrated,United States,EQUITY,18596301.0,3300657.0,0.0013,-0.27,yahoo,2026-12-23
+SLNH,"Soluna Holdings, Inc.",Financial Services,Capital Markets,United States,EQUITY,258827640.0,201598261.0,0.1559,0.8,yahoo,2026-12-23
 SLNHP,,Financial Services,Capital Markets,,,,,0.96,0.8,fred_seed,2000-01-01
 SLNO,,n/a,n/a,,,52120147.0,52120147.0,,,fred_seed,2000-01-01
 SLP,,Healthcare,Health Information Services,,,20224838.0,20224838.0,0.24610001,0.075,fred_seed,2000-01-01
-SLQT,,Financial Services,Insurance Brokers,,,9009299.0,9009299.0,0.0089,-0.148,fred_seed,2000-01-01
-SLRC,,Financial Services,Asset Management,,,53670632.0,53670632.0,0.015800001,-0.134,fred_seed,2000-01-01
+SLQT,"SelectQuote, Inc.",Financial Services,Insurance Brokers,United States,EQUITY,9009299.0,7178856.0,0.0176,-0.148,yahoo,2026-12-23
+SLRC,SLR Investment Corp.,Financial Services,Asset Management,United States,EQUITY,53670632.0,53670632.0,0.0162,-0.134,yahoo,2026-12-23
 SLRN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SLRX,,n/a,n/a,,,5862178.0,5862178.0,,,fred_seed,2000-01-01
-SLS,,Healthcare,Biotechnology,,,217128382.0,217128382.0,0.28079998,,fred_seed,2000-01-01
-SLSN,,Consumer Defensive,Household & Personal Products,,,70647045.0,70647045.0,0.031600002,0.381,fred_seed,2000-01-01
-SLSR,,Basic Materials,Other Precious Metals & Mining,,,167141388.0,167141388.0,7.65,,fred_seed,2000-01-01
+SLS,"SELLAS Life Sciences Group, Inc.",Healthcare,Biotechnology,United States,EQUITY,217128382.0,202707347.0,0.1744,,yahoo,2026-12-23
+SLSN,"Solesence, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,70647045.0,18481973.0,0.025799999,0.381,yahoo,2026-12-23
+SLSR,Solaris Resources Inc.,Basic Materials,Other Precious Metals & Mining,Switzerland,EQUITY,167141388.0,75395809.0,,,yahoo,2026-12-23
 SLTE,,,,,EQUITY,,,,,yahoo,2026-12-15
-SLVM,,Basic Materials,Paper & Paper Products,,,39769756.0,39769756.0,0.0907,-0.026,fred_seed,2000-01-01
-SLXN,,Healthcare,Biotechnology,,,649528.0,649528.0,0.0382,,fred_seed,2000-01-01
+SLVM,Sylvamo Corporation,Basic Materials,Paper & Paper Products,United States,EQUITY,39769756.0,30693502.0,0.0988,-0.026,yahoo,2026-12-23
+SLXN,Silexion Therapeutics Corp,Healthcare,Biotechnology,Israel,EQUITY,779430.0,208051.0,0.0336,,yahoo,2026-12-23
 SLXNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SM,,Energy,Oil & Gas E&P,,,235019304.0,235019304.0,0.0674,1.611,fred_seed,2000-01-01
-SMA,,Real Estate,REIT - Industrial,,,57410993.0,57410993.0,0.1832,0.094,fred_seed,2000-01-01
+SM,SM Energy Company,Energy,Oil & Gas E&P,United States,EQUITY,235019304.0,219322365.0,0.0817,1.611,yahoo,2026-12-23
+SMA,"SmartStop Self Storage REIT, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,55367820.0,52297121.0,0.19680001,0.094,yahoo,2026-12-23
 SMAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SMBC,,Financial Services,Banks - Regional,,,10927606.0,10927606.0,0.041199997,0.127,fred_seed,2000-01-01
-SMBK,,Financial Services,Banks - Regional,,,17096289.0,17096289.0,0.0361,0.118,fred_seed,2000-01-01
-SMC,,Energy,Oil & Gas Midstream,,,13676745.0,13676745.0,0.0298,0.246,fred_seed,2000-01-01
-SMCI,,Technology,Computer Hardware,,,659227367.0,659227367.0,0.1409,2.975,fred_seed,2000-01-01
+SMBC,"Southern Missouri Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,10927606.0,9215578.0,0.0396,0.127,yahoo,2026-12-23
+SMBK,"SmartFinancial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,17096289.0,15206123.0,0.0342,0.118,yahoo,2026-12-23
+SMC,Summit Midstream Corporation,Energy,Oil & Gas Midstream,United States,EQUITY,13676745.0,3044991.0,0.0339,0.246,yahoo,2026-12-23
+SMCI,"Super Micro Computer, Inc.",Technology,Computer Hardware,United States,EQUITY,659227367.0,560310301.0,0.1609,2.975,yahoo,2026-12-23
 SMCIP,,Technology,Computer Hardware,,,,,0.23,2.975,fred_seed,2000-01-01
-SMDS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SMFG,,Financial Services,Banks - Diversified,,,6302233342.0,6302233342.0,0.0014,0.006,fred_seed,2000-01-01
-SMG,,Basic Materials,Agricultural Inputs,,,58224075.0,58224075.0,0.1103,-0.11,fred_seed,2000-01-01
+SMDS,DS Smith plc,Consumer Cyclical,Packaging & Containers,United Kingdom,EQUITY,237600000.0,22285.0,,-0.015,yahoo,2026-12-23
+SMFG,"Sumitomo Mitsui Financial Group, Inc.",Financial Services,Banks - Diversified,Japan,EQUITY,6303496565.0,6312151994.0,0.0015,0.006,yahoo,2026-12-23
+SMG,The Scotts Miracle-Gro Company,Basic Materials,Agricultural Inputs,United States,EQUITY,58224075.0,44536759.0,0.105299994,-0.11,yahoo,2026-12-23
 SMHB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SMHI,,Industrials,Marine Shipping,,,27151122.0,27151122.0,0.0423,-0.033,fred_seed,2000-01-01
-SMID,,Basic Materials,Building Materials,,,5306962.0,5306962.0,0.0657,0.064,fred_seed,2000-01-01
-SMJF,,Consumer Cyclical,Textile Manufacturing,,,27705000.0,27705000.0,0.0021,-0.014,fred_seed,2000-01-01
+SMHI,SEACOR Marine Holdings Inc.,Industrials,Marine Shipping,United States,EQUITY,27151122.0,23008947.0,0.041100003,-0.033,yahoo,2026-12-23
+SMID,Smith-Midland Corporation,Basic Materials,Building Materials,United States,EQUITY,5306962.0,2655179.0,0.063,0.064,yahoo,2026-12-23
+SMJF,SMJ International Holdings Inc.,Consumer Cyclical,Textile Manufacturing,Singapore,EQUITY,14937500.0,2705116.0,0.0018000001,-0.014,yahoo,2026-12-23
 SMLR,,n/a,n/a,,,15285092.0,15285092.0,,,fred_seed,2000-01-01
-SMMT,,Healthcare,Biotechnology,,,799763918.0,799763918.0,0.2552,,fred_seed,2000-01-01
-SMP,,Consumer Cyclical,Auto Parts,,,22341811.0,22341811.0,0.048,0.018,fred_seed,2000-01-01
-SMPL,,Consumer Defensive,Packaged Foods,,,86861967.0,86861967.0,0.1525,-0.097,fred_seed,2000-01-01
-SMR,,Industrials,Specialty Industrial Machinery,,,410568229.0,410568229.0,0.2564,-0.966,fred_seed,2000-01-01
-SMRT,,Technology,Software - Application,,,189815781.0,189815781.0,0.0356,0.148,fred_seed,2000-01-01
-SMSI,,Technology,Software - Application,,,5585337.0,5585337.0,0.015800001,0.154,fred_seed,2000-01-01
-SMTC,,Technology,Semiconductors,,,93770756.0,93770756.0,0.09729999,0.584,fred_seed,2000-01-01
-SMTI,,Healthcare,Medical Instruments & Supplies,,,9182824.0,9182824.0,0.0828,0.08,fred_seed,2000-01-01
-SMTK,,Technology,Semiconductor Equipment & Materials,,,1007894.0,1007894.0,0.0731,-0.951,fred_seed,2000-01-01
-SMWB,,Technology,Software - Application,,,89634720.0,89634720.0,0.0081,0.156,fred_seed,2000-01-01
-SMX,,Industrials,Specialty Business Services,,,897717.0,897717.0,0.2165,,fred_seed,2000-01-01
-SMXT,,Technology,Solar,,,4742167.0,4742167.0,0.0312,-0.782,fred_seed,2000-01-01
+SMMT,Summit Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,799763918.0,153402717.0,0.26319999,,yahoo,2026-12-23
+SMP,"Standard Motor Products, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,22341811.0,21182718.0,0.0433,0.018,yahoo,2026-12-23
+SMPL,The Simply Good Foods Company,Consumer Defensive,Packaged Foods,United States,EQUITY,87001966.0,78731687.0,0.1486,-0.097,yahoo,2026-12-23
+SMR,NuScale Power Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,410568229.0,403703528.0,0.2662,-0.966,yahoo,2026-12-23
+SMRT,"SmartRent, Inc.",Technology,Software - Application,United States,EQUITY,189815781.0,168634238.0,0.028299998,0.148,yahoo,2026-12-23
+SMSI,"Smith Micro Software, Inc.",Technology,Software - Application,United States,EQUITY,5585337.0,4167946.0,0.0153,0.154,yahoo,2026-12-23
+SMTC,Semtech Corporation,Technology,Semiconductors,United States,EQUITY,93770756.0,93199692.0,0.100600004,0.584,yahoo,2026-12-23
+SMTI,Sanara MedTech Inc.,Healthcare,Medical Instruments & Supplies,United States,EQUITY,9182824.0,3759907.0,0.075,0.08,yahoo,2026-12-23
+SMTK,"SmartKem, Inc.",Technology,Semiconductor Equipment & Materials,United Kingdom,EQUITY,1045255.0,932251.0,0.1375,-0.951,yahoo,2026-12-23
+SMWB,Similarweb Ltd.,Technology,Software - Application,Israel,EQUITY,89634720.0,44700835.0,0.0078,0.156,yahoo,2026-12-23
+SMX,SMX (Security Matters) Public Limited Company,Industrials,Specialty Business Services,Ireland,EQUITY,897717.0,244823.0,0.1871,,yahoo,2026-12-23
+SMXT,"SolarMax Technology, Inc.",Technology,Solar,United States,EQUITY,4742167.0,3265598.0,0.0295,-0.782,yahoo,2026-12-23
 SMXWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SN,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,140911501.0,140911501.0,0.1191,0.212,fred_seed,2000-01-01
-SNA,,Industrials,Tools & Accessories,,,51581233.0,51581233.0,0.08939999,-0.007,fred_seed,2000-01-01
-SNAL,,Communication Services,Electronic Gaming & Multimedia,,,8965615.0,8965615.0,0.0684,1.392,fred_seed,2000-01-01
-SNAP,,Communication Services,Internet Content & Information,,,1726576752.0,1726576752.0,0.0706,0.143,fred_seed,2000-01-01
+SN,"SharkNinja, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,140911501.0,87060762.0,0.1174,0.212,yahoo,2026-12-23
+SNA,Snap-on Incorporated,Industrials,Tools & Accessories,United States,EQUITY,51581233.0,50265912.0,0.1016,-0.007,yahoo,2026-12-23
+SNAL,"Snail, Inc.",Communication Services,Electronic Gaming & Multimedia,United States,EQUITY,3215899.0,3138951.0,0.0641,1.392,yahoo,2026-12-23
+SNAP,Snap Inc.,Communication Services,Internet Content & Information,United States,EQUITY,1472430589.0,1153957572.0,0.0698,0.143,yahoo,2026-12-23
 SNAX,,Consumer Defensive,Packaged Foods,,,4356652.0,4356652.0,0.0146,0.364,fred_seed,2000-01-01
 SNAXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SNBR,,n/a,n/a,,,23049000.0,23049000.0,,,fred_seed,2000-01-01
 SNCR,,n/a,n/a,,,11506734.0,11506734.0,,,fred_seed,2000-01-01
 SNCY,,n/a,n/a,,,54196458.0,54196458.0,,,fred_seed,2000-01-01
-SND,,Energy,Oil & Gas Equipment & Services,,,42986973.0,42986973.0,0.0598,0.21,fred_seed,2000-01-01
-SNDA,,Healthcare,Medical Care Facilities,,,49127990.0,49127990.0,0.1382,1.312,fred_seed,2000-01-01
-SNDK,,Technology,Computer Hardware,,,1138314920.0,1138314920.0,0.0375,3.779,fred_seed,2000-01-01
-SNDL,,Consumer Defensive,Beverages - Wineries & Distilleries,,,243761544.0,243761544.0,0.008,-0.025,fred_seed,2000-01-01
-SNDR,,Industrials,Trucking,,,175373893.0,175373893.0,0.1243,0.092,fred_seed,2000-01-01
-SNDX,,Healthcare,Biotechnology,,,90028256.0,90028256.0,0.1958,0.816,fred_seed,2000-01-01
-SNES,,Basic Materials,Specialty Chemicals,,,6823881.0,6823881.0,0.0178,0.59,fred_seed,2000-01-01
-SNEX,,Financial Services,Capital Markets,,,121565067.0,121565067.0,0.048800003,0.143,fred_seed,2000-01-01
-SNFCA,,Financial Services,Insurance - Life,,,27399229.0,27399229.0,0.0106,-0.105,fred_seed,2000-01-01
-SNGX,,Healthcare,Biotechnology,,,23368754.0,23368754.0,0.002,,fred_seed,2000-01-01
-SNN,,Healthcare,Medical Devices,,,416139661.0,416139661.0,0.0105,0.046,fred_seed,2000-01-01
-SNOA,,Healthcare,Drug Manufacturers - Specialty & Generic,,,5061593.0,5061593.0,0.0147,0.28,fred_seed,2000-01-01
-SNOW,,Technology,Software - Application,,,352800000.0,352800000.0,0.051,0.431,fred_seed,2000-01-01
-SNPS,,Technology,Software - Infrastructure,,,191636646.0,191636646.0,0.034,0.424,fred_seed,2000-01-01
+SND,"Smart Sand, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,42986973.0,26807082.0,0.0683,0.21,yahoo,2026-12-23
+SNDA,"Sonida Senior Living, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,49127990.0,28500294.0,0.1449,1.312,yahoo,2026-12-23
+SNDK,Sandisk Corporation,Technology,Computer Hardware,United States,EQUITY,1138314920.0,1123038734.0,0.0512,3.779,yahoo,2026-12-23
+SNDL,SNDL Inc.,Consumer Defensive,Beverages - Wineries & Distilleries,Canada,EQUITY,243761544.0,208087158.0,0.008,-0.025,yahoo,2026-12-23
+SNDR,"Schneider National, Inc.",Industrials,Trucking,United States,EQUITY,92344393.0,67275179.0,0.1241,0.092,yahoo,2026-12-23
+SNDX,"Syndax Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,90028256.0,81089350.0,0.2172,0.816,yahoo,2026-12-23
+SNES,"SenesTech, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,6823881.0,3799128.0,0.0113,0.59,yahoo,2026-12-23
+SNEX,StoneX Group Inc.,Financial Services,Capital Markets,United States,EQUITY,121565067.0,109741649.0,0.054899998,0.143,yahoo,2026-12-23
+SNFCA,Security National Financial Corporation,Financial Services,Insurance - Life,United States,EQUITY,23611549.0,14208977.0,0.010199999,-0.105,yahoo,2026-12-23
+SNGX,"Soligenix, Inc.",Healthcare,Biotechnology,United States,EQUITY,23372625.0,23352863.0,0.001,,yahoo,2026-12-23
+SNN,Smith & Nephew plc,Healthcare,Medical Devices,United Kingdom,EQUITY,415074578.0,2106616010.0,0.0095999995,0.046,yahoo,2026-12-23
+SNOA,"Sonoma Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,5061593.0,5041549.0,0.0115,0.28,yahoo,2026-12-23
+SNOW,Snowflake Inc.,Technology,Software - Application,United States,EQUITY,356200000.0,347025791.0,0.0473,0.431,yahoo,2026-12-23
+SNPS,"Synopsys, Inc.",Technology,Software - Infrastructure,United States,EQUITY,190288762.0,189204116.0,0.0277,0.159,yahoo,2026-12-23
 SNPX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SNSC,,Technology,Solar,,,38100000.0,38100000.0,0.0008,-0.511,fred_seed,2000-01-01
+SNSC,SunScout Holding Limited,Technology,Solar,New Zealand,EQUITY,23100000.0,9179814.0,0.0064999997,-0.511,yahoo,2026-12-23
 SNSE,,n/a,n/a,,,1341941.0,1341941.0,,,fred_seed,2000-01-01
-SNT,,Industrials,Security & Protection Services,,,23331653.0,23331653.0,0.0056,0.375,fred_seed,2000-01-01
-SNTG,,Financial Services,Credit Services,,,2805325.0,2805325.0,0.005,-0.359,fred_seed,2000-01-01
-SNTI,,Healthcare,Biotechnology,,,2597159.0,2597159.0,0.009,,fred_seed,2000-01-01
+SNT,Senstar Technologies Corporation,Industrials,Security & Protection Services,Canada,EQUITY,23331653.0,13477529.0,0.0043,0.375,yahoo,2026-12-23
+SNTG,Sentage Holdings Inc.,Financial Services,Credit Services,China,EQUITY,2805325.0,1059319.0,0.0041,,yahoo,2026-12-23
+SNTI,"Senti Biosciences Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,2597159.0,1006528.0,0.0114,,yahoo,2026-12-23
 SNV,,n/a,n/a,,,138817293.0,138817293.0,,,fred_seed,2000-01-01
-SNWV,,Healthcare,Medical Devices,,,8602309.0,8602309.0,0.0287,-0.239,fred_seed,2000-01-01
-SNX,,Technology,Electronics & Computer Distribution,,,79777511.0,79777511.0,0.026199998,0.377,fred_seed,2000-01-01
-SNY,,Healthcare,Drug Manufacturers - General,,,2401212662.0,2401212662.0,0.0054,0.157,fred_seed,2000-01-01
+SNWV,"SANUWAVE Health, Inc.",Healthcare,Medical Devices,United States,EQUITY,8602309.0,7003656.0,0.0277,-0.239,yahoo,2026-12-23
+SNX,TD SYNNEX Corporation,Technology,Electronics & Computer Distribution,United States,EQUITY,79777511.0,73541303.0,0.0234,0.377,yahoo,2026-12-23
+SNY,Sanofi,Healthcare,Drug Manufacturers - General,France,EQUITY,2401567522.0,2159688000.0,0.0050999997,0.157,yahoo,2026-12-23
 SNYR,,Healthcare,Medical Distribution,,,14899883.0,14899883.0,0.0214,-0.328,fred_seed,2000-01-01
-SO,,Utilities,Utilities - Regulated Electric,,,1164261029.0,1164261029.0,0.0286,0.13,fred_seed,2000-01-01
-SOAR,,Technology,Information Technology Services,,,57430018.0,57430018.0,0.031600002,2.454,fred_seed,2000-01-01
-SOBO,,Energy,Oil & Gas Midstream,,,208663005.0,208663005.0,14.05,0.091,fred_seed,2000-01-01
+SO,The Southern Company,Utilities,Utilities - Regulated Electric,United States,EQUITY,1164261029.0,1161792796.0,0.0321,0.13,yahoo,2026-12-23
+SOAR,"SOAR AI, Inc.",Technology,Information Technology Services,United States,EQUITY,57430018.0,42203023.0,0.0586,2.454,yahoo,2026-12-23
+SOBO,South Bow Corporation,Energy,Oil & Gas Midstream,Canada,EQUITY,208663005.0,208076662.0,,0.091,yahoo,2026-12-23
 SOBR,,Technology,Scientific & Technical Instruments,,,5387210.0,5387210.0,0.0214,,fred_seed,2000-01-01
-SOC,,Energy,Oil & Gas Drilling,,,207980283.0,207980283.0,0.3458,,fred_seed,2000-01-01
-SOCA,,Financial Services,Shell Companies,,,23590419.0,23590419.0,0.0001,,fred_seed,2000-01-01
+SOC,Sable Offshore Corp.,Energy,Oil & Gas Drilling,United States,EQUITY,207980283.0,124669621.0,0.378,,yahoo,2026-12-23
+SOCA,Solarius Capital Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,17700000.0,17700060.0,0.0001,,yahoo,2026-12-23
 SOCAU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 SOCAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SOFI,,Financial Services,Credit Services,,,1297840447.0,1297840447.0,0.15689999,0.439,fred_seed,2000-01-01
-SOGP,,Communication Services,Internet Content & Information,,,4174146.0,4174146.0,0.0444,0.245,fred_seed,2000-01-01
+SOFI,"SoFi Technologies, Inc.",Financial Services,Credit Services,United States,EQUITY,1297840447.0,1277269676.0,0.17889999,0.439,yahoo,2026-12-23
+SOGP,Sound Group Inc.,Communication Services,Internet Content & Information,Singapore,EQUITY,3032787.0,2690297.0,0.0423,0.245,yahoo,2026-12-23
 SOHO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SOHOB,,Real Estate,REIT - Hotel & Motel,,,,,0.0038,-0.061,fred_seed,2000-01-01
 SOHON,,n/a,n/a,,,,,,-0.061,fred_seed,2000-01-01
 SOHOO,,n/a,n/a,,,,,,-0.061,fred_seed,2000-01-01
-SOHU,,Communication Services,Electronic Gaming & Multimedia,,,30065400.0,30065400.0,4.1809,-0.26,fred_seed,2000-01-01
+SOHU,Sohu.com Limited,Communication Services,Electronic Gaming & Multimedia,China,EQUITY,26069022.0,13824071.0,4.7025,-0.26,yahoo,2026-12-23
 SOJC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SOJD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SOJE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SOJF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SOL,,n/a,n/a,,,51321623.0,51321623.0,,,fred_seed,2000-01-01
-SOLS,,Basic Materials,Specialty Chemicals,,,157211032.0,157211032.0,0.0414,0.079,fred_seed,2000-01-01
-SOLV,,Healthcare,Medical Instruments & Supplies,,,169956897.0,169956897.0,0.0433,-0.07,fred_seed,2000-01-01
+SOLS,"Solstice Advanced Materials, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,157211032.0,157027095.0,0.0461,0.079,yahoo,2026-12-23
+SOLV,Solventum Corporation,Healthcare,Medical Instruments & Supplies,United States,EQUITY,169956897.0,143536674.0,0.0448,-0.07,yahoo,2026-12-23
 SOMN,,Utilities,Utilities - Regulated Electric,,,,,0.11,0.13,fred_seed,2000-01-01
-SON,,Consumer Cyclical,Packaging & Containers,,,98875737.0,98875737.0,0.1301,-0.042,fred_seed,2000-01-01
+SON,Sonoco Products Company,Consumer Cyclical,Packaging & Containers,United States,EQUITY,98875737.0,97746576.0,0.1301,-0.042,yahoo,2026-12-23
 SOND,,n/a,n/a,,,13308481.0,13308481.0,,,fred_seed,2000-01-01
 SONDW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SONM,,Financial Services,Capital Markets,,,1523689.0,1523689.0,0.0095,,fred_seed,2000-01-01
+SONM,"DNA X, Inc.",Financial Services,Capital Markets,United States,EQUITY,1523689.0,1102069.0,0.0085,,yahoo,2026-12-23
 SONN,,Utilities,Utilities - Regulated Electric,,,6827353.0,6827353.0,,0.13,fred_seed,2000-01-01
-SONO,,Technology,Consumer Electronics,,,117640493.0,117640493.0,0.16389999,0.196,fred_seed,2000-01-01
-SONY,,Technology,Consumer Electronics,,,5815089197.0,5815089197.0,0.0028,0.103,fred_seed,2000-01-01
+SONO,"Sonos, Inc.",Technology,Consumer Electronics,United States,EQUITY,117640493.0,97316921.0,0.20889999,0.196,yahoo,2026-12-23
+SONY,Sony Group Corporation,Technology,Consumer Electronics,Japan,EQUITY,5818352087.0,5838269214.0,0.0023999999,0.103,yahoo,2026-12-23
 SOPA,,n/a,n/a,,,12867344.0,12867344.0,,,fred_seed,2000-01-01
-SOPH,,Healthcare,Health Information Services,,,85658321.0,85658321.0,0.013200001,0.247,fred_seed,2000-01-01
-SOR,,Financial Services,Asset Management,,,8230971.0,8230971.0,0.0038,-0.047,fred_seed,2000-01-01
-SORA,,Consumer Cyclical,Luxury Goods,,,24864000.0,24864000.0,0.0046,0.395,fred_seed,2000-01-01
-SORN,,Financial Services,Shell Companies,,,34733334.0,34733334.0,0.0002,,fred_seed,2000-01-01
+SOPH,SOPHiA GENETICS SA,Healthcare,Health Information Services,Switzerland,EQUITY,85658321.0,66158204.0,0.012999999,0.247,yahoo,2026-12-23
+SOR,Source Capital,Financial Services,Asset Management,United States,EQUITY,8230971.0,8230971.0,0.0034,-0.047,yahoo,2026-12-23
+SORA,AsiaStrategy,Consumer Cyclical,Luxury Goods,Hong Kong,EQUITY,24864000.0,4863896.0,0.0039,0.395,yahoo,2026-12-23
+SORN,Soren Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,26300000.0,20720170.0,0.0001,,yahoo,2026-12-23
 SORNU,,Financial Services,Shell Companies,,,,,0.36,,fred_seed,2000-01-01
 SORNW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SOS,,Financial Services,Capital Markets,,,8088385.0,8088385.0,0.063,-0.455,fred_seed,2000-01-01
-SOTK,,Technology,Scientific & Technical Instruments,,,15751736.0,15751736.0,0.0011,0.013,fred_seed,2000-01-01
-SOUL,,Financial Services,Shell Companies,,,33953333.0,33953333.0,0.01,,fred_seed,2000-01-01
-SOUN,,Technology,Software - Application,,,488393409.0,488393409.0,0.3518,0.485,fred_seed,2000-01-01
+SOS,SOS Limited,Financial Services,Capital Markets,China,EQUITY,7794102.0,572864.0,0.0084,-0.455,yahoo,2026-12-23
+SOTK,Sono-Tek Corporation,Technology,Scientific & Technical Instruments,United States,EQUITY,15751736.0,7732685.0,0.0026,0.013,yahoo,2026-12-23
+SOUL,Soulpower Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,25620000.0,21719947.0,0.0,,yahoo,2026-12-23
+SOUN,"SoundHound AI, Inc.",Technology,Software - Application,United States,EQUITY,455858001.0,420247877.0,0.3446,0.485,yahoo,2026-12-23
 SOUNW,,n/a,n/a,,,,,,0.485,fred_seed,2000-01-01
-SOWG,,Consumer Defensive,Confectioners,,,21117226.0,21117226.0,0.0021,,fred_seed,2000-01-01
-SPAI,,Industrials,Aerospace & Defense,,,20342862.0,20342862.0,0.0523,25.392,fred_seed,2000-01-01
-SPB,,Consumer Defensive,Household & Personal Products,,,23017767.0,23017767.0,0.21360001,-0.028,fred_seed,2000-01-01
-SPCB,,Industrials,Security & Protection Services,,,6280452.0,6280452.0,0.031600002,0.133,fred_seed,2000-01-01
-SPCE,,Industrials,Aerospace & Defense,,,151681991.0,151681991.0,0.2792,0.17,fred_seed,2000-01-01
-SPCX,,Industrials,Aerospace & Defense,,,13581063709.0,13581063709.0,0.02,1.614,fred_seed,2000-01-01
-SPE,,Financial Services,Asset Management,,,10776918.0,10776918.0,0.03,0.176,fred_seed,2000-01-01
-SPEG,,Financial Services,Shell Companies,,,15333333.0,15333333.0,0.0001,,fred_seed,2000-01-01
+SOWG,Sow Good Inc.,Consumer Defensive,Confectioners,United States,EQUITY,21117226.0,15683975.0,0.002,,yahoo,2026-12-23
+SPAI,Safe Pro Group Inc.,Industrials,Aerospace & Defense,United States,EQUITY,20342862.0,11536640.0,0.0344,25.392,yahoo,2026-12-23
+SPB,"Spectrum Brands Holdings, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,23017767.0,20257707.0,0.2306,-0.028,yahoo,2026-12-23
+SPCB,SuperCom Ltd.,Industrials,Security & Protection Services,Israel,EQUITY,6280452.0,4851461.0,0.0231,0.133,yahoo,2026-12-23
+SPCE,"Virgin Galactic Holdings, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,151681991.0,150900829.0,0.32840002,0.17,yahoo,2026-12-23
+SPCX,Space Exploration Technologies Corp.,Industrials,Aerospace & Defense,United States,EQUITY,8246541218.0,4673515644.0,0.023,1.614,yahoo,2026-12-23
+SPE,"Special Opportunities Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,10776918.0,10776918.0,,0.176,yahoo,2026-12-23
+SPEG,Silver Pegasus Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,11500000.0,9739886.0,0.0001,,yahoo,2026-12-23
 SPEGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SPEGU,,Financial Services,Shell Companies,,,,,0.73,,fred_seed,2000-01-01
-SPFI,,Financial Services,Banks - Regional,,,18847573.0,18847573.0,0.0361,0.2,fred_seed,2000-01-01
-SPG,,Real Estate,REIT - Retail,,,322470211.0,322470211.0,0.0,0.133,fred_seed,2000-01-01
+SPFI,"South Plains Financial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,18847573.0,15020762.0,0.0345,0.2,yahoo,2026-12-23
+SPG,"Simon Property Group, Inc.",Real Estate,REIT - Retail,United States,EQUITY,322462211.0,318800500.0,0.0,0.133,yahoo,2026-12-23
 SPGC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SPGI,,Financial Services,Financial Data & Stock Exchanges,,,289900000.0,289900000.0,0.0148,0.068,fred_seed,2000-01-01
-SPH,,Utilities,Utilities - Regulated Gas,,,67806586.0,67806586.0,0.0134000005,0.04,fred_seed,2000-01-01
-SPHL,,Consumer Cyclical,Residential Construction,,,2261981.0,2261981.0,0.039100002,0.384,fred_seed,2000-01-01
-SPHR,,Communication Services,Entertainment,,,36283504.0,36283504.0,0.33099997,0.045,fred_seed,2000-01-01
+SPGI,S&P Global Inc.,Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,289900000.0,289302806.0,0.028800001,0.068,yahoo,2026-12-23
+SPH,"Suburban Propane Partners, L.P.",Utilities,Utilities - Regulated Gas,United States,EQUITY,67806586.0,65465903.0,0.0087,0.04,yahoo,2026-12-23
+SPHL,Springview Holdings Ltd,Consumer Cyclical,Residential Construction,Singapore,EQUITY,2261980.0,1236989.0,0.0344,0.384,yahoo,2026-12-23
+SPHR,Sphere Entertainment Co.,Communication Services,Entertainment,United States,EQUITY,29416750.0,25018927.0,0.3524,0.045,yahoo,2026-12-23
 SPI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SPIR,,Industrials,Specialty Business Services,,,39261216.0,39261216.0,0.1112,0.421,fred_seed,2000-01-01
+SPIR,"Spire Global, Inc.",Industrials,Specialty Business Services,United States,EQUITY,39261216.0,33378708.0,0.121800005,0.421,yahoo,2026-12-23
 SPKL,,Financial Services,Shell Companies,,,8867182.0,8867182.0,0.2384,,fred_seed,2000-01-01
 SPKLU,,Financial Services,Shell Companies,,,,,0.07,,fred_seed,2000-01-01
 SPKLW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SPLP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SPMA,,Financial Services,Asset Management,,,,,0.36,-0.365,fred_seed,2000-01-01
-SPMC,,Financial Services,Asset Management,,,21212381.0,21212381.0,1.26,-0.365,fred_seed,2000-01-01
+SPMC,"Sound Point Meridian Capital, Inc.",Financial Services,Asset Management,United States,EQUITY,21212381.0,21212381.0,0.0082,-0.365,yahoo,2026-12-23
 SPME,,Financial Services,Asset Management,,,,,0.7,-0.365,fred_seed,2000-01-01
 SPNS,,n/a,n/a,,,55900637.0,55900637.0,,,fred_seed,2000-01-01
-SPNT,,Financial Services,Insurance - Reinsurance,,,115032060.0,115032060.0,0.0523,0.165,fred_seed,2000-01-01
-SPOK,,Healthcare,Health Information Services,,,20930052.0,20930052.0,0.025999999,-0.026,fred_seed,2000-01-01
-SPOT,,Communication Services,Internet Content & Information,,,205525454.0,205525454.0,0.0209,0.163,fred_seed,2000-01-01
-SPPL,,Industrials,Specialty Industrial Machinery,,,9786185.0,9786185.0,0.0007,0.457,fred_seed,2000-01-01
+SPNT,SiriusPoint Ltd.,Financial Services,Insurance - Reinsurance,Bermuda,EQUITY,115032060.0,100776137.0,0.059499998,0.165,yahoo,2026-12-23
+SPOK,"Spok Holdings, Inc.",Healthcare,Health Information Services,United States,EQUITY,20930052.0,18366958.0,0.026700001,-0.026,yahoo,2026-12-23
+SPOT,Spotify Technology S.A.,Communication Services,Internet Content & Information,Sweden,EQUITY,205525454.0,157048165.0,0.0224,0.163,yahoo,2026-12-23
+SPPL,Simpple Ltd.,Industrials,Specialty Industrial Machinery,Singapore,EQUITY,9786184.0,9786184.0,0.0015,0.457,yahoo,2026-12-23
 SPR,,n/a,n/a,,,117523217.0,117523217.0,,,fred_seed,2000-01-01
-SPRB,,Healthcare,Biotechnology,,,2874013.0,2874013.0,0.1852,,fred_seed,2000-01-01
-SPRC,,Healthcare,Biotechnology,,,1195689.0,1195689.0,0.0074,-0.384,fred_seed,2000-01-01
-SPRO,,Healthcare,Biotechnology,,,58264577.0,58264577.0,0.019,,fred_seed,2000-01-01
-SPRU,,Technology,Solar,,,19294133.0,19294133.0,0.060599998,-0.034,fred_seed,2000-01-01
-SPRY,,Healthcare,Biotechnology,,,100528400.0,100528400.0,0.2746,0.16,fred_seed,2000-01-01
-SPSC,,Technology,Software - Application,,,35440926.0,35440926.0,0.0828,0.041,fred_seed,2000-01-01
-SPT,,Technology,Software - Application,,,58839666.0,58839666.0,0.081,0.083,fred_seed,2000-01-01
+SPRB,"Spruce Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,2874013.0,1973010.0,0.15720001,,yahoo,2026-12-23
+SPRC,SciSparc Ltd.,Healthcare,Biotechnology,Israel,EQUITY,1195689.0,115785.0,0.048,-0.384,yahoo,2026-12-23
+SPRO,"Spero Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,58264577.0,47867263.0,0.0165,,yahoo,2026-12-23
+SPRU,Spruce Power Holding Corporation,Technology,Solar,United States,EQUITY,19294133.0,14739174.0,0.0646,-0.034,yahoo,2026-12-23
+SPRY,"ARS Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,100528400.0,49115160.0,0.2769,0.16,yahoo,2026-12-23
+SPSC,"SPS Commerce, Inc.",Technology,Software - Application,United States,EQUITY,35440926.0,35103883.0,0.0767,0.041,yahoo,2026-12-23
+SPT,"Sprout Social, Inc.",Technology,Software - Application,United States,EQUITY,53390309.0,51793028.0,0.0884,0.083,yahoo,2026-12-23
 SPTN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SPTX,,Healthcare,Biotechnology,,,53530550.0,53530550.0,0.08,,fred_seed,2000-01-01
-SPWH,,Consumer Cyclical,Specialty Retail,,,39141465.0,39141465.0,0.012,0.006,fred_seed,2000-01-01
-SPWR,,Technology,Solar,,,9353226.0,9353226.0,0.083500005,-0.17,fred_seed,2000-01-01
+SPTX,"Seaport Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,53530550.0,18501764.0,0.090500005,,yahoo,2026-12-23
+SPWH,"Sportsman's Warehouse Holdings, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,39226876.0,34307433.0,0.0093,-0.013,yahoo,2026-12-23
+SPWR,SunPower Inc.,Technology,Solar,United States,EQUITY,9353225.0,2658519.0,0.096999995,-0.17,yahoo,2026-12-23
 SPWRW,,n/a,n/a,,,,,,-0.17,fred_seed,2000-01-01
-SPXC,,Industrials,Building Products & Equipment,,,50102017.0,50102017.0,0.038900003,0.205,fred_seed,2000-01-01
-SPXX,,Financial Services,Asset Management,,,17976545.0,17976545.0,0.003,3.76,fred_seed,2000-01-01
+SPXC,"SPX Technologies, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,50102017.0,49011296.0,0.0403,0.205,yahoo,2026-12-23
+SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,Financial Services,Asset Management,United States,EQUITY,17976544.0,17976545.0,0.0013,3.76,yahoo,2026-12-23
 SPY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SQ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SQFT,,Real Estate,REIT - Diversified,,,2256381.0,2256381.0,0.0092,-0.29,fred_seed,2000-01-01
+SQFT,"Presidio Property Trust, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,2256381.0,1436099.0,0.0075,-0.29,yahoo,2026-12-23
 SQFTP,,Real Estate,REIT - Diversified,,,,,1.38,-0.29,fred_seed,2000-01-01
 SQFTW,,n/a,n/a,,,,,,-0.29,fred_seed,2000-01-01
-SQM,,Basic Materials,Specialty Chemicals,,,285637808.0,285637808.0,3.94,0.8,fred_seed,2000-01-01
-SQNS,,Technology,Semiconductors,,,15013977.0,15013977.0,0.015,1.119,fred_seed,2000-01-01
-SR,,Utilities,Utilities - Regulated Gas,,,59117946.0,59117946.0,0.0589,0.206,fred_seed,2000-01-01
-SRAD,,Technology,Software - Application,,,295951662.0,295951662.0,0.1008,0.241,fred_seed,2000-01-01
-SRBK,,Financial Services,Banks - Regional,,,7166383.0,7166383.0,0.031,0.092,fred_seed,2000-01-01
-SRCE,,Financial Services,Banks - Regional,,,24084919.0,24084919.0,0.0419,0.088,fred_seed,2000-01-01
+SQM,Sociedad Química y Minera de Chile S.A.,Basic Materials,Specialty Chemicals,Chile,EQUITY,142818904.0,149257180.0,,0.8,yahoo,2026-12-23
+SQNS,Sequans Communications S.A.,Technology,Semiconductors,France,EQUITY,15013977.0,7353846.0,0.0154,1.119,yahoo,2026-12-23
+SR,Spire Inc.,Utilities,Utilities - Regulated Gas,United States,EQUITY,59177533.0,58882065.0,0.056500003,0.206,yahoo,2026-12-23
+SRAD,Sportradar Group AG,Technology,Software - Application,Switzerland,EQUITY,217450452.0,614329616.0,0.096499994,0.241,yahoo,2026-12-23
+SRBK,"SR Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,7166383.0,6368029.0,0.0279,0.092,yahoo,2026-12-23
+SRCE,1st Source Corporation,Financial Services,Banks - Regional,United States,EQUITY,24084919.0,17761664.0,0.046,0.088,yahoo,2026-12-23
 SRDX,,n/a,n/a,,,14299267.0,14299267.0,,,fred_seed,2000-01-01
-SRE,,Utilities,Utilities - Diversified,,,654119591.0,654119591.0,0.0196,0.013,fred_seed,2000-01-01
+SRE,Sempra,Utilities,Utilities - Diversified,United States,EQUITY,654119591.0,652837517.0,0.0186,0.013,yahoo,2026-12-23
 SREA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SRFM,,Industrials,Airlines,,,135205998.0,135205998.0,0.1137,0.25,fred_seed,2000-01-01
-SRG,,Real Estate,Real Estate Services,,,56324608.0,56324608.0,0.1095,0.721,fred_seed,2000-01-01
-SRI,,Consumer Cyclical,Auto Parts,,,28553040.0,28553040.0,0.040900003,0.124,fred_seed,2000-01-01
+SRFM,Surf Air Mobility Inc.,Industrials,Airlines,United States,EQUITY,135205998.0,116173050.0,0.1162,0.25,yahoo,2026-12-23
+SRG,Seritage Growth Properties,Real Estate,Real Estate Services,United States,EQUITY,56324607.0,39558461.0,0.106800005,0.721,yahoo,2026-12-23
+SRI,"Stoneridge, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,28553040.0,25098408.0,0.0364,0.124,yahoo,2026-12-23
 SRJN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SRL,,Financial Services,Capital Markets,,,15226351.0,15226351.0,0.00090000004,0.026,fred_seed,2000-01-01
+SRL,Scully Royalty Ltd.,Financial Services,Capital Markets,China,EQUITY,15252726.0,13790658.0,0.00090000004,0.026,yahoo,2026-12-23
 SRM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SRPT,,Healthcare,Biotechnology,,,107235848.0,107235848.0,0.2187,-0.045,fred_seed,2000-01-01
-SRRK,,Healthcare,Biotechnology,,,122004478.0,122004478.0,0.2369,,fred_seed,2000-01-01
-SRTA,,Healthcare,Medical Care Facilities,,,89319857.0,89319857.0,0.0502,0.503,fred_seed,2000-01-01
+SRPT,"Sarepta Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,107235848.0,102153941.0,0.2288,-0.045,yahoo,2026-12-23
+SRRK,Scholar Rock Holding Corporation,Healthcare,Biotechnology,United States,EQUITY,122004478.0,104302848.0,0.22770001,,yahoo,2026-12-23
+SRTA,"Strata Critical Medical, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,89319857.0,59105629.0,0.0442,0.503,yahoo,2026-12-23
 SRTAW,,n/a,n/a,,,,,,0.241,fred_seed,2000-01-01
-SRTM,,Real Estate,Real Estate Services,,,656141.0,656141.0,0.031,-0.288,fred_seed,2000-01-01
-SRTS,,Healthcare,Medical Devices,,,16462059.0,16462059.0,0.023699999,-0.129,fred_seed,2000-01-01
-SRV,,Financial Services,Asset Management,,,6234375.0,6234375.0,1.04,,fred_seed,2000-01-01
-SRXH,,Consumer Defensive,Packaged Foods,,,20184391.0,20184391.0,0.0687,,fred_seed,2000-01-01
-SRZN,,Healthcare,Biotechnology,,,20955602.0,20955602.0,0.24200001,,fred_seed,2000-01-01
+SRTM,Stratum Holdings Corp.,Real Estate,Real Estate Services,United States,EQUITY,10743190.0,656082.0,0.0507,-0.288,yahoo,2026-12-23
+SRTS,"Sensus Healthcare, Inc.",Healthcare,Medical Devices,United States,EQUITY,16462059.0,13134254.0,0.0228,-0.129,yahoo,2026-12-23
+SRV,NXG Cushing Energy Infrastructure Fund,Financial Services,Asset Management,United States,EQUITY,6234375.0,6234375.0,,,yahoo,2026-12-23
+SRXH,SRX Global Inc.,Consumer Defensive,Packaged Foods,United States,EQUITY,21280532.0,17367964.0,0.113800004,,yahoo,2026-12-23
+SRZN,"Surrozen, Inc.",Healthcare,Biotechnology,United States,EQUITY,20955602.0,12793044.0,0.2087,,yahoo,2026-12-23
 SRZNW,,n/a,n/a,,,,,,4.086,fred_seed,2000-01-01
-SSAC,,Financial Services,Shell Companies,,,24047994.0,24047994.0,0.002,,fred_seed,2000-01-01
+SSAC,SPACSphere Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,18297994.0,13119624.0,0.0016,,yahoo,2026-12-23
 SSACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SSACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 SSACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SSB,,Financial Services,Banks - Regional,,,96680744.0,96680744.0,0.0368,-0.041,fred_seed,2000-01-01
-SSBI,,Financial Services,Banks - Regional,,,6766616.0,6766616.0,0.0018000001,-0.416,fred_seed,2000-01-01
+SSB,SouthState Bank Corporation,Financial Services,Banks - Regional,United States,EQUITY,96680744.0,95411326.0,0.0376,-0.041,yahoo,2026-12-23
+SSBI,Summit State Bank,Financial Services,Banks - Regional,United States,EQUITY,6766616.0,5937322.0,0.0014,-0.416,yahoo,2026-12-23
 SSBK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SSD,,Basic Materials,Lumber & Wood Production,,,40541461.0,40541461.0,0.0417,0.023,fred_seed,2000-01-01
-SSEA,,Financial Services,Shell Companies,,,3739601.0,3739601.0,0.0002,,fred_seed,2000-01-01
+SSD,"Simpson Manufacturing Co., Inc.",Basic Materials,Lumber & Wood Production,United States,EQUITY,40541461.0,40378484.0,0.0461,0.023,yahoo,2026-12-23
+SSEA,Starry Sea Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,3739601.0,282564.0,0.00029999999,,yahoo,2026-12-23
 SSEAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SSEAU,,Financial Services,Shell Companies,,,,,0.0001,,fred_seed,2000-01-01
-SSII,,Healthcare,Medical Devices,,,200677993.0,200677993.0,0.0034,-0.507,fred_seed,2000-01-01
+SSII,"SS Innovations International, Inc.",Healthcare,Medical Devices,India,EQUITY,200677993.0,45069875.0,0.0034,-0.507,yahoo,2026-12-23
 SSKN,,Healthcare,Medical Devices,,,5888200.0,5888200.0,0.1538,-0.03,fred_seed,2000-01-01
-SSL,,Basic Materials,Specialty Chemicals,,,641037682.0,641037682.0,0.01,0.179,fred_seed,2000-01-01
-SSM,,Consumer Cyclical,Auto Manufacturers,,,3760162.0,3760162.0,0.0053,,fred_seed,2000-01-01
-SSMR,,Basic Materials,Other Industrial Metals & Mining,,,143940693.0,143940693.0,0.2234,,fred_seed,2000-01-01
-SSNC,,Technology,Software - Application,,,234815941.0,234815941.0,0.0517,0.078,fred_seed,2000-01-01
-SSP,,Communication Services,Broadcasting,,,93018475.0,93018475.0,0.0844,0.036,fred_seed,2000-01-01
-SSRM,,Basic Materials,Gold,,,199564031.0,199564031.0,0.039,0.16,fred_seed,2000-01-01
+SSL,Sasol Limited,Basic Materials,Specialty Chemicals,South Africa,EQUITY,634706335.0,598377374.0,0.0109,0.179,yahoo,2026-12-23
+SSM,Sono Group N.V.,Consumer Cyclical,Auto Manufacturers,Germany,EQUITY,4095162.0,3580926.0,0.0062,,yahoo,2026-12-23
+SSMR,Sunshine Silver Mining & Refining Company,Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,143940693.0,31504299.0,0.3051,,yahoo,2026-12-23
+SSNC,"SS&C Technologies Holdings, Inc.",Technology,Software - Application,United States,EQUITY,234815941.0,200233798.0,0.055,0.078,yahoo,2026-12-23
+SSP,The E.W. Scripps Company,Communication Services,Broadcasting,United States,EQUITY,81085753.0,56040841.0,0.0765,0.036,yahoo,2026-12-23
+SSRM,SSR Mining Inc.,Basic Materials,Gold,United States,EQUITY,199564031.0,197676155.0,0.0383,0.16,yahoo,2026-12-23
 SSSS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SSSSL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SST,,Industrials,Specialty Business Services,,,8908732.0,8908732.0,0.0788,-0.578,fred_seed,2000-01-01
 SSTI,,Technology,Software - Application,,,13240512.0,13240512.0,0.0228,-0.004,fred_seed,2000-01-01
-SSTK,,Communication Services,Internet Content & Information,,,37037283.0,37037283.0,0.0853,-0.331,fred_seed,2000-01-01
+SSTK,"Shutterstock, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,37037283.0,25435248.0,0.0872,-0.331,yahoo,2026-12-23
 SSY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SSYS,,Technology,Computer Hardware,,,88091000.0,88091000.0,0.0547,0.041,fred_seed,2000-01-01
-ST,,Technology,Scientific & Technical Instruments,,,145562402.0,145562402.0,0.0573,0.077,fred_seed,2000-01-01
-STAA,,Healthcare,Medical Instruments & Supplies,,,50201819.0,50201819.0,0.16,-0.12,fred_seed,2000-01-01
+SSYS,Stratasys Ltd.,Technology,Computer Hardware,United States,EQUITY,88091000.0,58138298.0,0.0537,0.041,yahoo,2026-12-23
+ST,Sensata Technologies Holding plc,Technology,Scientific & Technical Instruments,United States,EQUITY,145562402.0,144239240.0,0.0589,0.077,yahoo,2026-12-23
+STAA,STAAR Surgical Company,Healthcare,Medical Instruments & Supplies,United States,EQUITY,50201819.0,25464873.0,0.1555,-0.12,yahoo,2026-12-23
 STAF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-STAG,,Real Estate,REIT - Industrial,,,192821995.0,192821995.0,0.051,0.094,fred_seed,2000-01-01
+STAG,"STAG Industrial, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,192821995.0,191998645.0,0.0519,0.094,yahoo,2026-12-23
 STAI,,Industrials,Building Products & Equipment,,,3780657.0,3780657.0,0.107200004,,fred_seed,2000-01-01
-STAK,,Energy,Oil & Gas Equipment & Services,,,19210349.0,19210349.0,0.9958,0.128,fred_seed,2000-01-01
-STBA,,Financial Services,Banks - Regional,,,35266564.0,35266564.0,0.0791,0.062,fred_seed,2000-01-01
+STAK,STAK Inc.,Energy,Oil & Gas Equipment & Services,China,EQUITY,10010349.0,10010321.0,0.75339997,0.128,yahoo,2026-12-23
+STBA,"S&T Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,35266564.0,34801045.0,0.0832,0.062,yahoo,2026-12-23
 STBX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-STC,,Financial Services,Insurance - Property & Casualty,,,30526684.0,30526684.0,0.0543,0.13,fred_seed,2000-01-01
+STC,Stewart Information Services Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,30526684.0,29881960.0,0.0596,0.13,yahoo,2026-12-23
 STCN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-STDN,,Basic Materials,Specialty Chemicals,,,157830205.0,157830205.0,10.57,5.814,fred_seed,2000-01-01
-STE,,Healthcare,Medical Devices,,,97107020.0,97107020.0,0.02,0.088,fred_seed,2000-01-01
+STDN,"Standard Nuclear, Inc.",Basic Materials,Specialty Chemicals,United States,EQUITY,146251897.0,56138626.0,0.040700004,5.814,yahoo,2026-12-23
+STE,STERIS plc,Healthcare,Medical Devices,United States,EQUITY,97107020.0,96696257.0,0.024500001,0.088,yahoo,2026-12-23
 STEC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 STEL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 STEM,,Utilities,Utilities - Renewable,,,9718819.0,9718819.0,0.123100005,-0.041,fred_seed,2000-01-01
-STEP,,Financial Services,Asset Management,,,83165538.0,83165538.0,0.082399994,0.702,fred_seed,2000-01-01
-STEW,,Financial Services,Asset Management,,,96441500.0,96441500.0,0.0001,0.035,fred_seed,2000-01-01
-STEX,,Financial Services,Capital Markets,,,117802830.0,117802830.0,0.0664,,fred_seed,2000-01-01
-STFS,,Communication Services,Advertising Agencies,,,15193776.0,15193776.0,0.0033000002,1.248,fred_seed,2000-01-01
-STG,,Consumer Defensive,Education & Training Services,,,12676518.0,12676518.0,0.0036000002,-0.366,fred_seed,2000-01-01
-STGW,,Communication Services,Advertising Agencies,,,247973313.0,247973313.0,0.12979999,0.098,fred_seed,2000-01-01
-STHO,,Real Estate,Real Estate Services,,,12088771.0,12088771.0,0.0092,0.892,fred_seed,2000-01-01
-STI,,Industrials,Electrical Equipment & Parts,,,9411893.0,9411893.0,0.0466,3.453,fred_seed,2000-01-01
-STIM,,Healthcare,Medical Devices,,,96478311.0,96478311.0,0.1015,0.125,fred_seed,2000-01-01
-STK,,Financial Services,Asset Management,,,17695070.0,17695070.0,0.76,,fred_seed,2000-01-01
-STKE,,Financial Services,Asset Management,,,39718700.0,39718700.0,0.0073,-0.412,fred_seed,2000-01-01
-STKH,,Consumer Defensive,Packaged Foods,,,681623.0,681623.0,0.1492,,fred_seed,2000-01-01
+STEP,StepStone Group Inc.,Financial Services,Asset Management,United States,EQUITY,83165538.0,81170629.0,0.1169,0.702,yahoo,2026-12-23
+STEW,"SRH Total Return Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,96441500.0,96441500.0,0.0002,0.035,yahoo,2026-12-23
+STEX,Streamex Corp.,Financial Services,Capital Markets,United States,EQUITY,117802830.0,94490198.0,0.0525,,yahoo,2026-12-23
+STFS,Star Fashion Culture Holdings Limited,Communication Services,Advertising Agencies,China,EQUITY,13161276.0,13088830.0,0.0028,1.248,yahoo,2026-12-23
+STG,Sunlands Technology Group,Consumer Defensive,Education & Training Services,China,EQUITY,4359616.0,1155211.0,0.0034999999,-0.366,yahoo,2026-12-23
+STGW,Stagwell Inc.,Communication Services,Advertising Agencies,United States,EQUITY,247973313.0,104376927.0,0.1274,0.098,yahoo,2026-12-23
+STHO,Star Holdings,Real Estate,Real Estate Services,United States,EQUITY,12081333.0,8894881.0,0.0097,0.892,yahoo,2026-12-23
+STI,"Solidion Technology, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,9411893.0,4475449.0,0.045700002,3.453,yahoo,2026-12-23
+STIM,"Neuronetics, Inc.",Healthcare,Medical Devices,United States,EQUITY,96478311.0,50178288.0,0.096499994,0.125,yahoo,2026-12-23
+STK,Columbia Seligman Premium Technology Growth Fund,Financial Services,Asset Management,United States,EQUITY,17695070.0,17695070.0,,,yahoo,2026-12-23
+STKE,Sol Strategies Inc.,Financial Services,Asset Management,Canada,EQUITY,39784720.0,30765807.0,0.0069,-0.412,yahoo,2026-12-23
+STKH,Steakholder Foods Ltd.,Consumer Defensive,Packaged Foods,Israel,EQUITY,681623.0,5530599295.0,0.0521,,yahoo,2026-12-23
 STKL,,n/a,n/a,,,118611263.0,118611263.0,,,fred_seed,2000-01-01
-STKS,,Consumer Cyclical,Restaurants,,,31944424.0,31944424.0,0.050300002,-0.018,fred_seed,2000-01-01
-STLA,,Consumer Cyclical,Auto Manufacturers,,,2904596446.0,2904596446.0,0.0647,0.011,fred_seed,2000-01-01
-STLD,,Basic Materials,Steel,,,142217487.0,142217487.0,0.0318,0.348,fred_seed,2000-01-01
-STLN,,Healthcare,Medical Care Facilities,,,101991024.0,101991024.0,0.0686,0.243,fred_seed,2000-01-01
+STKS,"The ONE Group Hospitality, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,31944424.0,19667862.0,0.0521,-0.018,yahoo,2026-12-23
+STLA,Stellantis N.V.,Consumer Cyclical,Auto Manufacturers,Netherlands,EQUITY,2904596446.0,2447616287.0,0.0635,0.011,yahoo,2026-12-23
+STLD,"Steel Dynamics, Inc.",Basic Materials,Steel,United States,EQUITY,142217487.0,132482700.0,0.0334,0.348,yahoo,2026-12-23
+STLN,"Starling Oncology, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,101991024.0,96976125.0,0.057600003,0.243,yahoo,2026-12-23
 STLNW,,n/a,n/a,,,,,,0.243,fred_seed,2000-01-01
-STM,,Technology,Semiconductors,,,892125494.0,892125494.0,0.018,0.179,fred_seed,2000-01-01
-STN,,Industrials,Engineering & Construction,,,110676474.0,110676474.0,5.14,0.094,fred_seed,2000-01-01
-STNE,,Technology,Software - Infrastructure,,,227140090.0,227140090.0,0.08140001,0.017,fred_seed,2000-01-01
-STNG,,Energy,Oil & Gas Midstream,,,51078851.0,51078851.0,0.0462,0.104,fred_seed,2000-01-01
-STOK,,Healthcare,Biotechnology,,,65406268.0,65406268.0,0.1887,0.059,fred_seed,2000-01-01
+STM,STMicroelectronics N.V.,Technology,Semiconductors,Switzerland,EQUITY,892125494.0,644785354.0,0.0165,0.179,yahoo,2026-12-23
+STN,Stantec Inc.,Industrials,Engineering & Construction,Canada,EQUITY,110676474.0,109697565.0,,0.094,yahoo,2026-12-23
+STNE,StoneCo Ltd.,Technology,Software - Infrastructure,Cayman Islands,EQUITY,213088926.0,201225677.0,0.0865,0.017,yahoo,2026-12-23
+STNG,Scorpio Tankers Inc.,Energy,Oil & Gas Midstream,Monaco,EQUITY,51078851.0,39345260.0,0.0504,0.104,yahoo,2026-12-23
+STOK,"Stoke Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,65406268.0,49914793.0,0.1909,0.059,yahoo,2026-12-23
 STR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-STRA,,Consumer Defensive,Education & Training Services,,,21882127.0,21882127.0,0.0971,0.016,fred_seed,2000-01-01
+STRA,"Strategic Education, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,21882127.0,20790872.0,0.105,0.016,yahoo,2026-12-23
 STRC,,Technology,Software - Application,,,,,2.61,-0.025,fred_seed,2000-01-01
 STRD,,Technology,Software - Application,,,11764700.0,11764700.0,10.2,-0.025,fred_seed,2000-01-01
 STRF,,Technology,Software - Application,,,,,7.83,-0.025,fred_seed,2000-01-01
 STRK,,Technology,Software - Application,,,,,0.08,-0.025,fred_seed,2000-01-01
-STRL,,Industrials,Engineering & Construction,,,30502537.0,30502537.0,0.0587,1.27,fred_seed,2000-01-01
+STRL,"Sterling Infrastructure, Inc.",Industrials,Engineering & Construction,United States,EQUITY,30502537.0,29821720.0,0.0683,1.27,yahoo,2026-12-23
 STRM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-STRO,,Healthcare,Biotechnology,,,16601411.0,16601411.0,0.14109999,-0.061,fred_seed,2000-01-01
-STRR,,Industrials,Staffing & Employment Services,,,3702134.0,3702134.0,0.0029,0.124,fred_seed,2000-01-01
+STRO,"Sutro Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,16601411.0,10282416.0,0.134,-0.061,yahoo,2026-12-23
+STRR,"Star Equity Holdings, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,3702134.0,2067049.0,0.0019,0.124,yahoo,2026-12-23
 STRRP,,Industrials,Staffing & Employment Services,,,,,11.44,0.124,fred_seed,2000-01-01
 STRS,,Real Estate,Real Estate - Diversified,,,7982723.0,7982723.0,0.0238,-0.248,fred_seed,2000-01-01
-STRT,,Consumer Cyclical,Auto Parts,,,4029566.0,4029566.0,0.0929,-0.034,fred_seed,2000-01-01
-STRW,,Real Estate,REIT - Healthcare Facilities,,,14464225.0,14464225.0,0.0106,0.007,fred_seed,2000-01-01
-STRZ,,Communication Services,Entertainment,,,17258567.0,17258567.0,0.0514,0.005,fred_seed,2000-01-01
+STRT,Strattec Security Corporation,Consumer Cyclical,Auto Parts,United States,EQUITY,4029566.0,3886355.0,0.095,-0.034,yahoo,2026-12-23
+STRW,"Strawberry Fields REIT, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,14464225.0,8868740.0,0.0119,0.007,yahoo,2026-12-23
+STRZ,Starz Entertainment Corp.,Communication Services,Entertainment,Canada,EQUITY,17258567.0,12458442.0,0.10520001,0.005,yahoo,2026-12-23
 STSS,,n/a,n/a,,,42322168.0,42322168.0,,,fred_seed,2000-01-01
 STSSW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-STT,,Financial Services,Asset Management,,,272078043.0,272078043.0,0.0001,0.133,fred_seed,2000-01-01
-STTK,,Healthcare,Biotechnology,,,101842552.0,101842552.0,0.1165,,fred_seed,2000-01-01
-STUB,,Communication Services,Internet Content & Information,,,385195074.0,385195074.0,0.1058,0.072,fred_seed,2000-01-01
-STVN,,Healthcare,Medical Instruments & Supplies,,,273128667.0,273128667.0,0.0107,0.076,fred_seed,2000-01-01
-STWD,,Real Estate,REIT - Mortgage,,,364004978.0,364004978.0,0.0612,,fred_seed,2000-01-01
-STX,,Technology,Computer Hardware,,,229561109.0,229561109.0,0.038,0.61,fred_seed,2000-01-01
-STXS,,Healthcare,Medical Instruments & Supplies,,,100855732.0,100855732.0,0.0728,0.196,fred_seed,2000-01-01
+STT,State Street Corporation,Financial Services,Asset Management,United States,EQUITY,272078043.0,257238907.0,0.0001,0.133,yahoo,2026-12-23
+STTK,"Shattuck Labs, Inc.",Healthcare,Biotechnology,United States,EQUITY,101842552.0,73761505.0,0.1397,,yahoo,2026-12-23
+STUB,"StubHub Holdings, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,360445074.0,314195918.0,0.108500004,0.072,yahoo,2026-12-23
+STVN,Stevanato Group S.p.A.,Healthcare,Medical Instruments & Supplies,Italy,EQUITY,49834691.0,48999283.0,0.0124,0.076,yahoo,2026-12-23
+STWD,"Starwood Property Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,364004978.0,343562458.0,0.0612,,yahoo,2026-12-23
+STX,Seagate Technology Holdings plc,Technology,Computer Hardware,Singapore,EQUITY,229561109.0,228782897.0,0.0342,0.61,yahoo,2026-12-23
+STXS,"Stereotaxis, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,100855732.0,66544612.0,0.089499995,0.196,yahoo,2026-12-23
 STZ,,Consumer Defensive,Beverages - Brewers,,,169224220.0,169224220.0,0.0556,0.061,fred_seed,2000-01-01
 SU,,Energy,Oil & Gas Integrated,,,1151224232.0,1151224232.0,2.77,0.504,fred_seed,2000-01-01
 SUGP,,Industrials,Security & Protection Services,,,1531872.0,1531872.0,0.0021,-0.2,fred_seed,2000-01-01
