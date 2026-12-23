@@ -7339,315 +7339,315 @@ STVN,Stevanato Group S.p.A.,Healthcare,Medical Instruments & Supplies,Italy,EQUI
 STWD,"Starwood Property Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,364004978.0,343562458.0,0.0612,,yahoo,2026-12-23
 STX,Seagate Technology Holdings plc,Technology,Computer Hardware,Singapore,EQUITY,229561109.0,228782897.0,0.0342,0.61,yahoo,2026-12-23
 STXS,"Stereotaxis, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,100855732.0,66544612.0,0.089499995,0.196,yahoo,2026-12-23
-STZ,,Consumer Defensive,Beverages - Brewers,,,169224220.0,169224220.0,0.0556,0.061,fred_seed,2000-01-01
-SU,,Energy,Oil & Gas Integrated,,,1151224232.0,1151224232.0,2.77,0.504,fred_seed,2000-01-01
-SUGP,,Industrials,Security & Protection Services,,,1531872.0,1531872.0,0.0021,-0.2,fred_seed,2000-01-01
-SUI,,Real Estate,REIT - Residential,,,119365784.0,119365784.0,0.0837,0.008,fred_seed,2000-01-01
-SUIG,,Financial Services,Credit Services,,,76802872.0,76802872.0,0.0117,-0.693,fred_seed,2000-01-01
-SUJA,,Consumer Defensive,Beverages - Non-Alcoholic,,,23788700.0,23788700.0,0.0388,0.033,fred_seed,2000-01-01
+STZ,"Constellation Brands, Inc.",Consumer Defensive,Beverages - Brewers,United States,EQUITY,169198487.0,153204154.0,0.0621,0.061,yahoo,2026-12-23
+SU,Suncor Energy Inc.,Energy,Oil & Gas Integrated,Canada,EQUITY,1151224232.0,1149842763.0,,0.504,yahoo,2026-12-23
+SUGP,SU Group Holdings Limited,Industrials,Security & Protection Services,Hong Kong,EQUITY,1501816.0,1498646.0,0.0011999999,-0.2,yahoo,2026-12-23
+SUI,"Sun Communities, Inc.",Real Estate,REIT - Residential,United States,EQUITY,119365784.0,117731666.0,0.083000004,0.008,yahoo,2026-12-23
+SUIG,SUI Group Holdings Limited,Financial Services,Credit Services,United States,EQUITY,76802872.0,57635947.0,0.0055,-0.693,yahoo,2026-12-23
+SUJA,"Suja Life, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,23788700.0,9373937.0,0.0388,0.033,yahoo,2026-12-23
 SUM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SUMA,,Financial Services,Shell Companies,,,23446250.0,23446250.0,0.04,,fred_seed,2000-01-01
+SUMA,SUMA Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,17696250.0,13244318.0,,,yahoo,2026-12-23
 SUMAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SUMAU,,Financial Services,Shell Companies,,,,,0.31,,fred_seed,2000-01-01
 SUN,,Energy,Oil & Gas Refining & Marketing,,,188413936.0,188413936.0,0.026500002,1.989,fred_seed,2000-01-01
-SUNB,,Industrials,Rental & Leasing Services,,,409764897.0,409764897.0,1.82,0.112,fred_seed,2000-01-01
+SUNB,"Sunbelt Rentals Holdings, Inc.",Industrials,Rental & Leasing Services,United States,EQUITY,409764897.0,403496710.0,,0.128,yahoo,2026-12-23
 SUNC,,Energy,Oil & Gas Midstream,,,51517198.0,51517198.0,0.0464,1.989,fred_seed,2000-01-01
-SUNE,,Technology,Solar,,,6513108.0,6513108.0,0.0382,-0.41,fred_seed,2000-01-01
-SUNS,,Real Estate,REIT - Mortgage,,,21980828.0,21980828.0,0.018,-0.05,fred_seed,2000-01-01
+SUNE,SUNation Energy Inc.,Technology,Solar,United States,EQUITY,6513108.0,4653225.0,0.0381,-0.41,yahoo,2026-12-23
+SUNS,"Sunrise Realty Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,21980828.0,15877631.0,0.0163,-0.05,yahoo,2026-12-23
 SUP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SUPA,,Financial Services,Financial Data & Stock Exchanges,,,48646722.0,48646722.0,0.0233,0.078,fred_seed,2000-01-01
-SUPN,,Healthcare,Drug Manufacturers - Specialty & Generic,,,207724098.0,207724098.0,0.0808,0.134,fred_seed,2000-01-01
-SUPV,,Financial Services,Banks - Regional,,,93985197.0,93985197.0,0.0579,0.601,fred_seed,2000-01-01
-SUPX,,Technology,Software - Infrastructure,,,44186112.0,44186112.0,0.0218,,fred_seed,2000-01-01
-SURG,,Communication Services,Telecom Services,,,63089439.0,63089439.0,0.0752,-0.076,fred_seed,2000-01-01
+SUPA,"Superplanet, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,48897963.0,3066658.0,0.0233,0.078,yahoo,2026-12-23
+SUPN,"Supernus, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,207724098.0,114902616.0,0.098400004,0.134,yahoo,2026-12-23
+SUPV,Grupo Supervielle S.A.,Financial Services,Banks - Regional,Argentina,EQUITY,75198595.0,34094005.0,0.0699,0.601,yahoo,2026-12-23
+SUPX,SuperX AI Technology Limited,Technology,Software - Infrastructure,Singapore,EQUITY,46238011.0,31813309.0,0.024600001,,yahoo,2026-12-23
+SURG,"SurgePays, Inc.",Communication Services,Telecom Services,United States,EQUITY,63089439.0,54523155.0,0.049099997,-0.076,yahoo,2026-12-23
 SUUN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SUZ,,Basic Materials,Paper & Paper Products,,,1230310722.0,1230310722.0,0.0114,0.359,fred_seed,2000-01-01
-SVA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
+SUZ,Suzano S.A.,Basic Materials,Paper & Paper Products,Brazil,EQUITY,1230310722.0,649512809.0,0.0099,0.359,yahoo,2026-12-23
+SVA,"Sinovac Biotech, Ltd.",n/a,n/a,,EQUITY,,,,,yahoo,2026-12-23
 SVAC,,n/a,n/a,,,30666667.0,30666667.0,,,fred_seed,2000-01-01
 SVACU,,n/a,n/a,,,26666700.0,26666700.0,,,fred_seed,2000-01-01
 SVACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SVAQ,,Financial Services,Shell Companies,,,29320951.0,29320951.0,0.0001,,fred_seed,2000-01-01
+SVAQ,Silicon Valley Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,22155000.0,20087490.0,0.0004,,yahoo,2026-12-23
 SVAQU,,Financial Services,Shell Companies,,,,,21.58,,fred_seed,2000-01-01
 SVAQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SVC,,Real Estate,REIT - Hotel & Motel,,,129813906.0,129813906.0,0.0461,-0.166,fred_seed,2000-01-01
-SVCC,,Financial Services,Shell Companies,,,21614925.0,21614925.0,0.0001,,fred_seed,2000-01-01
+SVC,Service Properties Trust,Real Estate,REIT - Hotel & Motel,United States,EQUITY,129813906.0,118435717.0,0.044699997,-0.166,yahoo,2026-12-23
+SVCC,Stellar V Capital Corp.,Financial Services,Shell Companies,United States,EQUITY,21589000.0,10773959.0,0.0,,yahoo,2026-12-23
 SVCCU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 SVCCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SVCO,,Technology,Software - Application,,,34196912.0,34196912.0,0.1228,-0.127,fred_seed,2000-01-01
-SVIA,,Financial Services,Capital Markets,,,75402395.0,75402395.0,0.1015,,fred_seed,2000-01-01
+SVCO,"Silvaco Group, Inc.",Technology,Software - Application,United States,EQUITY,34196912.0,18224218.0,0.1468,-0.127,yahoo,2026-12-23
+SVIA,"Silvia, Inc.",Financial Services,Capital Markets,United States,EQUITY,75402395.0,69220772.0,0.094,,yahoo,2026-12-23
 SVIAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SVII,,n/a,n/a,,,10774750.0,10774750.0,,,fred_seed,2000-01-01
 SVIIU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SVIIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SVIV,,Financial Services,Shell Companies,,,30666667.0,30666667.0,0.0,,fred_seed,2000-01-01
+SVIV,Spring Valley Acquisition Corp. IV,Financial Services,Shell Companies,United States,EQUITY,23000000.0,21199867.0,0.0,,yahoo,2026-12-23
 SVIVU,,Financial Services,Shell Companies,,,,,1.16,,fred_seed,2000-01-01
 SVIVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SVM,,Basic Materials,Silver,,,221587771.0,221587771.0,0.1224,-0.135,fred_seed,2000-01-01
+SVM,Silvercorp Metals Inc.,Basic Materials,Silver,Canada,EQUITY,221587771.0,172444035.0,0.1175,-0.135,yahoo,2026-12-23
 SVMH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SVMHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SVRA,,Healthcare,Biotechnology,,,220623511.0,220623511.0,0.1697,,fred_seed,2000-01-01
-SVRE,,Technology,Scientific & Technical Instruments,,,2499835.0,2499835.0,0.0139999995,-0.63,fred_seed,2000-01-01
+SVRA,Savara Inc.,Healthcare,Biotechnology,United States,EQUITY,220623511.0,139234270.0,0.1928,,yahoo,2026-12-23
+SVRE,SaverOne 2014 Ltd.,Technology,Scientific & Technical Instruments,Israel,EQUITY,2499835.0,607869.0,0.0956,-0.63,yahoo,2026-12-23
 SVREW,,n/a,n/a,,,,,,-0.63,fred_seed,2000-01-01
-SVRN,,Financial Services,Asset Management,,,1875816.0,1875816.0,0.0168,-0.374,fred_seed,2000-01-01
+SVRN,"SVRN, Inc.",Financial Services,Asset Management,United States,EQUITY,1875816.0,583848.0,0.0089,-0.374,yahoo,2026-12-23
 SVT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SVV,,Consumer Cyclical,Specialty Retail,,,153616403.0,153616403.0,0.2526,0.085,fred_seed,2000-01-01
-SW,,Consumer Cyclical,Packaging & Containers,,,524526976.0,524526976.0,0.0514,0.02,fred_seed,2000-01-01
-SWAG,,Communication Services,Advertising Agencies,,,18554776.0,18554776.0,0.0007,0.082,fred_seed,2000-01-01
+SVV,"Savers Value Village, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,153616403.0,58681466.0,0.265,0.085,yahoo,2026-12-23
+SW,Smurfit Westrock Plc,Consumer Cyclical,Packaging & Containers,Ireland,EQUITY,524526976.0,520641254.0,0.0465,0.02,yahoo,2026-12-23
+SWAG,"Stran & Company, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,18554776.0,9549401.0,0.00029999999,0.082,yahoo,2026-12-23
 SWAGW,,n/a,n/a,,,,,,0.082,fred_seed,2000-01-01
-SWBI,,Industrials,Aerospace & Defense,,,53988830.0,53988830.0,0.0349,0.218,fred_seed,2000-01-01
+SWBI,"Smith & Wesson Brands, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,53988830.0,43949607.0,0.033,0.218,yahoo,2026-12-23
 SWI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SWIM,,Industrials,Building Products & Equipment,,,117750570.0,117750570.0,0.0525,0.125,fred_seed,2000-01-01
+SWIM,"Latham Group, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,117750570.0,57686004.0,0.0399,0.125,yahoo,2026-12-23
 SWIN,,n/a,n/a,,,187197585.0,187197585.0,,,fred_seed,2000-01-01
-SWK,,Industrials,Tools & Accessories,,,148696226.0,148696226.0,0.065,-0.007,fred_seed,2000-01-01
+SWK,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories,United States,EQUITY,148696226.0,148181737.0,0.0644,-0.007,yahoo,2026-12-23
 SWKH,,n/a,n/a,,,12095979.0,12095979.0,,,fred_seed,2000-01-01
 SWKHL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SWKS,,Technology,Semiconductors,,,234854620.0,234854620.0,0.1221,-0.05,fred_seed,2000-01-01
-SWMR,,Technology,Software - Infrastructure,,,19402274.0,19402274.0,0.053000003,-0.286,fred_seed,2000-01-01
-SWRD,,Financial Services,Credit Services,,,219873326.0,219873326.0,0.74,-0.359,fred_seed,2000-01-01
+SWKS,"Skyworks Solutions, Inc.",Technology,Semiconductors,United States,EQUITY,234854620.0,233788380.0,0.1183,-0.05,yahoo,2026-12-23
+SWMR,"Swarmer, Inc",Technology,Software - Infrastructure,United States,EQUITY,19402274.0,10493227.0,0.0701,-0.286,yahoo,2026-12-23
+SWRD,Stewards Inc.,Financial Services,Credit Services,United States,EQUITY,291964879.0,81822975.0,,-0.359,yahoo,2026-12-23
 SWTX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SWVL,,Industrials,Railroads,,,17907370.0,17907370.0,0.0212,0.344,fred_seed,2000-01-01
+SWVL,Swvl Holdings Corp.,Industrials,Railroads,United Arab Emirates,EQUITY,17907370.0,17907370.0,0.0095,0.344,yahoo,2026-12-23
 SWVLW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SWX,,Utilities,Utilities - Regulated Gas,,,72501555.0,72501555.0,0.0478,-0.059,fred_seed,2000-01-01
-SWZ,,Financial Services,Asset Management,,,12973862.0,12973862.0,0.00059999997,-0.46,fred_seed,2000-01-01
-SXC,,Basic Materials,Coking Coal,,,84874850.0,84874850.0,0.0398,-0.002,fred_seed,2000-01-01
-SXI,,Industrials,Specialty Industrial Machinery,,,12103710.0,12103710.0,0.048800003,0.07,fred_seed,2000-01-01
-SXT,,Basic Materials,Specialty Chemicals,,,42561738.0,42561738.0,0.0533,0.106,fred_seed,2000-01-01
-SXTC,,Healthcare,Drug Manufacturers - Specialty & Generic,,,103575.0,103575.0,0.120699994,-0.439,fred_seed,2000-01-01
-SXTP,,Healthcare,Biotechnology,,,640660.0,640660.0,0.0432,-0.559,fred_seed,2000-01-01
+SWX,"Southwest Gas Holdings, Inc.",Utilities,Utilities - Regulated Gas,United States,EQUITY,72501555.0,72034840.0,0.0444,-0.059,yahoo,2026-12-23
+SWZ,"Total Return Securities, Inc.",Financial Services,Asset Management,United States,EQUITY,12973862.0,12973862.0,0.0015,-0.46,yahoo,2026-12-23
+SXC,"SunCoke Energy, Inc.",Basic Materials,Coking Coal,United States,EQUITY,84874850.0,83964143.0,0.0438,-0.002,yahoo,2026-12-23
+SXI,Standex International Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,12103710.0,11878823.0,0.055999998,0.07,yahoo,2026-12-23
+SXT,Sensient Technologies Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,42561738.0,42011415.0,0.0531,0.106,yahoo,2026-12-23
+SXTC,"China SXT Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,China,EQUITY,174727.0,400886.0,0.1709,-0.439,yahoo,2026-12-23
+SXTP,"60 Degrees Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,640641.0,543235.0,0.0279,-0.559,yahoo,2026-12-23
 SXTPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SY,,Healthcare,Health Information Services,,,100614277.0,100614277.0,0.024,0.316,fred_seed,2000-01-01
-SYBT,,Financial Services,Banks - Regional,,,31065660.0,31065660.0,0.0355,0.198,fred_seed,2000-01-01
+SY,So-Young International Inc.,Healthcare,Health Information Services,China,EQUITY,85014277.0,53461986.0,0.018,0.316,yahoo,2026-12-23
+SYBT,"Stock Yards Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,31065660.0,26628241.0,0.037100002,0.198,yahoo,2026-12-23
 SYBX,,Healthcare,Biotechnology,,,12248950.0,12248950.0,0.0015,,fred_seed,2000-01-01
-SYF,,Financial Services,Credit Services,,,311404854.0,311404854.0,0.1175,-0.047,fred_seed,2000-01-01
-SYK,,Healthcare,Medical Devices,,,380691004.0,380691004.0,0.02,0.076,fred_seed,2000-01-01
-SYM,,Industrials,Specialty Industrial Machinery,,,130791113.0,130791113.0,0.3108,0.257,fred_seed,2000-01-01
-SYNA,,Technology,Semiconductors,,,39728516.0,39728516.0,0.1038,0.005,fred_seed,2000-01-01
-SYNX,,Technology,Communication Equipment,,,6634400.0,6634400.0,0.0076,1.741,fred_seed,2000-01-01
-SYPR,,Consumer Cyclical,Auto Parts,,,23026433.0,23026433.0,0.0011999999,0.25,fred_seed,2000-01-01
+SYF,Synchrony Financial,Financial Services,Credit Services,United States,EQUITY,311404854.0,309159625.0,0.1313,-0.047,yahoo,2026-12-23
+SYK,Stryker Corporation,Healthcare,Medical Devices,United States,EQUITY,380691004.0,365931614.0,0.0221,0.076,yahoo,2026-12-23
+SYM,Symbotic Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,130791113.0,114799284.0,0.28149998,0.257,yahoo,2026-12-23
+SYNA,Synaptics Incorporated,Technology,Semiconductors,United States,EQUITY,39728516.0,39230320.0,0.1835,0.005,yahoo,2026-12-23
+SYNX,Silynxcom Ltd.,Technology,Communication Equipment,Israel,EQUITY,6634400.0,2707897.0,0.0053,1.741,yahoo,2026-12-23
+SYPR,"Sypris Solutions, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,23026433.0,10410711.0,0.003,0.25,yahoo,2026-12-23
 SYRA,,Healthcare,Medical Care Facilities,,,14200279.0,14200279.0,0.0174,0.515,fred_seed,2000-01-01
-SYRE,,Healthcare,Biotechnology,,,94969184.0,94969184.0,0.1306,,fred_seed,2000-01-01
+SYRE,"Spyre Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,94969184.0,92537973.0,0.1269,,yahoo,2026-12-23
 SYRS,,Healthcare,Biotechnology,,,26832457.0,26832457.0,0.1701,,fred_seed,2000-01-01
 SYT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SYTA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SYTAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-SYY,,Consumer Defensive,Food Distribution,,,492270756.0,492270756.0,0.0353,0.028,fred_seed,2000-01-01
-SZZL,,Financial Services,Shell Companies,,,31266667.0,31266667.0,0.0001,,fred_seed,2000-01-01
+SYY,Sysco Holdings Corporation,Consumer Defensive,Food Distribution,United States,EQUITY,492270756.0,491645572.0,0.033800002,0.028,yahoo,2026-12-23
+SZZL,Sizzle Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,23600000.0,19699876.0,0.0001,,yahoo,2026-12-23
 SZZLR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 SZZLU,,Financial Services,Shell Companies,,,,,2.33,,fred_seed,2000-01-01
-T,,Communication Services,Telecom Services,,,6736473433.0,6736473433.0,0.021300001,0.053,fred_seed,2000-01-01
-TAC,,Utilities,Utilities - Independent Power Producers,,,316300000.0,316300000.0,0.040700004,-0.128,fred_seed,2000-01-01
-TACH,,Financial Services,Shell Companies,,,34432814.0,34432814.0,0.0,,fred_seed,2000-01-01
+T,AT&T Inc.,Communication Services,Telecom Services,United States,EQUITY,6736473433.0,6722124745.0,0.0224,0.053,yahoo,2026-12-23
+TAC,TransAlta Corporation,Utilities,Utilities - Independent Power Producers,Canada,EQUITY,316300000.0,264936043.0,0.0435,-0.128,yahoo,2026-12-23
+TACH,Titan Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,27600000.0,23399970.0,0.0,,yahoo,2026-12-23
 TACHU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 TACHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TACO,,Financial Services,Shell Companies,,,37518750.0,37518750.0,0.0001,,fred_seed,2000-01-01
+TACO,Berto Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,37518750.0,30328282.0,0.0007,,yahoo,2026-12-23
 TACOU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 TACOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TACT,,Technology,Computer Hardware,,,10338221.0,10338221.0,0.0033000002,0.096,fred_seed,2000-01-01
+TACT,TransAct Technologies Incorporated,Technology,Computer Hardware,United States,EQUITY,10338221.0,6381164.0,0.0047999998,0.096,yahoo,2026-12-23
 TAIT,,Technology,Electronics & Computer Distribution,,,6021180.0,6021180.0,0.041100003,-0.554,fred_seed,2000-01-01
-TAK,,Healthcare,Drug Manufacturers - Specialty & Generic,,,3194897794.0,3194897794.0,0.0011,0.067,fred_seed,2000-01-01
-TAL,,Consumer Defensive,Education & Training Services,,,554701254.0,554701254.0,0.0793,0.155,fred_seed,2000-01-01
+TAK,Takeda Pharmaceutical Company Limited,Healthcare,Drug Manufacturers - Specialty & Generic,Japan,EQUITY,3194897794.0,3155313010.0,0.0013,0.067,yahoo,2026-12-23
+TAL,TAL Education Group,Consumer Defensive,Education & Training Services,China,EQUITY,407225695.0,359917038.0,0.0746,0.155,yahoo,2026-12-23
 TALK,,Healthcare,Health Information Services,,,165823816.0,165823816.0,0.0379,0.136,fred_seed,2000-01-01
 TALKW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TALO,,Energy,Oil & Gas E&P,,,165791747.0,165791747.0,0.0842,0.324,fred_seed,2000-01-01
-TANH,,Consumer Defensive,Household & Personal Products,,,700364.0,700364.0,0.103599995,-0.354,fred_seed,2000-01-01
-TAOP,,Technology,Software - Infrastructure,,,9603201.0,9603201.0,0.0036000002,-0.325,fred_seed,2000-01-01
-TAOX,,Financial Services,Capital Markets,,,8044885.0,8044885.0,0.0547,0.208,fred_seed,2000-01-01
-TAP,,Consumer Defensive,Beverages - Brewers,,,185353600.0,185353600.0,0.2147,-0.016,fred_seed,2000-01-01
+TALO,Talos Energy Inc.,Energy,Oil & Gas E&P,United States,EQUITY,165791747.0,148511273.0,0.089099996,0.324,yahoo,2026-12-23
+TANH,Tantech Holdings Ltd,Consumer Defensive,Household & Personal Products,China,EQUITY,700342.0,665199.0,0.0531,-0.354,yahoo,2026-12-23
+TAOP,Taoping Inc.,Technology,Software - Infrastructure,China,EQUITY,9552783.0,3209390.0,0.0072000003,-0.325,yahoo,2026-12-23
+TAOX,TAO Synergies Inc.,Financial Services,Capital Markets,United States,EQUITY,8226135.0,7700081.0,0.0579,0.208,yahoo,2026-12-23
+TAP,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers,United States,EQUITY,173017657.0,156460681.0,0.2201,-0.016,yahoo,2026-12-23
 TAP.A,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers,United States,EQUITY,2563034.0,156460681.0,0.0007,-0.016,yahoo,2026-12-12
-TARA,,Healthcare,Biotechnology,,,61570351.0,61570351.0,0.0584,,fred_seed,2000-01-01
-TARS,,Healthcare,Biotechnology,,,49305552.0,49305552.0,0.1322,0.639,fred_seed,2000-01-01
-TASK,,Technology,Information Technology Services,,,91731673.0,91731673.0,0.12060001,0.054,fred_seed,2000-01-01
-TATT,,Industrials,Aerospace & Defense,,,12998137.0,12998137.0,0.1288,0.202,fred_seed,2000-01-01
-TAVI,,Financial Services,Shell Companies,,,8753608.0,8753608.0,0.01,,fred_seed,2000-01-01
+TARA,"Protara Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,88572824.0,57479617.0,0.057600003,,yahoo,2026-12-23
+TARS,"Tarsus Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,49305552.0,40678560.0,0.1232,0.639,yahoo,2026-12-23
+TASK,"TaskUs, Inc.",Technology,Information Technology Services,United States,EQUITY,36698979.0,18662809.0,0.1182,0.054,yahoo,2026-12-23
+TATT,TAT Technologies Ltd.,Industrials,Aerospace & Defense,United States,EQUITY,17288824.0,12930417.0,0.121400006,0.202,yahoo,2026-12-23
+TAVI,Tavia Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,8753608.0,4671188.0,0.0,,yahoo,2026-12-23
 TAVIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TAVIU,,Financial Services,Shell Companies,,,,,0.02,,fred_seed,2000-01-01
-TAYD,,Industrials,Specialty Industrial Machinery,,,3229865.0,3229865.0,0.0399,-0.264,fred_seed,2000-01-01
+TAYD,"Taylor Devices, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,3229865.0,3154900.0,0.044899996,-0.264,yahoo,2026-12-23
 TBB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TBBB,,Consumer Defensive,Discount Stores,,,120562775.0,120562775.0,0.0291,0.403,fred_seed,2000-01-01
-TBBK,,Financial Services,Banks - Regional,,,39930401.0,39930401.0,0.1524,0.044,fred_seed,2000-01-01
-TBCH,,Technology,Consumer Electronics,,,17940271.0,17940271.0,0.19209999,0.053,fred_seed,2000-01-01
-TBCV,,Financial Services,Shell Companies,,,38265750.0,38265750.0,0.01,,fred_seed,2000-01-01
+TBBB,BBB Foods Inc.,Consumer Defensive,Discount Stores,Mexico,EQUITY,77938244.0,99720345.0,0.021,0.403,yahoo,2026-12-23
+TBBK,"The Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,39930401.0,37444734.0,0.1599,0.044,yahoo,2026-12-23
+TBCH,Turtle Beach Corporation,Technology,Consumer Electronics,United States,EQUITY,17940271.0,11077579.0,0.1739,0.053,yahoo,2026-12-23
+TBCV,"Thunder Bridge Capital Partners V, Ltd.",Financial Services,Shell Companies,United States,EQUITY,30762000.0,30314892.0,,,yahoo,2026-12-23
 TBCVU,,Financial Services,Shell Companies,,,,,8.53,,fred_seed,2000-01-01
 TBCVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TBH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TBHC,,Consumer Cyclical,Home Improvement Retail,,,22461383.0,22461383.0,0.1739,-0.096,fred_seed,2000-01-01
-TBI,,Industrials,Staffing & Employment Services,,,30484377.0,30484377.0,0.0175,0.207,fred_seed,2000-01-01
-TBLA,,Communication Services,Internet Content & Information,,,266273301.0,266273301.0,0.046,-0.069,fred_seed,2000-01-01
+TBI,"TrueBlue, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,30484377.0,28209633.0,0.0194,0.207,yahoo,2026-12-23
+TBLA,Taboola.com Ltd.,Communication Services,Internet Content & Information,United States,EQUITY,248233657.0,141018340.0,0.0465,-0.069,yahoo,2026-12-23
 TBLAW,,n/a,n/a,,,,,,0.091,fred_seed,2000-01-01
-TBLD,,Financial Services,Asset Management,,,32081883.0,32081883.0,0.21,,fred_seed,2000-01-01
+TBLD,Thornburg Income Builder Opportunities Trust,Financial Services,Asset Management,United States,EQUITY,32081883.0,32081883.0,,,yahoo,2026-12-23
 TBMC,,n/a,n/a,,,2452317.0,2452317.0,,,fred_seed,2000-01-01
 TBMCR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TBN,,Energy,Oil & Gas E&P,,,34960006.0,34960006.0,0.0173,,fred_seed,2000-01-01
+TBN,Tamboran Resources Corporation,Energy,Oil & Gas E&P,Australia,EQUITY,34960006.0,29427235.0,0.0199,,yahoo,2026-12-23
 TBNK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TBPH,,Healthcare,Biotechnology,,,51890754.0,51890754.0,0.051799998,-0.209,fred_seed,2000-01-01
 TBRG,,n/a,n/a,,,14999136.0,14999136.0,,,fred_seed,2000-01-01
-TC,,Communication Services,Advertising Agencies,,,21810885.0,21810885.0,0.0085,,fred_seed,2000-01-01
+TC,Token Cat Limited,Communication Services,Advertising Agencies,China,EQUITY,21799373.0,21800213.0,0.0064999997,,yahoo,2026-12-23
 TCBI,,n/a,n/a,,,42430456.0,42430456.0,,0.034,fred_seed,2000-01-01
 TCBIO,,Financial Services,Banks - Regional,,,,,0.04,0.086,fred_seed,2000-01-01
-TCBK,,Financial Services,Banks - Regional,,,31966630.0,31966630.0,0.058000002,0.109,fred_seed,2000-01-01
+TCBK,TriCo Bancshares,Financial Services,Banks - Regional,United States,EQUITY,31966630.0,30324185.0,0.0505,0.109,yahoo,2026-12-23
 TCBP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TCBPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TCBS,,Financial Services,Banks - Regional,,,2867227.0,2867227.0,0.0011999999,0.012,fred_seed,2000-01-01
-TCBX,,Financial Services,Banks - Regional,,,16706043.0,16706043.0,0.0347,0.263,fred_seed,2000-01-01
+TCBS,"Texas Community Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,2867227.0,2047649.0,0.0016,0.012,yahoo,2026-12-23
+TCBX,"Third Coast Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,16796456.0,15273333.0,0.035099998,0.263,yahoo,2026-12-23
 TCGL,,n/a,n/a,,,20432501.0,20432501.0,,,fred_seed,2000-01-01
-TCGX,,Financial Services,Shell Companies,,,11303750.0,11303750.0,0.32,,fred_seed,2000-01-01
-TCI,,Real Estate,Real Estate Services,,,8773965.0,8773965.0,0.013200001,0.083,fred_seed,2000-01-01
-TCMD,,Healthcare,Medical Devices,,,22401373.0,22401373.0,0.1232,0.071,fred_seed,2000-01-01
-TCOM,,Consumer Cyclical,Travel Services,,,629705222.0,629705222.0,0.0161,0.05,fred_seed,2000-01-01
+TCGX,TCGX Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,9147500.0,11303750.0,0.0069999998,,yahoo,2026-12-23
+TCI,"Transcontinental Realty Investors, Inc.",Real Estate,Real Estate Services,United States,EQUITY,8773965.0,1072657.0,0.0165,0.083,yahoo,2026-12-23
+TCMD,"Tactile Systems Technology, Inc.",Healthcare,Medical Devices,United States,EQUITY,22401373.0,19680054.0,0.119899996,0.071,yahoo,2026-12-23
+TCOM,Trip.com Group Limited,Consumer Cyclical,Travel Services,Singapore,EQUITY,629705222.0,606830223.0,0.015800001,0.05,yahoo,2026-12-23
 TCPA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TCPC,,Financial Services,Asset Management,,,83902775.0,83902775.0,0.0659,-0.436,fred_seed,2000-01-01
-TCRT,,Healthcare,Biotechnology,,,4208359.0,4208359.0,0.027,,fred_seed,2000-01-01
-TCRX,,Healthcare,Biotechnology,,,67779255.0,67779255.0,0.049000002,-0.767,fred_seed,2000-01-01
+TCPC,BlackRock TCP Capital Corp.,Financial Services,Asset Management,United States,EQUITY,83902775.0,83902775.0,0.0661,-0.436,yahoo,2026-12-23
+TCRT,"Alaunos Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,4208359.0,2867744.0,0.015800001,,yahoo,2026-12-23
+TCRX,"TScan Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,63502667.0,50960511.0,0.023599999,-0.767,yahoo,2026-12-23
 TCTM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TCX,,Technology,Software - Infrastructure,,,11220919.0,11220919.0,0.144,0.014,fred_seed,2000-01-01
-TCXB,,Financial Services,Shell Companies,,,12950000.0,12950000.0,0.02,,fred_seed,2000-01-01
-TD,,Financial Services,Banks - Diversified,,,1623204399.0,1623204399.0,2.51,0.081,fred_seed,2000-01-01
-TDAC,,Financial Services,Shell Companies,,,19308803.0,19308803.0,0.0002,,fred_seed,2000-01-01
+TCX,Tucows Inc.,Technology,Software - Infrastructure,Canada,EQUITY,11220919.0,7332871.0,0.1469,0.014,yahoo,2026-12-23
+TCXB,TCGX Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,10450000.0,12950000.0,0.0001,,yahoo,2026-12-23
+TD,The Toronto-Dominion Bank,Financial Services,Banks - Diversified,Canada,EQUITY,1623204399.0,1596177653.0,,0.081,yahoo,2026-12-23
+TDAC,Translational Development Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,19308802.0,15043488.0,0.0002,,yahoo,2026-12-23
 TDACU,,Financial Services,Shell Companies,,,,,0.25,,fred_seed,2000-01-01
 TDACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TDAY,,Communication Services,Publishing,,,147837915.0,147837915.0,0.16280001,-0.074,fred_seed,2000-01-01
-TDC,,Technology,Software - Infrastructure,,,91400000.0,91400000.0,0.198,-0.041,fred_seed,2000-01-01
-TDF,,Financial Services,Asset Management,,,25075676.0,25075676.0,0.0008,-0.013,fred_seed,2000-01-01
-TDG,,Industrials,Aerospace & Defense,,,54589836.0,54589836.0,0.028099999,0.226,fred_seed,2000-01-01
-TDIC,,Communication Services,Advertising Agencies,,,4985583.0,4985583.0,0.0325,-0.275,fred_seed,2000-01-01
-TDOC,,Healthcare,Health Information Services,,,182293675.0,182293675.0,0.1495,-0.034,fred_seed,2000-01-01
-TDS,,Communication Services,Telecom Services,,,109239000.0,109239000.0,0.0005,-0.006,fred_seed,2000-01-01
-TDTH,,Technology,Information Technology Services,,,113546545.0,113546545.0,0.06,9.501,fred_seed,2000-01-01
-TDUP,,Consumer Cyclical,Internet Retail,,,133107214.0,133107214.0,0.1376,0.074,fred_seed,2000-01-01
-TDW,,Energy,Oil & Gas Equipment & Services,,,49664476.0,49664476.0,0.14729999,0.057,fred_seed,2000-01-01
-TDWD,,Financial Services,Shell Companies,,,23545000.0,23545000.0,0.0,,fred_seed,2000-01-01
+TDAY,"USA TODAY Co., Inc.",Communication Services,Publishing,United States,EQUITY,147837915.0,100749067.0,0.1681,-0.074,yahoo,2026-12-23
+TDC,Teradata Corporation,Technology,Software - Infrastructure,United States,EQUITY,91400000.0,84126388.0,0.1617,-0.041,yahoo,2026-12-23
+TDF,"Templeton Dragon Fund, Inc.",Financial Services,Asset Management,Singapore,EQUITY,25075676.0,25075676.0,0.00059999997,-0.013,yahoo,2026-12-23
+TDG,TransDigm Group Incorporated,Industrials,Aerospace & Defense,United States,EQUITY,54589836.0,54291230.0,0.0305,0.226,yahoo,2026-12-23
+TDIC,Dreamland Limited,Communication Services,Advertising Agencies,Hong Kong,EQUITY,4905583.0,710466.0,0.014199999,-0.275,yahoo,2026-12-23
+TDOC,"Teladoc Health, Inc.",Healthcare,Health Information Services,United States,EQUITY,182293675.0,181015796.0,0.13859999,-0.034,yahoo,2026-12-23
+TDS,"Telephone and Data Systems, Inc.",Communication Services,Telecom Services,United States,EQUITY,101694000.0,81196256.0,0.001,-0.006,yahoo,2026-12-23
+TDTH,Trident Digital Tech Holdings Ltd,Technology,Information Technology Services,Singapore,EQUITY,63546545.0,113546545.0,0.0001,9.501,yahoo,2026-12-23
+TDUP,ThredUp Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,112783815.0,106019896.0,0.1288,0.074,yahoo,2026-12-23
+TDW,Tidewater Inc.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,49664476.0,45921761.0,0.1455,0.057,yahoo,2026-12-23
+TDWD,Tailwind 2.0 Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,17795000.0,16072523.0,0.0,,yahoo,2026-12-23
 TDWDR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TDWDU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-TDY,,Technology,Scientific & Technical Instruments,,,46036417.0,46036417.0,0.023699999,0.094,fred_seed,2000-01-01
-TE,,Industrials,Electrical Equipment & Parts,,,307601542.0,307601542.0,0.33830002,-0.066,fred_seed,2000-01-01
-TEAD,,Communication Services,Internet Content & Information,,,98753042.0,98753042.0,0.089099996,-0.263,fred_seed,2000-01-01
+TDY,Teledyne Technologies Incorporated,Technology,Scientific & Technical Instruments,United States,EQUITY,46036417.0,45553955.0,0.0224,0.094,yahoo,2026-12-23
+TE,T1 Energy Inc.,Industrials,Electrical Equipment & Parts,United States,EQUITY,360170080.0,207796828.0,0.35639998,-0.066,yahoo,2026-12-23
+TEAD,Teads Holding Co.,Communication Services,Internet Content & Information,United States,EQUITY,98753042.0,26945755.0,0.0802,-0.263,yahoo,2026-12-23
 TEAF,,n/a,n/a,,,13491127.0,13491127.0,,,fred_seed,2000-01-01
-TEAM,,Technology,Software - Application,,,251852974.0,251852974.0,0.035,0.237,fred_seed,2000-01-01
+TEAM,Atlassian Corporation,Technology,Software - Application,Australia,EQUITY,157719357.0,155839065.0,0.03,0.237,yahoo,2026-12-23
 TECH,,Healthcare,Biotechnology,,,157090727.0,157090727.0,0.0484,0.046,fred_seed,2000-01-01
-TECK,,Basic Materials,Copper,,,490999532.0,490999532.0,4.88,0.334,fred_seed,2000-01-01
+TECK,Teck Resources Limited,Basic Materials,Copper,Canada,EQUITY,483292445.0,468919730.0,,0.334,yahoo,2026-12-23
 TECTP,,Financial Services,Banks - Regional,,,,,0.15,0.111,fred_seed,2000-01-01
-TECX,,Healthcare,Biotechnology,,,19948037.0,19948037.0,0.2509,,fred_seed,2000-01-01
+TECX,"Tectonic Therapeutic, Inc.",Healthcare,Biotechnology,United States,EQUITY,19948037.0,12287193.0,0.2293,,yahoo,2026-12-23
 TEF,,n/a,n/a,,,5640706352.0,5640706352.0,,,fred_seed,2000-01-01
-TEI,,Financial Services,Asset Management,,,47228418.0,47228418.0,0.0016,0.115,fred_seed,2000-01-01
-TEL,,Technology,Electronic Components,,,286695097.0,286695097.0,0.0223,0.119,fred_seed,2000-01-01
-TELA,,Healthcare,Medical Devices,,,45188230.0,45188230.0,0.0241,-0.084,fred_seed,2000-01-01
-TELO,,Healthcare,Biotechnology,,,73675706.0,73675706.0,0.0149,,fred_seed,2000-01-01
-TEM,,Healthcare,Health Information Services,,,199961029.0,199961029.0,0.2346,0.231,fred_seed,2000-01-01
-TEN,,Energy,Oil & Gas Midstream,,,30127603.0,30127603.0,0.017,0.609,fred_seed,2000-01-01
-TENB,,Technology,Software - Infrastructure,,,104507623.0,104507623.0,0.17459999,0.095,fred_seed,2000-01-01
-TENX,,Healthcare,Biotechnology,,,45536448.0,45536448.0,0.1236,,fred_seed,2000-01-01
-TEO,,Communication Services,Telecom Services,,,430737602.0,430737602.0,0.0047,0.306,fred_seed,2000-01-01
-TER,,Technology,Semiconductor Equipment & Materials,,,156124751.0,156124751.0,0.0561,0.698,fred_seed,2000-01-01
+TEI,Templeton Emerging Markets Income Fund,Financial Services,Asset Management,United States,EQUITY,47228418.0,47228418.0,0.0033000002,0.115,yahoo,2026-12-23
+TEL,TE Connectivity plc,Technology,Electronic Components,Ireland,EQUITY,286695097.0,286141775.0,0.0223,0.119,yahoo,2026-12-23
+TELA,"TELA Bio, Inc.",Healthcare,Medical Devices,United States,EQUITY,45188230.0,23542164.0,0.025,-0.084,yahoo,2026-12-23
+TELO,"Telomir Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,73675706.0,42038621.0,0.0182,,yahoo,2026-12-23
+TEM,"Tempus AI, Inc.",Healthcare,Health Information Services,United States,EQUITY,194917240.0,126097900.0,0.2546,0.231,yahoo,2026-12-23
+TEN,Tsakos Energy Navigation Limited,Energy,Oil & Gas Midstream,Greece,EQUITY,30127603.0,21611132.0,0.0183,0.609,yahoo,2026-12-23
+TENB,"Tenable Holdings, Inc.",Technology,Software - Infrastructure,United States,EQUITY,104507623.0,102903431.0,0.1691,0.095,yahoo,2026-12-23
+TENX,"Tenax Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,45536448.0,37969233.0,0.1041,,yahoo,2026-12-23
+TEO,Telecom Argentina S.A.,Communication Services,Telecom Services,Argentina,EQUITY,430737602.0,32559455.0,0.0064999997,-0.023,yahoo,2026-12-23
+TER,"Teradyne, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,156124751.0,155860900.0,0.0592,0.698,yahoo,2026-12-23
 TERN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TETE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TETEU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TETEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TEVA,,Healthcare,Drug Manufacturers - Specialty & Generic,,,1166826784.0,1166826784.0,0.0229,-0.019,fred_seed,2000-01-01
-TEX,,Industrials,Farm & Heavy Construction Machinery,,,112400000.0,112400000.0,0.0765,0.584,fred_seed,2000-01-01
-TFC,,Financial Services,Banks - Regional,,,1198488412.0,1198488412.0,0.026400002,-0.158,fred_seed,2000-01-01
-TFII,,Industrials,Trucking,,,81800978.0,81800978.0,3.08,0.134,fred_seed,2000-01-01
-TFIN,,Financial Services,Banks - Regional,,,23921510.0,23921510.0,0.100600004,0.19,fred_seed,2000-01-01
+TEVA,Teva Pharmaceutical Industries Limited,Healthcare,Drug Manufacturers - Specialty & Generic,Israel,EQUITY,1166826784.0,1160875967.0,0.024600001,-0.019,yahoo,2026-12-23
+TEX,Terex Corporation,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,112400000.0,110938800.0,0.0825,0.584,yahoo,2026-12-23
+TFC,Truist Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,1198488412.0,1195216539.0,0.024,-0.158,yahoo,2026-12-23
+TFII,TFI International Inc.,Industrials,Trucking,Canada,EQUITY,81800978.0,76922814.0,,0.134,yahoo,2026-12-23
+TFIN,"Triumph Financial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,23921510.0,21326983.0,0.101,0.19,yahoo,2026-12-23
 TFINP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TFPM,,Basic Materials,Other Precious Metals & Mining,,,205685460.0,205685460.0,5.25,0.142,fred_seed,2000-01-01
+TFPM,Triple Flag Precious Metals Corp.,Basic Materials,Other Precious Metals & Mining,Canada,EQUITY,205685460.0,68626954.0,,0.142,yahoo,2026-12-23
 TFSA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TFSL,,Financial Services,Banks - Regional,,,280383445.0,280383445.0,0.1927,0.083,fred_seed,2000-01-01
-TFX,,Healthcare,Medical Instruments & Supplies,,,39661261.0,39661261.0,0.1736,0.001,fred_seed,2000-01-01
-TG,,Industrials,Metal Fabrication,,,34818961.0,34818961.0,0.043899998,0.063,fred_seed,2000-01-01
-TGB,,Basic Materials,Copper,,,366775669.0,366775669.0,2.5,0.968,fred_seed,2000-01-01
-TGE,,Financial Services,Asset Management,,,247091451.0,247091451.0,0.00059999997,-0.247,fred_seed,2000-01-01
-TGEN,,Industrials,Electrical Equipment & Parts,,,30187822.0,30187822.0,0.0513,0.096,fred_seed,2000-01-01
+TFSL,TFS Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,280383445.0,50307579.0,0.19860001,0.083,yahoo,2026-12-23
+TFX,Teleflex Incorporated,Healthcare,Medical Instruments & Supplies,United States,EQUITY,39661261.0,39500633.0,0.1266,0.001,yahoo,2026-12-23
+TG,Tredegar Corporation,Industrials,Metal Fabrication,United States,EQUITY,34818961.0,27691797.0,0.0476,0.063,yahoo,2026-12-23
+TGB,Trekor Metals Limited,Basic Materials,Copper,Canada,EQUITY,366775669.0,359916964.0,,0.968,yahoo,2026-12-23
+TGE,The Generation Essentials Group,Financial Services,Asset Management,France,EQUITY,16187036.0,496726.0,0.00059999997,-0.247,yahoo,2026-12-23
+TGEN,Tecogen Inc.,Industrials,Electrical Equipment & Parts,United States,EQUITY,30187822.0,18099411.0,0.045100003,0.096,yahoo,2026-12-23
 TGHL,,Technology,Software - Infrastructure,,,4929981.0,4929981.0,0.0057,8.78,fred_seed,2000-01-01
 TGI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TGL,,Technology,Software - Application,,,916903.0,916903.0,0.0069999998,11.098,fred_seed,2000-01-01
-TGLS,,Basic Materials,Building Materials,,,44364516.0,44364516.0,0.117,0.192,fred_seed,2000-01-01
+TGLS,Tecnoglass Holdings Inc.,Basic Materials,Building Materials,United States,EQUITY,44364516.0,23500771.0,0.143,0.192,yahoo,2026-12-23
 TGNA,,n/a,n/a,,,161907710.0,161907710.0,,,fred_seed,2000-01-01
-TGS,,Energy,Oil & Gas Integrated,,,150552212.0,150552212.0,0.0107,-0.065,fred_seed,2000-01-01
-TGT,,Consumer Defensive,Discount Stores,,,452742139.0,452742139.0,0.0367,0.071,fred_seed,2000-01-01
-TGTX,,Healthcare,Biotechnology,,,151147827.0,151147827.0,0.2737,0.607,fred_seed,2000-01-01
-TH,,Industrials,Specialty Business Services,,,97931334.0,97931334.0,0.1268,0.299,fred_seed,2000-01-01
+TGS,Transportadora de Gas del Sur S.A.,Energy,Oil & Gas Integrated,Argentina,EQUITY,69513693.0,31334432.0,0.0087,-0.065,yahoo,2026-12-23
+TGT,Target Corporation,Consumer Defensive,Discount Stores,United States,EQUITY,452742139.0,451284309.0,0.0352,0.071,yahoo,2026-12-23
+TGTX,"TG Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,151147827.0,133540754.0,0.2724,0.607,yahoo,2026-12-23
+TH,Target Hospitality Corp.,Industrials,Specialty Business Services,United States,EQUITY,97931334.0,72974513.0,0.1512,0.299,yahoo,2026-12-23
 THAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-THC,,Healthcare,Medical Care Facilities,,,79588000.0,79588000.0,0.025799999,0.065,fred_seed,2000-01-01
-THCH,,Consumer Cyclical,Restaurants,,,32036529.0,32036529.0,0.0023999999,-0.18,fred_seed,2000-01-01
-THEO,,Financial Services,Shell Companies,,,19953643.0,19953643.0,0.01,,fred_seed,2000-01-01
+THC,Tenet Healthcare Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,79588000.0,78774611.0,0.0257,0.065,yahoo,2026-12-23
+THCH,TH International Limited,Consumer Cyclical,Restaurants,China,EQUITY,32036529.0,8691779.0,0.0025,-0.18,yahoo,2026-12-23
+THEO,BOA Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,14596500.0,13687307.0,,,yahoo,2026-12-23
 THEOR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 THEOU,,Financial Services,Shell Companies,,,,,0.53,,fred_seed,2000-01-01
-THFF,,Financial Services,Banks - Regional,,,11891896.0,11891896.0,0.0359,0.187,fred_seed,2000-01-01
-THG,,Financial Services,Insurance - Property & Casualty,,,34373387.0,34373387.0,0.0306,0.042,fred_seed,2000-01-01
-THH,,Industrials,Specialty Business Services,,,5025929.0,5025929.0,0.0025,-0.205,fred_seed,2000-01-01
-THM,,Basic Materials,Gold,,,261946155.0,261946155.0,0.0174,,fred_seed,2000-01-01
-THO,,Consumer Cyclical,Recreational Vehicles,,,51778200.0,51778200.0,0.1297,-0.084,fred_seed,2000-01-01
-THQ,,Financial Services,Asset Management,,,41437475.0,41437475.0,0.00029999999,,fred_seed,2000-01-01
+THFF,First Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,11891896.0,11293615.0,0.0442,0.187,yahoo,2026-12-23
+THG,"The Hanover Insurance Group, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,34373387.0,34009029.0,0.0276,0.042,yahoo,2026-12-23
+THH,TryHard Holdings Limited,Industrials,Specialty Business Services,Japan,EQUITY,5025929.0,2078736.0,0.0027,-0.205,yahoo,2026-12-23
+THM,International Tower Hill Mines Ltd.,Basic Materials,Gold,Canada,EQUITY,261946155.0,100060812.0,0.0186,,yahoo,2026-12-23
+THO,"THOR Industries, Inc.",Consumer Cyclical,Recreational Vehicles,United States,EQUITY,51778435.0,49225758.0,0.13149999,-0.11,yahoo,2026-12-23
+THQ,Abrdn Healthcare Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,41458085.0,41437475.0,0.0004,,yahoo,2026-12-23
 THR,,n/a,n/a,,,32939694.0,32939694.0,,,fred_seed,2000-01-01
 THRD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-THRM,,Consumer Cyclical,Auto Parts,,,54474980.0,54474980.0,0.066199996,0.047,fred_seed,2000-01-01
-THRY,,Technology,Software - Application,,,44453971.0,44453971.0,0.0866,-0.135,fred_seed,2000-01-01
+THRM,Gentherm Incorporated,Consumer Cyclical,Auto Parts,United States,EQUITY,52504512.0,52081326.0,0.0731,0.047,yahoo,2026-12-23
+THRY,"Thryv Holdings, Inc.",Technology,Software - Application,United States,EQUITY,44453971.0,32727458.0,0.077199996,-0.135,yahoo,2026-12-23
 THS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 THTX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-THW,,Financial Services,Asset Management,,,40363833.0,40363833.0,0.0004,,fred_seed,2000-01-01
-TIC,,Industrials,Specialty Business Services,,,218228113.0,218228113.0,0.1089,0.35,fred_seed,2000-01-01
-TIGO,,Communication Services,Telecom Services,,,167710000.0,167710000.0,0.043,0.608,fred_seed,2000-01-01
-TIGR,,Financial Services,Capital Markets,,,178925761.0,178925761.0,0.0464,0.003,fred_seed,2000-01-01
-TII,,Basic Materials,Other Industrial Metals & Mining,,,99027692.0,99027692.0,4.29,0.35,fred_seed,2000-01-01
-TIL,,Healthcare,Biotechnology,,,6781977.0,6781977.0,0.040900003,,fred_seed,2000-01-01
-TILE,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,57800460.0,57800460.0,0.0756,0.006,fred_seed,2000-01-01
-TIMB,,Communication Services,Telecom Services,,,475359802.0,475359802.0,0.0186,0.053,fred_seed,2000-01-01
-TIPT,,Financial Services,Asset Management,,,36425296.0,36425296.0,0.049000002,,fred_seed,2000-01-01
+THW,Abrdn World Healthcare Fund,Financial Services,Asset Management,United States,EQUITY,40411493.0,40363833.0,0.00059999997,,yahoo,2026-12-23
+TIC,"TIC Solutions, Inc.",Industrials,Specialty Business Services,United States,EQUITY,218228113.0,94520201.0,0.121300004,0.35,yahoo,2026-12-23
+TIGO,Millicom International Cellular S.A.,Communication Services,Telecom Services,Luxembourg,EQUITY,167710000.0,83926087.0,0.039,0.608,yahoo,2026-12-23
+TIGR,UP Fintech Holding Limited,Financial Services,Capital Markets,Singapore,EQUITY,172418313.0,143737966.0,0.0387,0.003,yahoo,2026-12-23
+TII,Titan Mining Corporation,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,99027692.0,43462264.0,,0.35,yahoo,2026-12-23
+TIL,"Instil Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,6781976.0,3661453.0,0.0556,,yahoo,2026-12-23
+TILE,"Interface, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,57800460.0,56382615.0,0.0947,0.006,yahoo,2026-12-23
+TIMB,TIM S.A.,Communication Services,Telecom Services,Brazil,EQUITY,475359802.0,475112680.0,0.0171,0.053,yahoo,2026-12-23
+TIPT,Tiptree Inc.,Financial Services,Asset Management,United States,EQUITY,36425296.0,21859913.0,0.0425,,yahoo,2026-12-23
 TIRX,,n/a,n/a,,,90025573.0,90025573.0,,,fred_seed,2000-01-01
-TISI,,Industrials,Specialty Business Services,,,4609901.0,4609901.0,0.0291,-0.02,fred_seed,2000-01-01
-TITN,,Industrials,Industrial Distribution,,,23533835.0,23533835.0,0.0512,-0.153,fred_seed,2000-01-01
+TISI,"Team, Inc.",Industrials,Specialty Business Services,United States,EQUITY,4609901.0,2566562.0,0.0305,-0.02,yahoo,2026-12-23
+TITN,Titan Machinery Inc.,Industrials,Industrial Distribution,United States,EQUITY,23533835.0,20355889.0,0.0482,-0.153,yahoo,2026-12-23
 TIVC,,n/a,n/a,,,2877927.0,2877927.0,,,fred_seed,2000-01-01
 TIXT,,n/a,n/a,,,274272247.0,274272247.0,,,fred_seed,2000-01-01
-TJGC,,Communication Services,Advertising Agencies,,,10100023.0,10100023.0,0.0379,-0.251,fred_seed,2000-01-01
-TJX,,Consumer Cyclical,Apparel Retail,,,1094143141.0,1094143141.0,0.015800001,0.055,fred_seed,2000-01-01
-TK,,Energy,Oil & Gas Midstream,,,87691370.0,87691370.0,0.057600003,0.435,fred_seed,2000-01-01
-TKC,,Communication Services,Telecom Services,,,870577022.0,870577022.0,0.0117,0.062,fred_seed,2000-01-01
-TKLF,,Consumer Cyclical,Specialty Retail,,,5583145.0,5583145.0,0.0833,0.63,fred_seed,2000-01-01
-TKNO,,Healthcare,Drug Manufacturers - Specialty & Generic,,,62903130.0,62903130.0,0.0853,0.215,fred_seed,2000-01-01
-TKO,,Communication Services,Entertainment,,,72440231.0,72440231.0,0.10609999,0.215,fred_seed,2000-01-01
-TKR,,Industrials,Tools & Accessories,,,68640329.0,68640329.0,0.0728,0.047,fred_seed,2000-01-01
-TLAC,,Financial Services,Shell Companies,,,13933333.0,13933333.0,0.00029999999,,fred_seed,2000-01-01
+TJGC,TJGC Group Limited,Communication Services,Advertising Agencies,Hong Kong,EQUITY,9623356.0,5873365.0,0.0378,-0.251,yahoo,2026-12-23
+TJX,"The TJX Companies, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,1094143141.0,1091539080.0,0.0155,0.055,yahoo,2026-12-23
+TK,Teekay Corporation Ltd.,Energy,Oil & Gas Midstream,Bermuda,EQUITY,87691370.0,55553360.0,0.054899998,0.435,yahoo,2026-12-23
+TKC,Turkcell Iletisim Hizmetleri A.S.,Communication Services,Telecom Services,Turkey,EQUITY,870577022.0,187637124.0,0.0124,0.062,yahoo,2026-12-23
+TKLF,"Tokyo Lifestyle Co., Ltd.",Consumer Cyclical,Specialty Retail,Japan,EQUITY,5583145.0,364019.0,0.0888,0.63,yahoo,2026-12-23
+TKNO,"Alpha Teknova, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,62903130.0,20205743.0,0.0889,0.215,yahoo,2026-12-23
+TKO,"TKO Group Holdings, Inc.",Communication Services,Entertainment,United States,EQUITY,72440231.0,59080804.0,0.1071,0.215,yahoo,2026-12-23
+TKR,The Timken Company,Industrials,Tools & Accessories,United States,EQUITY,68640329.0,66096518.0,0.0715,0.047,yahoo,2026-12-23
+TLAC,Three Lions Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,13933333.0,13933333.0,0.0001,,yahoo,2026-12-23
 TLACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 TLACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TLF,,Consumer Cyclical,Specialty Retail,,,8143569.0,8143569.0,0.0047999998,0.073,fred_seed,2000-01-01
-TLIH,,Industrials,Industrial Distribution,,,2940451.0,2940451.0,0.00029999999,-0.122,fred_seed,2000-01-01
-TLK,,Communication Services,Telecom Services,,,984678408.0,984678408.0,0.0069,0.028,fred_seed,2000-01-01
-TLN,,Utilities,Utilities - Independent Power Producers,,,43505312.0,43505312.0,0.124,0.961,fred_seed,2000-01-01
-TLNC,,Financial Services,Shell Companies,,,33979000.0,33979000.0,0.0007,,fred_seed,2000-01-01
+TLF,"Tandy Leather Factory, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,8192075.0,4327136.0,0.0117999995,0.073,yahoo,2026-12-23
+TLIH,Ten-League International Holdings Limited,Industrials,Industrial Distribution,Singapore,EQUITY,2940451.0,578622.0,0.0016,-0.122,yahoo,2026-12-23
+TLK,Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk,Communication Services,Telecom Services,Indonesia,EQUITY,979518173.0,926818705.0,0.0044,0.028,yahoo,2026-12-23
+TLN,Talen Energy Corporation,Utilities,Utilities - Independent Power Producers,United States,EQUITY,43505312.0,33562173.0,0.0904,0.961,yahoo,2026-12-23
+TLNC,Talon Capital Corp.,Financial Services,Shell Companies,United States,EQUITY,25679000.0,23124069.0,0.00059999997,,yahoo,2026-12-23
 TLNCU,,Financial Services,Shell Companies,,,,,0.44,,fred_seed,2000-01-01
 TLNCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TLPH,,Healthcare,Drug Manufacturers - Specialty & Generic,,,51957714.0,51957714.0,0.0276,,fred_seed,2000-01-01
-TLRY,,Healthcare,Drug Manufacturers - Specialty & Generic,,,147787523.0,147787523.0,0.1552,0.227,fred_seed,2000-01-01
-TLS,,Technology,Software - Infrastructure,,,73532971.0,73532971.0,0.0356,0.073,fred_seed,2000-01-01
-TLSA,,Healthcare,Biotechnology,,,128028624.0,128028624.0,0.064,,fred_seed,2000-01-01
-TLSI,,Healthcare,Medical Devices,,,61699034.0,61699034.0,0.0762,0.113,fred_seed,2000-01-01
+TLPH,"Talphera, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,51957714.0,26633524.0,0.0299,,yahoo,2026-12-23
+TLRY,"Tilray Brands, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,147787523.0,144364450.0,0.159,0.227,yahoo,2026-12-23
+TLS,Telos Corporation,Technology,Software - Infrastructure,United States,EQUITY,73532971.0,62064034.0,0.037100002,0.073,yahoo,2026-12-23
+TLSA,Tiziana Life Sciences Ltd,Healthcare,Biotechnology,United Kingdom,EQUITY,128028624.0,70433667.0,0.0433,,yahoo,2026-12-23
+TLSI,"TriSalus Life Sciences, Inc.",Healthcare,Medical Devices,United States,EQUITY,61699034.0,49448691.0,0.0704,0.113,yahoo,2026-12-23
 TLSIW,,n/a,n/a,,,,,,0.113,fred_seed,2000-01-01
-TLWR,,n/a,n/a,,,36684278.0,36684278.0,,,fred_seed,2000-01-01
-TLX,,Healthcare,Biotechnology,,,339784294.0,339784294.0,0.0013,0.223,fred_seed,2000-01-01
-TLYS,,Consumer Cyclical,Apparel Retail,,,30587515.0,30587515.0,0.045,0.088,fred_seed,2000-01-01
-TM,,Consumer Cyclical,Auto Manufacturers,,,1173604837.0,1173604837.0,0.0011999999,0.086,fred_seed,2000-01-01
-TMC,,Basic Materials,Other Industrial Metals & Mining,,,441291524.0,441291524.0,0.1319,,fred_seed,2000-01-01
-TMCI,,Healthcare,Medical Devices,,,65559597.0,65559597.0,0.0368,-0.039,fred_seed,2000-01-01
-TMCR,,Basic Materials,Other Industrial Metals & Mining,,,67450877.0,67450877.0,0.003,,fred_seed,2000-01-01
+TLWR,Talawar Tx Inc.,Healthcare,Biotechnology,United States,EQUITY,36684278.0,36684278.0,,,yahoo,2026-12-23
+TLX,Telix Pharmaceuticals Limited,Healthcare,Biotechnology,Australia,EQUITY,339784294.0,298289836.0,0.0011,0.223,yahoo,2026-12-23
+TLYS,"Tilly's, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,23281407.0,14337898.0,0.045700002,0.088,yahoo,2026-12-23
+TM,Toyota Motor Corporation,Consumer Cyclical,Auto Manufacturers,Japan,EQUITY,1173289700.0,17365847838.0,0.0013,0.086,yahoo,2026-12-23
+TMC,TMC the metals company Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,441291524.0,248482431.0,0.1565,,yahoo,2026-12-23
+TMCI,"Treace Medical Concepts, Inc.",Healthcare,Medical Devices,United States,EQUITY,65559597.0,48365937.0,0.0346,-0.039,yahoo,2026-12-23
+TMCR,The Metals Royalty Company Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,67450877.0,21432516.0,0.0046,,yahoo,2026-12-23
 TMCWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TMDE,,Energy,Oil & Gas Midstream,,,23565000.0,23565000.0,0.0021,-0.107,fred_seed,2000-01-01
-TMDX,,Healthcare,Medical Devices,,,34733883.0,34733883.0,0.42490003,0.411,fred_seed,2000-01-01
-TME,,Communication Services,Internet Content & Information,,,1629765093.0,1629765093.0,0.0645,0.056,fred_seed,2000-01-01
+TMDE,TMD Energy Limited,Energy,Oil & Gas Midstream,Malaysia,EQUITY,13565000.0,4082401.0,0.0044,-0.107,yahoo,2026-12-23
+TMDX,"TransMedics Group, Inc.",Healthcare,Medical Devices,United States,EQUITY,34733883.0,33580371.0,0.42580003,0.411,yahoo,2026-12-23
+TME,Tencent Music Entertainment Group,Communication Services,Internet Content & Information,China,EQUITY,797290469.0,619943687.0,0.069699995,0.056,yahoo,2026-12-23
 TMHC,,n/a,n/a,,,91999956.0,91999956.0,,,fred_seed,2000-01-01
-TMO,,Healthcare,Diagnostics & Research,,,370515868.0,370515868.0,0.0127,0.091,fred_seed,2000-01-01
-TMP,,Financial Services,Banks - Regional,,,14350449.0,14350449.0,0.0339,0.022,fred_seed,2000-01-01
-TMQ,,Basic Materials,Other Industrial Metals & Mining,,,181361209.0,181361209.0,0.0699,,fred_seed,2000-01-01
-TMS,,Financial Services,Financial Conglomerates,,,72498463.0,72498463.0,11.07,0.241,fred_seed,2000-01-01
+TMO,Thermo Fisher Scientific Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,370515868.0,369637745.0,0.0125,0.091,yahoo,2026-12-23
+TMP,Tompkins Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,14350449.0,13021023.0,0.0348,0.022,yahoo,2026-12-23
+TMQ,Trilogy Metals Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,181361209.0,121959972.0,0.0732,,yahoo,2026-12-23
+TMS,Teamshares Inc.,Financial Services,Financial Conglomerates,United States,EQUITY,72498463.0,29775844.0,,0.241,yahoo,2026-12-23
 TMSWW,,n/a,n/a,,,,,,0.241,fred_seed,2000-01-01
-TMTS,,Financial Services,Shell Companies,,,30666667.0,30666667.0,0.04,,fred_seed,2000-01-01
+TMTS,Spartacus Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,23000000.0,19229227.0,,,yahoo,2026-12-23
 TMTSU,,Financial Services,Shell Companies,,,,,13.95,,fred_seed,2000-01-01
 TMTSW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TMUS,,Communication Services,Telecom Services,,,1059272571.0,1059272571.0,0.0398,0.074,fred_seed,2000-01-01
+TMUS,"T-Mobile US, Inc.",Communication Services,Telecom Services,United States,EQUITY,1059272571.0,472869868.0,0.0398,0.074,yahoo,2026-12-23
 TMUSI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TMUSL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TMUSZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-TNC,,Industrials,Specialty Industrial Machinery,,,17009836.0,17009836.0,0.1188,0.063,fred_seed,2000-01-01
-TNDM,,Healthcare,Medical Devices,,,69793846.0,69793846.0,0.2927,0.138,fred_seed,2000-01-01
-TNET,,Industrials,Staffing & Employment Services,,,45810140.0,45810140.0,0.0713,-0.044,fred_seed,2000-01-01
+TNC,Tennant Company,Industrials,Specialty Industrial Machinery,United States,EQUITY,17009836.0,16599219.0,0.1435,0.063,yahoo,2026-12-23
+TNDM,"Tandem Diabetes Care, Inc.",Healthcare,Medical Devices,United States,EQUITY,69793846.0,69047052.0,0.2653,0.138,yahoo,2026-12-23
+TNET,"TriNet Group, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,45810140.0,26776943.0,0.0783,-0.044,yahoo,2026-12-23
 TNFA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 TNGX,,Healthcare,Biotechnology,,,169455160.0,169455160.0,0.2678,,fred_seed,2000-01-01
 TNK,,Energy,Oil & Gas Midstream,,,34693738.0,34693738.0,0.0328,0.612,fred_seed,2000-01-01
