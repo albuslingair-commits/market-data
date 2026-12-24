@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-24T13:15:49Z",
+  "generated_utc": "2026-12-24T21:57:16Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
     "^NYA": {
-      "date": "2026-12-23",
-      "close": 23579.0098,
-      "volume": 4013590000,
-      "vol_status": "ok"
+      "date": "2026-12-24",
+      "close": 23745.4707,
+      "volume": 0,
+      "vol_status": "missing"
     },
     "^GSPC": {
-      "date": "2026-12-23",
-      "close": 7378.4399,
-      "volume": 4013590000,
-      "vol_status": "ok"
+      "date": "2026-12-24",
+      "close": 7430.9302,
+      "volume": 1107468000,
+      "vol_status": "low_check"
     },
     "^IXIC": {
-      "date": "2026-12-23",
-      "close": 25028.9609,
-      "volume": 7235620000,
+      "date": "2026-12-24",
+      "close": 25187.1504,
+      "volume": 6172197000,
       "vol_status": "ok"
     },
     "SPY": {
-      "date": "2026-12-23",
-      "close": 734.44,
-      "volume": 34046700,
-      "vol_status": "ok"
+      "date": "2026-12-24",
+      "close": 740.23,
+      "volume": 27672854,
+      "vol_status": "low_check"
     },
     "QQQ": {
-      "date": "2026-12-23",
-      "close": 677.26,
-      "volume": 30358800,
-      "vol_status": "ok"
+      "date": "2026-12-24",
+      "close": 680.84,
+      "volume": 18104718,
+      "vol_status": "low_check"
     },
     "^VIX": {
-      "date": "2026-12-23",
-      "close": 15.68,
+      "date": "2026-12-24",
+      "close": 14.82,
       "volume": 0,
       "vol_status": "n/a"
     },
     "^RUT": {
-      "date": "2026-12-23",
-      "close": 2688.78,
-      "volume": 4013590000,
+      "date": "2026-12-24",
+      "close": 2701.3967,
+      "volume": 0,
       "vol_status": "unreliable"
     }
   },
@@ -58,23 +58,23 @@
   },
   "distribution_days": {
     "S&P 500": {
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "today": "no",
-      "pct_change": 0.825,
-      "vol_symbol": "^NYA",
-      "vol_status": "final",
-      "vol_vs_prev_pct": -19.84,
-      "dd_last25_raw": 7,
+      "pct_change": 0.711,
+      "vol_symbol": "^GSPC",
+      "vol_status": "provisional",
+      "vol_vs_prev_pct": -72.41,
+      "dd_last25_raw": 6,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
     },
     "Nasdaq Composite": {
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "today": "no",
-      "pct_change": 1.144,
+      "pct_change": 0.632,
       "vol_symbol": "^IXIC",
-      "vol_status": "final",
-      "vol_vs_prev_pct": -8.68,
+      "vol_status": "provisional",
+      "vol_vs_prev_pct": -14.7,
       "dd_last25_raw": 6,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
@@ -83,27 +83,27 @@
   "ticker_info": {
     "rows": 8585,
     "refreshed_this_run": 200,
-    "never_refreshed_from_yahoo": 2985
+    "never_refreshed_from_yahoo": 2785
   },
-  "session_date": "2026-12-23",
+  "session_date": "2026-12-24",
   "universe": 5858,
-  "fetched": 5844,
-  "fetch_failed": 2,
-  "priced_on_session": 5843,
-  "coverage_pct": 99.7,
-  "rs_rows": 5664,
-  "rs_rows_on_session": 5664,
+  "fetched": 5846,
+  "fetch_failed": 0,
+  "priced_on_session": 5595,
+  "coverage_pct": 95.5,
+  "rs_rows": 5660,
+  "rs_rows_on_session": 5459,
   "groups": {
-    "ranked_industries": 91,
+    "ranked_industries": 92,
     "baskets": 7,
     "flags": {
-      "AI data centers and neoclouds": "BREAKING DOWN; RIPPING",
-      "Memory and storage": "BREAKING DOWN",
+      "AI data centers and neoclouds": "BREAKING DOWN",
+      "Memory and storage": "BREAKING DOWN; FADING",
       "Optics": "BREAKING DOWN; FADING",
       "Power and grid for AI": "BREAKING DOWN",
       "Semiconductor equipment": "BREAKING DOWN; FADING",
-      "Oil & Gas Refining & Marketing": "BREAKING DOWN",
       "Healthcare Plans": "BREAKING DOWN",
+      "Oil & Gas Refining & Marketing": "BREAKING DOWN",
       "Health Information Services": "BREAKING DOWN"
     }
   },
@@ -112,5 +112,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 609
+  "runtime_s": 626
 }

@@ -1,6 +1,4 @@
 date,index,index_symbol,close,pct_change,vol_symbol,volume,prior_volume,vol_vs_prev_pct,vol_status,dd,note,spy_volume,spy_vol_vs_prev_pct,spy_hint,volume_split
-2025-10-16,Nasdaq Composite,^IXIC,22562.5391,-0.474,^IXIC,11343620000,11374850000,-0.27,final,no,,,,,
-2025-10-16,S&P 500,^GSPC,6629.0698,-0.629,^NYA,6048180000,5633060000,7.37,final,DD,,110563300.0,35.32,DD,
 2025-10-17,Nasdaq Composite,^IXIC,22679.9707,0.52,^IXIC,9552150000,11343620000,-15.79,final,no,,,,,
 2025-10-17,S&P 500,^GSPC,6664.0098,0.527,^NYA,5358120000,6048180000,-11.41,final,no,,96500900.0,-12.72,,
 2025-10-20,Nasdaq Composite,^IXIC,22990.5391,1.369,^IXIC,9440620000,9552150000,-1.17,final,no,,,,,
@@ -596,4 +594,6 @@ date,index,index_symbol,close,pct_change,vol_symbol,volume,prior_volume,vol_vs_p
 2026-12-22,Nasdaq Composite,^IXIC,24745.9805,-1.084,^IXIC,7923070000,9063950000,-12.59,final,no,,,,,
 2026-12-22,S&P 500,^GSPC,7318.0698,-0.423,^NYA,5006810000,5255780000,-4.74,final,no,,42676600.0,-14.59,no,
 2026-12-23,Nasdaq Composite,^IXIC,25028.9609,1.144,^IXIC,7235620000,7923070000,-8.68,final,no,,,,,
-2026-12-23,S&P 500,^GSPC,7378.4399,0.825,^NYA,4013590000,5006810000,-19.84,final,no,,34046700.0,-20.22,,
+2026-12-23,S&P 500,^GSPC,7378.4399,0.825,^NYA,4013590000,5006810000,-19.84,final,no,,34150600.0,-19.98,,
+2026-12-24,Nasdaq Composite,^IXIC,25187.1504,0.632,^IXIC,6172197000,7235620000,-14.7,provisional,no,,,,,
+2026-12-24,S&P 500,^GSPC,7430.9302,0.711,^GSPC,1107468000,4013590000,-72.41,provisional,no,,27672854.0,-18.97,,
