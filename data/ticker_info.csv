@@ -968,7 +968,7 @@ BELFB,Bel Fuse Inc.,Technology,Electronic Components,United States,EQUITY,123248
 BEN,Franklin Templeton Inc.,Financial Services,Asset Management,United States,EQUITY,512500000.0,294426133.0,0.0369,0.039,yahoo,2026-12-14
 BENF,Beneficient,Financial Services,Asset Management,United States,EQUITY,19146748.0,5035023.0,0.2161,,yahoo,2026-12-14
 BENFW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BEP,,Utilities,Utilities - Renewable,,,302782274.0,302782274.0,0.0069,0.115,fred_seed,2000-01-01
+BEP,Brookfield Renewable Partners L.P.,Utilities,Utilities - Renewable,Canada,EQUITY,302782274.0,146858793.0,0.0099,0.115,yahoo,2026-12-24
 BEPC,Brookfield Renewable Corporation,Utilities,Utilities - Renewable,United States,EQUITY,150879577.0,137361496.0,,0.228,yahoo,2026-12-14
 BEPH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BEPI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -4055,7 +4055,7 @@ IPX,IperionX Limited,Basic Materials,Other Industrial Metals & Mining,United Sta
 IPXG,,Financial Services,Shell Companies,,,31331667.0,31331667.0,0.0027,,fred_seed,2000-01-01
 IPXGU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 IPXGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPXX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
+IPXX,,n/a,n/a,,NONE,,,,,yahoo,2026-12-24
 IPXXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IQ,"iQIYI, Inc.",Communication Services,Entertainment,China,EQUITY,530582267.0,500821932.0,0.13949999,-0.101,yahoo,2026-12-17
 IQI,Invesco Quality Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,52908378.0,52908378.0,0.0007,-0.042,yahoo,2026-12-17
@@ -5628,6 +5628,7 @@ OABIW,,n/a,n/a,,,,,,0.783,fred_seed,2000-01-01
 OACC,Oaktree Acquisition Corp. III Life Sciences,Financial Services,Shell Companies,United States,EQUITY,13250666.0,1976884.0,0.0,,yahoo,2026-12-21
 OACCU,,Financial Services,Shell Companies,,,,,0.0001,,fred_seed,2000-01-01
 OACCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
+OAKH,,,,,NONE,,,,,yahoo,2026-12-24
 OAKU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OAKUR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 OAKUU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -7908,287 +7909,287 @@ UPB,"Upstream Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,54811391.
 UPBD,"Upbound Group, Inc.",Technology,Software - Application,United States,EQUITY,58302380.0,55849016.0,0.16450001,-0.016,yahoo,2026-12-23
 UPC,Universe Pharmaceuticals INC,Healthcare,Drug Manufacturers - Specialty & Generic,China,EQUITY,5008313.0,62773.0,0.0022,-0.013,yahoo,2026-12-23
 UPLD,"Upland Software, Inc.",Technology,Software - Application,United States,EQUITY,2838697.0,2046644.0,0.0845,-0.059,yahoo,2026-12-23
-UPS,,Industrials,Integrated Freight & Logistics,,,851469372.0,851469372.0,0.0348,0.067,fred_seed,2000-01-01
-UPST,,Financial Services,Credit Services,,,98908658.0,98908658.0,0.32580003,0.341,fred_seed,2000-01-01
-UPWK,,Communication Services,Internet Content & Information,,,125777139.0,125777139.0,0.22389999,-0.08,fred_seed,2000-01-01
-UPXI,,Communication Services,Internet Content & Information,,,88855392.0,88855392.0,0.1516,-0.623,fred_seed,2000-01-01
-URBN,,Consumer Cyclical,Apparel Retail,,,85661049.0,85661049.0,0.1272,0.089,fred_seed,2000-01-01
-URG,,Energy,Uranium,,,398741181.0,398741181.0,0.18879999,0.966,fred_seed,2000-01-01
-URGN,,Healthcare,Biotechnology,,,49047823.0,49047823.0,0.1268,2.239,fred_seed,2000-01-01
-URI,,Industrials,Rental & Leasing Services,,,61916588.0,61916588.0,0.024300002,0.157,fred_seed,2000-01-01
-UROY,,Energy,Uranium,,,381070673.0,381070673.0,4.12,1.129,fred_seed,2000-01-01
-USA,,Financial Services,Asset Management,,,308219353.0,308219353.0,0.002,-0.058,fred_seed,2000-01-01
+UPS,"United Parcel Service, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,751657335.0,750859751.0,0.033299997,0.067,yahoo,2026-12-24
+UPST,"Upstart Holdings, Inc.",Financial Services,Credit Services,United States,EQUITY,98908658.0,84851760.0,0.3092,0.341,yahoo,2026-12-24
+UPWK,Upwork Inc.,Communication Services,Internet Content & Information,United States,EQUITY,125777139.0,113009502.0,0.2075,-0.08,yahoo,2026-12-24
+UPXI,"Upexi, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,88855392.0,84674746.0,0.142,-0.623,yahoo,2026-12-24
+URBN,"Urban Outfitters, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,85661049.0,60761095.0,0.105900005,0.089,yahoo,2026-12-24
+URG,Ur-Energy Inc.,Energy,Uranium,United States,EQUITY,398741181.0,371893937.0,0.1872,0.966,yahoo,2026-12-24
+URGN,UroGen Pharma Ltd.,Healthcare,Biotechnology,United States,EQUITY,49047823.0,43594686.0,0.1121,2.239,yahoo,2026-12-24
+URI,"United Rentals, Inc.",Industrials,Rental & Leasing Services,United States,EQUITY,61916588.0,61562425.0,0.0343,0.157,yahoo,2026-12-24
+UROY,Uranium Royalty Corp.,Energy,Uranium,United States,EQUITY,377213978.0,211421820.0,,503.733,yahoo,2026-12-24
+USA,Liberty All-Star Equity Fund,Financial Services,Asset Management,United States,EQUITY,308219353.0,308219353.0,0.00090000004,-0.058,yahoo,2026-12-24
 USAC,,Energy,Oil & Gas Equipment & Services,,,144945099.0,144945099.0,0.0214,0.427,fred_seed,2000-01-01
 USAP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-USAR,,Basic Materials,Other Industrial Metals & Mining,,,375319930.0,375319930.0,0.16129999,,fred_seed,2000-01-01
+USAR,"USA Rare Earth, Inc.",Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,375319930.0,293305019.0,0.1864,,yahoo,2026-12-24
 USARW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-USAS,,Basic Materials,Other Industrial Metals & Mining,,,341869163.0,341869163.0,0.0718,0.68,fred_seed,2000-01-01
-USAU,,Basic Materials,Gold,,,16528663.0,16528663.0,0.1295,,fred_seed,2000-01-01
-USB,,Financial Services,Banks - Regional,,,1558208825.0,1558208825.0,0.0,0.084,fred_seed,2000-01-01
-USBC,,Technology,Scientific & Technical Instruments,,,388169806.0,388169806.0,0.013099999,,fred_seed,2000-01-01
-USCB,,Financial Services,Banks - Regional,,,18386126.0,18386126.0,0.0197,0.083,fred_seed,2000-01-01
-USDE,,Financial Services,Capital Markets,,,24139576.0,24139576.0,2.14,,fred_seed,2000-01-01
+USAS,Americas Gold and Silver Corporation,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,341869163.0,284161648.0,0.0842,0.68,yahoo,2026-12-24
+USAU,U.S. Gold Corp.,Basic Materials,Gold,United States,EQUITY,16539080.0,12928930.0,0.1366,,yahoo,2026-12-24
+USB,U.S. Bancorp,Financial Services,Banks - Regional,United States,EQUITY,1558208825.0,1553674437.0,0.0,0.084,yahoo,2026-12-24
+USBC,"USBC, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,388169806.0,16093520.0,0.0128,,yahoo,2026-12-24
+USCB,"USCB Financial Holdings, Inc.",Financial Services,Banks - Regional,United States,EQUITY,18386126.0,16199464.0,0.0186,0.083,yahoo,2026-12-24
+USDE,StablecoinX Inc.,Financial Services,Capital Markets,United States,EQUITY,24139576.0,19688238.0,,,yahoo,2026-12-24
 USDEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-USEA,,Industrials,Marine Shipping,,,9543139.0,9543139.0,0.2002,0.092,fred_seed,2000-01-01
+USEA,United Maritime Corporation,Industrials,Marine Shipping,Greece,EQUITY,9543139.0,6878481.0,0.2274,0.092,yahoo,2026-12-24
 USEG,,n/a,n/a,,,52320429.0,52320429.0,,,fred_seed,2000-01-01
-USFD,,Consumer Defensive,Food Distribution,,,214691759.0,214691759.0,0.0808,0.021,fred_seed,2000-01-01
-USGO,,Basic Materials,Other Industrial Metals & Mining,,,14522811.0,14522811.0,0.1446,,fred_seed,2000-01-01
+USFD,US Foods Holding Corp.,Consumer Defensive,Food Distribution,United States,EQUITY,214691759.0,213148125.0,0.0776,0.021,yahoo,2026-12-24
+USGO,U.S. GoldMining Inc.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,14522811.0,3582197.0,0.1565,,yahoo,2026-12-24
 USGOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-USIO,,Technology,Software - Infrastructure,,,28517318.0,28517318.0,0.003,0.122,fred_seed,2000-01-01
-USLM,,Basic Materials,Building Materials,,,28688327.0,28688327.0,0.090299994,0.041,fred_seed,2000-01-01
+USIO,"Usio, Inc.",Technology,Software - Infrastructure,United States,EQUITY,28517318.0,22738569.0,0.0034999999,0.122,yahoo,2026-12-24
+USLM,"United States Lime & Minerals, Inc.",Basic Materials,Building Materials,United States,EQUITY,28688327.0,10683165.0,0.0936,0.041,yahoo,2026-12-24
 USM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-USNA,,Consumer Defensive,Packaged Foods,,,18488751.0,18488751.0,0.0709,-0.036,fred_seed,2000-01-01
-USPH,,Healthcare,Medical Care Facilities,,,14928461.0,14928461.0,0.0921,0.131,fred_seed,2000-01-01
-UTF,,Financial Services,Asset Management,,,111810099.0,111810099.0,0.001,0.172,fred_seed,2000-01-01
-UTG,,Financial Services,Asset Management,,,92109160.0,92109160.0,0.0001,-0.038,fred_seed,2000-01-01
-UTHR,,Healthcare,Drug Manufacturers - Specialty & Generic,,,42588726.0,42588726.0,0.0435,0.041,fred_seed,2000-01-01
-UTI,,Consumer Defensive,Education & Training Services,,,55098799.0,55098799.0,0.1417,0.06,fred_seed,2000-01-01
-UTL,,Utilities,Utilities - Diversified,,,18559891.0,18559891.0,0.0385,0.114,fred_seed,2000-01-01
-UTMD,,Healthcare,Medical Instruments & Supplies,,,2849541.0,2849541.0,0.0661,-0.121,fred_seed,2000-01-01
-UTSI,,Technology,Communication Equipment,,,9494110.0,9494110.0,0.0008,-0.273,fred_seed,2000-01-01
+USNA,"USANA Health Sciences, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,18488751.0,8947816.0,0.0845,-0.036,yahoo,2026-12-24
+USPH,"U.S. Physical Therapy, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,14928461.0,14550323.0,0.0853,0.131,yahoo,2026-12-24
+UTF,"Cohen & Steers Infrastructure Fund, Inc",Financial Services,Asset Management,United States,EQUITY,111810099.0,111810099.0,0.00029999999,0.172,yahoo,2026-12-24
+UTG,Reaves Utility Income Fund,Financial Services,Asset Management,United States,EQUITY,92109160.0,92109160.0,0.0001,-0.038,yahoo,2026-12-24
+UTHR,United Therapeutics Corporation,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,42588726.0,38939724.0,0.0422,0.041,yahoo,2026-12-24
+UTI,"Universal Technical Institute, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,55098799.0,53601214.0,0.1466,0.06,yahoo,2026-12-24
+UTL,Unitil Corporation,Utilities,Utilities - Diversified,United States,EQUITY,18559891.0,18141180.0,0.0345,0.114,yahoo,2026-12-24
+UTMD,"Utah Medical Products, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,2849541.0,2452828.0,0.0671,-0.121,yahoo,2026-12-24
+UTSI,UTStarcom Holdings Corp.,Technology,Communication Equipment,China,EQUITY,9494110.0,3268760.0,0.0008,-0.273,yahoo,2026-12-24
 UTZ,,Consumer Defensive,Packaged Foods,,,143962213.0,143962213.0,0.0682,-0.023,fred_seed,2000-01-01
 UUU,,Industrials,Building Products & Equipment,,,3028463.0,3028463.0,0.0176,-0.971,fred_seed,2000-01-01
-UUUU,,Energy,Uranium,,,264827938.0,264827938.0,0.22680001,0.648,fred_seed,2000-01-01
-UVE,,Financial Services,Insurance - Property & Casualty,,,27670206.0,27670206.0,0.037100002,0.096,fred_seed,2000-01-01
-UVSP,,Financial Services,Banks - Regional,,,27143896.0,27143896.0,0.0394,-0.021,fred_seed,2000-01-01
-UVV,,Consumer Defensive,Tobacco,,,24927007.0,24927007.0,0.109799996,-0.175,fred_seed,2000-01-01
-UWMC,,Financial Services,Mortgage Finance,,,691005833.0,691005833.0,0.2773,-0.622,fred_seed,2000-01-01
-UXIN,,Consumer Cyclical,Auto & Truck Dealerships,,,219980261.0,219980261.0,0.0077,0.749,fred_seed,2000-01-01
-UYSC,,Financial Services,Shell Companies,,,7658348.0,7658348.0,0.0058,,fred_seed,2000-01-01
+UUUU,Energy Fuels Inc.,Energy,Uranium,United States,EQUITY,264827938.0,262365100.0,0.2602,0.648,yahoo,2026-12-24
+UVE,"Universal Insurance Holdings, Inc.",Financial Services,Insurance - Property & Casualty,United States,EQUITY,27670206.0,24880496.0,0.0326,0.096,yahoo,2026-12-24
+UVSP,Univest Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,27143896.0,26497600.0,0.0404,-0.021,yahoo,2026-12-24
+UVV,Universal Corporation,Consumer Defensive,Tobacco,United States,EQUITY,24927007.0,24502002.0,0.16690001,-0.175,yahoo,2026-12-24
+UWMC,UWM Holdings Corporation,Financial Services,Mortgage Finance,United States,EQUITY,345906955.0,291264573.0,0.2877,-0.622,yahoo,2026-12-24
+UXIN,Uxin Limited,Consumer Cyclical,Auto & Truck Dealerships,China,EQUITY,219844228.0,64974107.0,0.008,0.749,yahoo,2026-12-24
+UYSC,UY Scuti Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,5221060.0,3248230.0,0.0046,,yahoo,2026-12-24
 UYSCR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 UYSCU,,Financial Services,Shell Companies,,,,,4.66,,fred_seed,2000-01-01
 UZD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 UZE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 UZF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-UZX,,Consumer Cyclical,Internet Retail,,,3557587.0,3557587.0,0.0039,-0.252,fred_seed,2000-01-01
-V,,Financial Services,Credit Services,,,1865800052.0,1865800052.0,0.0126,0.132,fred_seed,2000-01-01
-VABK,,Financial Services,Banks - Regional,,,5867214.0,5867214.0,0.0069,0.159,fred_seed,2000-01-01
-VAC,,Consumer Cyclical,Resorts & Casinos,,,34418958.0,34418958.0,0.083000004,0.134,fred_seed,2000-01-01
+UZX,Linkage Global Inc,Consumer Cyclical,Internet Retail,Japan,EQUITY,3253238.0,2859873.0,0.0057,-0.176,yahoo,2026-12-24
+V,Visa Inc.,Financial Services,Credit Services,United States,EQUITY,1722972355.0,1699834616.0,0.0128,0.132,yahoo,2026-12-24
+VABK,Virginia National Bankshares Corporation,Financial Services,Banks - Regional,United States,EQUITY,5867214.0,4685968.0,0.0082,0.159,yahoo,2026-12-24
+VAC,Marriott Vacations Worldwide Corporation,Consumer Cyclical,Resorts & Casinos,United States,EQUITY,34418958.0,29288812.0,0.0789,0.134,yahoo,2026-12-24
 VACH,,n/a,n/a,,,31625000.0,31625000.0,,,fred_seed,2000-01-01
 VACHU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VACHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VACI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VAI,,Industrials,Rental & Leasing Services,,,20041684.0,20041684.0,0.0139999995,-0.159,fred_seed,2000-01-01
+VAI,Valor Energy Inc.,Industrials,Rental & Leasing Services,China,EQUITY,20041684.0,19924641.0,0.0073,-0.159,yahoo,2026-12-24
 VAL,,Energy,Oil & Gas Drilling,,,69443058.0,69443058.0,0.1069,-0.004,fred_seed,2000-01-01
-VALE,,Basic Materials,Other Industrial Metals & Mining,,,4255763725.0,4255763725.0,0.0099,-0.039,fred_seed,2000-01-01
-VALN,,Healthcare,Biotechnology,,,95127560.0,95127560.0,0.0005,-0.383,fred_seed,2000-01-01
-VALU,,Financial Services,Financial Data & Stock Exchanges,,,9382098.0,9382098.0,0.0189,-0.064,fred_seed,2000-01-01
-VANI,,Healthcare,Biotechnology,,,95349736.0,95349736.0,0.0179,,fred_seed,2000-01-01
-VATE,,Industrials,Engineering & Construction,,,13854658.0,13854658.0,0.107,0.428,fred_seed,2000-01-01
-VBF,,Financial Services,Asset Management,,,11425089.0,11425089.0,0.0041,-0.016,fred_seed,2000-01-01
+VALE,Vale S.A.,Basic Materials,Other Industrial Metals & Mining,Brazil,EQUITY,4255763713.0,3963306765.0,0.01,-0.039,yahoo,2026-12-24
+VALN,Valneva SE,Healthcare,Biotechnology,France,EQUITY,95127560.0,83524275.0,0.0005,-0.383,yahoo,2026-12-24
+VALU,"Value Line, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,9377096.0,740322.0,0.0215,-0.071,yahoo,2026-12-24
+VANI,"Vivani Medical, Inc.",Healthcare,Biotechnology,United States,EQUITY,95349736.0,31949127.0,0.0179,,yahoo,2026-12-24
+VATE,INNOVATE Corp.,Industrials,Engineering & Construction,United States,EQUITY,13854658.0,3565358.0,0.107200004,0.428,yahoo,2026-12-24
+VBF,Invesco Bond Fund,Financial Services,Asset Management,United States,EQUITY,11425089.0,11425089.0,0.005,-0.016,yahoo,2026-12-24
 VBFC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VBIO,,Healthcare,Biotechnology,,,573600.0,573600.0,0.0553,,fred_seed,2000-01-01
+VBIO,"Valion Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,573600.0,571696.0,0.115600005,,yahoo,2026-12-24
 VBIX,,n/a,n/a,,,13336392.0,13336392.0,,,fred_seed,2000-01-01
 VBNK,,Financial Services,Banks - Regional,,,32419079.0,32419079.0,4.44,0.284,fred_seed,2000-01-01
 VBTX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VC,,Consumer Cyclical,Auto Parts,,,24707936.0,24707936.0,0.20459999,0.058,fred_seed,2000-01-01
-VCEL,,Healthcare,Biotechnology,,,51029770.0,51029770.0,0.0913,0.265,fred_seed,2000-01-01
+VC,Visteon Corporation,Consumer Cyclical,Auto Parts,United States,EQUITY,24707936.0,24227861.0,0.22379999,0.058,yahoo,2026-12-24
+VCEL,Vericel Corporation,Healthcare,Biotechnology,United States,EQUITY,51029770.0,50404655.0,0.1088,0.265,yahoo,2026-12-24
 VCIC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VCICU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VCICW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VCIG,,Industrials,Consulting Services,,,535533.0,535533.0,0.0834,-0.864,fred_seed,2000-01-01
-VCRE,,Healthcare,Biotechnology,,,28164451.0,28164451.0,0.41,-0.218,fred_seed,2000-01-01
+VCIG,VCI Global Limited,Industrials,Consulting Services,Malaysia,EQUITY,535533.0,28035.0,0.0346,-0.864,yahoo,2026-12-24
+VCRE,Vicore Pharma Holding AB (publ),Healthcare,Biotechnology,Sweden,EQUITY,28164451.0,20096744.0,,-0.218,yahoo,2026-12-24
 VCSA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VCTR,,Financial Services,Asset Management,,,63728469.0,63728469.0,0.070300005,0.098,fred_seed,2000-01-01
-VCV,,Financial Services,Asset Management,,,50398142.0,50398142.0,0.0034999999,-0.031,fred_seed,2000-01-01
-VCX,,Financial Services,Asset Management,,,36247380.0,36247380.0,1.5,,fred_seed,2000-01-01
-VCYT,,Healthcare,Diagnostics & Research,,,80695480.0,80695480.0,0.1148,0.151,fred_seed,2000-01-01
-VECA,,Financial Services,Shell Companies,,,12851250.0,12851250.0,0.0002,,fred_seed,2000-01-01
-VECO,,Technology,Semiconductor Equipment & Materials,,,61140157.0,61140157.0,0.1361,0.262,fred_seed,2000-01-01
-VEEA,,Technology,Information Technology Services,,,4071515.0,4071515.0,0.0689,-0.502,fred_seed,2000-01-01
+VCTR,"Victory Capital Holdings, Inc.",Financial Services,Asset Management,United States,EQUITY,63728469.0,46437000.0,0.057600003,0.098,yahoo,2026-12-24
+VCV,Invesco California Value Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,50398142.0,50398142.0,0.0034,-0.031,yahoo,2026-12-24
+VCX,"Fundrise Growth Tech Fund, LLC",Financial Services,Asset Management,United States,EQUITY,36473815.0,36247380.0,,,yahoo,2026-12-24
+VCYT,"Veracyte, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,80695480.0,80180643.0,0.105,0.151,yahoo,2026-12-24
+VECA,Vernal Capital Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,12851250.0,12851250.0,0.0002,,yahoo,2026-12-24
+VECO,Veeco Instruments Inc.,Technology,Semiconductor Equipment & Materials,United States,EQUITY,61140157.0,60153355.0,0.1302,0.262,yahoo,2026-12-24
+VEEA,Veea Inc.,Technology,Information Technology Services,United States,EQUITY,4071515.0,2330169.0,0.0505,-0.502,yahoo,2026-12-24
 VEEAW,,n/a,n/a,,,,,,-0.502,fred_seed,2000-01-01
-VEEE,,Consumer Cyclical,Recreational Vehicles,,,583974.0,583974.0,0.0222,-0.192,fred_seed,2000-01-01
-VEEV,,Healthcare,Health Information Services,,,161908850.0,161908850.0,0.026700001,0.175,fred_seed,2000-01-01
-VEL,,Financial Services,Mortgage Finance,,,39354495.0,39354495.0,0.2989,2.011,fred_seed,2000-01-01
-VELO,,Technology,Computer Hardware,,,32260870.0,32260870.0,0.3509,0.499,fred_seed,2000-01-01
-VENU,,Consumer Cyclical,Restaurants,,,56584603.0,56584603.0,0.1159,0.029,fred_seed,2000-01-01
-VEON,,Communication Services,Telecom Services,,,68861195.0,68861195.0,0.0063,0.172,fred_seed,2000-01-01
-VERA,,Healthcare,Biotechnology,,,72298770.0,72298770.0,0.1784,,fred_seed,2000-01-01
+VEEE,Twin Vee Powercats Co.,Consumer Cyclical,Recreational Vehicles,United States,EQUITY,583974.0,532941.0,0.0161,-0.192,yahoo,2026-12-24
+VEEV,Veeva Systems Inc.,Healthcare,Health Information Services,United States,EQUITY,163769007.0,150122136.0,0.024400001,0.175,yahoo,2026-12-24
+VEL,"Velocity Financial, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,39354495.0,4828797.0,0.28959998,2.011,yahoo,2026-12-24
+VELO,"Velo3D, Inc.",Technology,Computer Hardware,United States,EQUITY,32260870.0,18212229.0,0.377,0.499,yahoo,2026-12-24
+VENU,Venu Holding Corporation,Consumer Cyclical,Restaurants,United States,EQUITY,56279613.0,37808081.0,0.121300004,0.029,yahoo,2026-12-24
+VEON,VEON Ltd.,Communication Services,Telecom Services,United Arab Emirates,EQUITY,68861195.0,61842393.0,0.0105,0.172,yahoo,2026-12-24
+VERA,"Vera Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,72298770.0,49286072.0,0.18110001,,yahoo,2026-12-24
 VERB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VERI,,Technology,Software - Infrastructure,,,121629006.0,121629006.0,0.113400005,-0.301,fred_seed,2000-01-01
+VERI,"Veritone, Inc.",Technology,Software - Infrastructure,United States,EQUITY,121629006.0,111143369.0,0.1112,-0.301,yahoo,2026-12-24
 VERO,,n/a,n/a,,,1859123.0,1859123.0,,,fred_seed,2000-01-01
-VERU,,Healthcare,Biotechnology,,,17050320.0,17050320.0,0.0938,,fred_seed,2000-01-01
+VERU,Veru Inc.,Healthcare,Biotechnology,United States,EQUITY,18422365.0,16850569.0,0.0592,,yahoo,2026-12-24
 VERV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VERX,,Technology,Software - Application,,,162267777.0,162267777.0,0.074099995,0.11,fred_seed,2000-01-01
-VESI,,Healthcare,Biotechnology,,,11338046.0,11338046.0,,,fred_seed,2000-01-01
-VET,,Energy,Oil & Gas E&P,,,151400000.0,151400000.0,5.39,0.304,fred_seed,2000-01-01
-VFC,,Consumer Cyclical,Apparel Manufacturing,,,393639062.0,393639062.0,0.0792,-0.038,fred_seed,2000-01-01
-VFF,,Consumer Defensive,Farm Products,,,122319352.0,122319352.0,0.0438,0.002,fred_seed,2000-01-01
+VERX,"Vertex, Inc.",Technology,Software - Application,United States,EQUITY,80112136.0,66067753.0,0.0715,0.11,yahoo,2026-12-24
+VESI,"Vesicor Therapeutics Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,11338046.0,11338046.0,,,yahoo,2026-12-24
+VET,Vermilion Energy Inc.,Energy,Oil & Gas E&P,Canada,EQUITY,151400000.0,149957158.0,,0.304,yahoo,2026-12-24
+VFC,V.F. Corporation,Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,393639062.0,363746112.0,0.0797,-0.038,yahoo,2026-12-24
+VFF,"Village Farms International, Inc.",Consumer Defensive,Farm Products,United States,EQUITY,122319352.0,109448910.0,0.0464,0.002,yahoo,2026-12-24
 VFL,,n/a,n/a,,,12278003.0,12278003.0,,,fred_seed,2000-01-01
-VFS,,Consumer Cyclical,Auto Manufacturers,,,2339536010.0,2339536010.0,0.047,0.774,fred_seed,2000-01-01
+VFS,VinFast Auto Ltd.,Consumer Cyclical,Auto Manufacturers,Vietnam,EQUITY,2339536010.0,49644954.0,0.0575,0.774,yahoo,2026-12-24
 VFSWW,,n/a,n/a,,,,,,0.774,fred_seed,2000-01-01
-VG,,Energy,Oil & Gas Midstream,,,2517649042.0,2517649042.0,0.7264,0.429,fred_seed,2000-01-01
-VGAS,,Utilities,Utilities - Renewable,,,22049621.0,22049621.0,0.0117999995,,fred_seed,2000-01-01
+VG,"Venture Global, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,549044584.0,539179719.0,0.71440005,0.429,yahoo,2026-12-24
+VGAS,"Verde Clean Fuels, Inc.",Utilities,Utilities - Renewable,United States,EQUITY,22049621.0,4194499.0,0.0117,,yahoo,2026-12-24
 VGASW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VGI,,Financial Services,Asset Management,,,11313094.0,11313094.0,0.0081,,fred_seed,2000-01-01
-VGM,,Financial Services,Asset Management,,,54262066.0,54262066.0,0.0029,-0.018,fred_seed,2000-01-01
-VGNT,,Consumer Cyclical,Auto Parts,,,70844658.0,70844658.0,3.32,0.072,fred_seed,2000-01-01
-VGZ,,Basic Materials,Gold,,,145971346.0,145971346.0,0.08939999,,fred_seed,2000-01-01
-VHC,,Technology,Software - Infrastructure,,,4197259.0,4197259.0,0.0375,,fred_seed,2000-01-01
-VHCP,,Financial Services,Shell Companies,,,30666667.0,30666667.0,0.0,,fred_seed,2000-01-01
+VGI,Virtus Global Multi-Sector Income Fund,Financial Services,Asset Management,United States,EQUITY,11313094.0,11313094.0,0.0056,,yahoo,2026-12-24
+VGM,Invesco Trust for Investment Grade Municipals,Financial Services,Asset Management,United States,EQUITY,54262066.0,54262066.0,0.0014,-0.018,yahoo,2026-12-24
+VGNT,Versigent PLC,Consumer Cyclical,Auto Parts,Switzerland,EQUITY,70844658.0,70129835.0,,0.072,yahoo,2026-12-24
+VGZ,Vista Gold Corp.,Basic Materials,Gold,United States,EQUITY,145971346.0,138367699.0,0.1229,,yahoo,2026-12-24
+VHC,VirnetX Holding Corporation,Technology,Software - Infrastructure,United States,EQUITY,4197259.0,3614008.0,0.0379,,yahoo,2026-12-24
+VHCP,Vine Hill Capital Investment Corp. II,Financial Services,Shell Companies,United States,EQUITY,23000000.0,21424960.0,0.0,,yahoo,2026-12-24
 VHCPU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 VHCPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VHI,,Basic Materials,Chemicals,,,28321193.0,28321193.0,0.026300002,0.17,fred_seed,2000-01-01
-VHUB,,Consumer Defensive,Grocery Stores,,,97915322.0,97915322.0,0.013099999,-0.696,fred_seed,2000-01-01
-VIA,,Technology,Software - Application,,,82291889.0,82291889.0,0.1279,0.309,fred_seed,2000-01-01
+VHI,"Valhi, Inc.",Basic Materials,Chemicals,United States,EQUITY,28321193.0,2403620.0,0.0234,0.17,yahoo,2026-12-24
+VHUB,"VenHub Global, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,97915322.0,31789188.0,0.0173,-0.696,yahoo,2026-12-24
+VIA,"Via Transportation, Inc.",Technology,Software - Application,United States,EQUITY,78445706.0,59004930.0,0.1363,0.309,yahoo,2026-12-24
 VIASP,,Utilities,Utilities - Regulated Electric,,,,,0.01,0.118,fred_seed,2000-01-01
-VIAV,,Technology,Communication Equipment,,,245922122.0,245922122.0,0.0494,0.569,fred_seed,2000-01-01
-VICI,,Real Estate,REIT - Diversified,,,1101085584.0,1101085584.0,0.0332,0.058,fred_seed,2000-01-01
-VICR,,Technology,Electronic Components,,,46148600.0,46148600.0,0.0992,0.785,fred_seed,2000-01-01
-VIDA,,Technology,Software - Application,,,15295087.0,15295087.0,0.0087,0.875,fred_seed,2000-01-01
+VIAV,Viavi Solutions Inc.,Technology,Communication Equipment,United States,EQUITY,245922122.0,242604633.0,0.051799998,0.569,yahoo,2026-12-24
+VICI,VICI Properties Inc.,Real Estate,REIT - Diversified,United States,EQUITY,1101085584.0,1096439003.0,0.032,0.058,yahoo,2026-12-24
+VICR,Vicor Corporation,Technology,Electronic Components,United States,EQUITY,34430882.0,25773993.0,0.0986,0.785,yahoo,2026-12-24
+VIDA,VIDA Global Inc.,Technology,Software - Application,United States,EQUITY,9868685.0,5197118.0,0.0082,0.875,yahoo,2026-12-24
 VIGL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VII,,Financial Services,Shell Companies,,,,,0.26,,fred_seed,2000-01-01
-VIK,,Consumer Cyclical,Travel Services,,,442422124.0,442422124.0,0.044099998,0.092,fred_seed,2000-01-01
+VII,Viking Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,,,0.0005,,yahoo,2026-12-24
+VIK,Viking Holdings Ltd,Consumer Cyclical,Travel Services,Bermuda,EQUITY,314651000.0,203027456.0,0.051,0.092,yahoo,2026-12-24
 VINC,,Healthcare,Biotechnology,,,5234277.0,5234277.0,0.026400002,,fred_seed,2000-01-01
 VINE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VINP,,Financial Services,Asset Management,,,66273520.0,66273520.0,0.011,0.3,fred_seed,2000-01-01
-VIOT,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,65948558.0,65948558.0,0.0077,-0.499,fred_seed,2000-01-01
-VIP,,Financial Services,Capital Markets,,,35902110.0,35902110.0,0.0069999998,-0.405,fred_seed,2000-01-01
-VIPS,,Consumer Cyclical,Internet Retail,,,464000000.0,464000000.0,0.028099999,-0.044,fred_seed,2000-01-01
-VIR,,Healthcare,Biotechnology,,,186270773.0,186270773.0,0.0952,,fred_seed,2000-01-01
-VIRC,,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,,15763815.0,15763815.0,0.0174,-0.05,fred_seed,2000-01-01
-VIRT,,Financial Services,Capital Markets,,,88592399.0,88592399.0,0.0735,0.463,fred_seed,2000-01-01
+VINP,Vinci Compass Investments Ltd.,Financial Services,Asset Management,Brazil,EQUITY,51807281.0,22929975.0,0.0145000005,0.3,yahoo,2026-12-24
+VIOT,"Viomi Technology Co., Ltd",Consumer Cyclical,"Furnishings, Fixtures & Appliances",China,EQUITY,31723708.0,27951636.0,0.0073,-0.499,yahoo,2026-12-24
+VIP,Vulcan Infrastructure and Power Inc.,Financial Services,Capital Markets,United States,EQUITY,35902110.0,21091054.0,0.0044,-0.405,yahoo,2026-12-24
+VIPS,Vipshop Holdings Limited,Consumer Cyclical,Internet Retail,China,EQUITY,386198210.0,273166080.0,0.0292,-0.044,yahoo,2026-12-24
+VIR,"Vir Biotechnology, Inc.",Healthcare,Biotechnology,United States,EQUITY,186270773.0,141077448.0,0.0887,,yahoo,2026-12-24
+VIRC,Virco Mfg. Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,15692385.0,8786323.0,0.0161,-0.019,yahoo,2026-12-24
+VIRT,"Virtu Financial, Inc.",Financial Services,Capital Markets,United States,EQUITY,88592399.0,83793349.0,0.078099996,0.463,yahoo,2026-12-24
 VIRX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VISL,,Technology,Communication Equipment,,,2479486.0,2479486.0,0.0150999995,0.226,fred_seed,2000-01-01
-VISN,,Technology,Communication Equipment,,,203584542.0,203584542.0,0.21370001,-0.054,fred_seed,2000-01-01
-VIST,,Energy,Oil & Gas E&P,,,110077404.0,110077404.0,0.0295,0.834,fred_seed,2000-01-01
-VITL,,Consumer Defensive,Farm Products,,,42936010.0,42936010.0,0.2337,-0.084,fred_seed,2000-01-01
-VIV,,Communication Services,Telecom Services,,,1597803176.0,1597803176.0,0.0064999997,0.072,fred_seed,2000-01-01
-VIVK,,Energy,Oil & Gas Integrated,,,718683.0,718683.0,0.0174,16.877,fred_seed,2000-01-01
-VIVO,,Technology,Software - Infrastructure,,,34174599.0,34174599.0,0.0705,,fred_seed,2000-01-01
-VIVS,,Healthcare,Biotechnology,,,1014074.0,1014074.0,0.0235,0.821,fred_seed,2000-01-01
-VJET,,Industrials,Airports & Air Services,,,3397626.0,3397626.0,0.0553,,fred_seed,2000-01-01
-VKI,,Financial Services,Asset Management,,,44443364.0,44443364.0,0.0063,-0.053,fred_seed,2000-01-01
-VKQ,,Financial Services,Asset Management,,,55360486.0,55360486.0,0.01,-0.037,fred_seed,2000-01-01
-VKTX,,Healthcare,Biotechnology,,,127522189.0,127522189.0,0.19540001,,fred_seed,2000-01-01
+VISN,"Vistance Networks, Inc.",Technology,Communication Equipment,United States,EQUITY,203584542.0,182008652.0,0.215,-0.054,yahoo,2026-12-24
+VIST,"Vista Energy, S.A.B. de C.V.",Energy,Oil & Gas E&P,Mexico,EQUITY,109757402.0,92060227.0,0.0332,0.834,yahoo,2026-12-24
+VITL,"Vital Farms, Inc.",Consumer Defensive,Farm Products,United States,EQUITY,42936010.0,34908264.0,0.2517,-0.084,yahoo,2026-12-24
+VIV,Telefônica Brasil S.A.,Communication Services,Telecom Services,Brazil,EQUITY,1597803176.0,352890809.0,0.007900001,0.072,yahoo,2026-12-24
+VIVK,"Vivakor, Inc.",Energy,Oil & Gas Integrated,United States,EQUITY,1298679.0,668441.0,0.08930001,16.877,yahoo,2026-12-24
+VIVO,VivoPower PLC,Technology,Software - Infrastructure,United Kingdom,EQUITY,34174599.0,18452270.0,0.0785,,yahoo,2026-12-24
+VIVS,"VivoSim Labs, Inc.",Healthcare,Biotechnology,United States,EQUITY,1014074.0,992465.0,0.2318,0.821,yahoo,2026-12-24
+VJET,"Flyte Aviation, Inc.",Industrials,Airports & Air Services,United States,EQUITY,3397626.0,2052234.0,0.040999997,,yahoo,2026-12-24
+VKI,Invesco Advantage Municipal Income Trust II,Financial Services,Asset Management,United States,EQUITY,44443364.0,44443364.0,0.0038,-0.053,yahoo,2026-12-24
+VKQ,Invesco Municipal Trust,Financial Services,Asset Management,United States,EQUITY,55360486.0,55360486.0,0.0064,-0.037,yahoo,2026-12-24
+VKTX,"Viking Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,127522189.0,124610857.0,0.19489999,,yahoo,2026-12-24
 VLCN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VLGEA,,Consumer Defensive,Grocery Stores,,,14805766.0,14805766.0,0.045500003,0.012,fred_seed,2000-01-01
-VLN,,Technology,Semiconductors,,,109070275.0,109070275.0,0.0225,0.264,fred_seed,2000-01-01
-VLO,,Energy,Oil & Gas Refining & Marketing,,,278884400.0,278884400.0,0.0301,0.465,fred_seed,2000-01-01
-VLOS,,Financial Services,Shell Companies,,,23481911.0,23481911.0,0.00059999997,,fred_seed,2000-01-01
+VLGEA,"Village Super Market, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,10680721.0,8977180.0,0.040999997,0.012,yahoo,2026-12-24
+VLN,Valens Semiconductor Ltd.,Technology,Semiconductors,Israel,EQUITY,109070275.0,75150510.0,0.0232,0.264,yahoo,2026-12-24
+VLO,Valero Energy Corporation,Energy,Oil & Gas Refining & Marketing,United States,EQUITY,278884400.0,277211094.0,0.0327,0.465,yahoo,2026-12-24
+VLOS,Velos Acquisition I Corp.,Financial Services,Shell Companies,United States,EQUITY,23481911.0,12368392.0,0.0004,,yahoo,2026-12-24
 VLOSU,,Financial Services,Shell Companies,,,,,7.55,,fred_seed,2000-01-01
 VLOSW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VLRS,,Industrials,Airlines,,,114951370.0,114951370.0,0.0064,0.324,fred_seed,2000-01-01
-VLT,,Financial Services,Asset Management,,,6511243.0,6511243.0,0.0008,-0.045,fred_seed,2000-01-01
-VLTO,,Industrials,Pollution & Treatment Controls,,,243141824.0,243141824.0,0.020299999,0.075,fred_seed,2000-01-01
-VLY,,Financial Services,Banks - Regional,,,549765755.0,549765755.0,0.1381,0.097,fred_seed,2000-01-01
+VLRS,"Controladora Vuela Compañía de Aviación, S.A.B. de C.V.",Industrials,Airlines,Mexico,EQUITY,114951370.0,86638016.0,0.0064999997,0.324,yahoo,2026-12-24
+VLT,Invesco High Income Trust II,Financial Services,Asset Management,United States,EQUITY,6511243.0,6511243.0,0.0023,-0.045,yahoo,2026-12-24
+VLTO,Veralto Corporation,Industrials,Pollution & Treatment Controls,United States,EQUITY,243141824.0,242572872.0,0.0191,0.075,yahoo,2026-12-24
+VLY,Valley National Bancorp,Financial Services,Banks - Regional,United States,EQUITY,549765755.0,543723829.0,0.1309,0.097,yahoo,2026-12-24
 VLYPN,,Financial Services,Banks - Regional,,,,,0.74,0.097,fred_seed,2000-01-01
 VLYPO,,Financial Services,Banks - Regional,,,,,0.65,0.097,fred_seed,2000-01-01
 VLYPP,,Financial Services,Banks - Regional,,,,,2.61,0.097,fred_seed,2000-01-01
-VMAR,,Consumer Cyclical,Recreational Vehicles,,,716959.0,716959.0,0.0218,-0.24,fred_seed,2000-01-01
-VMC,,Basic Materials,Building Materials,,,128344422.0,128344422.0,0.044099998,-0.047,fred_seed,2000-01-01
+VMAR,Vision Marine Technologies Inc.,Consumer Cyclical,Recreational Vehicles,Canada,EQUITY,716959.0,434621.0,0.0134000005,-0.24,yahoo,2026-12-24
+VMC,Vulcan Materials Company,Basic Materials,Building Materials,United States,EQUITY,128344422.0,127964523.0,0.0385,-0.047,yahoo,2026-12-24
 VMCA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VMCAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VMCAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VMD,,Healthcare,Medical Devices,,,37893094.0,37893094.0,0.0446,0.122,fred_seed,2000-01-01
+VMD,"Viemed Healthcare, Inc.",Healthcare,Medical Devices,United States,EQUITY,37893094.0,32586545.0,0.041300002,0.122,yahoo,2026-12-24
 VMEO,,n/a,n/a,,,167349604.0,167349604.0,,,fred_seed,2000-01-01
-VMET,,Basic Materials,Other Precious Metals & Mining,,,108829507.0,108829507.0,0.0216,3.919,fred_seed,2000-01-01
-VMI,,Industrials,Conglomerates,,,19139921.0,19139921.0,0.026099999,0.055,fred_seed,2000-01-01
-VMO,,Financial Services,Asset Management,,,67454713.0,67454713.0,0.0043,-0.068,fred_seed,2000-01-01
-VMRK,,Real Estate,REIT - Residential,,,774798545.0,774798545.0,0.0309,0.551,fred_seed,2000-01-01
-VNCE,,Consumer Cyclical,Apparel Manufacturing,,,12944749.0,12944749.0,0.0577,0.117,fred_seed,2000-01-01
-VNDA,,Healthcare,Biotechnology,,,60471687.0,60471687.0,0.1463,0.241,fred_seed,2000-01-01
-VNET,,Technology,Information Technology Services,,,285233278.0,285233278.0,0.2634,0.148,fred_seed,2000-01-01
-VNME,,Financial Services,Shell Companies,,,24204159.0,24204159.0,0.0016,,fred_seed,2000-01-01
+VMET,Versamet Royalties Corporation,Basic Materials,Other Precious Metals & Mining,Canada,EQUITY,108829507.0,40580347.0,0.0224,1.601,yahoo,2026-12-24
+VMI,"Valmont Industries, Inc.",Industrials,Conglomerates,United States,EQUITY,19139921.0,18604195.0,0.0318,0.055,yahoo,2026-12-24
+VMO,Invesco Municipal Opportunity Trust,Financial Services,Asset Management,United States,EQUITY,67454713.0,67454713.0,0.0026,-0.068,yahoo,2026-12-24
+VMRK,Vivmark Residential,Real Estate,REIT - Residential,United States,EQUITY,774798545.0,716510450.0,0.0317,0.551,yahoo,2026-12-24
+VNCE,Vince Holding Corp.,Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,12948484.0,4237909.0,0.0525,0.153,yahoo,2026-12-24
+VNDA,Vanda Pharmaceuticals Inc.,Healthcare,Biotechnology,United States,EQUITY,60471687.0,50354318.0,0.14729999,0.241,yahoo,2026-12-24
+VNET,"VNET Group, Inc.",Technology,Information Technology Services,China,EQUITY,279698173.0,48972019.0,0.2481,0.148,yahoo,2026-12-24
+VNME,Vendome Acquisition Corporation I,Financial Services,Shell Companies,United States,EQUITY,19204159.0,15616281.0,0.0016,,yahoo,2026-12-24
 VNMEU,,Financial Services,Shell Companies,,,,,0.09,,fred_seed,2000-01-01
 VNMEW,,n/a,n/a,,,10000000.0,10000000.0,,,fred_seed,2000-01-01
-VNO,,Real Estate,REIT - Diversified,,,187006749.0,187006749.0,0.0001,0.032,fred_seed,2000-01-01
-VNOM,,Energy,Oil & Gas Midstream,,,193793395.0,193793395.0,0.0674,0.498,fred_seed,2000-01-01
-VNRX,,Healthcare,Medical Devices,,,36082903.0,36082903.0,0.027,1.573,fred_seed,2000-01-01
-VNT,,Technology,Scientific & Technical Instruments,,,132800000.0,132800000.0,0.0908,-0.021,fred_seed,2000-01-01
-VNTG,,Industrials,Marine Shipping,,,30660890.0,30660890.0,0.0036000002,0.13,fred_seed,2000-01-01
+VNO,Vornado Realty Trust,Real Estate,REIT - Diversified,United States,EQUITY,187006749.0,161800109.0,0.0001,0.032,yahoo,2026-12-24
+VNOM,"Viper Energy, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,193793395.0,176347431.0,0.0713,0.498,yahoo,2026-12-24
+VNRX,VolitionRx Limited,Healthcare,Medical Devices,United States,EQUITY,36082903.0,34279480.0,0.0377,1.573,yahoo,2026-12-24
+VNT,Vontier Corporation,Technology,Scientific & Technical Instruments,United States,EQUITY,132800000.0,131815952.0,0.060599998,-0.021,yahoo,2026-12-24
+VNTG,Vantage Corp,Industrials,Marine Shipping,Singapore,EQUITY,10294510.0,10616676.0,0.0078,0.13,yahoo,2026-12-24
 VOC,,Energy,Oil & Gas E&P,,,17000000.0,17000000.0,0.0364,1.269,fred_seed,2000-01-01
-VOD,,Communication Services,Telecom Services,,,2317067481.0,2317067481.0,0.0036000002,0.114,fred_seed,2000-01-01
-VOGX,,Healthcare,Biotechnology,,,14855087.0,14855087.0,1.13,,fred_seed,2000-01-01
-VOR,,Healthcare,Biotechnology,,,61434344.0,61434344.0,0.1418,,fred_seed,2000-01-01
-VOXR,,Basic Materials,Other Precious Metals & Mining,,,69521814.0,69521814.0,0.036199998,0.542,fred_seed,2000-01-01
+VOD,Vodafone Group Public Limited Company,Communication Services,Telecom Services,United Kingdom,EQUITY,2317067481.0,3931983484.0,0.0022,0.114,yahoo,2026-12-24
+VOGX,"Vogenx, Inc.",Healthcare,Biotechnology,United States,EQUITY,14855087.0,7090630.0,0.0104,,yahoo,2026-12-24
+VOR,Vor Biopharma Inc.,Healthcare,Biotechnology,United States,EQUITY,64034006.0,47733871.0,0.1355,,yahoo,2026-12-24
+VOXR,Vox Royalty Corp.,Basic Materials,Other Precious Metals & Mining,United States,EQUITY,69521814.0,63853005.0,0.0418,0.542,yahoo,2026-12-24
 VOXX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VOYA,,Financial Services,Financial Conglomerates,,,89319888.0,89319888.0,0.0001,-0.048,fred_seed,2000-01-01
-VOYG,,Industrials,Aerospace & Defense,,,62098385.0,62098385.0,0.2606,1.241,fred_seed,2000-01-01
-VPG,,Technology,Scientific & Technical Instruments,,,13320430.0,13320430.0,0.1076,0.067,fred_seed,2000-01-01
-VPV,,Financial Services,Asset Management,,,17909468.0,17909468.0,0.0043,-0.026,fred_seed,2000-01-01
-VRA,,Consumer Cyclical,Footwear & Accessories,,,28688664.0,28688664.0,0.0683,0.011,fred_seed,2000-01-01
+VOYA,"Voya Financial, Inc.",Financial Services,Financial Conglomerates,United States,EQUITY,89319888.0,88900085.0,0.0005,-0.048,yahoo,2026-12-24
+VOYG,"Voyager Technologies, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,56339819.0,55968653.0,0.2641,1.241,yahoo,2026-12-24
+VPG,"Vishay Precision Group, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,12297543.0,11861577.0,0.107700005,0.067,yahoo,2026-12-24
+VPV,Invesco Pennsylvania Value Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,17909468.0,17909468.0,0.0041,-0.026,yahoo,2026-12-24
+VRA,"Vera Bradley, Inc.",Consumer Cyclical,Footwear & Accessories,United States,EQUITY,28693777.0,18987533.0,0.0602,0.053,yahoo,2026-12-24
 VRAR,,n/a,n/a,,,21076507.0,21076507.0,,,fred_seed,2000-01-01
-VRAX,,Healthcare,Biotechnology,,,1344988.0,1344988.0,0.029000001,6.849,fred_seed,2000-01-01
-VRCA,,Healthcare,Biotechnology,,,17178787.0,17178787.0,0.027,-0.518,fred_seed,2000-01-01
-VRDN,,Healthcare,Biotechnology,,,113558449.0,113558449.0,0.1325,-0.635,fred_seed,2000-01-01
+VRAX,Virax Biolabs Group Limited,Healthcare,Biotechnology,United Kingdom,EQUITY,336247.0,1108727.0,0.0215,5.225,yahoo,2026-12-24
+VRCA,Verrica Pharmaceuticals Inc.,Healthcare,Biotechnology,United States,EQUITY,17178786.0,11519063.0,0.0322,-0.518,yahoo,2026-12-24
+VRDN,"Viridian Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,113558449.0,99060442.0,0.126,-0.635,yahoo,2026-12-24
 VRE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VREX,,Healthcare,Medical Devices,,,42463446.0,42463446.0,0.0482,-0.039,fred_seed,2000-01-01
-VRM,,Financial Services,Credit Services,,,5274904.0,5274904.0,0.016,-0.073,fred_seed,2000-01-01
+VREX,Varex Imaging Corporation,Healthcare,Medical Devices,United States,EQUITY,42463446.0,41388200.0,0.0531,-0.039,yahoo,2026-12-24
+VRM,"Vroom, Inc.",Financial Services,Credit Services,United States,EQUITY,5274904.0,782743.0,0.0186,-0.073,yahoo,2026-12-24
 VRME,,Industrials,Security & Protection Services,,,1316520.0,1316520.0,0.0050999997,-0.578,fred_seed,2000-01-01
 VRMEW,,Industrials,Security & Protection Services,,,,,,-0.226,fred_seed,2000-01-01
 VRN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VRNA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VRNS,,Technology,Software - Infrastructure,,,115298568.0,115298568.0,0.0496,0.173,fred_seed,2000-01-01
+VRNS,"Varonis Systems, Inc.",Technology,Software - Infrastructure,United States,EQUITY,115298568.0,112103645.0,0.049200002,0.173,yahoo,2026-12-24
 VRNT,,Technology,Software - Infrastructure,,,60594610.0,60594610.0,0.1118,-0.01,fred_seed,2000-01-01
 VRPX,,Healthcare,Biotechnology,,,1242504.0,1242504.0,0.2574,,fred_seed,2000-01-01
-VRRM,,Technology,Information Technology Services,,,152009343.0,152009343.0,0.0634,-0.012,fred_seed,2000-01-01
-VRSA,,Financial Services,Banks - Regional,,,32566856.0,32566856.0,4.44,0.284,fred_seed,2000-01-01
-VRSK,,Industrials,Consulting Services,,,128286417.0,128286417.0,0.037,0.053,fred_seed,2000-01-01
-VRSN,,Technology,Software - Infrastructure,,,89700000.0,89700000.0,0.0231,0.057,fred_seed,2000-01-01
-VRT,,Industrials,Electrical Equipment & Parts,,,385060421.0,385060421.0,0.032,0.612,fred_seed,2000-01-01
-VRTS,,Financial Services,Asset Management,,,6559965.0,6559965.0,0.0853,-0.087,fred_seed,2000-01-01
-VRTX,,Healthcare,Biotechnology,,,253537674.0,253537674.0,0.025899999,0.118,fred_seed,2000-01-01
-VRXA,,Healthcare,Biotechnology,,,141407813.0,141407813.0,0.27,,fred_seed,2000-01-01
+VRRM,Verra Mobility Corporation,Technology,Information Technology Services,United States,EQUITY,152009343.0,150378283.0,0.074499995,-0.012,yahoo,2026-12-24
+VRSA,Versa Bancorp,Financial Services,Banks - Regional,United States,EQUITY,32566856.0,22693679.0,,0.284,yahoo,2026-12-24
+VRSK,"Verisk Analytics, Inc.",Industrials,Consulting Services,United States,EQUITY,128286417.0,127901558.0,0.0397,0.053,yahoo,2026-12-24
+VRSN,"VeriSign, Inc.",Technology,Software - Infrastructure,United States,EQUITY,89700000.0,84372717.0,0.0305,0.057,yahoo,2026-12-24
+VRT,Vertiv Holdings Co,Industrials,Electrical Equipment & Parts,United States,EQUITY,385060421.0,383936045.0,0.0375,0.612,yahoo,2026-12-24
+VRTS,"Virtus Investment Partners, Inc.",Financial Services,Asset Management,United States,EQUITY,6559965.0,6140324.0,0.076,-0.087,yahoo,2026-12-24
+VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,Biotechnology,United States,EQUITY,253537674.0,252782132.0,0.0274,0.118,yahoo,2026-12-24
+VRXA,Veraxa Biotech AG,Healthcare,Biotechnology,Switzerland,EQUITY,141407813.0,36523922.0,,,yahoo,2026-12-24
 VRXAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VS,,Technology,Software - Application,,,6212646.0,6212646.0,0.002,,fred_seed,2000-01-01
-VSA,,Consumer Defensive,Education & Training Services,,,2792936.0,2792936.0,0.0094,,fred_seed,2000-01-01
-VSAT,,Technology,Communication Equipment,,,139189579.0,139189579.0,0.1082,0.034,fred_seed,2000-01-01
+VS,Versus Systems Inc.,Technology,Software - Application,United States,EQUITY,6212646.0,3067556.0,0.004,,yahoo,2026-12-24
+VSA,VisionSys AI Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,56318625.0,2782926.0,0.00029999999,-0.622,yahoo,2026-12-24
+VSAT,"Viasat, Inc.",Technology,Communication Equipment,United States,EQUITY,139189579.0,136962546.0,0.122700006,0.034,yahoo,2026-12-24
 VSCO,,n/a,n/a,,,79425668.0,79425668.0,,,fred_seed,2000-01-01
-VSEC,,Industrials,Aerospace & Defense,,,28071358.0,28071358.0,0.0844,0.912,fred_seed,2000-01-01
+VSEC,VSE Corporation,Industrials,Aerospace & Defense,United States,EQUITY,28071358.0,20387741.0,0.0848,0.912,yahoo,2026-12-24
 VSECU,,Industrials,Aerospace & Defense,,,,,0.88,0.912,fred_seed,2000-01-01
 VSEE,,Healthcare,Health Information Services,,,876837.0,876837.0,0.15439999,-0.355,fred_seed,2000-01-01
 VSEEW,,n/a,n/a,,,,,,-0.355,fred_seed,2000-01-01
-VSH,,Technology,Electronic Components,,,153384475.0,153384475.0,0.121300004,0.238,fred_seed,2000-01-01
+VSH,"Vishay Intertechnology, Inc.",Technology,Electronic Components,United States,EQUITY,141287327.0,140705714.0,0.1114,0.238,yahoo,2026-12-24
 VSME,,Communication Services,Advertising Agencies,,,4576918.0,4576918.0,0.035099998,0.03,fred_seed,2000-01-01
-VSNT,,Communication Services,Entertainment,,,136692681.0,136692681.0,0.063,-0.041,fred_seed,2000-01-01
+VSNT,"Versant Media Group, Inc.",Communication Services,Entertainment,United States,EQUITY,136314906.0,135243739.0,0.0479,-0.041,yahoo,2026-12-24
 VSSYW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VST,,Utilities,Utilities - Independent Power Producers,,,339394683.0,339394683.0,0.031600002,0.277,fred_seed,2000-01-01
+VST,Vistra Corp.,Utilities,Utilities - Independent Power Producers,United States,EQUITY,339394683.0,317758272.0,0.0313,0.277,yahoo,2026-12-24
 VSTA,,n/a,n/a,,,80406085.0,80406085.0,,,fred_seed,2000-01-01
 VSTD,,Consumer Cyclical,Restaurants,,,15884980.0,15884980.0,0.0029,0.109,fred_seed,2000-01-01
 VSTE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VSTEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VSTM,,Healthcare,Biotechnology,,,126014804.0,126014804.0,0.16229999,1.136,fred_seed,2000-01-01
-VSTS,,Industrials,Rental & Leasing Services,,,132250224.0,132250224.0,0.102,-0.071,fred_seed,2000-01-01
-VSXY,,Consumer Cyclical,Apparel Retail,,,79867862.0,79867862.0,0.161,0.112,fred_seed,2000-01-01
+VSTM,"Verastem, Inc.",Healthcare,Biotechnology,United States,EQUITY,126014804.0,112272890.0,0.1844,1.136,yahoo,2026-12-24
+VSTS,Vestis Corporation,Industrials,Rental & Leasing Services,United States,EQUITY,132167648.0,111271371.0,0.1074,-0.071,yahoo,2026-12-24
+VSXY,Victorias Secret & Co.,Consumer Cyclical,Apparel Retail,United States,EQUITY,79867862.0,70923460.0,0.1557,0.112,yahoo,2026-12-24
 VTAK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VTEX,,Technology,Software - Application,,,162888552.0,162888552.0,0.067600004,0.063,fred_seed,2000-01-01
-VTGN,,Healthcare,Biotechnology,,,46186049.0,46186049.0,0.0554,-0.465,fred_seed,2000-01-01
-VTIX,,Technology,Computer Hardware,,,34609775.0,34609775.0,0.2952,0.208,fred_seed,2000-01-01
+VTEX,VTEX,Technology,Software - Application,Cayman Islands,EQUITY,135253901.0,38353738.0,0.0706,0.063,yahoo,2026-12-24
+VTGN,"Vistagen Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,46186049.0,46020703.0,0.0313,-0.465,yahoo,2026-12-24
+VTIX,Virtuix Holdings Inc.,Technology,Computer Hardware,United States,EQUITY,30609775.0,17916096.0,0.316,0.208,yahoo,2026-12-24
 VTLE,,n/a,n/a,,,38696598.0,38696598.0,,,fred_seed,2000-01-01
-VTMX,,Real Estate,Real Estate - Diversified,,,92820124.0,92820124.0,2.69,0.098,fred_seed,2000-01-01
-VTN,,Financial Services,Asset Management,,,14669113.0,14669113.0,0.0047,-0.059,fred_seed,2000-01-01
-VTOL,,Energy,Oil & Gas Equipment & Services,,,29097000.0,29097000.0,0.0496,0.134,fred_seed,2000-01-01
-VTR,,Real Estate,REIT - Healthcare Facilities,,,528820000.0,528820000.0,0.0278,0.215,fred_seed,2000-01-01
-VTRS,,Healthcare,Drug Manufacturers - Specialty & Generic,,,1146454729.0,1146454729.0,0.0251,-0.003,fred_seed,2000-01-01
-VTS,,Energy,Oil & Gas E&P,,,42131715.0,42131715.0,0.1557,0.233,fred_seed,2000-01-01
-VTSI,,Technology,Software - Application,,,11364785.0,11364785.0,0.037,0.425,fred_seed,2000-01-01
-VTVT,,Healthcare,Biotechnology,,,4011465.0,4011465.0,0.0598,,fred_seed,2000-01-01
+VTMX,"Corporación Inmobiliaria Vesta, S.A.B. de C.V.",Real Estate,Real Estate - Diversified,Mexico,EQUITY,92820124.0,77438901.0,,0.098,yahoo,2026-12-24
+VTN,Invesco Trust for Investment Grade New York Municipals,Financial Services,Asset Management,United States,EQUITY,14669113.0,14669113.0,0.0041,-0.059,yahoo,2026-12-24
+VTOL,Bristow Group Inc.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,29097000.0,25699925.0,0.052600004,0.134,yahoo,2026-12-24
+VTR,"Ventas, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,528820000.0,526345122.0,0.0297,0.215,yahoo,2026-12-24
+VTRS,Viatris Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,1146454729.0,1139461355.0,0.0222,-0.003,yahoo,2026-12-24
+VTS,"Vitesse Energy, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,42131715.0,31639654.0,0.15,0.233,yahoo,2026-12-24
+VTSI,"VirTra, Inc.",Technology,Software - Application,United States,EQUITY,11364785.0,10902466.0,0.0163,0.425,yahoo,2026-12-24
+VTVT,vTv Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,4011465.0,2221834.0,0.048299998,,yahoo,2026-12-24
 VTYX,,n/a,n/a,,,71750148.0,71750148.0,,,fred_seed,2000-01-01
-VUZI,,Technology,Consumer Electronics,,,85156876.0,85156876.0,0.2586,-0.385,fred_seed,2000-01-01
+VUZI,Vuzix Corporation,Technology,Consumer Electronics,United States,EQUITY,85156876.0,65880766.0,0.2731,-0.385,yahoo,2026-12-24
 VVI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VVOS,,Healthcare,Medical Devices,,,33820768.0,33820768.0,0.0864,-0.054,fred_seed,2000-01-01
 VVPR,,n/a,n/a,,,16790245.0,16790245.0,,,fred_seed,2000-01-01
-VVR,,Financial Services,Asset Management,,,153925029.0,153925029.0,0.00090000004,-0.157,fred_seed,2000-01-01
-VVV,,Consumer Cyclical,Auto & Truck Dealerships,,,127590073.0,127590073.0,0.1319,0.221,fred_seed,2000-01-01
-VVVV,,Healthcare,Medical Instruments & Supplies,,,52983508.0,52983508.0,,2.142,fred_seed,2000-01-01
-VVX,,Industrials,Aerospace & Defense,,,31351648.0,31351648.0,0.0929,0.089,fred_seed,2000-01-01
-VWAV,,Industrials,Aerospace & Defense,,,1106270.0,1106270.0,0.1467,,fred_seed,2000-01-01
+VVR,Invesco Senior Income Trust,Financial Services,Asset Management,United States,EQUITY,153925029.0,153925029.0,0.00090000004,-0.157,yahoo,2026-12-24
+VVV,Valvoline Inc.,Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,126247645.0,127063126.0,0.1167,0.221,yahoo,2026-12-24
+VVVV,vVARDIS Holding AG,Healthcare,Medical Instruments & Supplies,Switzerland,EQUITY,46112377.0,2532203.0,0.028499998,2.142,yahoo,2026-12-24
+VVX,"V2X, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,31351648.0,31058824.0,0.091000006,0.089,yahoo,2026-12-24
+VWAV,"VisionWave Holdings, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,1106271.0,37783.0,0.0186,,yahoo,2026-12-24
 VWAVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 VXRT,,Healthcare,Biotechnology,,,243702512.0,243702512.0,0.075100005,-0.853,fred_seed,2000-01-01
-VXX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VXZ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-VYGR,,Healthcare,Biotechnology,,,62229182.0,62229182.0,0.0907,-0.7,fred_seed,2000-01-01
-VYLR,,Financial Services,Shell Companies,,,667303030.0,667303030.0,3.48,-0.061,fred_seed,2000-01-01
+VXX,iPath Series B S&P 500 VIX Short-Term Futures ETN,n/a,n/a,,ETF,,,,,yahoo,2026-12-24
+VXZ,iPath Series B S&P 500 VIX Mid-Term Futures ETN,n/a,n/a,,ETF,,,,,yahoo,2026-12-24
+VYGR,"Voyager Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,62229182.0,43996654.0,0.08270001,-0.7,yahoo,2026-12-24
+VYLR,Vylor Inc.,Financial Services,Shell Companies,United States,EQUITY,667303030.0,665775874.0,,-0.061,yahoo,2026-12-24
 VYNE,,Healthcare,Biotechnology,,,667701.0,667701.0,0.0056,-0.574,fred_seed,2000-01-01
-VYX,,Technology,Information Technology Services,,,135860309.0,135860309.0,0.3621,-0.204,fred_seed,2000-01-01
-VZ,,Communication Services,Telecom Services,,,4144598336.0,4144598336.0,0.020599999,0.015,fred_seed,2000-01-01
-VZLA,,Basic Materials,Other Industrial Metals & Mining,,,355056872.0,355056872.0,0.120799996,,fred_seed,2000-01-01
-W,,Consumer Cyclical,Internet Retail,,,136839940.0,136839940.0,0.1042,0.097,fred_seed,2000-01-01
-WAB,,Industrials,Railroads,,,167802384.0,167802384.0,0.0271,0.081,fred_seed,2000-01-01
-WABC,,Financial Services,Banks - Regional,,,23097337.0,23097337.0,0.0551,0.005,fred_seed,2000-01-01
-WAFD,,Financial Services,Banks - Regional,,,74006788.0,74006788.0,0.1174,0.082,fred_seed,2000-01-01
-WAFDP,,Financial Services,Banks - Regional,,,,,0.54,0.082,fred_seed,2000-01-01
+VYX,NCR Voyix Corporation,Technology,Information Technology Services,United States,EQUITY,135860309.0,112978716.0,0.3152,-0.204,yahoo,2026-12-24
+VZ,Verizon Communications Inc.,Communication Services,Telecom Services,United States,EQUITY,4144598336.0,4138837344.0,0.021,0.015,yahoo,2026-12-24
+VZLA,Vizsla Silver Corp.,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,356395348.0,346006424.0,0.1397,,yahoo,2026-12-24
+W,Wayfair Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,115862125.0,107468615.0,0.0916,0.097,yahoo,2026-12-24
+WAB,Westinghouse Air Brake Technologies Corporation,Industrials,Railroads,United States,EQUITY,167802384.0,166523730.0,0.0275,0.081,yahoo,2026-12-24
+WABC,Westamerica Bancorporation,Financial Services,Banks - Regional,United States,EQUITY,23097337.0,21850312.0,0.0612,0.005,yahoo,2026-12-24
+WAFD,"WaFd, Inc.",Financial Services,Banks - Regional,United States,EQUITY,74006788.0,73151270.0,0.10609999,0.082,yahoo,2026-12-24
+WAFDP,"WaFd, Inc.",Financial Services,Banks - Regional,United States,EQUITY,,73151270.0,,0.082,yahoo,2026-12-24
 WAFU,,Consumer Defensive,Education & Training Services,,,4410559.0,4410559.0,0.2762,-0.027,fred_seed,2000-01-01
 WAI,,n/a,n/a,,,2357226.0,2357226.0,,,fred_seed,2000-01-01
 WAL,,Financial Services,Banks - Regional,,,107550076.0,107550076.0,0.00029999999,0.089,fred_seed,2000-01-01
