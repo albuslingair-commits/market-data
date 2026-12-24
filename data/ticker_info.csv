@@ -1,125 +1,125 @@
 ticker,name,sector,industry,country,quote_type,shares,float_shares,short_pct_float,revenue_growth,info_source,info_updated
-A,"Agilent Technologies, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,281849415.0,280961589.0,0.0186,0.096,yahoo,2026-12-12
-AA,Alcoa Corporation,Basic Materials,Aluminum,United States,EQUITY,263969874.0,262552356.0,0.0619,0.237,yahoo,2026-12-12
-AAC,Ares Acquisition Corporation III,Financial Services,Shell Companies,United States,EQUITY,39500000.0,49375000.0,,,yahoo,2026-12-12
+A,"Agilent Technologies, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,281849415.0,280637842.0,0.0186,0.096,yahoo,2026-12-24
+AA,Alcoa Corporation,Basic Materials,Aluminum,United States,EQUITY,263969874.0,262552356.0,0.0619,0.237,yahoo,2026-12-24
+AAC,Ares Acquisition Corporation III,Financial Services,Shell Companies,United States,EQUITY,39500000.0,49375000.0,,,yahoo,2026-12-24
 AACB,,n/a,n/a,,,27675000.0,27675000.0,,,fred_seed,2000-01-01
 AACBR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 AACBU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-AACG,ATA Creativity Global,Consumer Defensive,Education & Training Services,China,EQUITY,65648395.0,5841162.0,0.0004,-0.117,yahoo,2026-12-12
-AACI,Armada Acquisition Corp. III,Financial Services,Shell Companies,United States,EQUITY,25522000.0,23097069.0,0.0001,,yahoo,2026-12-12
+AACG,ATA Creativity Global,Consumer Defensive,Education & Training Services,China,EQUITY,65648395.0,5841162.0,0.0004,,yahoo,2026-12-24
+AACI,Armada Acquisition Corp. III,Financial Services,Shell Companies,United States,EQUITY,25522000.0,23097069.0,0.0001,,yahoo,2026-12-24
 AACIU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 AACIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-AACO,Abony Acquisition Corp. I,Financial Services,Shell Companies,United States,EQUITY,23695000.0,19479986.0,0.0002,,yahoo,2026-12-12
+AACO,Abony Acquisition Corp. I,Financial Services,Shell Companies,United States,EQUITY,23695000.0,19479986.0,0.0002,,yahoo,2026-12-24
 AACOU,,Financial Services,Shell Companies,,,,,74.25,,fred_seed,2000-01-01
 AACOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-AACP,Apogee Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,17720000.0,11836156.0,0.0002,,yahoo,2026-12-12
+AACP,Apogee Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,17720000.0,11836156.0,0.0002,,yahoo,2026-12-24
 AACPR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 AACPU,,Financial Services,Shell Companies,,,,,1.36,,fred_seed,2000-01-01
 AACPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 AACT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 AADI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-AADX,"Applied Aerospace & Defense, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,172393518.0,45539472.0,,0.486,yahoo,2026-12-12
-AAL,American Airlines Group Inc.,Industrials,Airlines,United States,EQUITY,662618434.0,653421290.0,0.15890001,0.193,yahoo,2026-12-12
+AADX,"Applied Aerospace & Defense, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,172393518.0,45539472.0,,0.486,yahoo,2026-12-24
+AAL,American Airlines Group Inc.,Industrials,Airlines,United States,EQUITY,662618434.0,653421290.0,0.15890001,0.193,yahoo,2026-12-24
 AAM,,n/a,n/a,,,43974000.0,43974000.0,,,fred_seed,2000-01-01
-AAME,Atlantic American Corporation,Financial Services,Insurance - Life,United States,EQUITY,20397228.0,4047422.0,1.4742999,0.048,yahoo,2026-12-12
-AAMI,Acadian Asset Management Inc.,Financial Services,Asset Management,United States,EQUITY,35302780.0,29261768.0,0.0746,0.326,yahoo,2026-12-12
-AAOI,"Applied Optoelectronics, Inc.",Technology,Communication Equipment,United States,EQUITY,90771506.0,86772281.0,0.23,1.275,yahoo,2026-12-12
-AAON,"AAON, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,82462535.0,68933732.0,0.0776,0.841,yahoo,2026-12-12
-AAP,"Advance Auto Parts, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,60400000.0,60143904.0,0.2532,-0.012,yahoo,2026-12-12
-AAPG,Ascentage Pharma Group Internat,Healthcare,Biotechnology,China,EQUITY,93326442.0,71535820.0,0.00029999999,0.293,yahoo,2026-12-12
-AAPL,Apple Inc.,Technology,Consumer Electronics,United States,EQUITY,14532182000.0,14507477291.0,0.0114,0.117,yahoo,2026-12-12
-AARD,"Aardvark Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,21891271.0,12288446.0,0.0847,,yahoo,2026-12-12
+AAME,Atlantic American Corporation,Financial Services,Insurance - Life,United States,EQUITY,20397228.0,4047422.0,1.2927,0.095,yahoo,2026-12-24
+AAMI,Acadian Asset Management Inc.,Financial Services,Asset Management,United States,EQUITY,35302780.0,29261768.0,0.0746,0.326,yahoo,2026-12-24
+AAOI,"Applied Optoelectronics, Inc.",Technology,Communication Equipment,United States,EQUITY,90771506.0,86562601.0,0.23,1.275,yahoo,2026-12-24
+AAON,"AAON, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,82462535.0,68951049.0,0.0776,0.841,yahoo,2026-12-24
+AAP,"Advance Auto Parts, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,60400000.0,60169876.0,0.2532,-0.012,yahoo,2026-12-24
+AAPG,Ascentage Pharma Group Internat,Healthcare,Biotechnology,China,EQUITY,93326442.0,71535820.0,0.00029999999,0.293,yahoo,2026-12-24
+AAPL,Apple Inc.,Technology,Consumer Electronics,United States,EQUITY,14532182000.0,14507477291.0,0.0114,0.117,yahoo,2026-12-24
+AARD,"Aardvark Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,21891271.0,12288446.0,0.0847,,yahoo,2026-12-24
 AASE,Agassi Sports Entertainment Corp.,,,United States,EQUITY,,6211862.0,,,yahoo,2026-12-14
-AAT,"American Assets Trust, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,61402515.0,50883650.0,0.0464,0.043,yahoo,2026-12-12
+AAT,"American Assets Trust, Inc.",Real Estate,REIT - Diversified,United States,EQUITY,61402515.0,50883650.0,0.0464,0.043,yahoo,2026-12-24
 AATD,,,,,NONE,,,,,yahoo,2026-12-22
-AAUC,Allied Gold Corporation,Basic Materials,Gold,Canada,EQUITY,140500115.0,93238610.0,0.041300002,0.172,yahoo,2026-12-12
+AAUC,Allied Gold Corporation,Basic Materials,Gold,Canada,EQUITY,140500115.0,93238610.0,0.041300002,0.172,yahoo,2026-12-24
 AB,,Financial Services,Asset Management,,,91831441.0,91831441.0,0.0162,,fred_seed,2000-01-01
-ABAT,American Battery Technology Company,Industrials,Waste Management,United States,EQUITY,143630561.0,137615313.0,0.1974,0.827,yahoo,2026-12-12
-ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,United States,EQUITY,1767616306.0,1764522977.0,0.0109,0.103,yahoo,2026-12-12
-ABCB,Ameris Bancorp,Financial Services,Banks - Regional,United States,EQUITY,67011589.0,59432418.0,0.060300004,0.061,yahoo,2026-12-12
-ABCL,AbCellera Biologics Inc.,Healthcare,Biotechnology,Canada,EQUITY,326617896.0,224451818.0,0.1007,0.188,yahoo,2026-12-12
-ABEO,Abeona Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,68307890.0,25967524.0,0.2577,,yahoo,2026-12-12
-ABEV,Ambev S.A.,Consumer Defensive,Beverages - Brewers,Brazil,EQUITY,15414015196.0,4045440354.0,,0.036,yahoo,2026-12-12
-ABG,"Asbury Automotive Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,17954574.0,15643641.0,0.14310001,-0.081,yahoo,2026-12-12
+ABAT,American Battery Technology Company,Industrials,Waste Management,United States,EQUITY,143630561.0,137562170.0,0.1974,0.827,yahoo,2026-12-24
+ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,United States,EQUITY,1767616306.0,1764522977.0,0.0109,0.103,yahoo,2026-12-24
+ABCB,Ameris Bancorp,Financial Services,Banks - Regional,United States,EQUITY,67108489.0,59431750.0,0.0602,0.061,yahoo,2026-12-24
+ABCL,AbCellera Biologics Inc.,Healthcare,Biotechnology,Canada,EQUITY,326617896.0,224451818.0,0.1007,0.188,yahoo,2026-12-24
+ABEO,Abeona Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,68307890.0,21909527.0,0.2577,,yahoo,2026-12-24
+ABEV,Ambev S.A.,Consumer Defensive,Beverages - Brewers,Brazil,EQUITY,15414025113.0,4045132024.0,,0.036,yahoo,2026-12-24
+ABG,"Asbury Automotive Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,17954574.0,15643641.0,0.14310001,-0.081,yahoo,2026-12-24
 ABL,,n/a,n/a,,,97752855.0,97752855.0,,,fred_seed,2000-01-01
-ABLV,Able View Global Inc.,Consumer Cyclical,Specialty Retail,China,EQUITY,30349393.0,17769506.0,0.0327,0.28,yahoo,2026-12-12
+ABLV,Able View Global Inc.,Consumer Cyclical,Specialty Retail,China,EQUITY,30349393.0,17769506.0,0.0327,0.28,yahoo,2026-12-24
 ABLVW,,n/a,n/a,,,,,,0.28,fred_seed,2000-01-01
-ABM,ABM Industries Incorporated,Industrials,Specialty Business Services,United States,EQUITY,58614592.0,57931732.0,0.038599998,0.042,yahoo,2026-12-12
-ABNB,"Airbnb, Inc.",Consumer Cyclical,Travel Services,United States,EQUITY,424579862.0,409781305.0,0.0324,0.189,yahoo,2026-12-12
-ABOS,"Acumen Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,72327320.0,37056179.0,0.1188,,yahoo,2026-12-12
+ABM,ABM Industries Incorporated,Industrials,Specialty Business Services,United States,EQUITY,58657108.0,57974339.0,0.0385,0.058,yahoo,2026-12-24
+ABNB,"Airbnb, Inc.",Consumer Cyclical,Travel Services,United States,EQUITY,424579862.0,410022198.0,0.0324,0.189,yahoo,2026-12-24
+ABOS,"Acumen Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,72327320.0,37056179.0,0.1188,,yahoo,2026-12-24
 ABP,,n/a,n/a,,,2716278.0,2716278.0,,,fred_seed,2000-01-01
 ABPWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ABR,"Arbor Realty Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,184176631.0,175717398.0,0.0001,-0.482,yahoo,2026-12-12
-ABSI,Absci Corporation,Healthcare,Biotechnology,United States,EQUITY,172745810.0,164742497.0,0.2626,-0.196,yahoo,2026-12-12
-ABT,Abbott Laboratories,Healthcare,Medical Devices,United States,EQUITY,1731941601.0,1721792423.0,0.0111,0.145,yahoo,2026-12-12
-ABTC,American Bitcoin Corp,Financial Services,Capital Markets,United States,EQUITY,26810553.0,24999898.0,0.1599,-0.013,yahoo,2026-12-12
-ABTS,Abits Group Inc.,Financial Services,Capital Markets,Hong Kong,EQUITY,1025089.0,146013.0,0.102,-0.2,yahoo,2026-12-12
-ABUS,Arbutus Biopharma Corporation,Healthcare,Biotechnology,United States,EQUITY,153292826.0,113734079.0,0.213,-0.435,yahoo,2026-12-12
-ABVC,"ABVC BioPharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,26976625.0,21417773.0,0.0195,,yahoo,2026-12-12
+ABR,"Arbor Realty Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,184176631.0,175710031.0,0.0001,-0.482,yahoo,2026-12-24
+ABSI,Absci Corporation,Healthcare,Biotechnology,United States,EQUITY,172745810.0,164464376.0,0.2626,-0.196,yahoo,2026-12-24
+ABT,Abbott Laboratories,Healthcare,Medical Devices,United States,EQUITY,1731941601.0,1721792423.0,0.0111,0.145,yahoo,2026-12-24
+ABTC,American Bitcoin Corp,Financial Services,Capital Markets,United States,EQUITY,26810553.0,24997713.0,0.1599,-0.013,yahoo,2026-12-24
+ABTS,Abits Group Inc.,Financial Services,Capital Markets,Hong Kong,EQUITY,1025089.0,146013.0,0.102,-0.2,yahoo,2026-12-24
+ABUS,Arbutus Biopharma Corporation,Healthcare,Biotechnology,United States,EQUITY,153292826.0,113734079.0,0.213,-0.435,yahoo,2026-12-24
+ABVC,"ABVC BioPharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,27162910.0,21417773.0,0.0195,,yahoo,2026-12-24
 ABVE,,n/a,n/a,,,51191848.0,51191848.0,,,fred_seed,2000-01-01
 ABVEW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ABVX,ABIVAX Société Anonyme,Healthcare,Biotechnology,France,EQUITY,87559213.0,74850851.0,0.053400002,-0.068,yahoo,2026-12-12
-ABX,"Abacus Global Management, Inc.",Financial Services,Insurance - Life,United States,EQUITY,97731434.0,46699011.0,0.1878,0.221,yahoo,2026-12-12
+ABVX,ABIVAX Société Anonyme,Healthcare,Biotechnology,France,EQUITY,87555411.0,82116539.0,0.053400002,0.507,yahoo,2026-12-24
+ABX,"Abacus Global Management, Inc.",Financial Services,Insurance - Life,United States,EQUITY,97731434.0,46601280.0,0.1878,0.221,yahoo,2026-12-24
 ABXL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 AC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ACA,,Industrials,Engineering & Construction,,,49106809.0,49106809.0,0.0364,0.017,fred_seed,2000-01-01
-ACAA,Averin Capital Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,28586008.0,26045021.0,0.0001,,yahoo,2026-12-12
+ACAA,Averin Capital Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,28586008.0,26045021.0,0.0001,,yahoo,2026-12-24
 ACAAU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 ACAAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ACAD,Acadia Pharmaceuticals Inc.,Healthcare,Biotechnology,United States,EQUITY,172828972.0,129322735.0,0.071100004,0.228,yahoo,2026-12-12
-ACB,Aurora Cannabis Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,65748913.0,64468108.0,,-0.088,yahoo,2026-12-12
+ACAD,Acadia Pharmaceuticals Inc.,Healthcare,Biotechnology,United States,EQUITY,172828972.0,129310637.0,0.071100004,0.228,yahoo,2026-12-24
+ACB,Aurora Cannabis Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,65748913.0,64468108.0,,-0.088,yahoo,2026-12-24
 ACCD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ACCL,Acco Group Holdings Limited,Industrials,Consulting Services,Hong Kong,EQUITY,11949900.0,11949903.0,0.0047999998,0.113,yahoo,2026-12-12
-ACCO,Acco Brands Corporation,Industrials,Business Equipment & Supplies,United States,EQUITY,92341513.0,89734712.0,0.091800004,-0.009,yahoo,2026-12-12
-ACCS,ACCESS Newswire Inc.,Communication Services,Advertising Agencies,United States,EQUITY,3769479.0,1817115.0,0.0043,-0.036,yahoo,2026-12-12
-ACCV,Accelevation Holdings Corp.,Industrials,Electrical Equipment & Parts,United States,EQUITY,120022472.0,31010206.0,0.1467,0.659,yahoo,2026-12-12
-ACDC,ProFrac Holding Corp.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,182122762.0,30756892.0,0.0779,0.268,yahoo,2026-12-12
-ACEL,"Accel Entertainment, Inc.",Consumer Cyclical,Gambling,United States,EQUITY,80247548.0,43035155.0,0.0294,0.103,yahoo,2026-12-12
-ACET,"Adicet Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,9361596.0,7183426.0,0.0641,,yahoo,2026-12-12
-ACFN,"Acorn Energy, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,2534714.0,1648907.0,0.0231,0.046,yahoo,2026-12-12
-ACGC,ACP Holdings Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23321600.0,29100467.0,0.0,,yahoo,2026-12-12
+ACCL,Acco Group Holdings Limited,Industrials,Consulting Services,Hong Kong,EQUITY,11949900.0,11949903.0,0.0047999998,0.113,yahoo,2026-12-24
+ACCO,Acco Brands Corporation,Industrials,Business Equipment & Supplies,United States,EQUITY,92341513.0,89734712.0,0.091800004,-0.009,yahoo,2026-12-24
+ACCS,ACCESS Newswire Inc.,Communication Services,Advertising Agencies,United States,EQUITY,3769479.0,1817115.0,0.0043,-0.036,yahoo,2026-12-24
+ACCV,Accelevation Holdings Corp.,Industrials,Electrical Equipment & Parts,United States,EQUITY,120022472.0,31010206.0,0.1467,0.659,yahoo,2026-12-24
+ACDC,ProFrac Holding Corp.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,182122762.0,30756892.0,0.0779,0.268,yahoo,2026-12-24
+ACEL,"Accel Entertainment, Inc.",Consumer Cyclical,Gambling,United States,EQUITY,80247548.0,43039167.0,0.0294,0.103,yahoo,2026-12-24
+ACET,"Adicet Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,9361596.0,7183426.0,0.0641,,yahoo,2026-12-24
+ACFN,"Acorn Energy, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,2534714.0,1646981.0,0.0231,0.046,yahoo,2026-12-24
+ACGC,ACP Holdings Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23321600.0,29100467.0,0.0,,yahoo,2026-12-24
 ACGCU,,Financial Services,Shell Companies,,,,,0.03,,fred_seed,2000-01-01
 ACGCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified,Bermuda,EQUITY,325525336.0,311296110.0,0.0315,-0.089,yahoo,2026-12-12
+ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified,Bermuda,EQUITY,325525336.0,313863099.0,0.0315,-0.089,yahoo,2026-12-24
 ACGLN,,Financial Services,Insurance - Diversified,,,,,0.64,-0.089,fred_seed,2000-01-01
 ACGLO,,Financial Services,Insurance - Diversified,,,,,2.06,-0.089,fred_seed,2000-01-01
 ACH,,Healthcare,Medical Distribution,,,76965322.0,76965322.0,0.1626,-0.137,fred_seed,2000-01-01
-ACHC,"Acadia Healthcare Company, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,92966685.0,91399267.0,0.19639999,0.051,yahoo,2026-12-12
+ACHC,"Acadia Healthcare Company, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,92966685.0,91399267.0,0.19639999,0.051,yahoo,2026-12-24
 ACHL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ACHR,Archer Aviation Inc.,Industrials,Aerospace & Defense,United States,EQUITY,942766020.0,555333831.0,0.173,,yahoo,2026-12-12
+ACHR,Archer Aviation Inc.,Industrials,Aerospace & Defense,United States,EQUITY,958160225.0,555333831.0,0.173,,yahoo,2026-12-24
 ACHV,,n/a,n/a,,,110034457.0,110034457.0,,,fred_seed,2000-01-01
-ACI,"Albertsons Companies, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,470482423.0,310151423.0,0.1548,-0.001,yahoo,2026-12-12
-ACIC,American Coastal Insurance Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,47289189.0,22788445.0,0.0699,-0.218,yahoo,2026-12-12
-ACIU,AC Immune SA,Healthcare,Biotechnology,Switzerland,EQUITY,99426932.0,26523942.0,0.060399998,2.455,yahoo,2026-12-12
-ACIW,"ACI Worldwide, Inc.",Technology,Software - Infrastructure,United States,EQUITY,100194536.0,98793816.0,0.0749,-0.115,yahoo,2026-12-12
-ACLS,"Axcelis Technologies, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,30883715.0,30696869.0,0.082100004,0.113,yahoo,2026-12-12
+ACI,"Albertsons Companies, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,470482423.0,310151423.0,0.1548,-0.001,yahoo,2026-12-24
+ACIC,American Coastal Insurance Corporation,Financial Services,Insurance - Property & Casualty,United States,EQUITY,47289189.0,22788445.0,0.0699,-0.218,yahoo,2026-12-24
+ACIU,AC Immune SA,Healthcare,Biotechnology,Switzerland,EQUITY,99426932.0,26523942.0,0.060399998,2.455,yahoo,2026-12-24
+ACIW,"ACI Worldwide, Inc.",Technology,Software - Infrastructure,United States,EQUITY,100194536.0,98793816.0,0.0749,-0.115,yahoo,2026-12-24
+ACLS,"Axcelis Technologies, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,30883715.0,30702428.0,0.082100004,0.113,yahoo,2026-12-24
 ACLX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ACM,AECOM,Industrials,Engineering & Construction,United States,EQUITY,128810057.0,127984385.0,0.0512,-0.071,yahoo,2026-12-12
-ACMR,"ACM Research, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,65019350.0,61847857.0,0.0686,0.366,yahoo,2026-12-12
-ACN,Accenture plc,Technology,Information Technology Services,Ireland,EQUITY,590737475.0,589768666.0,0.0381,0.062,yahoo,2026-12-12
-ACNB,ACNB Corporation,Financial Services,Banks - Regional,United States,EQUITY,10164332.0,9752677.0,0.0642,0.023,yahoo,2026-12-12
-ACNT,Ascent Industries Co.,Basic Materials,Specialty Chemicals,United States,EQUITY,9021347.0,6997678.0,0.0164,0.378,yahoo,2026-12-12
-ACOG,Alpha Cognition Inc. Common Stock,Healthcare,Biotechnology,United States,EQUITY,22041337.0,11851186.0,0.026400002,1.738,yahoo,2026-12-12
-ACON,"Aclarion, Inc.",Healthcare,Health Information Services,United States,EQUITY,2882370.0,2551416.0,0.0045,0.781,yahoo,2026-12-12
+ACM,AECOM,Industrials,Engineering & Construction,United States,EQUITY,128810057.0,127886489.0,0.0512,-0.071,yahoo,2026-12-24
+ACMR,"ACM Research, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,65019350.0,61832455.0,0.0686,0.366,yahoo,2026-12-24
+ACN,Accenture plc,Technology,Information Technology Services,Ireland,EQUITY,589789314.0,588827957.0,0.0382,0.037,yahoo,2026-12-24
+ACNB,ACNB Corporation,Financial Services,Banks - Regional,United States,EQUITY,10164332.0,9748712.0,0.0642,0.023,yahoo,2026-12-24
+ACNT,Ascent Industries Co.,Basic Materials,Specialty Chemicals,United States,EQUITY,9021347.0,6997678.0,0.0164,0.378,yahoo,2026-12-24
+ACOG,Alpha Cognition Inc. Common Stock,Healthcare,Biotechnology,United States,EQUITY,22041337.0,11851186.0,0.026400002,1.738,yahoo,2026-12-24
+ACON,"Aclarion, Inc.",Healthcare,Health Information Services,United States,EQUITY,2882370.0,2549917.0,0.0045,0.781,yahoo,2026-12-24
 ACONW,,n/a,n/a,,,,,,0.781,fred_seed,2000-01-01
-ACP,Abrdn Income Credit Strategies Fund,Financial Services,Asset Management,United Kingdom,EQUITY,31367670.0,31367669.0,,-0.069,yahoo,2026-12-12
-ACR,ACRES Commercial Realty Corp.,Real Estate,REIT - Mortgage,United States,EQUITY,13452489.0,7418818.0,0.037,,yahoo,2026-12-12
-ACRE,Ares Commercial Real Estate Corporation,Real Estate,REIT - Mortgage,United States,EQUITY,55490446.0,54338382.0,0.037,-0.281,yahoo,2026-12-12
-ACRS,"Aclaris Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,158612149.0,94811998.0,0.0979,-0.551,yahoo,2026-12-12
-ACRV,"Acrivon Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,42911680.0,25841843.0,0.052800003,,yahoo,2026-12-12
-ACT,"Enact Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,134441790.0,25951299.0,0.1657,0.004,yahoo,2026-12-12
-ACTG,Acacia Research Corporation,Industrials,Business Equipment & Supplies,United States,EQUITY,97593766.0,34935640.0,0.044899996,-0.084,yahoo,2026-12-12
-ACTU,"Actuate Therapeutics, Inc. Common stock",Healthcare,Biotechnology,United States,EQUITY,60382824.0,44685705.0,0.0109,,yahoo,2026-12-12
-ACU,Acme United Corporation,Consumer Defensive,Household & Personal Products,United States,EQUITY,3967745.0,3143327.0,0.0348,0.182,yahoo,2026-12-12
-ACV,Virtus Diversified Income & Convertible Fund,Financial Services,Asset Management,United States,EQUITY,10396028.0,10396028.0,,,yahoo,2026-12-12
+ACP,Abrdn Income Credit Strategies Fund,Financial Services,Asset Management,United Kingdom,EQUITY,31367670.0,31367669.0,,-0.069,yahoo,2026-12-24
+ACR,ACRES Commercial Realty Corp.,Real Estate,REIT - Mortgage,United States,EQUITY,13452489.0,7418818.0,0.037,,yahoo,2026-12-24
+ACRE,Ares Commercial Real Estate Corporation,Real Estate,REIT - Mortgage,United States,EQUITY,55490446.0,54338382.0,0.037,-0.281,yahoo,2026-12-24
+ACRS,"Aclaris Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,158612149.0,94811998.0,0.0979,-0.551,yahoo,2026-12-24
+ACRV,"Acrivon Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,42911680.0,25841843.0,0.052800003,,yahoo,2026-12-24
+ACT,"Enact Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,134441790.0,25955332.0,0.1657,0.004,yahoo,2026-12-24
+ACTG,Acacia Research Corporation,Industrials,Business Equipment & Supplies,United States,EQUITY,97593766.0,34935640.0,0.044899996,-0.084,yahoo,2026-12-24
+ACTU,"Actuate Therapeutics, Inc. Common stock",Healthcare,Biotechnology,United States,EQUITY,60382824.0,44685705.0,0.0109,,yahoo,2026-12-24
+ACU,Acme United Corporation,Consumer Defensive,Household & Personal Products,United States,EQUITY,3967745.0,3143327.0,0.0348,0.182,yahoo,2026-12-24
+ACV,Virtus Diversified Income & Convertible Fund,Financial Services,Asset Management,United States,EQUITY,10396028.0,10396028.0,,,yahoo,2026-12-24
 ACVA,,Consumer Cyclical,Auto & Truck Dealerships,,,169824232.0,169824232.0,0.084300004,0.104,fred_seed,2000-01-01
-ACXP,"Acurx Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,6058135.0,5929581.0,0.0377,,yahoo,2026-12-12
-AD,"Array Digital Infrastructure, Inc.",Communication Services,Telecom Services,United States,EQUITY,53473077.0,15574868.0,0.0716,0.143,yahoo,2026-12-12
-ADAC,American Drive Acquisition Company,Financial Services,Shell Companies,United States,EQUITY,23000000.0,23000000.0,0.0002,,yahoo,2026-12-12
+ACXP,"Acurx Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,6058135.0,5929581.0,0.0377,,yahoo,2026-12-24
+AD,"Array Digital Infrastructure, Inc.",Communication Services,Telecom Services,United States,EQUITY,53473077.0,15574868.0,0.0716,0.143,yahoo,2026-12-24
+ADAC,American Drive Acquisition Company,Financial Services,Shell Companies,United States,EQUITY,23000000.0,23000000.0,0.0002,,yahoo,2026-12-24
 ADACU,,Financial Services,Shell Companies,,,,,5.93,,fred_seed,2000-01-01
 ADACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ADAG,Adagene Inc.,Healthcare,Biotechnology,China,EQUITY,67143344.0,44971940.0,0.041100003,,yahoo,2026-12-12
-ADAM,"Adamas Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,90304746.0,84750101.0,0.0792,,yahoo,2026-12-12
+ADAG,Adagene Inc.,Healthcare,Biotechnology,China,EQUITY,67143344.0,44971940.0,0.041100003,,yahoo,2026-12-24
+ADAM,"Adamas Trust, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,90304746.0,84750101.0,0.0792,,yahoo,2026-12-24
 ADAMG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ADAMH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ADAMI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -130,66 +130,66 @@ ADAMN,,Real Estate,REIT - Mortgage,,,,,2.0,,fred_seed,2000-01-01
 ADAMO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ADAMZ,,Real Estate,REIT - Mortgage,,,,,0.04,,fred_seed,2000-01-01
 ADAP,,n/a,n/a,,,265051596.0,265051596.0,,,fred_seed,2000-01-01
-ADBE,Adobe Inc.,Technology,Software - Application,United States,EQUITY,389200000.0,385900920.0,0.0512,0.108,yahoo,2026-12-12
-ADBT,"Advasa Holdings, Inc.",Technology,Software - Application,Japan,EQUITY,,50625609.0,0.0354,0.13,yahoo,2026-12-12
-ADC,Agree Realty Corporation,Real Estate,REIT - Retail,United States,EQUITY,130101031.0,127620763.0,0.0001,0.167,yahoo,2026-12-12
-ADCT,ADC Therapeutics SA,Healthcare,Drug Manufacturers - Specialty & Generic,Switzerland,EQUITY,140665068.0,125272064.0,0.045300003,0.322,yahoo,2026-12-12
+ADBE,Adobe Inc.,Technology,Software - Application,United States,EQUITY,389200000.0,385997670.0,0.0512,0.108,yahoo,2026-12-24
+ADBT,"Advasa Holdings, Inc.",Technology,Software - Application,Japan,EQUITY,,50625609.0,0.0354,0.13,yahoo,2026-12-24
+ADC,Agree Realty Corporation,Real Estate,REIT - Retail,United States,EQUITY,130101031.0,127620763.0,0.0001,0.167,yahoo,2026-12-24
+ADCT,ADC Therapeutics SA,Healthcare,Drug Manufacturers - Specialty & Generic,Switzerland,EQUITY,140665068.0,125272064.0,0.045300003,0.322,yahoo,2026-12-24
 ADD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ADEA,Adeia Inc.,Technology,Software - Application,United States,EQUITY,110367561.0,107773923.0,0.1287,-0.082,yahoo,2026-12-12
-ADGM,"Adagio Medical Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,983408.0,644907.0,0.0072000003,,yahoo,2026-12-12
-ADI,"Analog Devices, Inc.",Technology,Semiconductors,United States,EQUITY,482676413.0,481035313.0,0.0255,0.422,yahoo,2026-12-12
-ADIG,ADI Global Distribution Inc.,Technology,Computer Hardware,United States,EQUITY,76002155.0,68167875.0,,0.086,yahoo,2026-12-12
+ADEA,Adeia Inc.,Technology,Software - Application,United States,EQUITY,110367561.0,107773923.0,0.1287,-0.082,yahoo,2026-12-24
+ADGM,"Adagio Medical Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,983408.0,644907.0,0.0072000003,,yahoo,2026-12-24
+ADI,"Analog Devices, Inc.",Technology,Semiconductors,United States,EQUITY,482676413.0,481040140.0,0.0255,0.422,yahoo,2026-12-24
+ADIG,ADI Global Distribution Inc.,Technology,Computer Hardware,United States,EQUITY,76002155.0,68167875.0,,0.086,yahoo,2026-12-24
 ADIL,,Healthcare,Biotechnology,,,2625890.0,2625890.0,0.0687,,fred_seed,2000-01-01
-ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,United States,EQUITY,475919192.0,471673993.0,0.044899996,0.096,yahoo,2026-12-12
-ADMA,"ADMA Biologics, Inc.",Healthcare,Biotechnology,United States,EQUITY,221854389.0,205250807.0,0.089700006,0.051,yahoo,2026-12-12
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,United States,EQUITY,475919192.0,471859601.0,0.044899996,0.096,yahoo,2026-12-24
+ADMA,"ADMA Biologics, Inc.",Healthcare,Biotechnology,United States,EQUITY,221854389.0,205255244.0,0.089700006,0.051,yahoo,2026-12-24
 ADN,,n/a,n/a,,,3291634.0,3291634.0,,,fred_seed,2000-01-01
-ADNT,Adient plc,Consumer Cyclical,Auto Parts,Ireland,EQUITY,74790776.0,73286733.0,0.0919,0.011,yahoo,2026-12-12
+ADNT,Adient plc,Consumer Cyclical,Auto Parts,Ireland,EQUITY,74790776.0,73286733.0,0.0919,0.011,yahoo,2026-12-24
 ADNWW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ADP,"Automatic Data Processing, Inc.",Technology,Software - Application,United States,EQUITY,394759432.0,393875171.0,0.028399998,0.061,yahoo,2026-12-12
-ADPT,Adaptive Biotechnologies Corporation,Healthcare,Diagnostics & Research,United States,EQUITY,161876694.0,128154541.0,0.100600004,-0.107,yahoo,2026-12-12
-ADRX,"ADARx Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,111193446.0,44372857.0,,0.426,yahoo,2026-12-12
-ADSE,ADS-TEC Energy PLC,Industrials,Electrical Equipment & Parts,Ireland,EQUITY,75185986.0,30655567.0,0.0039,-0.497,yahoo,2026-12-12
+ADP,"Automatic Data Processing, Inc.",Technology,Software - Application,United States,EQUITY,394759432.0,393875171.0,0.028399998,0.061,yahoo,2026-12-24
+ADPT,Adaptive Biotechnologies Corporation,Healthcare,Diagnostics & Research,United States,EQUITY,161876694.0,128704922.0,0.100600004,-0.107,yahoo,2026-12-24
+ADRX,"ADARx Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,111193446.0,44372857.0,0.0342,0.426,yahoo,2026-12-24
+ADSE,ADS-TEC Energy PLC,Industrials,Electrical Equipment & Parts,Ireland,EQUITY,75185986.0,30655567.0,0.0039,-0.497,yahoo,2026-12-24
 ADSEW,,n/a,n/a,,,,,,-0.497,fred_seed,2000-01-01
-ADSK,"Autodesk, Inc.",Technology,Software - Application,United States,EQUITY,208000000.0,207459200.0,0.0482,0.166,yahoo,2026-12-12
-ADT,ADT Inc.,Industrials,Security & Protection Services,United States,EQUITY,676710636.0,527195082.0,0.0191,0.039,yahoo,2026-12-12
-ADTN,"ADTRAN Holdings, Inc.",Technology,Communication Equipment,United States,EQUITY,81495825.0,79042779.0,0.18120001,0.006,yahoo,2026-12-12
+ADSK,"Autodesk, Inc.",Technology,Software - Application,United States,EQUITY,208000000.0,207455040.0,0.0482,0.166,yahoo,2026-12-24
+ADT,ADT Inc.,Industrials,Security & Protection Services,United States,EQUITY,676710636.0,527297357.0,0.0179,0.039,yahoo,2026-12-24
+ADTN,"ADTRAN Holdings, Inc.",Technology,Communication Equipment,United States,EQUITY,81495825.0,79042779.0,0.18120001,0.006,yahoo,2026-12-24
 ADTX,,Healthcare,Biotechnology,,,997976542.0,997976542.0,0.345,10.944,fred_seed,2000-01-01
-ADUR,Aduro Clean Technologies Inc.,Industrials,Pollution & Treatment Controls,Canada,EQUITY,35955019.0,25339649.0,,,yahoo,2026-12-12
-ADUS,Addus HomeCare Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,18633316.0,17737783.0,0.0548,0.07,yahoo,2026-12-12
-ADV,Advantage Solutions Inc.,Communication Services,Advertising Agencies,United States,EQUITY,12769105.0,4269989.0,0.1129,-0.001,yahoo,2026-12-12
-ADVB,Advanced Biomed Inc.,Healthcare,Diagnostics & Research,Hong Kong,EQUITY,1972133.0,986290.0,0.028299998,,yahoo,2026-12-12
+ADUR,Aduro Clean Technologies Inc.,Industrials,Pollution & Treatment Controls,Canada,EQUITY,35955019.0,25339649.0,,,yahoo,2026-12-24
+ADUS,Addus HomeCare Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,18633316.0,17737783.0,0.0548,0.07,yahoo,2026-12-24
+ADV,Advantage Solutions Inc.,Communication Services,Advertising Agencies,United States,EQUITY,12769105.0,4269989.0,0.1129,-0.001,yahoo,2026-12-24
+ADVB,Advanced Biomed Inc.,Healthcare,Diagnostics & Research,Hong Kong,EQUITY,1972133.0,986290.0,0.028299998,,yahoo,2026-12-24
 ADVM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ADVWW,,Communication Services,Advertising Agencies,,,,,,0.0,fred_seed,2000-01-01
-ADX,"Adams Diversified Equity Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,124927128.0,124305509.0,0.0127,0.094,yahoo,2026-12-12
-ADXN,Addex Therapeutics Ltd,Healthcare,Biotechnology,Switzerland,EQUITY,1752435.0,808417.0,0.0146,-0.807,yahoo,2026-12-12
+ADX,"Adams Diversified Equity Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,124927128.0,124305509.0,0.0127,0.094,yahoo,2026-12-24
+ADXN,Addex Therapeutics Ltd,Healthcare,Biotechnology,Switzerland,EQUITY,1752435.0,808417.0,0.0146,-0.807,yahoo,2026-12-24
 AE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-AEAQ,Activate Energy Acquisition Corp.,Financial Services,Shell Companies,Cayman Islands,EQUITY,23645000.0,21430018.0,0.0001,,yahoo,2026-12-12
+AEAQ,Activate Energy Acquisition Corp.,Financial Services,Shell Companies,Cayman Islands,EQUITY,23645000.0,21430018.0,0.0001,,yahoo,2026-12-24
 AEAQU,,Financial Services,Shell Companies,,,,,92.75,,fred_seed,2000-01-01
 AEAQW,,n/a,n/a,,,11822500.0,11822500.0,,,fred_seed,2000-01-01
-AEBI,Aebi Schmidt Holding AG,Industrials,Farm & Heavy Construction Machinery,Switzerland,EQUITY,77574895.0,36772827.0,0.22549999,0.046,yahoo,2026-12-12
-AEC,Anfield Energy Inc.,Energy,Uranium,Canada,EQUITY,19949976.0,11424553.0,0.0031,,yahoo,2026-12-12
-AEE,Ameren Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,276937491.0,275262019.0,0.0563,0.067,yahoo,2026-12-12
-AEF,"abrdn Emerging Markets ex-China Fund, Inc.",Financial Services,Asset Management,United Kingdom,EQUITY,40601423.0,40601423.0,,0.248,yahoo,2026-12-12
+AEBI,Aebi Schmidt Holding AG,Industrials,Farm & Heavy Construction Machinery,Switzerland,EQUITY,77574895.0,36772827.0,0.22549999,0.046,yahoo,2026-12-24
+AEC,Anfield Energy Inc.,Energy,Uranium,Canada,EQUITY,19949976.0,11424553.0,0.0031,,yahoo,2026-12-24
+AEE,Ameren Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,276937491.0,275325715.0,0.0563,0.067,yahoo,2026-12-24
+AEF,"abrdn Emerging Markets ex-China Fund, Inc.",Financial Services,Asset Management,United Kingdom,EQUITY,40601423.0,40601423.0,,0.248,yahoo,2026-12-24
 AEFC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-AEG,Aegon Ltd.,Financial Services,Insurance - Diversified,Netherlands,EQUITY,1456605803.0,1205868069.0,0.0028,-0.082,yahoo,2026-12-12
-AEHL,Antelope Enterprise Holdings Limited,Industrials,Building Products & Equipment,China,EQUITY,16459359.0,216839.0,0.013099999,-0.386,yahoo,2026-12-12
-AEHR,"Aehr Test Systems, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,32794791.0,31406260.0,0.1666,,yahoo,2026-12-12
-AEI,Alset Inc.,Real Estate,Real Estate - Development,United States,EQUITY,7779166.0,739488.0,0.0304,-0.06,yahoo,2026-12-12
-AEIS,"Advanced Energy Industries, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,40481991.0,40087292.0,0.0581,0.503,yahoo,2026-12-12
-AEM,Agnico Eagle Mines Limited,Basic Materials,Gold,Canada,EQUITY,505546481.0,504762884.0,0.0179,0.171,yahoo,2026-12-12
-AEMD,"Aethlon Medical, Inc.",Healthcare,Medical Devices,United States,EQUITY,1607367.0,1385550.0,0.026800001,,yahoo,2026-12-12
-AENT,Alliance Entertainment Holding Corporation,Communication Services,Entertainment,United States,EQUITY,50979630.0,3418694.0,0.084,0.098,yahoo,2026-12-12
+AEG,Aegon Ltd.,Financial Services,Insurance - Diversified,Netherlands,EQUITY,1456605803.0,1205868069.0,0.0028,-0.082,yahoo,2026-12-24
+AEHL,Antelope Enterprise Holdings Limited,Industrials,Building Products & Equipment,China,EQUITY,16459359.0,245345.0,0.013099999,-0.386,yahoo,2026-12-24
+AEHR,"Aehr Test Systems, Inc.",Technology,Semiconductor Equipment & Materials,United States,EQUITY,32794791.0,31406260.0,0.1666,,yahoo,2026-12-24
+AEI,Alset Inc.,Real Estate,Real Estate - Development,United States,EQUITY,7779166.0,739488.0,0.0304,-0.06,yahoo,2026-12-24
+AEIS,"Advanced Energy Industries, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,40481991.0,40087696.0,0.0581,0.503,yahoo,2026-12-24
+AEM,Agnico Eagle Mines Limited,Basic Materials,Gold,Canada,EQUITY,505546481.0,504762884.0,0.0179,0.171,yahoo,2026-12-24
+AEMD,"Aethlon Medical, Inc.",Healthcare,Medical Devices,United States,EQUITY,1607367.0,1386643.0,0.026800001,,yahoo,2026-12-24
+AENT,Alliance Entertainment Holding Corporation,Communication Services,Entertainment,United States,EQUITY,50979630.0,3418694.0,0.084,0.098,yahoo,2026-12-24
 AENTW,,n/a,n/a,,,,,,0.098,fred_seed,2000-01-01
-AEO,"American Eagle Outfitters, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,167672967.0,147610896.0,0.1446,0.05,yahoo,2026-12-12
-AEON,"AEON Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,84121648.0,39575871.0,0.033299997,,yahoo,2026-12-12
-AEP,"American Electric Power Company, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,544526330.0,543649643.0,0.047,0.137,yahoo,2026-12-12
-AER,AerCap Holdings N.V.,Industrials,Rental & Leasing Services,Ireland,EQUITY,151863600.0,141399143.0,0.0126,0.046,yahoo,2026-12-12
-AERO,"Grupo Aeromexico, S.A.B. de C.V",Industrials,Airlines,Mexico,EQUITY,155382859.0,30635339.0,0.0112,0.136,yahoo,2026-12-12
-AERT,"Aeries Technology, Inc",Industrials,Consulting Services,Singapore,EQUITY,5383785.0,943518.0,0.0114,0.045,yahoo,2026-12-12
+AEO,"American Eagle Outfitters, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,167672967.0,147610896.0,0.1446,0.05,yahoo,2026-12-24
+AEON,"AEON Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,84121648.0,39575871.0,0.033299997,,yahoo,2026-12-24
+AEP,"American Electric Power Company, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,544526330.0,543682314.0,0.047,0.137,yahoo,2026-12-24
+AER,AerCap Holdings N.V.,Industrials,Rental & Leasing Services,Ireland,EQUITY,151863600.0,141345463.0,0.0126,0.046,yahoo,2026-12-24
+AERO,"Grupo Aeromexico, S.A.B. de C.V",Industrials,Airlines,Mexico,EQUITY,155382859.0,30635339.0,0.0112,0.136,yahoo,2026-12-24
+AERT,"Aeries Technology, Inc",Industrials,Consulting Services,Singapore,EQUITY,5383785.0,943518.0,0.0114,0.045,yahoo,2026-12-24
 AERTW,,n/a,n/a,,,,,,0.045,fred_seed,2000-01-01
 AES,,Utilities,Utilities - Diversified,,,713564658.0,713564658.0,0.0354,0.155,fred_seed,2000-01-01
-AESI,Atlas Energy Solutions Inc.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,125257801.0,86937682.0,0.3444,0.031,yahoo,2026-12-12
-AESP,Aeon Acquisition I Corp.,Financial Services,Shell Companies,United States,EQUITY,15228125.0,13187503.0,0.0004,,yahoo,2026-12-12
+AESI,Atlas Energy Solutions Inc.,Energy,Oil & Gas Equipment & Services,United States,EQUITY,125257801.0,86429135.0,0.3444,0.031,yahoo,2026-12-24
+AESP,Aeon Acquisition I Corp.,Financial Services,Shell Companies,United States,EQUITY,15228125.0,13187503.0,0.0004,,yahoo,2026-12-24
 AESPR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 AESPU,,Financial Services,Shell Companies,,,,,0.18,,fred_seed,2000-01-01
 AESPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -8475,112 +8475,112 @@ YDES,YD Bio Ltd,Healthcare,Biotechnology,Taiwan,EQUITY,70831346.0,16193257.0,0.0
 YDESW,,n/a,n/a,,,,,,3.149,fred_seed,2000-01-01
 YDKG,Yueda Digital Holding,Communication Services,Advertising Agencies,United States,EQUITY,5529189.0,5453937.0,0.0179,0.689,yahoo,2026-12-24
 YELP,Yelp Inc.,Communication Services,Internet Content & Information,United States,EQUITY,54492897.0,52628695.0,0.33060002,-0.014,yahoo,2026-12-24
-YETI,,Consumer Cyclical,Leisure,,,72731308.0,72731308.0,0.1698,0.044,fred_seed,2000-01-01
-YEXT,,Technology,Software - Application,,,99083025.0,99083025.0,0.1106,-0.018,fred_seed,2000-01-01
-YFOR,,Industrials,Specialty Business Services,,,6508881.0,6508881.0,0.1705,0.268,fred_seed,2000-01-01
+YETI,"YETI Holdings, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,72731308.0,71841077.0,0.19459999,0.044,yahoo,2026-12-24
+YEXT,"Yext, Inc.",Technology,Software - Application,United States,EQUITY,99082883.0,65730594.0,0.1065,-0.002,yahoo,2026-12-24
+YFOR,YYForce Inc.,Industrials,Specialty Business Services,Singapore,EQUITY,1433181.0,10088.0,0.1512,0.268,yahoo,2026-12-24
 YGMZ,,n/a,n/a,,,4808550.0,4808550.0,,,fred_seed,2000-01-01
-YHC,,Consumer Defensive,Beverages - Wineries & Distilleries,,,1303857.0,1303857.0,0.0126,-0.025,fred_seed,2000-01-01
-YHGJ,,Consumer Cyclical,Packaging & Containers,,,2609244.0,2609244.0,0.012999999,0.059,fred_seed,2000-01-01
+YHC,LQR House Inc.,Consumer Defensive,Beverages - Wineries & Distilleries,United States,EQUITY,1303857.0,1297924.0,0.0067000003,-0.025,yahoo,2026-12-24
+YHGJ,Yunhong Green CTI Ltd.,Consumer Cyclical,Packaging & Containers,United States,EQUITY,2597363.0,1164975.0,0.0269,0.059,yahoo,2026-12-24
 YHNA,,Financial Services,Shell Companies,,,4285821.0,4285821.0,0.01,,fred_seed,2000-01-01
 YHNAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 YHNAU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-YI,,Healthcare,Medical Distribution,,,8796964.0,8796964.0,0.0028,-0.283,fred_seed,2000-01-01
-YIBO,,Technology,Computer Hardware,,,59234221.0,59234221.0,0.0019,-0.07,fred_seed,2000-01-01
-YICC,,Financial Services,Shell Companies,,,38333333.0,38333333.0,0.02,,fred_seed,2000-01-01
+YI,"111, Inc.",Healthcare,Medical Distribution,China,EQUITY,5196964.0,4680570.0,0.0027,-0.261,yahoo,2026-12-24
+YIBO,Planet Image International Limited,Technology,Computer Hardware,China,EQUITY,32918421.0,18970944.0,0.002,-0.07,yahoo,2026-12-24
+YICC,Yorkville International Capital Corp.,Financial Services,Shell Companies,United States,EQUITY,23000000.0,38333333.0,,,yahoo,2026-12-24
 YICCU,,Financial Services,Shell Companies,,,,,4.11,,fred_seed,2000-01-01
 YICCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-YJ,,Consumer Cyclical,Internet Retail,,,4925540.0,4925540.0,0.0376,-0.392,fred_seed,2000-01-01
+YJ,Yunji Inc.,Consumer Cyclical,Internet Retail,China,EQUITY,2550640.0,1960091.0,0.0308,-0.392,yahoo,2026-12-24
 YMAB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-YMAT,,Basic Materials,Specialty Chemicals,,,509434.0,509434.0,0.0307,-0.361,fred_seed,2000-01-01
-YMM,,Technology,Software - Application,,,1045894194.0,1045894194.0,0.023599999,0.068,fred_seed,2000-01-01
-YMT,,Technology,Software - Application,,,2538807.0,2538807.0,0.05,-0.077,fred_seed,2000-01-01
+YMAT,"J-Star Holding Co., Ltd.",Basic Materials,Specialty Chemicals,Taiwan,EQUITY,387491.0,148994.0,0.0081,-0.361,yahoo,2026-12-24
+YMM,Full Truck Alliance Co. Ltd.,Technology,Software - Application,China,EQUITY,932510215.0,765557937.0,0.0247,0.068,yahoo,2026-12-24
+YMT,Yimutian Inc.,Technology,Software - Application,China,EQUITY,29592144.0,6018.0,,-0.077,yahoo,2026-12-24
 YOOV,,n/a,n/a,,,226985468.0,226985468.0,,,fred_seed,2000-01-01
-YORW,,Utilities,Utilities - Regulated Water,,,16241275.0,16241275.0,0.0318,0.195,fred_seed,2000-01-01
+YORW,The York Water Company,Utilities,Utilities - Regulated Water,United States,EQUITY,16241275.0,15104061.0,0.032899998,0.195,yahoo,2026-12-24
 YOSH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 YOTA,,Financial Services,Shell Companies,,,3682604.0,3682604.0,0.0022,,fred_seed,2000-01-01
 YOTAU,,Financial Services,Shell Companies,,,,,23.0,,fred_seed,2000-01-01
 YOTAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-YOU,,Technology,Software - Application,,,99618115.0,99618115.0,0.1877,0.278,fred_seed,2000-01-01
-YOUL,,Consumer Defensive,Education & Training Services,,,81278320.0,81278320.0,0.0054,1.148,fred_seed,2000-01-01
-YPF,,Energy,Oil & Gas Integrated,,,393312793.0,393312793.0,3.23,0.553,fred_seed,2000-01-01
-YQ,,Consumer Defensive,Education & Training Services,,,9686277.0,9686277.0,0.0031,2.546,fred_seed,2000-01-01
-YRD,,Financial Services,Credit Services,,,87488461.0,87488461.0,0.037,-0.461,fred_seed,2000-01-01
-YSG,,Consumer Defensive,Household & Personal Products,,,91572894.0,91572894.0,0.0049,-0.114,fred_seed,2000-01-01
-YSS,,Industrials,Aerospace & Defense,,,135569398.0,135569398.0,6.47,-0.073,fred_seed,2000-01-01
-YSWY,,Consumer Defensive,Grocery Stores,,,31185561.0,31185561.0,0.1129,0.382,fred_seed,2000-01-01
-YSXT,,Industrials,Specialty Business Services,,,31882500.0,31882500.0,0.0026,0.137,fred_seed,2000-01-01
-YTRA,,Consumer Cyclical,Travel Services,,,64102959.0,64102959.0,0.0002,-0.391,fred_seed,2000-01-01
-YUM,,Consumer Cyclical,Restaurants,,,268258657.0,268258657.0,0.0539,0.038,fred_seed,2000-01-01
-YUMC,,Consumer Cyclical,Restaurants,,,334845361.0,334845361.0,0.017,0.085,fred_seed,2000-01-01
-YXT,,Technology,Software - Application,,,6610266.0,6610266.0,0.0093,0.06,fred_seed,2000-01-01
+YOU,"Clear Secure, Inc.",Technology,Software - Application,United States,EQUITY,99618115.0,89328560.0,0.153,0.278,yahoo,2026-12-24
+YOUL,Youlife Group Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,71450847.0,54310904.0,0.0047,1.148,yahoo,2026-12-24
+YPF,YPF Sociedad Anónima,Energy,Oil & Gas Integrated,Argentina,EQUITY,393260983.0,160432288.0,,0.553,yahoo,2026-12-24
+YQ,17 Education & Technology Group Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,5686277.0,4494415.0,0.0028,4.551,yahoo,2026-12-24
+YRD,Yiren Digital Ltd.,Financial Services,Credit Services,China,EQUITY,87488461.0,14446095.0,0.0424,-0.461,yahoo,2026-12-24
+YSG,Yatsen Holding Limited,Consumer Defensive,Household & Personal Products,China,EQUITY,61544250.0,30004774.0,0.0050999997,-0.114,yahoo,2026-12-24
+YSS,"York Space Systems, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,135569398.0,54841889.0,,-0.073,yahoo,2026-12-24
+YSWY,"Yesway, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,31185561.0,15792992.0,0.0947,0.382,yahoo,2026-12-24
+YSXT,"YSX Tech. Co., Ltd",Industrials,Specialty Business Services,China,EQUITY,26705175.0,9412574.0,0.0026,0.137,yahoo,2026-12-24
+YTRA,"Yatra Online, Inc.",Consumer Cyclical,Travel Services,India,EQUITY,62248088.0,29652275.0,0.0002,-0.391,yahoo,2026-12-24
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,268258657.0,267647027.0,0.0643,0.038,yahoo,2026-12-24
+YUMC,"Yum China Holdings, Inc.",Consumer Cyclical,Restaurants,China,EQUITY,333436288.0,335401576.0,0.0173,0.085,yahoo,2026-12-24
+YXT,YXT.COM Group Holding Limited,Technology,Software - Application,China,EQUITY,6045872.0,2002053.0,0.0093,0.06,yahoo,2026-12-24
 YY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-YYAI,,Technology,Software - Infrastructure,,,4581917.0,4581917.0,0.090500005,6.081,fred_seed,2000-01-01
+YYAI,AiRWA Inc.,Technology,Software - Infrastructure,United States,EQUITY,4581917.0,4569546.0,0.103999995,6.081,yahoo,2026-12-24
 YYGH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-Z,,Communication Services,Internet Content & Information,,,225520654.0,225520654.0,0.0716,0.071,fred_seed,2000-01-01
+Z,"Zillow Group, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,177904929.0,207727074.0,0.069,0.071,yahoo,2026-12-24
 ZAPP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ZBAI,,n/a,n/a,,,10313373.0,10313373.0,,,fred_seed,2000-01-01
-ZBAO,,Financial Services,Insurance Brokers,,,9921127.0,9921127.0,0.0139999995,-0.127,fred_seed,2000-01-01
-ZBH,,Healthcare,Medical Devices,,,189253888.0,189253888.0,0.0514,0.031,fred_seed,2000-01-01
-ZBIO,,Healthcare,Biotechnology,,,67817793.0,67817793.0,0.24360001,,fred_seed,2000-01-01
-ZBRA,,Technology,Communication Equipment,,,47087454.0,47087454.0,0.028499998,0.223,fred_seed,2000-01-01
+ZBAO,Zhibao Technology Inc.,Financial Services,Insurance Brokers,China,EQUITY,336614.0,174691.0,0.0513,-0.127,yahoo,2026-12-24
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,189253888.0,188688019.0,0.059,0.031,yahoo,2026-12-24
+ZBIO,"Zenas BioPharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,67817793.0,46845141.0,0.2541,,yahoo,2026-12-24
+ZBRA,Zebra Technologies Corporation,Technology,Communication Equipment,United States,EQUITY,47087454.0,46643419.0,0.0339,0.223,yahoo,2026-12-24
 ZCAR,,Industrials,Rental & Leasing Services,,,330825645.0,330825645.0,0.0377,-0.127,fred_seed,2000-01-01
 ZCARW,,n/a,n/a,,,,,,-0.127,fred_seed,2000-01-01
-ZCMD,,Healthcare,Health Information Services,,,4436742.0,4436742.0,0.011,-0.85,fred_seed,2000-01-01
-ZD,,Communication Services,Advertising Agencies,,,33102280.0,33102280.0,0.1889,-0.056,fred_seed,2000-01-01
-ZDAI,,Industrials,Trucking,,,8388473.0,8388473.0,0.0029,-0.64,fred_seed,2000-01-01
-ZDGE,,Communication Services,Internet Content & Information,,,15522789.0,15522789.0,0.0214,0.04,fred_seed,2000-01-01
-ZENA,,Technology,Software - Infrastructure,,,201157883.0,201157883.0,0.0728,3.163,fred_seed,2000-01-01
+ZCMD,Zhongchao Inc.,Healthcare,Health Information Services,China,EQUITY,775195.0,569209.0,0.0155,-0.85,yahoo,2026-12-24
+ZD,"Ziff Davis, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,33102280.0,30567969.0,0.2403,-0.056,yahoo,2026-12-24
+ZDAI,"DirectBooking Technology Co., Ltd.",Industrials,Trucking,Hong Kong,EQUITY,8388473.0,6880142.0,0.0018000001,-0.64,yahoo,2026-12-24
+ZDGE,"Zedge, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,14998014.0,10366584.0,0.0112,0.016,yahoo,2026-12-24
+ZENA,"ZenaTech, Inc.",Technology,Software - Infrastructure,Canada,EQUITY,201157883.0,81192633.0,0.0699,3.163,yahoo,2026-12-24
 ZENV,,n/a,n/a,,,52567288.0,52567288.0,,,fred_seed,2000-01-01
-ZEO,,Technology,Solar,,,46516341.0,46516341.0,0.03,0.104,fred_seed,2000-01-01
+ZEO,Zeo Energy Corp.,Technology,Solar,United States,EQUITY,46516341.0,26620837.0,0.0188,0.104,yahoo,2026-12-24
 ZEOWW,,n/a,n/a,,,,,,0.104,fred_seed,2000-01-01
-ZEPP,,Technology,Consumer Electronics,,,14664981.0,14664981.0,0.0469,-0.099,fred_seed,2000-01-01
-ZETA,,Technology,Software - Infrastructure,,,255458977.0,255458977.0,0.0721,0.461,fred_seed,2000-01-01
+ZEPP,Zepp Health Corporation,Technology,Consumer Electronics,Netherlands,EQUITY,8460126.0,6615410.0,0.0494,-0.099,yahoo,2026-12-24
+ZETA,Zeta Global Holdings Corp.,Technology,Software - Infrastructure,United States,EQUITY,239307095.0,229236113.0,0.075100005,0.461,yahoo,2026-12-24
 ZEUS,,n/a,n/a,,,11261678.0,11261678.0,,,fred_seed,2000-01-01
-ZG,,Communication Services,Internet Content & Information,,,225520654.0,225520654.0,0.1505,0.071,fred_seed,2000-01-01
+ZG,"Zillow Group, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,41398278.0,207727074.0,0.12810001,0.071,yahoo,2026-12-24
 ZGM,,n/a,n/a,,,11808839.0,11808839.0,,,fred_seed,2000-01-01
-ZGN,,Consumer Cyclical,Apparel Manufacturing,,,268889388.0,268889388.0,0.072,0.064,fred_seed,2000-01-01
-ZH,,Communication Services,Internet Content & Information,,,83376986.0,83376986.0,0.014099999,-0.0,fred_seed,2000-01-01
+ZGN,Ermenegildo Zegna N.V.,Consumer Cyclical,Apparel Manufacturing,Italy,EQUITY,268889388.0,53059943.0,0.0797,0.064,yahoo,2026-12-24
+ZH,Zhihu Inc.,Communication Services,Internet Content & Information,China,EQUITY,77965394.0,29459906.0,0.0126,-0.0,yahoo,2026-12-24
 ZI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZIM,,Industrials,Marine Shipping,,,120649072.0,120649072.0,0.0212,0.526,fred_seed,2000-01-01
+ZIM,ZIM Integrated Shipping Services Ltd.,Industrials,Marine Shipping,Israel,EQUITY,120649072.0,115205689.0,0.0179,0.526,yahoo,2026-12-24
 ZIMV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZION,,Financial Services,Banks - Regional,,,144945967.0,144945967.0,0.052600004,0.095,fred_seed,2000-01-01
+ZION,"Zions Bancorporation, National Association",Financial Services,Banks - Regional,United States,EQUITY,144945967.0,142457245.0,0.045700002,0.095,yahoo,2026-12-24
 ZIONP,,Financial Services,Banks - Regional,,,,,0.19,0.095,fred_seed,2000-01-01
-ZIP,,Communication Services,Internet Content & Information,,,81669380.0,81669380.0,0.0433,0.082,fred_seed,2000-01-01
-ZJK,,Industrials,Tools & Accessories,,,64322249.0,64322249.0,0.0011999999,0.366,fred_seed,2000-01-01
-ZJYL,,Healthcare,Medical Instruments & Supplies,,,154425476.0,154425476.0,0.0005,-0.097,fred_seed,2000-01-01
+ZIP,"ZipRecruiter, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,68830871.0,65119897.0,0.0476,0.082,yahoo,2026-12-24
+ZJK,"ZJK Industrial Co., Ltd.",Industrials,Tools & Accessories,China,EQUITY,55322249.0,9791133.0,0.0057,0.366,yahoo,2026-12-24
+ZJYL,Jin Medical International Ltd.,Healthcare,Medical Instruments & Supplies,China,EQUITY,153425476.0,71695135.0,0.0004,-0.097,yahoo,2026-12-24
 ZK,,n/a,n/a,,,256172803.0,256172803.0,,,fred_seed,2000-01-01
-ZKH,,Consumer Cyclical,Internet Retail,,,157215502.0,157215502.0,0.0005,0.182,fred_seed,2000-01-01
-ZKIN,,Basic Materials,Steel,,,60712308.0,60712308.0,0.0005,,fred_seed,2000-01-01
-ZKP,,Financial Services,Shell Companies,,,39093333.0,39093333.0,0.0001,,fred_seed,2000-01-01
+ZKH,ZKH Group Limited,Consumer Cyclical,Internet Retail,China,EQUITY,127632792.0,90263026.0,0.00090000004,0.182,yahoo,2026-12-24
+ZKIN,"ZK International Group Co., Ltd.",Basic Materials,Steel,China,EQUITY,60712308.0,58807763.0,0.00029999999,,yahoo,2026-12-24
+ZKP,Lafayette Digital Acquisition Corp. I,Financial Services,Shell Companies,United States,EQUITY,29510000.0,29074885.0,0.0001,,yahoo,2026-12-24
 ZKPU,,Financial Services,Shell Companies,,,,,0.53,,fred_seed,2000-01-01
 ZKPW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZLAB,,Healthcare,Biotechnology,,,124843253.0,124843253.0,0.0673,-0.068,fred_seed,2000-01-01
-ZM,,Technology,Software - Application,,,289587390.0,289587390.0,0.0235,0.049,fred_seed,2000-01-01
-ZNB,,Communication Services,Entertainment,,,6597935.0,6597935.0,0.0575,0.314,fred_seed,2000-01-01
-ZNTL,,Healthcare,Biotechnology,,,98265863.0,98265863.0,0.0652,,fred_seed,2000-01-01
-ZOAR,,Healthcare,Drug Manufacturers - Specialty & Generic,,,180000000.0,180000000.0,,,fred_seed,2000-01-01
+ZLAB,Zai Lab Limited,Healthcare,Biotechnology,China,EQUITY,124843253.0,100919239.0,0.0699,-0.068,yahoo,2026-12-24
+ZM,"Zoom Communications, Inc.",Technology,Software - Application,United States,EQUITY,261108953.0,260437523.0,0.023699999,0.049,yahoo,2026-12-24
+ZNB,Zeta Network Group,Communication Services,Entertainment,China,EQUITY,824742.0,78579.0,0.0218,0.314,yahoo,2026-12-24
+ZNTL,"Zentalis Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,98265863.0,71583733.0,0.06,,yahoo,2026-12-24
+ZOAR,Zoar Limited,Healthcare,Drug Manufacturers - Specialty & Generic,Cayman Islands,EQUITY,180000000.0,180000000.0,,,yahoo,2026-12-24
 ZOM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZONE,,Technology,Information Technology Services,,,8498283.0,8498283.0,0.0372,0.52,fred_seed,2000-01-01
-ZOOZ,,Industrials,Electrical Equipment & Parts,,,8120271.0,8120271.0,0.0008,,fred_seed,2000-01-01
+ZONE,"CleanCore Solutions, Inc.",Technology,Information Technology Services,United States,EQUITY,8498283.0,4696661.0,0.0552,0.52,yahoo,2026-12-24
+ZOOZ,ZOOZ Strategy Ltd.,Industrials,Electrical Equipment & Parts,Israel,EQUITY,8120271.0,5563874.0,0.0008,,yahoo,2026-12-24
 ZOOZW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZS,,Technology,Software - Infrastructure,,,164128710.0,164128710.0,0.0482,0.205,fred_seed,2000-01-01
+ZS,"Zscaler, Inc.",Technology,Software - Infrastructure,United States,EQUITY,164128710.0,107528924.0,0.0358,0.205,yahoo,2026-12-24
 ZSPC,,Technology,Computer Hardware,,,37080190.0,37080190.0,0.052800003,-0.591,fred_seed,2000-01-01
-ZSQR,,Technology,Software - Infrastructure,,,53231351.0,53231351.0,10.84,,fred_seed,2000-01-01
-ZSTK,,Financial Services,Asset Management,,,22501997.0,22501997.0,0.0017,0.137,fred_seed,2000-01-01
+ZSQR,Z Squared Inc.,Technology,Software - Infrastructure,United States,EQUITY,53231351.0,51694562.0,,,yahoo,2026-12-24
+ZSTK,ZeroStack Corp.,Financial Services,Asset Management,Canada,EQUITY,18953422.0,10011363.0,0.0015,0.137,yahoo,2026-12-24
 ZTEK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZTG,,Industrials,Consulting Services,,,24087179.0,24087179.0,0.034,-0.405,fred_seed,2000-01-01
-ZTO,,Industrials,Integrated Freight & Logistics,,,745906992.0,745906992.0,0.0215,0.21,fred_seed,2000-01-01
-ZTR,,Financial Services,Asset Management,,,49993603.0,49993603.0,0.47,,fred_seed,2000-01-01
-ZTS,,Healthcare,Drug Manufacturers - Specialty & Generic,,,406316147.0,406316147.0,0.0425,-0.013,fred_seed,2000-01-01
-ZUMZ,,Consumer Cyclical,Apparel Retail,,,15266406.0,15266406.0,0.176,-0.067,fred_seed,2000-01-01
+ZTG,Zenta Group Company Limited,Industrials,Consulting Services,Macau,EQUITY,1476635.0,4083260.0,0.0278,-0.405,yahoo,2026-12-24
+ZTO,ZTO Express (Cayman) Inc.,Industrials,Integrated Freight & Logistics,China,EQUITY,539806992.0,409606629.0,0.021,0.21,yahoo,2026-12-24
+ZTR,Virtus Global Dividend & Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,49993603.0,49993603.0,,,yahoo,2026-12-24
+ZTS,Zoetis Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,406316147.0,405515704.0,0.0383,-0.013,yahoo,2026-12-24
+ZUMZ,Zumiez Inc.,Consumer Cyclical,Apparel Retail,United States,EQUITY,15266406.0,11351947.0,0.17809999,-0.067,yahoo,2026-12-24
 ZUO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZURA,,Healthcare,Biotechnology,,,96325411.0,96325411.0,0.1193,,fred_seed,2000-01-01
-ZVIA,,Consumer Defensive,Beverages - Non-Alcoholic,,,72180311.0,72180311.0,0.012999999,0.184,fred_seed,2000-01-01
-ZVRA,,Healthcare,Biotechnology,,,59504621.0,59504621.0,0.0833,0.449,fred_seed,2000-01-01
+ZURA,Zura Bio Limited,Healthcare,Biotechnology,United States,EQUITY,96325411.0,45575405.0,0.1118,,yahoo,2026-12-24
+ZVIA,Zevia PBC,Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,72180311.0,47855546.0,0.0167,0.184,yahoo,2026-12-24
+ZVRA,"Zevra Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,59504621.0,53869533.0,0.090100005,0.449,yahoo,2026-12-24
 ZVSA,,Healthcare,Biotechnology,,,8095923.0,8095923.0,0.0652,,fred_seed,2000-01-01
-ZWS,,Industrials,Pollution & Treatment Controls,,,165092978.0,165092978.0,0.0271,0.087,fred_seed,2000-01-01
-ZYBT,,Healthcare,Drug Manufacturers - Specialty & Generic,,,47391377.0,47391377.0,0.0005,-0.183,fred_seed,2000-01-01
-ZYME,,Healthcare,Biotechnology,,,69171650.0,69171650.0,0.1285,8.287,fred_seed,2000-01-01
-ZYMX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ZYN,,Consumer Cyclical,Specialty Retail,,,6281122.0,6281122.0,0.017,-0.347,fred_seed,2000-01-01
+ZWS,Zurn Elkay Water Solutions Corporation,Industrials,Pollution & Treatment Controls,United States,EQUITY,165092978.0,146252567.0,0.0311,0.087,yahoo,2026-12-24
+ZYBT,Zhengye Biotechnology Holding Limited,Healthcare,Drug Manufacturers - Specialty & Generic,China,EQUITY,47391376.0,6261823.0,0.0005,-0.183,yahoo,2026-12-24
+ZYME,Zymeworks Inc.,Healthcare,Biotechnology,United States,EQUITY,68700000.0,64512632.0,0.1574,8.287,yahoo,2026-12-24
+ZYMX,JBDI Holdings Limited,Consumer Cyclical,Specialty Retail,Singapore,EQUITY,9514544.0,5041655.0,0.0108,0.109,yahoo,2026-12-24
+ZYN,PTL Limited,Consumer Cyclical,Specialty Retail,Singapore,EQUITY,511709.0,511707.0,0.0875,-0.347,yahoo,2026-12-24
 ZYXI,,n/a,n/a,,,30388635.0,30388635.0,,,fred_seed,2000-01-01
