@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T21:54:41Z",
+  "generated_utc": "2026-12-25T22:54:56Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
@@ -91,8 +91,8 @@
   "fetch_failed": 0,
   "priced_on_session": 5845,
   "coverage_pct": 99.8,
-  "rs_rows": 5666,
-  "rs_rows_on_session": 5666,
+  "rs_rows": 5667,
+  "rs_rows_on_session": 5667,
   "groups": {
     "ranked_industries": 92,
     "baskets": 7,
