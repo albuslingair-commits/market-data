@@ -1,36 +1,36 @@
 {
-  "generated_utc": "2026-12-24T23:00:21Z",
+  "generated_utc": "2026-12-25T13:06:30Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
     "^NYA": {
       "date": "2026-12-24",
       "close": 23745.4707,
-      "volume": 0,
-      "vol_status": "missing"
+      "volume": 2065920000,
+      "vol_status": "low_check"
     },
     "^GSPC": {
       "date": "2026-12-24",
       "close": 7430.9302,
-      "volume": 1107468000,
+      "volume": 2065920000,
       "vol_status": "low_check"
     },
     "^IXIC": {
       "date": "2026-12-24",
       "close": 25187.1504,
-      "volume": 6177668000,
+      "volume": 6351610000,
       "vol_status": "ok"
     },
     "SPY": {
       "date": "2026-12-24",
       "close": 740.23,
-      "volume": 27997541,
+      "volume": 27997500,
       "vol_status": "low_check"
     },
     "QQQ": {
       "date": "2026-12-24",
       "close": 680.84,
-      "volume": 18437086,
+      "volume": 18437100,
       "vol_status": "low_check"
     },
     "^VIX": {
@@ -41,8 +41,8 @@
     },
     "^RUT": {
       "date": "2026-12-24",
-      "close": 2701.3967,
-      "volume": 0,
+      "close": 2701.3999,
+      "volume": 2065920000,
       "vol_status": "unreliable"
     }
   },
@@ -61,9 +61,9 @@
       "last_date": "2026-12-24",
       "today": "no",
       "pct_change": 0.711,
-      "vol_symbol": "^GSPC",
-      "vol_status": "provisional",
-      "vol_vs_prev_pct": -72.41,
+      "vol_symbol": "^NYA",
+      "vol_status": "final",
+      "vol_vs_prev_pct": -48.53,
       "dd_last25_raw": 6,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
@@ -73,8 +73,8 @@
       "today": "no",
       "pct_change": 0.632,
       "vol_symbol": "^IXIC",
-      "vol_status": "provisional",
-      "vol_vs_prev_pct": -14.62,
+      "vol_status": "final",
+      "vol_vs_prev_pct": -12.22,
       "dd_last25_raw": 6,
       "pending_last25": 0,
       "note": "raw count: no 5% rally expiry applied"
@@ -89,10 +89,10 @@
   "universe": 5858,
   "fetched": 5846,
   "fetch_failed": 0,
-  "priced_on_session": 5595,
-  "coverage_pct": 95.5,
+  "priced_on_session": 5845,
+  "coverage_pct": 99.8,
   "rs_rows": 5665,
-  "rs_rows_on_session": 5464,
+  "rs_rows_on_session": 5665,
   "groups": {
     "ranked_industries": 92,
     "baskets": 7,
@@ -112,5 +112,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG"
   ],
   "status": "ok",
-  "runtime_s": 635
+  "runtime_s": 608
 }
