@@ -931,7 +931,7 @@ date,group,kind,n_liquid,n_priced,median_rs,median_rs_5d_ago,rs_chg_5d,median_1m
 2026-12-24,Oil & Gas Integrated,industry,11,11,75.0,72.0,3.0,79.0,85.0,4,0,0.57,0.59,0,0,5.47,-15.61,"SU,SHEL,EQNR,CVX,XOM",BREAKING DOWN,42.0
 2026-12-24,Drug Manufacturers - General,industry,14,12,73.0,78.0,-5.0,82.5,77.0,6,2,0.84,0.8,0,0,2.34,-10.85,"BIIB,AMGN,SNY,LLY,ABBV",FADING,43.0
 2026-12-24,Leisure,industry,8,8,73.0,71.5,1.5,63.5,46.5,4,2,0.53,0.51,0,0,-0.03,-22.12,"LTH,OSW,HAS,CALY,PLNT",BREAKING DOWN,44.0
-2026-12-24,REIT - Residential,industry,12,12,72.5,67.5,5.0,63.0,40.5,2,1,1.34,1.56,0,0,4.35,-8.13,"JAN,AMH,VMRK,UDR,ESS",ok,45.0
+2026-12-24,REIT - Residential,industry,12,12,72.5,67.5,5.0,63.5,40.5,2,1,1.34,1.56,0,0,4.35,-8.13,"JAN,AMH,VMRK,UDR,ESS",ok,45.0
 2026-12-24,REIT - Industrial,industry,12,12,72.5,68.5,4.0,72.0,55.0,5,1,0.82,0.73,0,0,3.45,-10.07,"SMA,CUBE,COLD,EXR,PSA",ok,46.0
 2026-12-24,Real Estate Services,industry,5,5,72.0,65.0,7.0,60.0,32.0,1,0,1.42,1.32,0,0,4.17,-20.86,"BEKE,COMP,CWK,CBRE,CSGP",BREAKING DOWN,47.0
 2026-12-24,REIT - Retail,industry,17,12,72.0,70.0,2.0,69.0,49.0,2,0,0.82,0.79,0,0,1.7,-11.93,"SPG,KIM,CURB,MAC,PECO",ok,48.0
@@ -953,7 +953,7 @@ date,group,kind,n_liquid,n_priced,median_rs,median_rs_5d_ago,rs_chg_5d,median_1m
 2026-12-24,Recreational Vehicles,industry,5,5,61.0,56.0,5.0,61.0,33.0,1,0,1.16,1.5,0,0,5.13,-21.81,"HOG,PII,BC,PATK,THO",BREAKING DOWN,64.0
 2026-12-24,Auto Parts,industry,17,12,59.0,39.0,20.0,45.0,50.0,2,1,0.72,0.83,0,0,4.8,-22.62,"VGNT,ALSN,ATMU,ALV,HSAI",BREAKING DOWN,65.0
 2026-12-24,Oil & Gas E&P,industry,27,12,58.0,47.0,11.0,65.0,76.0,5,0,1.08,1.08,0,0,6.22,-20.74,"RRC,COP,APA,LB,EOG",BREAKING DOWN,66.0
-2026-12-24,Aerospace & Defense,industry,34,12,58.0,50.0,8.0,39.0,33.5,6,1,0.7,0.64,0,0,5.26,-26.16,"ARXS,ATRO,LOAR,LMT,SARO",BREAKING DOWN,67.0
+2026-12-24,Aerospace & Defense,industry,34,12,58.0,50.0,8.0,38.5,33.5,6,1,0.7,0.64,0,0,5.26,-26.16,"ARXS,ATRO,LOAR,LMT,SARO",BREAKING DOWN,67.0
 2026-12-24,Specialty Industrial Machinery,industry,28,12,58.0,57.5,0.5,55.0,46.5,4,0,0.36,0.27,0,0,2.87,-18.05,"GNRC,ITT,MIR,FLS,EMR",BREAKING DOWN,68.0
 2026-12-24,Oil & Gas Equipment & Services,industry,16,12,57.5,51.0,6.5,48.0,81.0,2,0,0.73,0.59,0,0,5.27,-23.63,"TS,SEI,WHD,WTTR,WFRD",BREAKING DOWN,69.0
 2026-12-24,Utilities - Independent Power Producers,industry,6,6,57.0,50.5,6.5,34.5,30.0,2,1,0.41,0.48,0,0,6.3,-22.19,"TLN,TAC,VST,CEG,NRG",BREAKING DOWN,70.0
