@@ -805,6 +805,7 @@ AXIN,Axiom Intelligence Acquisition Corp 1,Financial Services,Shell Companies,Un
 AXINR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 AXINU,,Financial Services,Shell Companies,,,,,0.44,,fred_seed,2000-01-01
 AXL,,n/a,n/a,,,235668055.0,235668055.0,,,fred_seed,2000-01-01
+AXMVV,"Axiom Solutions International, Inc.",,,United States,EQUITY,,,,,yahoo,2026-12-28
 AXNX,Axonex AI Group Limited,Industrials,Engineering & Construction,Hong Kong,EQUITY,6076338.0,1745025.0,0.0232,-0.324,yahoo,2026-12-25
 AXON,"Axon Enterprise, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,81432712.0,77398535.0,0.0801,0.279,yahoo,2026-12-25
 AXP,American Express Company,Financial Services,Credit Services,United States,EQUITY,670552018.0,517619219.0,0.020299999,0.113,yahoo,2026-12-25
@@ -1378,136 +1379,136 @@ BXMT,"Blackstone Mortgage Trust, Inc.",Real Estate,REIT - Mortgage,United States
 BXMX,,n/a,n/a,,,104165286.0,104165286.0,,,fred_seed,2000-01-01
 BXP,"BXP, Inc.",Real Estate,REIT - Office,United States,EQUITY,159713264.0,158628811.0,0.0996,0.053,yahoo,2026-12-26
 BXSL,Blackstone Secured Lending Fund,Financial Services,Asset Management,United States,EQUITY,233284585.0,233284585.0,0.025899999,-0.121,yahoo,2026-12-26
-BY,"Byline Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,44516392.0,31817201.0,0.073,0.025,yahoo,2026-12-15
-BYAH,"Park Ha Biological Technology Co., Ltd.",Consumer Defensive,Household & Personal Products,China,EQUITY,5720533.0,567864.0,0.013099999,0.015,yahoo,2026-12-15
-BYD,Boyd Gaming Corporation,Consumer Cyclical,Resorts & Casinos,United States,EQUITY,70666413.0,45957902.0,0.0836,-0.014,yahoo,2026-12-15
-BYFC,Broadway Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,6178351.0,4171137.0,0.0016,0.163,yahoo,2026-12-15
+BY,"Byline Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,44070111.0,31819427.0,0.0844,0.025,yahoo,2026-12-28
+BYAH,"Park Ha Biological Technology Co., Ltd.",Consumer Defensive,Household & Personal Products,China,EQUITY,5720533.0,567864.0,0.0094,0.015,yahoo,2026-12-28
+BYD,Boyd Gaming Corporation,Consumer Cyclical,Resorts & Casinos,United States,EQUITY,70666413.0,45958608.0,0.0917,-0.014,yahoo,2026-12-28
+BYFC,Broadway Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,6178351.0,4213291.0,0.0018000001,0.163,yahoo,2026-12-28
 BYM,,n/a,n/a,,,25903340.0,25903340.0,,,fred_seed,2000-01-01
-BYND,"Beyond Meat, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,18755734.0,18099658.0,0.3635,-0.081,yahoo,2026-12-15
+BYND,"Beyond Meat, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,18755734.0,18099658.0,0.3369,-0.081,yahoo,2026-12-28
 BYNO,,Financial Services,Shell Companies,,,6911255.0,6911255.0,0.0033000002,,fred_seed,2000-01-01
 BYNOU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 BYNOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 BYON,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-BYRN,Byrna Technologies Inc.,Industrials,Aerospace & Defense,United States,EQUITY,23404754.0,18227856.0,0.0723,-0.457,yahoo,2026-12-15
-BYSI,BeyondSpring Inc.,Healthcare,Biotechnology,United States,EQUITY,41409059.0,32974448.0,0.0652,,yahoo,2026-12-15
-BZ,Kanzhun Limited,Communication Services,Internet Content & Information,China,EQUITY,370959907.0,382287853.0,0.0887,0.117,yahoo,2026-12-15
-BZAI,"Blaize Holdings, Inc.",Technology,Software - Application,United States,EQUITY,145013417.0,100191908.0,0.1179,5.047,yahoo,2026-12-15
+BYRN,Byrna Technologies Inc.,Industrials,Aerospace & Defense,United States,EQUITY,23404754.0,18227856.0,0.08270001,-0.457,yahoo,2026-12-28
+BYSI,BeyondSpring Inc.,Healthcare,Biotechnology,United States,EQUITY,41409059.0,32974448.0,0.1087,,yahoo,2026-12-28
+BZ,Kanzhun Limited,Communication Services,Internet Content & Information,China,EQUITY,371313517.0,382287853.0,0.1234,0.117,yahoo,2026-12-28
+BZAI,"Blaize Holdings, Inc.",Technology,Software - Application,United States,EQUITY,145013417.0,100191908.0,0.068,5.047,yahoo,2026-12-28
 BZAIW,,n/a,n/a,,,,,,5.047,fred_seed,2000-01-01
-BZFD,"BuzzFeed, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,104294645.0,31138778.0,0.030199999,-0.438,yahoo,2026-12-15
+BZFD,"BuzzFeed, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,104294645.0,31138778.0,0.028299998,-0.438,yahoo,2026-12-28
 BZFDW,,n/a,n/a,,,,,,-0.438,fred_seed,2000-01-01
 BZH,,Consumer Cyclical,Residential Construction,,,26679623.0,26679623.0,0.087299995,-0.053,fred_seed,2000-01-01
-BZUN,Baozun Inc.,Consumer Cyclical,Internet Retail,China,EQUITY,53466095.0,41306073.0,0.017,0.107,yahoo,2026-12-15
-C,Citigroup Inc.,Financial Services,Banks - Diversified,United States,EQUITY,1655204519.0,1650520290.0,0.00029999999,0.08,yahoo,2026-12-15
-CAAP,Corporación América Airports S.A.,Industrials,Airports & Air Services,Luxembourg,EQUITY,163363781.0,17229978.0,0.0495,0.166,yahoo,2026-12-15
-CAAS,"China Automotive Systems, Inc.",Consumer Cyclical,Auto Parts,China,EQUITY,30170702.0,10630647.0,0.0037,0.17,yahoo,2026-12-15
-CABA,"Cabaletta Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,215720392.0,192864816.0,0.2093,,yahoo,2026-12-15
+BZUN,Baozun Inc.,Consumer Cyclical,Internet Retail,China,EQUITY,53348244.0,41250240.0,0.0208,0.107,yahoo,2026-12-28
+C,Citigroup Inc.,Financial Services,Banks - Diversified,United States,EQUITY,1655204519.0,1650520290.0,0.00029999999,0.08,yahoo,2026-12-28
+CAAP,Corporación América Airports S.A.,Industrials,Airports & Air Services,Luxembourg,EQUITY,163363781.0,17229978.0,0.0482,0.166,yahoo,2026-12-28
+CAAS,"China Automotive Systems, Inc.",Consumer Cyclical,Auto Parts,China,EQUITY,30170702.0,10630647.0,0.0034,0.17,yahoo,2026-12-28
+CABA,"Cabaletta Bio, Inc.",Healthcare,Biotechnology,United States,EQUITY,215720392.0,192864816.0,0.1958,,yahoo,2026-12-28
 CABO,"Cable One, Inc.",Communication Services,Telecom Services,United States,EQUITY,5680440.0,4533730.0,0.4186,-0.117,yahoo,2026-12-15
-CABR,"Caring Brands, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,11503940.0,3477181.0,0.0052,,yahoo,2026-12-15
-CAC,Camden National Corporation,Financial Services,Banks - Regional,United States,EQUITY,16892344.0,16462772.0,0.0416,0.07,yahoo,2026-12-15
-CACC,Credit Acceptance Corporation,Financial Services,Credit Services,United States,EQUITY,10137465.0,4845404.0,0.272,-0.756,yahoo,2026-12-15
-CACI,CACI International Inc,Technology,Information Technology Services,United States,EQUITY,22211835.0,21941073.0,0.0473,0.082,yahoo,2026-12-15
+CABR,"Caring Brands, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,11503940.0,3577265.0,0.0052,,yahoo,2026-12-28
+CAC,Camden National Corporation,Financial Services,Banks - Regional,United States,EQUITY,16892344.0,16462096.0,0.0456,0.07,yahoo,2026-12-28
+CACC,Credit Acceptance Corporation,Financial Services,Credit Services,United States,EQUITY,10137465.0,4846012.0,0.2719,-0.756,yahoo,2026-12-28
+CACI,CACI International Inc,Technology,Information Technology Services,United States,EQUITY,22211835.0,21959509.0,0.040799998,0.082,yahoo,2026-12-28
 CADE,,n/a,n/a,,,186307016.0,186307016.0,,,fred_seed,2000-01-01
-CADL,"Candel Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,78445937.0,68437804.0,0.2432,,yahoo,2026-12-15
-CAE,CAE Inc.,Industrials,Aerospace & Defense,Canada,EQUITY,319338363.0,288062364.0,,-0.026,yahoo,2026-12-15
+CADL,"Candel Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,78445937.0,68437804.0,0.2191,,yahoo,2026-12-28
+CAE,CAE Inc.,Industrials,Aerospace & Defense,Canada,EQUITY,319338363.0,288062364.0,,-0.026,yahoo,2026-12-28
 CAEP,,n/a,n/a,,,35080000.0,35080000.0,,,fred_seed,2000-01-01
-CAES,"Cantor Equity Partners VII, Inc.",Financial Services,Shell Companies,United States,EQUITY,25600000.0,25600075.0,,,yahoo,2026-12-15
-CAF,"Morgan Stanley China A Share Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,13353946.0,13353946.0,,,yahoo,2026-12-15
-CAG,"Conagra Brands, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,477411517.0,473797512.0,0.1287,-0.014,yahoo,2026-12-15
-CAH,"Cardinal Health, Inc.",Healthcare,Medical Distribution,United States,EQUITY,231136655.0,230648957.0,0.0256,0.055,yahoo,2026-12-15
-CAI,"Caris Life Sciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,286784504.0,139216670.0,0.083500005,0.27,yahoo,2026-12-15
-CAII,Collective Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,25489750.0,33923083.0,0.0004,,yahoo,2026-12-15
+CAES,"Cantor Equity Partners VII, Inc.",Financial Services,Shell Companies,United States,EQUITY,25600000.0,25600075.0,,,yahoo,2026-12-28
+CAF,"Morgan Stanley China A Share Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,13353946.0,13353946.0,,,yahoo,2026-12-28
+CAG,"Conagra Brands, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,477411517.0,473797512.0,0.1254,-0.014,yahoo,2026-12-28
+CAH,"Cardinal Health, Inc.",Healthcare,Medical Distribution,United States,EQUITY,231136655.0,230648957.0,0.0368,0.055,yahoo,2026-12-28
+CAI,"Caris Life Sciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,286784504.0,139216670.0,0.1011,0.27,yahoo,2026-12-28
+CAII,Collective Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,25489750.0,33923083.0,0.0005,,yahoo,2026-12-28
 CAIIU,,Financial Services,Shell Companies,,,,,1.24,,fred_seed,2000-01-01
 CAIIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CAKE,The Cheesecake Factory Incorporated,Consumer Cyclical,Restaurants,United States,EQUITY,49855413.0,45962204.0,0.3891,0.139,yahoo,2026-12-15
-CAL,"Caleres, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,34512958.0,32705514.0,0.1216,0.003,yahoo,2026-12-15
-CALC,"CalciMedica, Inc.",Healthcare,Biotechnology,United States,EQUITY,6895149.0,3464881.0,0.0397,,yahoo,2026-12-15
-CALM,"Cal-Maine Foods, Inc.",Consumer Defensive,Farm Products,United States,EQUITY,46710613.0,41588794.0,0.1537,-0.415,yahoo,2026-12-15
-CALX,"Calix, Inc.",Technology,Software - Infrastructure,United States,EQUITY,61802243.0,55881588.0,0.124,0.137,yahoo,2026-12-15
-CALY,Callaway Golf Company,Consumer Cyclical,Leisure,United States,EQUITY,175176059.0,151427441.0,0.0435,-0.056,yahoo,2026-12-15
-CAMP,CAMP4 THERAPEUTICS CORPORATION,Healthcare,Biotechnology,United States,EQUITY,62754200.0,38355995.0,0.0723,1.389,yahoo,2026-12-15
-CAMT,Camtek Ltd.,Technology,Semiconductor Equipment & Materials,Israel,EQUITY,46725239.0,29021980.0,0.1216,0.28,yahoo,2026-12-15
-CAN,Canaan Inc.,Technology,Computer Hardware,Singapore,EQUITY,28989177.0,24492146.0,2.9085,-0.903,yahoo,2026-12-15
-CANF,Can-Fite BioPharma Ltd.,Healthcare,Biotechnology,Israel,EQUITY,3031547.0,3031486.0,0.0093,-0.005,yahoo,2026-12-15
-CANG,Cango Inc.,Financial Services,Capital Markets,United States,EQUITY,39321967.0,16564188.0,0.2141,-0.879,yahoo,2026-12-15
+CAKE,The Cheesecake Factory Incorporated,Consumer Cyclical,Restaurants,United States,EQUITY,49855413.0,45962204.0,0.4593,0.139,yahoo,2026-12-28
+CAL,"Caleres, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,34512958.0,32740718.0,0.127,0.003,yahoo,2026-12-28
+CALC,"CalciMedica, Inc.",Healthcare,Biotechnology,United States,EQUITY,6895149.0,3464881.0,0.0308,,yahoo,2026-12-28
+CALM,"Cal-Maine Foods, Inc.",Consumer Defensive,Farm Products,United States,EQUITY,46710613.0,41593932.0,0.1498,-0.415,yahoo,2026-12-28
+CALX,"Calix, Inc.",Technology,Software - Infrastructure,United States,EQUITY,61802243.0,55881588.0,0.1121,0.137,yahoo,2026-12-28
+CALY,Callaway Golf Company,Consumer Cyclical,Leisure,United States,EQUITY,175176059.0,151422185.0,0.0466,-0.056,yahoo,2026-12-28
+CAMP,CAMP4 THERAPEUTICS CORPORATION,Healthcare,Biotechnology,United States,EQUITY,62754200.0,38355995.0,0.09020001,1.389,yahoo,2026-12-28
+CAMT,Camtek Ltd.,Technology,Semiconductor Equipment & Materials,Israel,EQUITY,46725239.0,29021980.0,0.119899996,0.28,yahoo,2026-12-28
+CAN,Canaan Inc.,Technology,Computer Hardware,Singapore,EQUITY,28989177.0,24476214.0,3.0418,-0.903,yahoo,2026-12-28
+CANF,Can-Fite BioPharma Ltd.,Healthcare,Biotechnology,Israel,EQUITY,3031547.0,3031486.0,0.0069999998,0.0,yahoo,2026-12-28
+CANG,Cango Inc.,Financial Services,Capital Markets,United States,EQUITY,39321967.0,16564188.0,0.21079999,-0.879,yahoo,2026-12-28
 CAPL,,Energy,Oil & Gas Refining & Marketing,,,38173255.0,38173255.0,0.0050999997,0.26,fred_seed,2000-01-01
-CAPN,Cayson Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,3860067.0,1936943.0,0.002,,yahoo,2026-12-15
+CAPN,Cayson Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,3860067.0,1939954.0,0.0018000001,,yahoo,2026-12-28
 CAPNR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CAPNU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-CAPR,"Capricor Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,58142114.0,49641737.0,0.31780002,,yahoo,2026-12-15
-CAPS,Capstone Holding Corp.,Basic Materials,Building Materials,United States,EQUITY,935385.0,620993.0,0.0337,0.462,yahoo,2026-12-15
+CAPR,"Capricor Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,58142114.0,49633016.0,0.2879,,yahoo,2026-12-28
+CAPS,Capstone Holding Corp.,Basic Materials,Building Materials,United States,EQUITY,935385.0,620544.0,0.0253,0.462,yahoo,2026-12-28
 CAPT,,n/a,n/a,,,32670570.0,32670570.0,,,fred_seed,2000-01-01
 CAPTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CAQ,Cambridge Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23495500.0,19500038.0,0.0,,yahoo,2026-12-15
+CAQ,Cambridge Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,23495500.0,19500038.0,0.0,,yahoo,2026-12-28
 CAQUU,,Financial Services,Shell Companies,,,,,13.37,,fred_seed,2000-01-01
 CAQUW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CAR,"Avis Budget Group, Inc.",Industrials,Rental & Leasing Services,United States,EQUITY,35337823.0,14189196.0,0.4335,-0.024,yahoo,2026-12-15
+CAR,"Avis Budget Group, Inc.",Industrials,Rental & Leasing Services,United States,EQUITY,35337823.0,14321713.0,0.42180002,-0.024,yahoo,2026-12-28
 CARA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CARE,"Carter Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,21970090.0,21393595.0,0.114700004,0.001,yahoo,2026-12-15
-CARG,"CarGurus, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,75632371.0,73255539.0,0.1997,0.115,yahoo,2026-12-15
-CARL,"Carlsmed, Inc.",Healthcare,Health Information Services,United States,EQUITY,27404088.0,15748033.0,0.11,0.649,yahoo,2026-12-15
+CARE,"Carter Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,21970090.0,21393595.0,0.1261,0.001,yahoo,2026-12-28
+CARG,"CarGurus, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,75632371.0,73265373.0,0.1863,0.115,yahoo,2026-12-28
+CARL,"Carlsmed, Inc.",Healthcare,Health Information Services,United States,EQUITY,27404088.0,15748033.0,0.118,0.649,yahoo,2026-12-28
 CARM,,Healthcare,Biotechnology,,,41845078.0,41845078.0,0.0357,12.368,fred_seed,2000-01-01
-CARR,Carrier Global Corporation,Industrials,Building Products & Equipment,United States,EQUITY,818160206.0,777980358.0,0.0323,0.123,yahoo,2026-12-15
-CARS,Cars.com Inc.,Communication Services,Internet Content & Information,United States,EQUITY,52075947.0,43101699.0,0.1521,0.002,yahoo,2026-12-15
-CART,Maplebear Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,236630090.0,168963349.0,0.0787,0.166,yahoo,2026-12-15
+CARR,Carrier Global Corporation,Industrials,Building Products & Equipment,United States,EQUITY,818160206.0,777988540.0,0.030299999,0.123,yahoo,2026-12-28
+CARS,Cars.com Inc.,Communication Services,Internet Content & Information,United States,EQUITY,52075947.0,42548132.0,0.1488,0.002,yahoo,2026-12-28
+CART,Maplebear Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,236630090.0,169535994.0,0.073699996,0.166,yahoo,2026-12-28
 CARV,,Financial Services,Banks - Regional,,,5830551.0,5830551.0,0.0038,0.353,fred_seed,2000-01-01
-CASH,"Pathward Financial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,20700354.0,20400406.0,0.1903,-0.092,yahoo,2026-12-15
+CASH,"Pathward Financial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,20700354.0,20405581.0,0.1912,-0.092,yahoo,2026-12-28
 CASI,,n/a,n/a,,,20548273.0,20548273.0,,,fred_seed,2000-01-01
-CASK,"Sempreon, Inc.",Consumer Defensive,Beverages - Wineries & Distilleries,United States,EQUITY,21421868.0,14652129.0,0.091800004,-0.099,yahoo,2026-12-15
-CASS,"Cass Information Systems, Inc.",Industrials,Specialty Business Services,United States,EQUITY,12795540.0,12286022.0,0.031400003,0.042,yahoo,2026-12-15
-CAST,"FreeCast, Inc.",Communication Services,Broadcasting,United States,EQUITY,36899229.0,27831190.0,0.0364,0.288,yahoo,2026-12-15
-CASY,"Casey's General Stores, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,36889050.0,36625662.0,0.0683,0.305,yahoo,2026-12-15
-CAT,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,457594174.0,456148176.0,0.0252,0.173,yahoo,2026-12-15
-CATL,Catalyst Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,21420000.0,19775956.0,,,yahoo,2026-12-15
+CASK,"Sempreon, Inc.",Consumer Defensive,Beverages - Wineries & Distilleries,United States,EQUITY,21421868.0,14757096.0,0.0926,-0.099,yahoo,2026-12-28
+CASS,"Cass Information Systems, Inc.",Industrials,Specialty Business Services,United States,EQUITY,12795540.0,12285254.0,0.033800002,0.042,yahoo,2026-12-28
+CAST,"FreeCast, Inc.",Communication Services,Broadcasting,United States,EQUITY,36899229.0,27831190.0,0.041100003,0.288,yahoo,2026-12-28
+CASY,"Casey's General Stores, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,36889050.0,36639680.0,0.0715,0.305,yahoo,2026-12-28
+CAT,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,457594174.0,456166480.0,0.025799999,0.173,yahoo,2026-12-28
+CATL,Catalyst Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,21420000.0,19020547.0,,,yahoo,2026-12-28
 CATLR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CATLU,,Financial Services,Shell Companies,,,,,1.78,,fred_seed,2000-01-01
-CATO,The Cato Corporation,Consumer Cyclical,Apparel Retail,United States,EQUITY,18197288.0,14756610.0,0.0221,-0.038,yahoo,2026-12-15
-CATX,"Perspective Therapeutics, Inc.",Healthcare,Medical Devices,United States,EQUITY,120758815.0,87910002.0,0.09729999,-0.904,yahoo,2026-12-15
-CATY,Cathay General Bancorp,Financial Services,Banks - Regional,United States,EQUITY,65720263.0,62586798.0,0.0829,0.243,yahoo,2026-12-15
-CAVA,"CAVA Group, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,116843466.0,107950510.0,0.1308,0.22,yahoo,2026-12-15
-CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,Switzerland,EQUITY,382079222.0,346201983.0,0.0086,0.003,yahoo,2026-12-15
-CBAN,"Colony Bankcorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,27296540.0,25934989.0,0.0364,0.26,yahoo,2026-12-15
-CBAT,CBAK Energy Technology Limited,Industrials,Electrical Equipment & Parts,China,EQUITY,88645836.0,69352956.0,0.0112,1.466,yahoo,2026-12-15
-CBC,"Central Bancompany, Inc.",Financial Services,Banks - Regional,United States,EQUITY,239382261.0,79592208.0,0.1102,0.115,yahoo,2026-12-15
-CBFV,"CB Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5095773.0,4633943.0,0.0149,6.447,yahoo,2026-12-15
-CBIO,"Crescent Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,51963624.0,25668869.0,0.18059999,,yahoo,2026-12-15
-CBK,"Commercial Bancgroup, Inc.",Financial Services,Banks - Regional,United States,EQUITY,13710195.0,9504318.0,0.0164,0.087,yahoo,2026-12-15
-CBL,"CBL & Associates Properties, Inc.",Real Estate,REIT - Retail,United States,EQUITY,30940789.0,21290666.0,0.045300003,0.068,yahoo,2026-12-15
-CBLL,"CeriBell, Inc.",Healthcare,Medical Devices,United States,EQUITY,38835010.0,28812471.0,0.0925,0.299,yahoo,2026-12-15
-CBNA,"Chain Bridge Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,3423107.0,3353613.0,0.0652,0.687,yahoo,2026-12-15
-CBNK,"Capital Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,16347193.0,10728336.0,0.0495,0.087,yahoo,2026-12-15
-CBOE,"Cboe Global Markets, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,104330235.0,103946300.0,0.0298,0.19,yahoo,2026-12-15
-CBRE,"CBRE Group, Inc.",Real Estate,Real Estate Services,United States,EQUITY,288196254.0,286207700.0,0.020299999,0.127,yahoo,2026-12-15
-CBRL,"Cracker Barrel Old Country Store, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,22430654.0,20618481.0,0.2831,0.037,yahoo,2026-12-15
-CBRS,Cerebras Systems Inc.,Technology,Semiconductors,United States,EQUITY,160084168.0,152596392.0,0.1611,0.553,yahoo,2026-12-15
-CBSH,"Commerce Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,148634498.0,126762932.0,0.0581,0.139,yahoo,2026-12-15
-CBT,Cabot Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,51392301.0,50522743.0,0.1478,0.122,yahoo,2026-12-15
-CBU,"Community Financial System, Inc.",Financial Services,Banks - Regional,United States,EQUITY,52379276.0,51884292.0,0.050300002,0.1,yahoo,2026-12-15
-CBUS,"Cibus, Inc.",Healthcare,Biotechnology,United States,EQUITY,76640011.0,57455483.0,0.0506,0.301,yahoo,2026-12-15
+CATO,The Cato Corporation,Consumer Cyclical,Apparel Retail,United States,EQUITY,18197288.0,14756610.0,0.0227,-0.038,yahoo,2026-12-28
+CATX,"Perspective Therapeutics, Inc.",Healthcare,Medical Devices,United States,EQUITY,120758815.0,87910002.0,0.0784,-0.904,yahoo,2026-12-28
+CATY,Cathay General Bancorp,Financial Services,Banks - Regional,United States,EQUITY,65720263.0,62962429.0,0.082600005,0.243,yahoo,2026-12-28
+CAVA,"CAVA Group, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,116843466.0,107961026.0,0.1456,0.22,yahoo,2026-12-28
+CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,Switzerland,EQUITY,382079222.0,346205804.0,0.0084,0.003,yahoo,2026-12-28
+CBAN,"Colony Bankcorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,27296540.0,25930075.0,0.045,0.26,yahoo,2026-12-28
+CBAT,CBAK Energy Technology Limited,Industrials,Electrical Equipment & Parts,China,EQUITY,88645836.0,69352956.0,0.010299999,1.466,yahoo,2026-12-28
+CBC,"Central Bancompany, Inc.",Financial Services,Banks - Regional,United States,EQUITY,239382261.0,79592208.0,0.1097,0.115,yahoo,2026-12-28
+CBFV,"CB Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5095773.0,4633943.0,0.017,6.447,yahoo,2026-12-28
+CBIO,"Crescent Biopharma, Inc.",Healthcare,Biotechnology,United States,EQUITY,51963624.0,25651683.0,0.1282,,yahoo,2026-12-28
+CBK,"Commercial Bancgroup, Inc.",Financial Services,Banks - Regional,United States,EQUITY,13710195.0,9504181.0,0.0235,0.087,yahoo,2026-12-28
+CBL,"CBL & Associates Properties, Inc.",Real Estate,REIT - Retail,United States,EQUITY,30940789.0,21275196.0,0.045300003,0.068,yahoo,2026-12-28
+CBLL,"CeriBell, Inc.",Healthcare,Medical Devices,United States,EQUITY,38835010.0,28791111.0,0.1082,0.299,yahoo,2026-12-28
+CBNA,"Chain Bridge Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,3423107.0,3353613.0,0.0739,0.687,yahoo,2026-12-28
+CBNK,"Capital Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,16349464.0,10718854.0,0.051,0.087,yahoo,2026-12-28
+CBOE,"Cboe Global Markets, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,104330235.0,103946300.0,0.0298,0.19,yahoo,2026-12-28
+CBRE,"CBRE Group, Inc.",Real Estate,Real Estate Services,United States,EQUITY,288196254.0,286490132.0,0.0168,0.127,yahoo,2026-12-28
+CBRL,"Cracker Barrel Old Country Store, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,22430654.0,20618481.0,0.287,0.037,yahoo,2026-12-28
+CBRS,Cerebras Systems Inc.,Technology,Semiconductors,United States,EQUITY,160084168.0,152905007.0,0.1676,0.553,yahoo,2026-12-28
+CBSH,"Commerce Bancshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,148634498.0,126762932.0,0.0589,0.139,yahoo,2026-12-28
+CBT,Cabot Corporation,Basic Materials,Specialty Chemicals,United States,EQUITY,51392301.0,50522743.0,0.1302,0.122,yahoo,2026-12-28
+CBU,"Community Financial System, Inc.",Financial Services,Banks - Regional,United States,EQUITY,52379276.0,51884292.0,0.0482,0.1,yahoo,2026-12-28
+CBUS,"Cibus, Inc.",Healthcare,Biotechnology,United States,EQUITY,76640011.0,57496103.0,0.0533,0.301,yahoo,2026-12-28
 CBZ,,Industrials,Specialty Business Services,,,55110778.0,55110778.0,0.0336,0.012,fred_seed,2000-01-01
-CC,The Chemours Company,Basic Materials,Specialty Chemicals,United States,EQUITY,150534489.0,149759236.0,0.171,0.03,yahoo,2026-12-15
-CCAP,"Crescent Capital BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,36845952.0,36845952.0,0.021,-0.108,yahoo,2026-12-15
-CCAQ,Collective Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,5119501.0,1219505.0,0.00029999999,,yahoo,2026-12-15
+CC,The Chemours Company,Basic Materials,Specialty Chemicals,United States,EQUITY,150534489.0,149759236.0,0.17549999,0.03,yahoo,2026-12-28
+CCAP,"Crescent Capital BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,36845952.0,36845952.0,0.0234,-0.108,yahoo,2026-12-28
+CCAQ,Collective Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,5119501.0,1219505.0,0.0004,,yahoo,2026-12-28
 CCAQU,,Financial Services,Shell Companies,,,,,0.22,,fred_seed,2000-01-01
 CCAQW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CCB,Coastal Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,15291390.0,13198152.0,0.1141,0.173,yahoo,2026-12-15
-CCBG,"Capital City Bank Group, Inc.",Financial Services,Banks - Regional,United States,EQUITY,17115671.0,13694248.0,0.0369,0.007,yahoo,2026-12-15
-CCC,CCC Intelligent Solutions Holdings Inc.,Technology,Software - Application,United States,EQUITY,591434101.0,547711944.0,0.0836,0.101,yahoo,2026-12-15
-CCCC,"C4 Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,131317488.0,108742699.0,0.3158,-0.246,yahoo,2026-12-15
+CCB,Coastal Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,15291390.0,13198152.0,0.129,0.173,yahoo,2026-12-28
+CCBG,"Capital City Bank Group, Inc.",Financial Services,Banks - Regional,United States,EQUITY,17115671.0,13694248.0,0.0405,0.007,yahoo,2026-12-28
+CCC,CCC Intelligent Solutions Holdings Inc.,Technology,Software - Application,United States,EQUITY,591434101.0,547711944.0,0.074099995,0.101,yahoo,2026-12-28
+CCCC,"C4 Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,131317488.0,108742699.0,0.33060002,-0.246,yahoo,2026-12-28
 CCCS,,n/a,n/a,,,652002251.0,652002251.0,,,fred_seed,2000-01-01
-CCCT,Columbus Circle Capital Corp III,Financial Services,Shell Companies,United States,EQUITY,23665000.0,21865117.0,0.0,,yahoo,2026-12-15
+CCCT,Columbus Circle Capital Corp III,Financial Services,Shell Companies,United States,EQUITY,23665000.0,21865117.0,0.0,,yahoo,2026-12-28
 CCCTU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 CCCTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CCD,Calamos Dynamic Convertible and Income Fund,Financial Services,Asset Management,United States,EQUITY,28619559.0,28619559.0,0.0075,,yahoo,2026-12-15
-CCEC,Capital Clean Energy Carriers Corp.,Industrials,Marine Shipping,Greece,EQUITY,60420680.0,7521770.0,0.0027,0.445,yahoo,2026-12-15
-CCEL,"Cryo-Cell International, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,8062650.0,4062205.0,0.0008,-0.0,yahoo,2026-12-15
-CCEP,Coca-Cola Europacific Partners PLC,Consumer Defensive,Beverages - Non-Alcoholic,United Kingdom,EQUITY,438314164.0,194373394.0,0.0921,0.044,yahoo,2026-12-15
-CCG,Cheche Group Inc.,Communication Services,Internet Content & Information,China,EQUITY,3352975.0,156582.0,0.0098,-0.344,yahoo,2026-12-15
+CCD,Calamos Dynamic Convertible and Income Fund,Financial Services,Asset Management,United States,EQUITY,28619559.0,28619559.0,0.003,,yahoo,2026-12-28
+CCEC,Capital Clean Energy Carriers Corp.,Industrials,Marine Shipping,Greece,EQUITY,60420680.0,7521770.0,0.0032,0.445,yahoo,2026-12-28
+CCEL,"Cryo-Cell International, Inc.",Healthcare,Medical Care Facilities,United States,EQUITY,8062650.0,4062205.0,0.0011,-0.0,yahoo,2026-12-28
+CCEP,Coca-Cola Europacific Partners PLC,Consumer Defensive,Beverages - Non-Alcoholic,United Kingdom,EQUITY,438314164.0,194320212.0,0.084300004,0.044,yahoo,2026-12-28
+CCG,Cheche Group Inc.,Communication Services,Internet Content & Information,China,EQUITY,3352975.0,156582.0,0.0091,-0.344,yahoo,2026-12-28
 CCGWW,,n/a,n/a,,,,,,-0.344,fred_seed,2000-01-01
 CCHH,,Consumer Cyclical,Restaurants,,,7539156.0,7539156.0,0.0018000001,0.101,fred_seed,2000-01-01
-CCI,Crown Castle Inc.,Real Estate,REIT - Specialty,United States,EQUITY,425481189.0,424477053.0,0.028099999,-0.072,yahoo,2026-12-15
+CCI,Crown Castle Inc.,Real Estate,REIT - Specialty,United States,EQUITY,425481189.0,424655755.0,0.0307,-0.072,yahoo,2026-12-28
 CCID,,Financial Services,Asset Management,,,,,0.57,,fred_seed,2000-01-01
-CCIF,Carlyle Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,21367010.0,21367010.0,0.0005,,yahoo,2026-12-15
-CCII,Cohen Circle Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,26020000.0,21182361.0,0.0001,,yahoo,2026-12-15
+CCIF,Carlyle Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,21367010.0,21367010.0,0.0029,,yahoo,2026-12-28
+CCII,Cohen Circle Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,26020000.0,21182361.0,0.0001,,yahoo,2026-12-28
 CCIIU,,Financial Services,Shell Companies,,,,,2.93,,fred_seed,2000-01-01
 CCIIW,,n/a,n/a,,,6325000.0,6325000.0,,,fred_seed,2000-01-01
 CCIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -1516,162 +1517,162 @@ CCIRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CCIX,,n/a,n/a,,,36662500.0,36662500.0,,,fred_seed,2000-01-01
 CCIXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CCIXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CCJ,Cameco Corporation,Energy,Uranium,Canada,EQUITY,435532978.0,434478989.0,,0.007,yahoo,2026-12-15
-CCK,"Crown Holdings, Inc.",Consumer Cyclical,Packaging & Containers,United States,EQUITY,108051473.0,105711964.0,0.0238,0.159,yahoo,2026-12-15
-CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services,United States,EQUITY,1344610129.0,1245821623.0,0.03,0.035,yahoo,2026-12-15
-CCLD,"CareCloud, Inc.",Healthcare,Health Information Services,United States,EQUITY,42548859.0,36170360.0,0.0207,0.086,yahoo,2026-12-15
+CCJ,Cameco Corporation,Energy,Uranium,Canada,EQUITY,435532978.0,434478989.0,,0.007,yahoo,2026-12-28
+CCK,"Crown Holdings, Inc.",Consumer Cyclical,Packaging & Containers,United States,EQUITY,108051473.0,105711964.0,0.028199999,0.159,yahoo,2026-12-28
+CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services,United States,EQUITY,1335000000.0,1235662651.0,0.033299997,0.021,yahoo,2026-12-28
+CCLD,"CareCloud, Inc.",Healthcare,Health Information Services,United States,EQUITY,42548859.0,36170360.0,0.021300001,0.086,yahoo,2026-12-28
 CCLDO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CCLDP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CCM,Concord Medical Services Holdings Limited,Healthcare,Medical Care Facilities,China,EQUITY,2815458.0,1381927.0,0.0018000001,0.574,yahoo,2026-12-15
-CCNE,CNB Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,29617414.0,28486029.0,0.0256,0.115,yahoo,2026-12-15
+CCM,Concord Medical Services Holdings Limited,Healthcare,Medical Care Facilities,China,EQUITY,2815458.0,1381927.0,0.0029,0.574,yahoo,2026-12-28
+CCNE,CNB Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,29617414.0,28486029.0,0.028900001,0.115,yahoo,2026-12-28
 CCNEP,,Financial Services,Banks - Regional,,,,,0.96,0.115,fred_seed,2000-01-01
 CCO,,Communication Services,Advertising Agencies,,,509093845.0,509093845.0,0.1171,0.087,fred_seed,2000-01-01
-CCOI,"Cogent Communications Holdings, Inc.",Communication Services,Telecom Services,United States,EQUITY,51203883.0,45187520.0,0.2385,-0.047,yahoo,2026-12-15
+CCOI,"Cogent Communications Holdings, Inc.",Communication Services,Telecom Services,United States,EQUITY,51203883.0,45208153.0,0.2448,-0.047,yahoo,2026-12-28
 CCRD,,n/a,n/a,,,7792382.0,7792382.0,,,fred_seed,2000-01-01
 CCRN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CCS,"Century Communities, Inc.",Real Estate,Real Estate - Development,United States,EQUITY,28265299.0,24263498.0,0.113800004,-0.118,yahoo,2026-12-15
-CCSI,"Consensus Cloud Solutions, Inc.",Technology,Software - Infrastructure,United States,EQUITY,17807355.0,15337475.0,0.072399996,0.037,yahoo,2026-12-15
-CCTG,CCSC Technology International Holdings Limited,Industrials,Electrical Equipment & Parts,Hong Kong,EQUITY,654009.0,188203.0,0.0123000005,0.05,yahoo,2026-12-15
-CCU,Compañía Cervecerías Unidas S.A.,Consumer Defensive,Beverages - Brewers,Chile,EQUITY,185139328.0,60225273.0,0.0366,0.155,yahoo,2026-12-15
+CCS,"Century Communities, Inc.",Real Estate,Real Estate - Development,United States,EQUITY,28265299.0,24263498.0,0.123900004,-0.118,yahoo,2026-12-28
+CCSI,"Consensus Cloud Solutions, Inc.",Technology,Software - Infrastructure,United States,EQUITY,17807355.0,15349940.0,0.065799996,0.037,yahoo,2026-12-28
+CCTG,CCSC Technology International Holdings Limited,Industrials,Electrical Equipment & Parts,Hong Kong,EQUITY,654009.0,653085.0,0.0398,0.368,yahoo,2026-12-28
+CCU,Compañía Cervecerías Unidas S.A.,Consumer Defensive,Beverages - Brewers,Chile,EQUITY,185139328.0,60225273.0,0.0309,0.155,yahoo,2026-12-28
 CCXI,,Financial Services,Shell Companies,,,55700000.0,55700000.0,0.0798,,fred_seed,2000-01-01
 CCXIU,,Financial Services,Shell Companies,,,,,0.61,,fred_seed,2000-01-01
 CCXIW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CCZ,Comcast Holdings ZONES,n/a,n/a,,EQUITY,,,,,yahoo,2026-12-15
-CD,Chaince Digital Holdings Inc.,Financial Services,Capital Markets,United States,EQUITY,110003800.0,91516561.0,0.054899998,0.92,yahoo,2026-12-15
-CDE,"Coeur Mining, Inc.",Basic Materials,Gold,United States,EQUITY,1021903475.0,1011520936.0,0.059499998,0.774,yahoo,2026-12-15
-CDIO,"Cardio Diagnostics Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,2959469.0,2836562.0,0.0027,0.257,yahoo,2026-12-15
+CCZ,Comcast Holdings ZONES,n/a,n/a,,EQUITY,,,,,yahoo,2026-12-28
+CD,Chaince Digital Holdings Inc.,Financial Services,Capital Markets,United States,EQUITY,110003800.0,91516561.0,0.0639,0.92,yahoo,2026-12-28
+CDE,"Coeur Mining, Inc.",Basic Materials,Gold,United States,EQUITY,1021903475.0,1011520936.0,0.0683,0.774,yahoo,2026-12-28
+CDIO,"Cardio Diagnostics Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,2959469.0,2836562.0,0.0045,0.257,yahoo,2026-12-28
 CDIOW,,n/a,n/a,,,,,,0.257,fred_seed,2000-01-01
-CDLR,Cadeler plc,Industrials,Engineering & Construction,United Kingdom,EQUITY,355404839.0,336417785.0,0.060100004,0.654,yahoo,2026-12-15
-CDLX,"Cardlytics, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,6101364.0,5392080.0,0.0916,-0.3,yahoo,2026-12-15
+CDLR,Cadeler plc,Industrials,Engineering & Construction,United Kingdom,EQUITY,355404839.0,336417785.0,0.060300004,0.654,yahoo,2026-12-28
+CDLX,"Cardlytics, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,6101364.0,5392080.0,0.0871,-0.3,yahoo,2026-12-28
 CDMO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CDNA,"CareDx, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,52542786.0,50830942.0,0.1302,0.393,yahoo,2026-12-15
-CDNL,Cardinal Infrastructure Group Inc.,Industrials,Engineering & Construction,United States,EQUITY,21373255.0,18330345.0,0.1751,0.651,yahoo,2026-12-15
-CDNS,"Cadence Design Systems, Inc.",Technology,Software - Application,United States,EQUITY,274379000.0,273328128.0,0.026700001,0.22,yahoo,2026-12-15
-CDP,COPT Defense Properties,Real Estate,REIT - Office,United States,EQUITY,113418773.0,112033643.0,0.1259,0.097,yahoo,2026-12-15
-CDRE,"Cadre Holdings, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,42920853.0,29672473.0,0.078600004,0.302,yahoo,2026-12-15
-CDRO,"Codere Online Luxembourg, S.A.",Consumer Cyclical,Gambling,Luxembourg,EQUITY,45469915.0,14875483.0,0.0183,0.184,yahoo,2026-12-15
+CDNA,"CareDx, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,52542786.0,50836196.0,0.1447,0.393,yahoo,2026-12-28
+CDNL,Cardinal Infrastructure Group Inc.,Industrials,Engineering & Construction,United States,EQUITY,21373255.0,16628820.0,0.1816,0.651,yahoo,2026-12-28
+CDNS,"Cadence Design Systems, Inc.",Technology,Software - Application,United States,EQUITY,274379000.0,273355566.0,0.0249,0.22,yahoo,2026-12-28
+CDP,COPT Defense Properties,Real Estate,REIT - Office,United States,EQUITY,113418773.0,112033643.0,0.1257,0.097,yahoo,2026-12-28
+CDRE,"Cadre Holdings, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,42920853.0,29701659.0,0.045500003,0.302,yahoo,2026-12-28
+CDRO,"Codere Online Luxembourg, S.A.",Consumer Cyclical,Gambling,Luxembourg,EQUITY,45469915.0,14875483.0,0.0168,0.184,yahoo,2026-12-28
 CDROW,,n/a,n/a,,,,,,0.184,fred_seed,2000-01-01
-CDT,CDT Equity Inc.,Healthcare,Biotechnology,United States,EQUITY,1900144.0,1799987.0,0.1289,,yahoo,2026-12-15
-CDTG,CDT Environmental Technology Investment Holdings Limited,Industrials,Waste Management,China,EQUITY,3021027.0,2767019.0,0.049200002,-0.014,yahoo,2026-12-15
+CDT,CDT Equity Inc.,Healthcare,Biotechnology,United States,EQUITY,512592.0,1799892.0,0.2187,,yahoo,2026-12-28
+CDTG,CDT Environmental Technology Investment Holdings Limited,Industrials,Waste Management,China,EQUITY,3021027.0,2767019.0,0.0399,-0.014,yahoo,2026-12-28
 CDTTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CDTX,,n/a,n/a,,,31446306.0,31446306.0,,,fred_seed,2000-01-01
-CDW,CDW Corporation,Technology,Information Technology Services,United States,EQUITY,124809323.0,124346280.0,0.077199996,0.177,yahoo,2026-12-15
+CDW,CDW Corporation,Technology,Information Technology Services,United States,EQUITY,124809323.0,124345032.0,0.0645,0.177,yahoo,2026-12-28
 CDXC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CDXS,"Codexis, Inc.",Healthcare,Biotechnology,United States,EQUITY,109597529.0,89454599.0,0.0502,1.24,yahoo,2026-12-15
-CDZI,Cadiz Inc.,Industrials,Pollution & Treatment Controls,United States,EQUITY,90032814.0,62257691.0,0.2092,-0.621,yahoo,2026-12-15
-CDZIP,Cadiz Inc.,Industrials,Pollution & Treatment Controls,United States,EQUITY,,62257691.0,,-0.621,yahoo,2026-12-15
-CE,Celanese Corporation,Basic Materials,Chemicals,United States,EQUITY,109752752.0,102006403.0,0.0968,0.057,yahoo,2026-12-15
+CDXS,"Codexis, Inc.",Healthcare,Biotechnology,United States,EQUITY,109597529.0,89430488.0,0.0336,1.24,yahoo,2026-12-28
+CDZI,Cadiz Inc.,Industrials,Pollution & Treatment Controls,United States,EQUITY,90032814.0,62257691.0,0.2058,-0.621,yahoo,2026-12-28
+CDZIP,Cadiz Inc.,Industrials,Pollution & Treatment Controls,United States,EQUITY,,62257691.0,,-0.621,yahoo,2026-12-28
+CE,Celanese Corporation,Basic Materials,Chemicals,United States,EQUITY,109752752.0,102002013.0,0.113299996,0.057,yahoo,2026-12-28
 CEAD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CEADW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CECO,CECO Environmental Corp.,Industrials,Pollution & Treatment Controls,United States,EQUITY,58627222.0,51690449.0,0.0335,1.047,yahoo,2026-12-15
-CEE,"The Central and Eastern Europe Fund, Inc.",Financial Services,Asset Management,Germany,EQUITY,6520194.0,6520194.0,0.0004,3.178,yahoo,2026-12-15
-CEG,Constellation Energy Corporation,Utilities,Utilities - Independent Power Producers,United States,EQUITY,351608504.0,350427099.0,0.0366,0.454,yahoo,2026-12-15
+CECO,CECO Environmental Corp.,Industrials,Pollution & Treatment Controls,United States,EQUITY,58627222.0,51700416.0,0.0335,1.047,yahoo,2026-12-28
+CEE,"The Central and Eastern Europe Fund, Inc.",Financial Services,Asset Management,Germany,EQUITY,6520194.0,6520194.0,0.00059999997,3.178,yahoo,2026-12-28
+CEG,Constellation Energy Corporation,Utilities,Utilities - Independent Power Producers,United States,EQUITY,351608504.0,350427099.0,0.0373,0.454,yahoo,2026-12-28
 CEIX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CELC,Celcuity Inc.,Healthcare,Biotechnology,United States,EQUITY,49126314.0,33321888.0,0.3173,,yahoo,2026-12-15
-CELH,"Celsius Holdings, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,250556309.0,190868785.0,0.1161,0.168,yahoo,2026-12-15
-CELU,Celularity Inc.,Healthcare,Biotechnology,United States,EQUITY,32450679.0,22463658.0,0.0419,-0.053,yahoo,2026-12-15
+CELC,Celcuity Inc.,Healthcare,Biotechnology,United States,EQUITY,49126314.0,33328274.0,0.3194,,yahoo,2026-12-28
+CELH,"Celsius Holdings, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,250556309.0,190868785.0,0.1263,0.168,yahoo,2026-12-28
+CELU,Celularity Inc.,Healthcare,Biotechnology,United States,EQUITY,32450679.0,22465422.0,0.09819999,2.123,yahoo,2026-12-28
 CELUW,,n/a,n/a,,,,,,-0.774,fred_seed,2000-01-01
-CELZ,"Creative Medical Technology Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,7597557.0,1976504.0,0.0095,,yahoo,2026-12-15
-CENN,Cenntro Inc.,Consumer Cyclical,Auto Manufacturers,United States,EQUITY,2703418.0,2372060.0,0.0128999995,-0.417,yahoo,2026-12-15
-CENT,Central Garden & Pet Company,Consumer Defensive,Packaged Foods,United States,EQUITY,9650221.0,57600692.0,0.0539,-0.207,yahoo,2026-12-15
-CENTA,Central Garden & Pet Company,Consumer Defensive,Packaged Foods,United States,EQUITY,51465929.0,57600692.0,0.031600002,-0.207,yahoo,2026-12-15
-CENX,Century Aluminum Company,Basic Materials,Aluminum,United States,EQUITY,98993295.0,68608293.0,0.1429,0.52,yahoo,2026-12-15
+CELZ,"Creative Medical Technology Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,7597557.0,1956447.0,0.0094,,yahoo,2026-12-28
+CENN,Cenntro Inc.,Consumer Cyclical,Auto Manufacturers,United States,EQUITY,1445639.0,542181.0,0.0424,-0.417,yahoo,2026-12-28
+CENT,Central Garden & Pet Company,Consumer Defensive,Packaged Foods,United States,EQUITY,9650221.0,57600692.0,0.050300002,-0.207,yahoo,2026-12-28
+CENTA,Central Garden & Pet Company,Consumer Defensive,Packaged Foods,United States,EQUITY,51465929.0,57600692.0,0.0398,-0.207,yahoo,2026-12-28
+CENX,Century Aluminum Company,Basic Materials,Aluminum,United States,EQUITY,98993295.0,68608293.0,0.14840001,0.52,yahoo,2026-12-28
 CEP,,n/a,n/a,,,12800000.0,12800000.0,,,fred_seed,2000-01-01
-CEPF,"Cantor Equity Partners IV, Inc.",Financial Services,Shell Companies,United States,EQUITY,45900000.0,41916096.0,0.0001,,yahoo,2026-12-15
-CEPL,"Capstone Energy+, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,32755702.0,25420488.0,0.1367,-0.21,yahoo,2026-12-15
-CEPO,"Cantor Equity Partners I, Inc.",Financial Services,Shell Companies,United States,EQUITY,20500000.0,11866680.0,0.00059999997,,yahoo,2026-12-15
-CEPS,"Cantor Equity Partners VI, Inc.",Financial Services,Shell Companies,United States,EQUITY,11800000.0,9562524.0,0.0001,,yahoo,2026-12-15
+CEPF,"Cantor Equity Partners IV, Inc.",Financial Services,Shell Companies,United States,EQUITY,45900000.0,41916096.0,0.0001,,yahoo,2026-12-28
+CEPL,"Capstone Energy+, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,32755702.0,25420488.0,0.128,-0.21,yahoo,2026-12-28
+CEPO,"Cantor Equity Partners I, Inc.",Financial Services,Shell Companies,United States,EQUITY,20500000.0,11866680.0,0.00059999997,,yahoo,2026-12-28
+CEPS,"Cantor Equity Partners VI, Inc.",Financial Services,Shell Companies,United States,EQUITY,11800000.0,9562524.0,0.0001,,yahoo,2026-12-28
 CEPT,,n/a,n/a,,,30580000.0,30580000.0,,,fred_seed,2000-01-01
-CEPU,Central Puerto S.A.,Utilities,Utilities - Regulated Electric,Argentina,EQUITY,149539538.0,103683052.0,0.0073,1.499,yahoo,2026-12-15
-CEPV,"Cantor Equity Partners V, Inc.",Financial Services,Shell Companies,United States,EQUITY,25540000.0,24999974.0,0.0,,yahoo,2026-12-15
+CEPU,Central Puerto S.A.,Utilities,Utilities - Regulated Electric,Argentina,EQUITY,149539538.0,103683052.0,0.0072000003,1.499,yahoo,2026-12-28
+CEPV,"Cantor Equity Partners V, Inc.",Financial Services,Shell Companies,United States,EQUITY,25540000.0,24999974.0,0.0,,yahoo,2026-12-28
 CERO,,Healthcare,Biotechnology,,,83309742.0,83309742.0,0.0,,fred_seed,2000-01-01
 CEROW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CERS,Cerus Corporation,Healthcare,Medical Devices,United States,EQUITY,201954184.0,195806699.0,0.060900003,0.095,yahoo,2026-12-15
-CERT,"Certara, Inc.",Healthcare,Health Information Services,United States,EQUITY,152543402.0,111959230.0,0.22950001,0.044,yahoo,2026-12-15
-CET,Central Securities Corporation,Financial Services,Asset Management,United States,EQUITY,29549265.0,17514736.0,0.00090000004,0.659,yahoo,2026-12-15
-CETX,"Cemtrex, Inc.",Technology,Software - Infrastructure,United States,EQUITY,651234.0,286854.0,0.099700004,0.087,yahoo,2026-12-15
-CETY,"Clean Energy Technologies, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,12166106.0,10408712.0,0.0038,-0.218,yahoo,2026-12-15
-CEV,Eaton Vance California Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,7033575.0,7033575.0,,0.037,yahoo,2026-12-15
-CEVA,"CEVA, Inc.",Technology,Semiconductors,United States,EQUITY,28527274.0,25274594.0,0.090299994,0.024,yahoo,2026-12-15
-CF,"CF Industries Holdings, Inc.",Basic Materials,Agricultural Inputs,United States,EQUITY,146284911.0,145051729.0,0.0637,0.121,yahoo,2026-12-15
+CERS,Cerus Corporation,Healthcare,Medical Devices,United States,EQUITY,201954184.0,195806699.0,0.060500003,0.095,yahoo,2026-12-28
+CERT,"Certara, Inc.",Healthcare,Health Information Services,United States,EQUITY,152543402.0,111959230.0,0.2355,0.044,yahoo,2026-12-28
+CET,Central Securities Corporation,Financial Services,Asset Management,United States,EQUITY,29549265.0,17514736.0,0.0005,0.659,yahoo,2026-12-28
+CETX,"Cemtrex, Inc.",Technology,Software - Infrastructure,United States,EQUITY,651234.0,286854.0,0.0868,0.087,yahoo,2026-12-28
+CETY,"Clean Energy Technologies, Inc.",Industrials,Specialty Industrial Machinery,United States,EQUITY,12166106.0,10408712.0,0.0067000003,-0.218,yahoo,2026-12-28
+CEV,Eaton Vance California Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,7033575.0,7033575.0,,0.037,yahoo,2026-12-28
+CEVA,"CEVA, Inc.",Technology,Semiconductors,United States,EQUITY,28527274.0,25274594.0,0.089899994,0.024,yahoo,2026-12-28
+CF,"CF Industries Holdings, Inc.",Basic Materials,Agricultural Inputs,United States,EQUITY,146284911.0,145051729.0,0.066300005,0.121,yahoo,2026-12-28
 CFB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CFBK,CF Bankshares Inc.,Financial Services,Banks - Regional,United States,EQUITY,6689655.0,5661790.0,0.024500001,0.544,yahoo,2026-12-15
-CFFI,C&F Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,3249776.0,3040653.0,0.032,0.071,yahoo,2026-12-15
-CFFN,"Capitol Federal Financial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,122666563.0,103309439.0,0.0785,0.126,yahoo,2026-12-15
-CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional,United States,EQUITY,419195029.0,415627679.0,0.0001,0.119,yahoo,2026-12-15
+CFBK,CF Bankshares Inc.,Financial Services,Banks - Regional,United States,EQUITY,6689655.0,5661790.0,0.0279,0.544,yahoo,2026-12-28
+CFFI,C&F Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,3249776.0,3040653.0,0.0381,0.071,yahoo,2026-12-28
+CFFN,"Capitol Federal Financial, Inc.",Financial Services,Banks - Regional,United States,EQUITY,122037834.0,103309439.0,0.0881,0.126,yahoo,2026-12-28
+CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional,United States,EQUITY,419195029.0,415627679.0,0.0001,0.119,yahoo,2026-12-28
 CFLT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CFND,C1 Fund Inc.,Financial Services,Asset Management,United States,EQUITY,6096148.0,6096148.0,,,yahoo,2026-12-15
-CFR,"Cullen/Frost Bankers, Inc.",Financial Services,Banks - Regional,United States,EQUITY,62180525.0,61388345.0,0.00029999999,0.056,yahoo,2026-12-15
+CFND,C1 Fund Inc.,Financial Services,Asset Management,United States,EQUITY,6096148.0,6096148.0,,,yahoo,2026-12-28
+CFR,"Cullen/Frost Bankers, Inc.",Financial Services,Banks - Regional,United States,EQUITY,62180525.0,61388967.0,0.00029999999,0.056,yahoo,2026-12-28
 CFSB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CG,The Carlyle Group Inc.,Financial Services,Asset Management,United States,EQUITY,353914742.0,256266126.0,0.0834,-0.185,yahoo,2026-12-15
+CG,The Carlyle Group Inc.,Financial Services,Asset Management,United States,EQUITY,353914742.0,255087589.0,0.0734,-0.185,yahoo,2026-12-28
 CGABL,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CGAU,Centerra Gold Inc.,Basic Materials,Gold,Canada,EQUITY,193671809.0,192872782.0,,0.266,yahoo,2026-12-15
-CGBD,"Carlyle Secured Lending, Inc.",Financial Services,Asset Management,United States,EQUITY,68010677.0,68010677.0,0.0366,-0.05,yahoo,2026-12-15
+CGAU,Centerra Gold Inc.,Basic Materials,Gold,Canada,EQUITY,193671809.0,192872782.0,,0.266,yahoo,2026-12-28
+CGBD,"Carlyle Secured Lending, Inc.",Financial Services,Asset Management,United States,EQUITY,68010677.0,68010677.0,0.043,-0.05,yahoo,2026-12-28
 CGBS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CGBSW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CGC,Canopy Growth Corporation,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,423352668.0,422412825.0,0.0796,0.22,yahoo,2026-12-15
-CGCF,Cartesian Growth Corporation IV,Financial Services,Shell Companies,United States,EQUITY,27500000.0,27500000.0,,,yahoo,2026-12-15
+CGC,Canopy Growth Corporation,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,EQUITY,423352668.0,422412825.0,0.0798,0.22,yahoo,2026-12-28
+CGCF,Cartesian Growth Corporation IV,Financial Services,Shell Companies,United States,EQUITY,27500000.0,27500000.0,,,yahoo,2026-12-28
 CGCFU,,Financial Services,Shell Companies,,,,,0.68,,fred_seed,2000-01-01
 CGCFW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CGCT,,n/a,n/a,,,34500000.0,34500000.0,,,fred_seed,2000-01-01
 CGCTU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CGCTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CGEM,"Cullinan Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,64920924.0,48928953.0,0.1754,,yahoo,2026-12-15
-CGEN,Compugen Ltd.,Healthcare,Biotechnology,Israel,EQUITY,94724146.0,94555951.0,0.019199999,1.021,yahoo,2026-12-15
-CGNT,Cognyte Software Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,73985643.0,55369376.0,0.0073,0.125,yahoo,2026-12-15
-CGNX,Cognex Corporation,Technology,Scientific & Technical Instruments,United States,EQUITY,168378060.0,167627094.0,0.0425,0.132,yahoo,2026-12-15
-CGO,Calamos Global Total Return Fund,Financial Services,Asset Management,United States,EQUITY,9827294.0,9827294.0,0.0053,-0.273,yahoo,2026-12-15
-CGON,"CG Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,89318916.0,68899719.0,0.0938,-0.037,yahoo,2026-12-15
-CGTL,Creative Global Technology Holdings Limited,Consumer Cyclical,Specialty Retail,Hong Kong,EQUITY,1152588.0,1094375.0,0.4623,0.503,yahoo,2026-12-15
-CGTX,"Cognition Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,95100822.0,87516531.0,0.0546,,yahoo,2026-12-15
-CHA,Chagee Holdings Limited,Consumer Cyclical,Restaurants,China,EQUITY,125489219.0,37049372.0,0.0546,0.251,yahoo,2026-12-15
+CGEM,"Cullinan Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,64920924.0,48923759.0,0.1765,,yahoo,2026-12-28
+CGEN,Compugen Ltd.,Healthcare,Biotechnology,Israel,EQUITY,94724146.0,94555951.0,0.0163,1.021,yahoo,2026-12-28
+CGNT,Cognyte Software Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,73985643.0,54819662.0,0.0082,0.125,yahoo,2026-12-28
+CGNX,Cognex Corporation,Technology,Scientific & Technical Instruments,United States,EQUITY,168378060.0,167627094.0,0.039100002,0.132,yahoo,2026-12-28
+CGO,Calamos Global Total Return Fund,Financial Services,Asset Management,United States,EQUITY,9827294.0,9827294.0,0.0042,-0.273,yahoo,2026-12-28
+CGON,"CG Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,89318916.0,68871137.0,0.094799995,-0.037,yahoo,2026-12-28
+CGTL,Creative Global Technology Holdings Limited,Consumer Cyclical,Specialty Retail,Hong Kong,EQUITY,1152588.0,1095922.0,0.6193,0.503,yahoo,2026-12-28
+CGTX,"Cognition Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,95100822.0,87383390.0,0.0452,,yahoo,2026-12-28
+CHA,Chagee Holdings Limited,Consumer Cyclical,Restaurants,China,EQUITY,125489219.0,37049372.0,0.0555,0.251,yahoo,2026-12-28
 CHAC,,n/a,n/a,,,29973333.0,29973333.0,,,fred_seed,2000-01-01
 CHACR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CHACU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CHAD,,Financial Services,Asset Management,,,,,0.13,-0.474,fred_seed,2000-01-01
-CHAI,Core AI Holdings,Communication Services,Internet Content & Information,United States,EQUITY,1300000.0,565630.0,0.0295,0.432,yahoo,2026-12-15
-CHAR,Charlton Aria Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,4579037.0,1504285.0,,,yahoo,2026-12-15
+CHAI,Core AI Holdings,Communication Services,Internet Content & Information,United States,EQUITY,1300000.0,565630.0,0.0365,0.432,yahoo,2026-12-28
+CHAR,Charlton Aria Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,4579037.0,1504285.0,,,yahoo,2026-12-28
 CHARR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CHARU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-CHCI,"Comstock Holding Companies, Inc.",Real Estate,Real Estate Services,United States,EQUITY,10062830.0,3732141.0,0.0476,0.341,yahoo,2026-12-15
-CHCO,City Holding Company,Financial Services,Banks - Regional,United States,EQUITY,14076100.0,13832865.0,0.1174,0.024,yahoo,2026-12-15
-CHCT,Community Healthcare Trust Incorporated,Real Estate,REIT - Healthcare Facilities,United States,EQUITY,28739383.0,25263105.0,0.032899998,0.044,yahoo,2026-12-15
-CHD,"Church & Dwight Co., Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,236032052.0,235345199.0,0.0508,0.01,yahoo,2026-12-15
-CHDN,Churchill Downs Incorporated,Consumer Cyclical,Gambling,United States,EQUITY,68548342.0,64632861.0,0.0759,0.019,yahoo,2026-12-15
-CHE,Chemed Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,12959956.0,11894907.0,0.0688,0.106,yahoo,2026-12-15
+CHCI,"Comstock Holding Companies, Inc.",Real Estate,Real Estate Services,United States,EQUITY,10062830.0,3730599.0,0.044,0.341,yahoo,2026-12-28
+CHCO,City Holding Company,Financial Services,Banks - Regional,United States,EQUITY,14076100.0,13832865.0,0.1274,0.024,yahoo,2026-12-28
+CHCT,Community Healthcare Trust Incorporated,Real Estate,REIT - Healthcare Facilities,United States,EQUITY,28739383.0,25263105.0,0.041199997,0.044,yahoo,2026-12-28
+CHD,"Church & Dwight Co., Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,236032052.0,235345199.0,0.060100004,0.01,yahoo,2026-12-28
+CHDN,Churchill Downs Incorporated,Consumer Cyclical,Gambling,United States,EQUITY,68548342.0,64632861.0,0.0868,0.019,yahoo,2026-12-28
+CHE,Chemed Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,12959956.0,11895166.0,0.059,0.106,yahoo,2026-12-28
 CHEB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CHEC,Chenghe Acquisition III Co.,Financial Services,Shell Companies,Singapore,EQUITY,13058000.0,12776516.0,0.0,,yahoo,2026-12-15
+CHEC,Chenghe Acquisition III Co.,Financial Services,Shell Companies,Singapore,EQUITY,13058000.0,12776516.0,0.0,,yahoo,2026-12-28
 CHECU,,Financial Services,Shell Companies,,,0.0,0.0,81.44,,fred_seed,2000-01-01
 CHECW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CHEF,"The Chefs' Warehouse, Inc.",Consumer Defensive,Food Distribution,United States,EQUITY,43462895.0,39635987.0,0.0775,0.112,yahoo,2026-12-15
+CHEF,"The Chefs' Warehouse, Inc.",Consumer Defensive,Food Distribution,United States,EQUITY,43462895.0,39697704.0,0.0776,0.112,yahoo,2026-12-28
 CHEK,,n/a,n/a,,,5851043.0,5851043.0,,,fred_seed,2000-01-01
-CHGA,Change Agents Corporation,Real Estate,Real Estate Services,United States,EQUITY,1801395.0,1480571.0,0.0505,,yahoo,2026-12-15
-CHGG,"Chegg, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,111169557.0,101707916.0,0.053400002,-0.402,yahoo,2026-12-15
-CHH,"Choice Hotels International, Inc.",Consumer Cyclical,Lodging,United States,EQUITY,44508546.0,34365338.0,0.24129999,0.027,yahoo,2026-12-15
-CHI,Calamos Convertible Opportunities and Income Fund,Financial Services,Asset Management,United States,EQUITY,80871314.0,80871314.0,0.0058999998,-0.454,yahoo,2026-12-15
-CHKP,Check Point Software Technologies Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,102100634.0,76627980.0,0.0708,-0.011,yahoo,2026-12-15
-CHMG,Chemung Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,4822821.0,3309902.0,0.0495,0.248,yahoo,2026-12-15
+CHGA,Change Agents Corporation,Real Estate,Real Estate Services,United States,EQUITY,1801395.0,1480571.0,0.0756,,yahoo,2026-12-28
+CHGG,"Chegg, Inc.",Consumer Defensive,Education & Training Services,United States,EQUITY,111169557.0,101739043.0,0.0544,-0.402,yahoo,2026-12-28
+CHH,"Choice Hotels International, Inc.",Consumer Cyclical,Lodging,United States,EQUITY,44508546.0,34405591.0,0.2567,0.027,yahoo,2026-12-28
+CHI,Calamos Convertible Opportunities and Income Fund,Financial Services,Asset Management,United States,EQUITY,80871314.0,80871314.0,0.0045,-0.454,yahoo,2026-12-28
+CHKP,Check Point Software Technologies Ltd.,Technology,Software - Infrastructure,Israel,EQUITY,102100634.0,76627980.0,0.0689,-0.011,yahoo,2026-12-28
+CHMG,Chemung Financial Corporation,Financial Services,Banks - Regional,United States,EQUITY,4822821.0,3304452.0,0.0473,0.248,yahoo,2026-12-28
 CHMI,Cherry Hill Mortgage Investment Corporation,Real Estate,REIT - Mortgage,United States,EQUITY,36947394.0,36414613.0,0.0001,-0.191,yahoo,2026-12-15
 CHN,,n/a,n/a,,,9670647.0,9670647.0,,,fred_seed,2000-01-01
-CHNR,"China Natural Resources, Inc.",Basic Materials,Other Industrial Metals & Mining,China,EQUITY,1256388.0,567900.0,0.007900001,,yahoo,2026-12-15
-CHOW,ChowChow Cloud International Holdings Limited,Technology,Software - Infrastructure,Hong Kong,EQUITY,1225915.0,1161375.0,0.0525,-0.126,yahoo,2026-12-15
-CHPG,ChampionsGate Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,8617125.0,7597129.0,0.00090000004,,yahoo,2026-12-15
+CHNR,"China Natural Resources, Inc.",Basic Materials,Other Industrial Metals & Mining,China,EQUITY,1256388.0,567900.0,0.0064,,yahoo,2026-12-28
+CHOW,ChowChow Cloud International Holdings Limited,Technology,Software - Infrastructure,Hong Kong,EQUITY,1225915.0,1161375.0,0.0525,-0.126,yahoo,2026-12-28
+CHPG,ChampionsGate Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,8617125.0,7697101.0,0.0008,,yahoo,2026-12-28
 CHPGR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CHPGU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-CHPT,"ChargePoint Holdings, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,29736013.0,28921544.0,0.20030001,0.143,yahoo,2026-12-15
-CHR,"Cheer Holding, Inc.",Communication Services,Advertising Agencies,China,EQUITY,1845453.0,1624906.0,0.040900003,-0.147,yahoo,2026-12-15
-CHRD,Chord Energy Corporation,Energy,Oil & Gas E&P,United States,EQUITY,53183193.0,52668912.0,0.0988,0.29,yahoo,2026-12-15
-CHRN,ChronoScale Holdings Corporation,Technology,Information Technology Services,United States,EQUITY,165154251.0,4010855.0,0.0376,1.481,yahoo,2026-12-15
+CHPT,"ChargePoint Holdings, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,29736013.0,28858206.0,0.1785,0.143,yahoo,2026-12-28
+CHR,"Cheer Holding, Inc.",Communication Services,Advertising Agencies,China,EQUITY,1845453.0,1624906.0,0.040700004,-0.147,yahoo,2026-12-28
+CHRD,Chord Energy Corporation,Energy,Oil & Gas E&P,United States,EQUITY,53183193.0,52668912.0,0.116000004,0.29,yahoo,2026-12-28
+CHRN,ChronoScale Holdings Corporation,Technology,Information Technology Services,United States,EQUITY,165154251.0,4312325.0,0.0544,1.481,yahoo,2026-12-28
 CHRO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-CHRS,"Coherus Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,154538277.0,146707823.0,0.101,0.234,yahoo,2026-12-15
-CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,115989468.0,115531196.0,0.0652,0.295,yahoo,2026-12-15
+CHRS,"Coherus Oncology, Inc.",Healthcare,Biotechnology,United States,EQUITY,154538277.0,146707823.0,0.0837,0.234,yahoo,2026-12-28
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,115989468.0,115533514.0,0.081099994,0.295,yahoo,2026-12-28
 CHSCL,,Consumer Defensive,Farm Products,,,,,0.2,0.212,fred_seed,2000-01-01
 CHSCM,,Consumer Defensive,Farm Products,,,,,0.03,0.212,fred_seed,2000-01-01
 CHSCN,,Consumer Defensive,Farm Products,,,,,0.15,0.212,fred_seed,2000-01-01
 CHSCO,,Consumer Defensive,Farm Products,,,,,1.3,0.212,fred_seed,2000-01-01
 CHSCP,,Consumer Defensive,Farm Products,,,,,0.0005,0.212,fred_seed,2000-01-01
-CHSN,Chanson International Holding,Consumer Cyclical,Restaurants,China,EQUITY,724154.0,20951.0,0.7389,-0.045,yahoo,2026-12-15
-CHT,"Chunghwa Telecom Co., Ltd.",Communication Services,Telecom Services,Taiwan,EQUITY,775744655.0,1654849527.0,0.0069999998,0.167,yahoo,2026-12-15
+CHSN,Chanson International Holding,Consumer Cyclical,Restaurants,China,EQUITY,724154.0,20951.0,0.0366,-0.045,yahoo,2026-12-28
+CHT,"Chunghwa Telecom Co., Ltd.",Communication Services,Telecom Services,Taiwan,EQUITY,775744655.0,1654849527.0,0.0073,0.167,yahoo,2026-12-28
 CHTR,"Charter Communications, Inc.",Communication Services,Telecom Services,United States,EQUITY,114454220.0,110553622.0,0.4076,0.091,yahoo,2026-12-15
 CHTRP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 CHW,Calamos Global Dynamic Income Fund,Financial Services,Asset Management,United States,EQUITY,63864387.0,63864387.0,0.0034,-0.236,yahoo,2026-12-15
@@ -2953,6 +2954,7 @@ FLC,Flaherty & Crumrine Total Return Fund Inc.,Financial Services,Asset Manageme
 FLD,"Fold Holdings, Inc.",Financial Services,Capital Markets,United States,EQUITY,55062458.0,13669806.0,0.0178,-0.438,yahoo,2026-12-16
 FLDDW,,n/a,n/a,,,,,,-0.438,fred_seed,2000-01-01
 FLEX,Flex Ltd.,Technology,Electronic Components,United States,EQUITY,369460804.0,366700932.0,0.0313,0.248,yahoo,2026-12-16
+FLEXV,Flex Ltd.,,,United States,EQUITY,,366700932.0,,0.248,yahoo,2026-12-28
 FLG,"Flagstar Bank, National Association",Financial Services,Banks - Regional,United States,EQUITY,398226177.0,282473774.0,0.0001,-0.056,yahoo,2026-12-16
 FLGC,,n/a,n/a,,,2412411.0,2412411.0,,,fred_seed,2000-01-01
 FLGT,"Fulgent Genetics, Inc.",Healthcare,Diagnostics & Research,United States,EQUITY,27939000.0,17126328.0,0.0792,0.075,yahoo,2026-12-16
@@ -5159,6 +5161,7 @@ MTUS,Metallus Inc.,Basic Materials,Steel,United States,EQUITY,41258894.0,3578961
 MTVA,MetaVia Inc.,Healthcare,Biotechnology,United States,EQUITY,6742889.0,4959058.0,0.0089,,yahoo,2026-12-18
 MTW,"The Manitowoc Company, Inc.",Industrials,Farm & Heavy Construction Machinery,United States,EQUITY,36106976.0,33344070.0,0.041199997,0.109,yahoo,2026-12-18
 MTX,Minerals Technologies Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,31068249.0,30602847.0,0.038900003,0.042,yahoo,2026-12-18
+MTXL,,Healthcare,Biotechnology,United States,EQUITY,,,,,yahoo,2026-12-28
 MTZ,"MasTec, Inc.",Industrials,Engineering & Construction,United States,EQUITY,80304948.0,62361845.0,0.0809,0.299,yahoo,2026-12-18
 MU,"Micron Technology, Inc.",Technology,Semiconductors,United States,EQUITY,1134934313.0,1127678201.0,0.0216,3.793,yahoo,2026-12-18
 MUA,"BlackRock MuniAssets Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,67139761.0,50924144.0,0.0044,0.416,yahoo,2026-12-18
