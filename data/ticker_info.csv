@@ -416,6 +416,7 @@ AMBO,Ambow Education Holding Ltd. Am,Consumer Defensive,Education & Training Ser
 AMBP,Ardagh Metal Packaging S.A.,Consumer Cyclical,Packaging & Containers,Luxembourg,EQUITY,597706314.0,142551450.0,0.061300002,0.186,yahoo,2026-12-25
 AMBQ,"Ambiq Micro, Inc.",Technology,Semiconductors,United States,EQUITY,24880872.0,22228571.0,0.1037,1.1,yahoo,2026-12-25
 AMBR,Amber International Holding Limited,Technology,Software - Infrastructure,Singapore,EQUITY,87028604.0,6099723.0,0.0242,-0.152,yahoo,2026-12-25
+AMBX,"Ambros Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,,,,,yahoo,2026-12-29
 AMC,"AMC Entertainment Holdings, Inc.",Communication Services,Entertainment,United States,EQUITY,892604638.0,831086326.0,0.040999997,0.316,yahoo,2026-12-25
 AMCI,AMC Robotics Corporation,Technology,Computer Hardware,United States,EQUITY,23889661.0,4377780.0,0.0218,-0.355,yahoo,2026-12-25
 AMCR,Amcor plc,Consumer Cyclical,Packaging & Containers,Switzerland,EQUITY,461845690.0,460049110.0,0.0505,0.067,yahoo,2026-12-25
@@ -2231,203 +2232,203 @@ DHCNL,,n/a,n/a,,,,,,-0.054,fred_seed,2000-01-01
 DHF,BNY Mellon High Yield Strategies Fund,Financial Services,Asset Management,United States,EQUITY,72736534.0,72736534.0,,-0.067,yahoo,2026-12-29
 DHI,"D.R. Horton, Inc.",Consumer Cyclical,Residential Construction,United States,EQUITY,267306686.0,238358095.0,0.0514,-0.032,yahoo,2026-12-29
 DHIL,,n/a,n/a,,,2704671.0,2704671.0,,,fred_seed,2000-01-01
-DHR,Danaher Corporation,Healthcare,Diagnostics & Research,United States,EQUITY,703530815.0,626374591.0,0.0124,0.083,yahoo,2026-12-15
-DHT,"DHT Holdings, Inc.",Energy,Oil & Gas Midstream,Bermuda,EQUITY,178160854.0,144125254.0,0.1294,1.973,yahoo,2026-12-15
-DHX,"DHI Group, Inc.",Technology,Software - Application,United States,EQUITY,42475121.0,29996960.0,0.0093,0.004,yahoo,2026-12-15
-DHY,UBS Asset Management High Yield Credit Fund,Financial Services,Asset Management,United States,EQUITY,13814617.0,13814617.0,0.016900001,-0.04,yahoo,2026-12-15
+DHR,Danaher Corporation,Healthcare,Diagnostics & Research,United States,EQUITY,703530815.0,626381626.0,0.013200001,0.083,yahoo,2026-12-29
+DHT,"DHT Holdings, Inc.",Energy,Oil & Gas Midstream,Bermuda,EQUITY,178160854.0,144125254.0,0.1268,1.973,yahoo,2026-12-29
+DHX,"DHI Group, Inc.",Technology,Software - Application,United States,EQUITY,42475121.0,29996960.0,0.028099999,0.004,yahoo,2026-12-29
+DHY,UBS Asset Management High Yield Credit Fund,Financial Services,Asset Management,United States,EQUITY,13814617.0,13814617.0,0.012999999,-0.04,yahoo,2026-12-29
 DIAX,,n/a,n/a,,,36366913.0,36366913.0,,,fred_seed,2000-01-01
-DIBS,"1stdibs.Com, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,34050988.0,19726759.0,0.0401,0.051,yahoo,2026-12-15
-DIN,"Dine Brands Global, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,12295050.0,11528454.0,0.1534,0.152,yahoo,2026-12-15
-DINO,HF Sinclair Corporation,Energy,Oil & Gas Refining & Marketing,United States,EQUITY,169271164.0,165878718.0,0.0375,0.497,yahoo,2026-12-15
-DIOD,Diodes Incorporated,Technology,Semiconductors,United States,EQUITY,45700303.0,44779899.0,0.0793,0.358,yahoo,2026-12-15
-DIS,The Walt Disney Company,Communication Services,Entertainment,United States,EQUITY,1708029668.0,1705330981.0,0.014199999,0.155,yahoo,2026-12-15
+DIBS,"1stdibs.Com, Inc.",Communication Services,Internet Content & Information,United States,EQUITY,34050988.0,19783965.0,0.0497,0.051,yahoo,2026-12-29
+DIN,"Dine Brands Global, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,12295050.0,11528454.0,0.1421,0.152,yahoo,2026-12-29
+DINO,HF Sinclair Corporation,Energy,Oil & Gas Refining & Marketing,United States,EQUITY,169271164.0,165882146.0,0.0422,0.497,yahoo,2026-12-29
+DIOD,Diodes Incorporated,Technology,Semiconductors,United States,EQUITY,45700303.0,44800007.0,0.086,0.358,yahoo,2026-12-29
+DIS,The Walt Disney Company,Communication Services,Entertainment,United States,EQUITY,1708029668.0,1705160178.0,0.0185,0.155,yahoo,2026-12-29
 DIST,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DIT,AMCON Distributing Company,Consumer Defensive,Food Distribution,United States,EQUITY,998678.0,252725.0,0.005,0.146,yahoo,2026-12-15
-DJCO,Daily Journal Corporation,Technology,Software - Application,United States,EQUITY,1377952.0,1359708.0,0.19450001,0.153,yahoo,2026-12-15
-DJP,iPath Bloomberg Commodity Index Total Return(SM) ETN,n/a,n/a,,ETF,,,,,yahoo,2026-12-15
-DJT,Trump Media & Technology Group Corp.,Communication Services,Internet Content & Information,United States,EQUITY,278428262.0,161385374.0,0.1565,2.05,yahoo,2026-12-15
+DIT,AMCON Distributing Company,Consumer Defensive,Food Distribution,United States,EQUITY,998678.0,252725.0,0.0054,0.146,yahoo,2026-12-29
+DJCO,Daily Journal Corporation,Technology,Software - Application,United States,EQUITY,1377952.0,1359847.0,0.2152,-0.051,yahoo,2026-12-29
+DJP,iPath Bloomberg Commodity Index Total Return(SM) ETN,n/a,n/a,,ETF,,,,,yahoo,2026-12-29
+DJT,Trump Media & Technology Group Corp.,Communication Services,Internet Content & Information,United States,EQUITY,524388231.0,160683734.0,0.2134,2.05,yahoo,2026-12-29
 DJTWW,,n/a,n/a,,,319334680.0,319334680.0,,2.05,fred_seed,2000-01-01
-DK,"Delek US Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,United States,EQUITY,60614153.0,59287309.0,0.1487,0.521,yahoo,2026-12-15
-DKI,Darkiris Inc.,Communication Services,Electronic Gaming & Multimedia,Hong Kong,EQUITY,1012346.0,12671.0,0.2044,0.139,yahoo,2026-12-15
+DK,"Delek US Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,United States,EQUITY,60614153.0,59293371.0,0.1528,0.521,yahoo,2026-12-29
+DKI,Darkiris Inc.,Communication Services,Electronic Gaming & Multimedia,Hong Kong,EQUITY,1012346.0,12671.0,0.0444,0.139,yahoo,2026-12-29
 DKL,,Energy,Oil & Gas Refining & Marketing,,,57811596.0,57811596.0,0.0223,0.425,fred_seed,2000-01-01
-DKNG,DraftKings Inc.,Consumer Cyclical,Gambling,United States,EQUITY,498291090.0,455168979.0,0.1007,0.162,yahoo,2026-12-15
-DKS,"DICK'S Sporting Goods, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,59702042.0,42583981.0,0.2456,0.232,yahoo,2026-12-15
-DLB,"Dolby Laboratories, Inc.",Industrials,Specialty Business Services,United States,EQUITY,59416894.0,57719150.0,0.1524,0.217,yahoo,2026-12-15
-DLHC,DLH Holdings Corp.,Industrials,Specialty Business Services,United States,EQUITY,14708086.0,5949794.0,0.0063,-0.548,yahoo,2026-12-15
+DKNG,DraftKings Inc.,Consumer Cyclical,Gambling,United States,EQUITY,498291090.0,455582561.0,0.0994,0.162,yahoo,2026-12-29
+DKS,"DICK'S Sporting Goods, Inc.",Consumer Cyclical,Specialty Retail,United States,EQUITY,59702042.0,42493213.0,0.2305,0.232,yahoo,2026-12-29
+DLB,"Dolby Laboratories, Inc.",Industrials,Specialty Business Services,United States,EQUITY,58823465.0,57670007.0,0.14729999,0.217,yahoo,2026-12-29
+DLHC,DLH Holdings Corp.,Industrials,Specialty Business Services,United States,EQUITY,14708086.0,5852897.0,0.010299999,-0.548,yahoo,2026-12-29
 DLNG,,Energy,Oil & Gas Midstream,,,36382011.0,36382011.0,0.0068,0.131,fred_seed,2000-01-01
-DLO,DLocal Limited,Technology,Software - Infrastructure,Uruguay,EQUITY,177506876.0,108438241.0,0.1347,0.409,yahoo,2026-12-15
-DLPN,"Dolphin Entertainment, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,13033831.0,9239422.0,0.0018000001,0.083,yahoo,2026-12-15
-DLR,"Digital Realty Trust, Inc.",Real Estate,REIT - Specialty,United States,EQUITY,378325884.0,358580990.0,0.0,0.207,yahoo,2026-12-15
-DLTH,Duluth Holdings Inc.,Consumer Cyclical,Apparel Retail,United States,EQUITY,34637643.0,12685775.0,0.0221,-0.009,yahoo,2026-12-15
-DLTR,"Dollar Tree, Inc.",Consumer Defensive,Discount Stores,United States,EQUITY,185919516.0,175904032.0,0.066700004,0.069,yahoo,2026-12-15
-DLX,Deluxe Corporation,Industrials,Conglomerates,United States,EQUITY,45902913.0,44469824.0,0.1166,0.025,yahoo,2026-12-15
-DLXY,Delixy Holdings Limited,Energy,Oil & Gas Refining & Marketing,Singapore,EQUITY,1434800.0,999999.0,0.0332,0.202,yahoo,2026-12-15
-DLY,DoubleLine Yield Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,48539059.0,48539058.0,,,yahoo,2026-12-15
+DLO,DLocal Limited,Technology,Software - Infrastructure,Uruguay,EQUITY,177506876.0,108438241.0,0.13949999,0.409,yahoo,2026-12-29
+DLPN,"Dolphin Entertainment, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,13033831.0,9199148.0,0.0015,0.083,yahoo,2026-12-29
+DLR,"Digital Realty Trust, Inc.",Real Estate,REIT - Specialty,United States,EQUITY,378325884.0,358580990.0,0.0001,0.207,yahoo,2026-12-29
+DLTH,Duluth Holdings Inc.,Consumer Cyclical,Apparel Retail,United States,EQUITY,34637643.0,12704396.0,0.038599998,-0.009,yahoo,2026-12-29
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,Discount Stores,United States,EQUITY,185919516.0,175907750.0,0.0626,0.069,yahoo,2026-12-29
+DLX,Deluxe Corporation,Industrials,Conglomerates,United States,EQUITY,45902913.0,44472119.0,0.119399995,0.025,yahoo,2026-12-29
+DLXY,Delixy Holdings Limited,Energy,Oil & Gas Refining & Marketing,Singapore,EQUITY,1434800.0,999999.0,0.0318,0.202,yahoo,2026-12-29
+DLY,DoubleLine Yield Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,48539059.0,48539058.0,,,yahoo,2026-12-29
 DM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DMA,Destra Multi-Alternative Fund,Financial Services,Asset Management,United States,EQUITY,8963239.0,8963239.0,0.0023999999,,yahoo,2026-12-15
-DMAA,Drugs Made In America Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,24276913.0,19788112.0,0.0042,,yahoo,2026-12-15
+DMA,Destra Multi-Alternative Fund,Financial Services,Asset Management,United States,EQUITY,8963239.0,8963239.0,0.0013,,yahoo,2026-12-29
+DMAA,Drugs Made In America Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,24276913.0,19788112.0,0.0047,,yahoo,2026-12-29
 DMAAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DMAAU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
-DMAC,DiaMedica Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,64707474.0,28847824.0,0.10560001,,yahoo,2026-12-15
-DMB,"BNY Mellon Municipal Bond Infrastructure Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,18405973.0,18405973.0,,0.035,yahoo,2026-12-15
-DMC,Del Monte Corporation,Consumer Defensive,Farm Products,Cayman Islands,EQUITY,47147664.0,42409795.0,0.0998,0.072,yahoo,2026-12-15
+DMAC,DiaMedica Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,64707474.0,28847824.0,0.111499995,,yahoo,2026-12-29
+DMB,"BNY Mellon Municipal Bond Infrastructure Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,18405973.0,18405973.0,,0.035,yahoo,2026-12-29
+DMC,Del Monte Corporation,Consumer Defensive,Farm Products,Cayman Islands,EQUITY,47147664.0,42409795.0,0.113000005,0.072,yahoo,2026-12-29
 DMF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DMII,Drugs Made In America Acquisition II Corp.,Financial Services,Shell Companies,United States,EQUITY,63700000.0,54008045.0,0.0011999999,,yahoo,2026-12-15
+DMII,Drugs Made In America Acquisition II Corp.,Financial Services,Shell Companies,United States,EQUITY,63700000.0,54008045.0,0.001,,yahoo,2026-12-29
 DMIIR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DMIIU,,Financial Services,Shell Companies,,,,,0.33,,fred_seed,2000-01-01
 DMLP,,Energy,Oil & Gas E&P,,,50341408.0,50341408.0,0.0095999995,0.452,fred_seed,2000-01-01
 DMN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DMO,Western Asset Mortgage Opportunity Fund Inc.,Financial Services,Asset Management,United States,EQUITY,11427128.0,11427128.0,,-0.087,yahoo,2026-12-15
-DMRA,"Damora Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,61904742.0,41555415.0,0.0766,,yahoo,2026-12-15
-DMRC,Digimarc Corporation,Technology,Software - Application,United States,EQUITY,27688181.0,21564844.0,0.1684,-0.155,yahoo,2026-12-15
+DMO,Western Asset Mortgage Opportunity Fund Inc.,Financial Services,Asset Management,United States,EQUITY,11427128.0,11427128.0,,-0.087,yahoo,2026-12-29
+DMRA,"Damora Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,71488076.0,41222368.0,0.0773,,yahoo,2026-12-29
+DMRC,Digimarc Corporation,Technology,Software - Application,United States,EQUITY,27688181.0,21564568.0,0.17979999,-0.155,yahoo,2026-12-29
 DMYY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DNA,"Ginkgo Bioworks Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,53943682.0,52168713.0,0.1539,-0.057,yahoo,2026-12-15
+DNA,"Ginkgo Bioworks Holdings, Inc.",Healthcare,Biotechnology,United States,EQUITY,53943682.0,52168065.0,0.17979999,-0.057,yahoo,2026-12-29
 DNB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DNLI,Denali Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,160290546.0,155403287.0,0.09060001,,yahoo,2026-12-15
+DNLI,Denali Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,160290546.0,155403287.0,0.094799995,,yahoo,2026-12-29
 DNMR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DNMX,Dynamix Corporation III,Financial Services,Shell Companies,United States,EQUITY,20125000.0,15310563.0,0.0001,,yahoo,2026-12-15
+DNMX,Dynamix Corporation III,Financial Services,Shell Companies,United States,EQUITY,20125000.0,15310563.0,0.0,,yahoo,2026-12-29
 DNMXU,,Financial Services,Shell Companies,,,,,0.31,,fred_seed,2000-01-01
 DNMXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DNN,Denison Mines Corp.,Energy,Uranium,Canada,EQUITY,905445408.0,902339730.0,,0.001,yahoo,2026-12-15
-DNOW,DNOW Inc.,Industrials,Industrial Distribution,United States,EQUITY,180273334.0,177091510.0,0.0813,1.109,yahoo,2026-12-15
-DNP,DNP Select Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,381262263.0,381262263.0,0.0017,0.043,yahoo,2026-12-15
-DNTH,"Dianthus Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,60201601.0,56233874.0,0.1843,2.056,yahoo,2026-12-15
-DNUT,"Krispy Kreme, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,173500000.0,91524695.0,0.17549999,-0.124,yahoo,2026-12-15
-DOC,"Healthpeak Properties, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,689543752.0,686826950.0,0.0467,0.163,yahoo,2026-12-15
-DOCN,"DigitalOcean Holdings, Inc.",Technology,Software - Infrastructure,United States,EQUITY,117996815.0,98170990.0,0.1095,0.399,yahoo,2026-12-15
-DOCS,"Doximity, Inc.",Healthcare,Health Information Services,United States,EQUITY,127521009.0,123791184.0,0.0538,0.036,yahoo,2026-12-15
-DOCU,"DocuSign, Inc.",Technology,Software - Application,United States,EQUITY,185272124.0,184151228.0,0.087299995,0.096,yahoo,2026-12-15
-DOGZ,Dogness (International) Corporation,Consumer Cyclical,Leisure,China,EQUITY,8551658.0,7476621.0,0.3412,-0.052,yahoo,2026-12-15
-DOLE,Dole plc,Consumer Defensive,Farm Products,Ireland,EQUITY,93696488.0,73043908.0,0.0614,0.038,yahoo,2026-12-15
-DOMH,Dominari Holdings Inc.,Financial Services,Capital Markets,United States,EQUITY,23882677.0,9764671.0,0.03,-0.687,yahoo,2026-12-15
+DNN,Denison Mines Corp.,Energy,Uranium,Canada,EQUITY,905445408.0,902366894.0,,0.001,yahoo,2026-12-29
+DNOW,DNOW Inc.,Industrials,Industrial Distribution,United States,EQUITY,180273334.0,177091510.0,0.0817,1.109,yahoo,2026-12-29
+DNP,DNP Select Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,381262263.0,381262263.0,0.0019,0.043,yahoo,2026-12-29
+DNTH,"Dianthus Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,60784934.0,56233874.0,0.1701,2.056,yahoo,2026-12-29
+DNUT,"Krispy Kreme, Inc.",Consumer Defensive,Grocery Stores,United States,EQUITY,173500000.0,91524695.0,0.19680001,-0.124,yahoo,2026-12-29
+DOC,"Healthpeak Properties, Inc.",Real Estate,REIT - Healthcare Facilities,United States,EQUITY,689543752.0,686833845.0,0.0548,0.163,yahoo,2026-12-29
+DOCN,"DigitalOcean Holdings, Inc.",Technology,Software - Infrastructure,United States,EQUITY,117996815.0,98173350.0,0.115100004,0.399,yahoo,2026-12-29
+DOCS,"Doximity, Inc.",Healthcare,Health Information Services,United States,EQUITY,127521009.0,123791184.0,0.0602,0.036,yahoo,2026-12-29
+DOCU,"DocuSign, Inc.",Technology,Software - Application,United States,EQUITY,185272124.0,183982630.0,0.09689999,0.096,yahoo,2026-12-29
+DOGZ,Dogness (International) Corporation,Consumer Cyclical,Leisure,China,EQUITY,8551658.0,7476621.0,0.0173,-0.052,yahoo,2026-12-29
+DOLE,Dole plc,Consumer Defensive,Farm Products,Ireland,EQUITY,93696488.0,73043908.0,0.0659,0.038,yahoo,2026-12-29
+DOMH,Dominari Holdings Inc.,Financial Services,Capital Markets,United States,EQUITY,23882677.0,9767776.0,0.0425,-0.687,yahoo,2026-12-29
 DOMO,,Technology,Software - Application,,,47036161.0,47036161.0,0.2007,-0.037,fred_seed,2000-01-01
-DOO,BRP Inc.,Consumer Cyclical,Recreational Vehicles,Canada,EQUITY,31312560.0,36142238.0,,0.098,yahoo,2026-12-15
+DOO,BRP Inc.,Consumer Cyclical,Recreational Vehicles,Canada,EQUITY,31312560.0,36142238.0,,0.098,yahoo,2026-12-29
 DOOO,,n/a,n/a,,,104666907.0,104666907.0,,,fred_seed,2000-01-01
-DORM,"Dorman Products, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,29494032.0,25946785.0,0.066599995,0.033,yahoo,2026-12-15
-DOUG,Douglas Elliman Inc.,Real Estate,Real Estate Services,United States,EQUITY,90954134.0,69446210.0,0.0313,-0.041,yahoo,2026-12-15
-DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,133007687.0,132100575.0,0.0479,0.075,yahoo,2026-12-15
-DOW,Dow Inc.,Basic Materials,Chemicals,United States,EQUITY,723881907.0,722151829.0,0.048800003,0.13,yahoo,2026-12-15
-DOX,Amdocs Limited,Technology,Software - Infrastructure,United States,EQUITY,102333633.0,100903009.0,0.092700005,0.038,yahoo,2026-12-15
-DOYU,DouYu International Holdings Limited,Communication Services,Internet Content & Information,China,EQUITY,30178859.0,12666972.0,0.0057,-0.142,yahoo,2026-12-15
-DPC,DPC Holdings PLC,Industrials,Aerospace & Defense,United Kingdom,EQUITY,149393016.0,105092011.0,,0.392,yahoo,2026-12-15
-DPG,Duff & Phelps Utility and Infrastructure Fund Inc.,Financial Services,Asset Management,United States,EQUITY,35997099.0,35997099.0,0.0011,,yahoo,2026-12-15
-DPRO,Draganfly Inc.,Industrials,Aerospace & Defense,Canada,EQUITY,39142756.0,38660517.0,0.0888,-0.05,yahoo,2026-12-15
-DPU,DB Commodity Long ETN,n/a,n/a,,EQUITY,,,,,yahoo,2026-12-15
-DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,32896056.0,30437734.0,0.070700005,0.034,yahoo,2026-12-15
-DQ,Daqo New Energy Corp.,Technology,Semiconductor Equipment & Materials,China,EQUITY,67666137.0,43178543.0,0.1401,-0.206,yahoo,2026-12-15
+DORM,"Dorman Products, Inc.",Consumer Cyclical,Auto Parts,United States,EQUITY,29494032.0,25978933.0,0.062800005,0.033,yahoo,2026-12-29
+DOUG,Douglas Elliman Inc.,Real Estate,Real Estate Services,United States,EQUITY,90954134.0,69649038.0,0.0106,-0.041,yahoo,2026-12-29
+DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,133007687.0,132100575.0,0.040599998,0.075,yahoo,2026-12-29
+DOW,Dow Inc.,Basic Materials,Chemicals,United States,EQUITY,723881907.0,722130113.0,0.0421,0.13,yahoo,2026-12-29
+DOX,Amdocs Limited,Technology,Software - Infrastructure,United States,EQUITY,102333633.0,100903009.0,0.0889,0.038,yahoo,2026-12-29
+DOYU,DouYu International Holdings Limited,Communication Services,Internet Content & Information,China,EQUITY,30178859.0,12666972.0,0.0078,-0.142,yahoo,2026-12-29
+DPC,DPC Holdings PLC,Industrials,Aerospace & Defense,United Kingdom,EQUITY,149393016.0,105092011.0,,0.392,yahoo,2026-12-29
+DPG,Duff & Phelps Utility and Infrastructure Fund Inc.,Financial Services,Asset Management,United States,EQUITY,35997099.0,35997099.0,0.0005,,yahoo,2026-12-29
+DPRO,Draganfly Inc.,Industrials,Aerospace & Defense,Canada,EQUITY,39142756.0,38660517.0,0.083900005,-0.05,yahoo,2026-12-29
+DPU,DB Commodity Long ETN,n/a,n/a,,EQUITY,,,,,yahoo,2026-12-29
+DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,32896056.0,30446616.0,0.0851,0.034,yahoo,2026-12-29
+DQ,Daqo New Energy Corp.,Technology,Semiconductor Equipment & Materials,China,EQUITY,67666137.0,43178543.0,0.1441,-0.206,yahoo,2026-12-29
 DRCT,,Communication Services,Advertising Agencies,,,740119.0,740119.0,0.0037,-0.228,fred_seed,2000-01-01
-DRD,DRDGOLD Limited,Basic Materials,Gold,South Africa,EQUITY,86875653.0,43131351.0,0.0529,0.498,yahoo,2026-12-15
-DRDB,Roman DBDR Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,23000000.0,20844747.0,0.0,,yahoo,2026-12-15
+DRD,DRDGOLD Limited,Basic Materials,Gold,South Africa,EQUITY,86875653.0,43132218.0,0.054899998,0.498,yahoo,2026-12-29
+DRDB,Roman DBDR Acquisition Corp. II,Financial Services,Shell Companies,United States,EQUITY,23000000.0,20844747.0,0.0,,yahoo,2026-12-29
 DRDBU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 DRDBW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DRH,DiamondRock Hospitality Company,Real Estate,REIT - Hotel & Motel,United States,EQUITY,204656688.0,202088247.0,0.0681,0.043,yahoo,2026-12-15
-DRI,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,113143224.0,112619371.0,0.0917,0.051,yahoo,2026-12-15
-DRIO,DarioHealth Corp.,Healthcare,Health Information Services,United States,EQUITY,11287022.0,7960624.0,0.0127,0.061,yahoo,2026-12-15
-DRK,DarkHorse Technologies Inc.,Technology,Software - Infrastructure,United States,EQUITY,10588358.0,7605935.0,0.0062,0.156,yahoo,2026-12-15
+DRH,DiamondRock Hospitality Company,Real Estate,REIT - Hotel & Motel,United States,EQUITY,204656688.0,202088247.0,0.060300004,0.043,yahoo,2026-12-29
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,113143224.0,112379531.0,0.0862,0.06,yahoo,2026-12-29
+DRIO,DarioHealth Corp.,Healthcare,Health Information Services,United States,EQUITY,11287022.0,7960624.0,0.0098,0.061,yahoo,2026-12-29
+DRK,DarkHorse Technologies Inc.,Technology,Software - Infrastructure,United States,EQUITY,10588358.0,7605935.0,0.0064999997,0.156,yahoo,2026-12-29
 DRMA,,Healthcare,Biotechnology,,,4930207.0,4930207.0,0.0107,,fred_seed,2000-01-01
 DRMAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DRRX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DRS,"Leonardo DRS, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,266621085.0,76021670.0,0.0165,0.11,yahoo,2026-12-15
-DRTS,Alpha Tau Medical Ltd.,Healthcare,Biotechnology,Israel,EQUITY,93084841.0,64853140.0,0.0691,,yahoo,2026-12-15
+DRS,"Leonardo DRS, Inc.",Industrials,Aerospace & Defense,United States,EQUITY,266621085.0,76021670.0,0.0198,0.11,yahoo,2026-12-29
+DRTS,Alpha Tau Medical Ltd.,Healthcare,Biotechnology,Israel,EQUITY,93084841.0,64803805.0,0.0655,,yahoo,2026-12-29
 DRTSW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DRUG,Bright Minds Biosciences Inc.,Healthcare,Biotechnology,United States,EQUITY,9864061.0,7431288.0,0.0692,,yahoo,2026-12-15
-DRVN,Driven Brands Holdings Inc.,Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,164979816.0,161342011.0,0.1758,0.068,yahoo,2026-12-15
-DSAC,Daedalus Special Acquisition Corp.,Financial Services,Shell Companies,United Kingdom,EQUITY,25685000.0,14823829.0,0.00029999999,,yahoo,2026-12-15
+DRUG,Bright Minds Biosciences Inc.,Healthcare,Biotechnology,United States,EQUITY,9864061.0,7431288.0,0.073699996,,yahoo,2026-12-29
+DRVN,Driven Brands Holdings Inc.,Consumer Cyclical,Auto & Truck Dealerships,United States,EQUITY,164979816.0,161342011.0,0.1885,0.068,yahoo,2026-12-29
+DSAC,Daedalus Special Acquisition Corp.,Financial Services,Shell Companies,United Kingdom,EQUITY,25685000.0,14823829.0,0.0015,,yahoo,2026-12-29
 DSACU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 DSACW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DSC,DSC Holdings Ltd.,Technology,Software - Application,China,EQUITY,33507862.0,9164768.0,,-0.053,yahoo,2026-12-15
-DSGN,"Design Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,64036280.0,29979225.0,0.1232,,yahoo,2026-12-15
+DSC,DSC Holdings Ltd.,Technology,Software - Application,China,EQUITY,33507862.0,9164768.0,,-0.053,yahoo,2026-12-29
+DSGN,"Design Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,64036280.0,42847956.0,0.1141,,yahoo,2026-12-29
 DSGR,,Industrials,Industrial Distribution,,,46311965.0,46311965.0,0.056500003,0.107,fred_seed,2000-01-01
-DSGX,The Descartes Systems Group Inc.,Technology,Software - Application,Canada,EQUITY,85580297.0,85242255.0,,0.163,yahoo,2026-12-15
-DSL,DoubleLine Income Solutions Fund,Financial Services,Asset Management,United States,EQUITY,114571048.0,114571048.0,0.0011999999,,yahoo,2026-12-15
-DSM,"BNY Mellon Strategic Municipal Bond Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,49428691.0,49428691.0,0.0047,0.031,yahoo,2026-12-15
-DSP,Viant Technology Inc.,Technology,Software - Application,United States,EQUITY,19643810.0,19369604.0,0.1285,0.29,yahoo,2026-12-15
-DSS,"DSS, Inc.",Consumer Cyclical,Packaging & Containers,United States,EQUITY,10042518.0,4046131.0,0.0058999998,-0.436,yahoo,2026-12-15
-DSU,"BlackRock Debt Strategies Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,64782943.0,64782943.0,0.0014,-0.018,yahoo,2026-12-15
-DSWL,"Deswell Industries, Inc.",Technology,Electronic Components,Macau,EQUITY,15885239.0,4535712.0,0.0008,-0.006,yahoo,2026-12-15
-DSX,Diana Shipping Inc.,Industrials,Marine Shipping,Greece,EQUITY,137510960.0,57401388.0,0.0271,0.179,yahoo,2026-12-15
-DSY,Big Tree Cloud Holdings Limited,Consumer Defensive,Household & Personal Products,China,EQUITY,1251873.0,15037870.0,0.019199999,-0.173,yahoo,2026-12-15
+DSGX,The Descartes Systems Group Inc.,Technology,Software - Application,Canada,EQUITY,85580297.0,85243111.0,,0.163,yahoo,2026-12-29
+DSL,DoubleLine Income Solutions Fund,Financial Services,Asset Management,United States,EQUITY,114571048.0,114571048.0,0.00059999997,,yahoo,2026-12-29
+DSM,"BNY Mellon Strategic Municipal Bond Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,49428691.0,49428691.0,0.0023,0.031,yahoo,2026-12-29
+DSP,Viant Technology Inc.,Technology,Software - Application,United States,EQUITY,19643810.0,19410895.0,0.1417,0.29,yahoo,2026-12-29
+DSS,"DSS, Inc.",Consumer Cyclical,Packaging & Containers,United States,EQUITY,10042518.0,4046131.0,0.0025,-0.436,yahoo,2026-12-29
+DSU,"BlackRock Debt Strategies Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,64782943.0,64782943.0,0.0011,-0.018,yahoo,2026-12-29
+DSWL,"Deswell Industries, Inc.",Technology,Electronic Components,Macau,EQUITY,15885239.0,4535712.0,0.0005,-0.006,yahoo,2026-12-29
+DSX,Diana Shipping Inc.,Industrials,Marine Shipping,Greece,EQUITY,137510960.0,57103746.0,0.0056,0.179,yahoo,2026-12-29
+DSY,Big Tree Cloud Holdings Limited,Consumer Defensive,Household & Personal Products,China,EQUITY,1251873.0,15037870.0,0.0082,-0.173,yahoo,2026-12-29
 DSYWW,,n/a,n/a,,,,,,-0.173,fred_seed,2000-01-01
-DT,"Dynatrace, Inc.",Technology,Software - Application,United States,EQUITY,286944133.0,284995782.0,0.0684,0.174,yahoo,2026-12-15
+DT,"Dynatrace, Inc.",Technology,Software - Application,United States,EQUITY,286944133.0,285004391.0,0.0775,0.174,yahoo,2026-12-29
 DTB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DTC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DTCK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DTCX,"Datacentrex, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,47080452.0,39346075.0,0.014400001,-0.291,yahoo,2026-12-15
-DTE,DTE Energy Company,Utilities,Utilities - Regulated Electric,United States,EQUITY,208163081.0,207034837.0,0.031,0.057,yahoo,2026-12-15
-DTF,DTF Tax-Free Income 2028 Term Fund Inc.,Financial Services,Asset Management,United States,EQUITY,7029567.0,7029567.0,0.0091,-0.016,yahoo,2026-12-15
+DTCX,"Datacentrex, Inc.",Financial Services,Financial Data & Stock Exchanges,United States,EQUITY,47080452.0,39346075.0,0.0178,-0.291,yahoo,2026-12-29
+DTE,DTE Energy Company,Utilities,Utilities - Regulated Electric,United States,EQUITY,208163081.0,207028592.0,0.0323,0.057,yahoo,2026-12-29
+DTF,DTF Tax-Free Income 2028 Term Fund Inc.,Financial Services,Asset Management,United States,EQUITY,7029567.0,7029567.0,0.0093,-0.016,yahoo,2026-12-29
 DTG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DTI,Drilling Tools International Corporation,Energy,Oil & Gas Equipment & Services,United States,EQUITY,35282224.0,17826696.0,0.0183,0.047,yahoo,2026-12-15
-DTIL,"Precision BioSciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,38170796.0,26362379.0,0.0623,,yahoo,2026-12-15
+DTI,Drilling Tools International Corporation,Energy,Oil & Gas Equipment & Services,United States,EQUITY,35282224.0,18111424.0,0.0217,0.047,yahoo,2026-12-29
+DTIL,"Precision BioSciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,38170796.0,26362379.0,0.066700004,,yahoo,2026-12-29
 DTK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DTM,"DT Midstream, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,102015296.0,101306290.0,0.09,0.07,yahoo,2026-12-15
-DTSQ,DT Cloud Star Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,3653409.0,1721523.0,0.00029999999,,yahoo,2026-12-15
+DTM,"DT Midstream, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,102015296.0,101302209.0,0.097399995,0.07,yahoo,2026-12-29
+DTSQ,DT Cloud Star Acquisition Corporation,Financial Services,Shell Companies,United States,EQUITY,3653409.0,1721523.0,0.0005,,yahoo,2026-12-29
 DTSQR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DTSQU,,Financial Services,Shell Companies,,,,,0.45,,fred_seed,2000-01-01
-DTSS,Datasea Intelligent Technology Ltd.,Technology,Software - Infrastructure,China,EQUITY,12737285.0,8692018.0,0.026500002,-0.648,yahoo,2026-12-15
-DTST,Data Storage Corporation,Technology,Information Technology Services,United States,EQUITY,2427738.0,1901137.0,0.0058999998,-0.103,yahoo,2026-12-15
+DTSS,Datasea Intelligent Technology Ltd.,Technology,Software - Infrastructure,China,EQUITY,12737285.0,8692018.0,0.0387,-0.648,yahoo,2026-12-29
+DTST,Data Storage Corporation,Technology,Information Technology Services,United States,EQUITY,2427738.0,1922793.0,0.0055,-0.103,yahoo,2026-12-29
 DTSTW,,n/a,n/a,,,,,,-0.103,fred_seed,2000-01-01
 DTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DUK,Duke Energy Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,779708297.0,777517317.0,0.034,0.066,yahoo,2026-12-15
+DUK,Duke Energy Corporation,Utilities,Utilities - Regulated Electric,United States,EQUITY,779708297.0,777532911.0,0.0364,0.066,yahoo,2026-12-29
 DUKB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DUKR,DUKE Robotics Corp.,Industrials,Aerospace & Defense,Israel,EQUITY,3425978.0,2614638.0,0.0247,0.384,yahoo,2026-12-15
+DUKR,DUKE Robotics Corp.,Industrials,Aerospace & Defense,Israel,EQUITY,3425978.0,2614638.0,0.0195,0.384,yahoo,2026-12-29
 DUKRW,,n/a,n/a,,,,,,0.384,fred_seed,2000-01-01
 DUKU,,Utilities,Utilities - Regulated Electric,,,,,0.01,0.066,fred_seed,2000-01-01
-DUO,Fangdd Network Group Ltd.,Real Estate,Real Estate Services,China,EQUITY,38529284.0,38529139.0,0.0039,-0.431,yahoo,2026-12-15
-DUOL,"Duolingo, Inc.",Technology,Software - Application,United States,EQUITY,40779003.0,37721378.0,0.1671,0.137,yahoo,2026-12-15
-DUOT,"Duos Technologies Group, Inc.",Technology,Software - Application,United States,EQUITY,34283465.0,29953335.0,0.2666,1.026,yahoo,2026-12-15
+DUO,Fangdd Network Group Ltd.,Real Estate,Real Estate Services,China,EQUITY,3852928.0,3852914.0,0.0023999999,-0.431,yahoo,2026-12-29
+DUOL,"Duolingo, Inc.",Technology,Software - Application,United States,EQUITY,40779003.0,37733172.0,0.165,0.137,yahoo,2026-12-29
+DUOT,"Duos Technologies Group, Inc.",Technology,Software - Application,United States,EQUITY,34283465.0,29953335.0,0.28170002,1.026,yahoo,2026-12-29
 DV,,Communication Services,Advertising Agencies,,,156211128.0,156211128.0,0.0513,0.09,fred_seed,2000-01-01
-DVA,DaVita Inc.,Healthcare,Medical Care Facilities,United States,EQUITY,62900000.0,33438269.0,0.1538,0.046,yahoo,2026-12-15
+DVA,DaVita Inc.,Healthcare,Medical Care Facilities,United States,EQUITY,62900000.0,33438269.0,0.17870001,0.046,yahoo,2026-12-29
 DVAX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DVLT,,Technology,Software - Infrastructure,,,1029489970.0,1029489970.0,0.1263,2.871,fred_seed,2000-01-01
-DVN,Devon Energy Corporation,Energy,Oil & Gas E&P,United States,EQUITY,1139714310.0,1129855781.0,0.0228,0.74,yahoo,2026-12-15
+DVN,Devon Energy Corporation,Energy,Oil & Gas E&P,United States,EQUITY,1139714310.0,1129832987.0,0.0272,0.74,yahoo,2026-12-29
 DVS,,n/a,n/a,,,91999471.0,91999471.0,,,fred_seed,2000-01-01
-DWSN,Dawson Geophysical Company,Energy,Oil & Gas Equipment & Services,United States,EQUITY,31118660.0,6280057.0,0.0091,-0.498,yahoo,2026-12-15
-DWTX,"Dogwood Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,38227913.0,3236375.0,0.024600001,,yahoo,2026-12-15
-DX,"Dynex Capital, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,259627108.0,258370513.0,0.077,,yahoo,2026-12-15
-DXC,DXC Technology Company,Technology,Information Technology Services,United States,EQUITY,155470670.0,152934943.0,0.1277,-0.04,yahoo,2026-12-15
-DXCM,"DexCom, Inc.",Healthcare,Medical Devices,United States,EQUITY,372950922.0,371612028.0,0.055,0.112,yahoo,2026-12-15
-DXF,Eason Technology Limited,Financial Services,Credit Services,Hong Kong,EQUITY,8727866.0,8736403.0,0.0032,-0.532,yahoo,2026-12-15
-DXLG,"Destination XL Group, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,55719527.0,27499258.0,0.0217,-0.041,yahoo,2026-12-15
-DXPE,"DXP Enterprises, Inc.",Industrials,Industrial Distribution,United States,EQUITY,15516986.0,12869943.0,0.0647,0.143,yahoo,2026-12-15
-DXR,Daxor Corporation,Healthcare,Medical Instruments & Supplies,United States,EQUITY,5838224.0,2894591.0,0.0011,0.255,yahoo,2026-12-15
-DXST,Decent Holding Inc.,Industrials,Waste Management,China,EQUITY,2242128.0,1178308.0,0.0121,2.38,yahoo,2026-12-15
-DXYZ,Destiny Tech100 Inc.,Financial Services,Asset Management,United States,EQUITY,47657338.0,47657338.0,0.0148,,yahoo,2026-12-15
-DY,"Dycom Industries, Inc.",Industrials,Engineering & Construction,United States,EQUITY,29821320.0,23466397.0,0.0642,0.416,yahoo,2026-12-15
-DYAI,"Dyadic International, Inc.",Healthcare,Biotechnology,United States,EQUITY,40091203.0,27801646.0,0.0029,-0.614,yahoo,2026-12-15
+DWSN,Dawson Geophysical Company,Energy,Oil & Gas Equipment & Services,United States,EQUITY,31118660.0,6280057.0,0.0086,-0.498,yahoo,2026-12-29
+DWTX,"Dogwood Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,38227913.0,3236375.0,0.1065,,yahoo,2026-12-29
+DX,"Dynex Capital, Inc.",Real Estate,REIT - Mortgage,United States,EQUITY,259627108.0,258383494.0,0.0733,,yahoo,2026-12-29
+DXC,DXC Technology Company,Technology,Information Technology Services,United States,EQUITY,155470670.0,152934943.0,0.1526,-0.04,yahoo,2026-12-29
+DXCM,"DexCom, Inc.",Healthcare,Medical Devices,United States,EQUITY,372950922.0,371619487.0,0.056700002,0.112,yahoo,2026-12-29
+DXF,Eason Technology Limited,Financial Services,Credit Services,Hong Kong,EQUITY,8727866.0,8736403.0,0.0062,-0.532,yahoo,2026-12-29
+DXLG,"Destination XL Group, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,55719527.0,27460812.0,0.0215,-0.041,yahoo,2026-12-29
+DXPE,"DXP Enterprises, Inc.",Industrials,Industrial Distribution,United States,EQUITY,15516986.0,12869943.0,0.0633,0.143,yahoo,2026-12-29
+DXR,Daxor Corporation,Healthcare,Medical Instruments & Supplies,United States,EQUITY,5838224.0,2893365.0,0.0013,0.255,yahoo,2026-12-29
+DXST,Decent Holding Inc.,Industrials,Waste Management,China,EQUITY,2242128.0,1234505.0,0.0050999997,2.38,yahoo,2026-12-29
+DXYZ,Destiny Tech100 Inc.,Financial Services,Asset Management,United States,EQUITY,47657338.0,47657338.0,0.0086,,yahoo,2026-12-29
+DY,"Dycom Industries, Inc.",Industrials,Engineering & Construction,United States,EQUITY,29821320.0,23466397.0,0.0655,0.416,yahoo,2026-12-29
+DYAI,"Dyadic International, Inc.",Healthcare,Biotechnology,United States,EQUITY,40091203.0,27801646.0,0.0032,-0.614,yahoo,2026-12-29
 DYCQ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DYCQU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DYN,"Dyne Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,187386963.0,186852910.0,0.15689999,,yahoo,2026-12-15
+DYN,"Dyne Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,187386963.0,186852910.0,0.152,,yahoo,2026-12-29
 DYNC,,Financial Services,Shell Companies,,,22133333.0,22133333.0,0.0002,,fred_seed,2000-01-01
 DYNCU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 DYNCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DYNX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DYNXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 DYNXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DYOR,Insight Digital Partners II,Financial Services,Shell Companies,United States,EQUITY,17250000.0,14351080.0,0.0,,yahoo,2026-12-15
+DYOR,Insight Digital Partners II,Financial Services,Shell Companies,United States,EQUITY,17250000.0,14351080.0,0.0,,yahoo,2026-12-29
 DYORU,,Financial Services,Shell Companies,,,20000000.0,20000000.0,0.0,,fred_seed,2000-01-01
 DYORW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-DZZ,DB Gold Double Short ETN,n/a,n/a,,ETF,,,,,yahoo,2026-12-15
-E,Eni S.p.A.,Energy,Oil & Gas Integrated,Italy,EQUITY,1420000745.0,862399605.0,0.0007,0.267,yahoo,2026-12-15
+DZZ,DB Gold Double Short ETN,n/a,n/a,,ETF,,,,,yahoo,2026-12-29
+E,Eni S.p.A.,Energy,Oil & Gas Integrated,Italy,EQUITY,1420000745.0,862399605.0,0.00090000004,0.267,yahoo,2026-12-29
 EA,,Communication Services,Electronic Gaming & Multimedia,,,252387410.0,252387410.0,0.0395,0.189,fred_seed,2000-01-01
-EAD,Wells Fargo Advantage Funds - Allspring Income Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,59092336.0,59092336.0,0.0023999999,-0.096,yahoo,2026-12-15
-EAF,GrafTech International Ltd.,Industrials,Electrical Equipment & Parts,United States,EQUITY,26897473.0,19225507.0,0.0556,-0.027,yahoo,2026-12-15
+EAD,Wells Fargo Advantage Funds - Allspring Income Opportunities Fund,Financial Services,Asset Management,United States,EQUITY,59092336.0,59092336.0,0.0044,-0.096,yahoo,2026-12-29
+EAF,GrafTech International Ltd.,Industrials,Electrical Equipment & Parts,United States,EQUITY,26897473.0,19225507.0,0.0561,-0.027,yahoo,2026-12-29
 EAI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EARN,Ellington Credit Company,Financial Services,Asset Management,United States,EQUITY,39456092.0,39456092.0,0.0189,-0.191,yahoo,2026-12-15
+EARN,Ellington Credit Company,Financial Services,Asset Management,United States,EQUITY,39456092.0,39456092.0,0.0165,-0.328,yahoo,2026-12-29
 EAST,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EAT,"Brinker International, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,41542701.0,41046266.0,0.19459999,0.094,yahoo,2026-12-15
+EAT,"Brinker International, Inc.",Consumer Cyclical,Restaurants,United States,EQUITY,41542701.0,41046266.0,0.2334,0.094,yahoo,2026-12-29
 EB,,n/a,n/a,,,100434179.0,100434179.0,,,fred_seed,2000-01-01
-EBAY,eBay Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,439000000.0,393883970.0,0.0325,0.137,yahoo,2026-12-15
-EBC,"Eastern Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,224555173.0,197977033.0,0.0888,0.279,yahoo,2026-12-15
-EBF,"Ennis, Inc.",Industrials,Specialty Business Services,United States,EQUITY,25317786.0,24445335.0,0.0728,0.034,yahoo,2026-12-15
+EBAY,eBay Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,439000000.0,393862020.0,0.048800003,0.137,yahoo,2026-12-29
+EBC,"Eastern Bankshares, Inc.",Financial Services,Banks - Regional,United States,EQUITY,224555173.0,198203754.0,0.087,0.279,yahoo,2026-12-29
+EBF,"Ennis, Inc.",Industrials,Specialty Business Services,United States,EQUITY,25317786.0,24423498.0,0.074200004,-0.001,yahoo,2026-12-29
 EBMT,,Financial Services,Banks - Regional,,,7965431.0,7965431.0,0.0249,-0.005,fred_seed,2000-01-01
-EBON,Ebang International Holdings Inc.,Technology,Computer Hardware,United States,EQUITY,4726424.0,4957229.0,0.0019,0.095,yahoo,2026-12-15
+EBON,Ebang International Holdings Inc.,Technology,Computer Hardware,United States,EQUITY,4726424.0,4957229.0,0.0045,0.095,yahoo,2026-12-29
 EBR,,n/a,n/a,,,2249945427.0,2249945427.0,,,fred_seed,2000-01-01
-EBS,Emergent BioSolutions Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,51415182.0,49373999.0,0.18090001,-0.524,yahoo,2026-12-15
+EBS,Emergent BioSolutions Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,51415182.0,49373999.0,0.17629999,-0.524,yahoo,2026-12-29
 EBTC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EC,Ecopetrol S.A.,Energy,Oil & Gas Integrated,Colombia,EQUITY,2055834735.0,473170922.0,0.027999999,0.175,yahoo,2026-12-15
-ECAT,BlackRock ESG Capital Allocation Term Trust,Financial Services,Asset Management,United States,EQUITY,99468307.0,99468307.0,0.0016,,yahoo,2026-12-15
-ECBK,"ECB Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,8724628.0,7953458.0,0.0111,0.264,yahoo,2026-12-15
-ECC,Eagle Point Credit Company,Financial Services,Asset Management,United States,EQUITY,133385000.0,133385000.0,0.0001,0.225,yahoo,2026-12-15
+EC,Ecopetrol S.A.,Energy,Oil & Gas Integrated,Colombia,EQUITY,2055834735.0,473170922.0,0.024300002,0.175,yahoo,2026-12-29
+ECAT,BlackRock ESG Capital Allocation Term Trust,Financial Services,Asset Management,United States,EQUITY,99468307.0,99468307.0,0.002,,yahoo,2026-12-29
+ECBK,"ECB Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,8724628.0,7980941.0,0.0123000005,0.264,yahoo,2026-12-29
+ECC,Eagle Point Credit Company,Financial Services,Asset Management,United States,EQUITY,133385000.0,133385000.0,0.0,0.225,yahoo,2026-12-29
 ECCC,,Financial Services,Asset Management,,,,,0.32,0.225,fred_seed,2000-01-01
 ECCF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ECCU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -2436,87 +2437,87 @@ ECCW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ECCX,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ECDA,,n/a,n/a,,,1385001.0,1385001.0,,,fred_seed,2000-01-01
 ECDAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ECF,Ellsworth Growth and Income Fund Ltd.,Financial Services,Asset Management,United States,EQUITY,13514217.0,13514217.0,0.0,-0.311,yahoo,2026-12-15
-ECG,"Everus Construction Group, Inc.",Industrials,Engineering & Construction,United States,EQUITY,51064160.0,50862457.0,0.053600002,0.403,yahoo,2026-12-15
-ECHO,EchoStar Corporation,Communication Services,Telecom Services,United States,EQUITY,159629687.0,137978931.0,0.2178,-0.688,yahoo,2026-12-15
-ECL,Ecolab Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,280467785.0,279904045.0,0.0145000005,0.127,yahoo,2026-12-15
-ECO,Okeanis Eco Tankers Corp.,Industrials,Marine Shipping,Greece,EQUITY,39044655.0,39044655.0,0.0695,4.535,yahoo,2026-12-15
-ECOR,"electroCore, Inc.",Healthcare,Medical Devices,United States,EQUITY,9226006.0,6178656.0,0.0428,0.115,yahoo,2026-12-15
-ECPG,"Encore Capital Group, Inc.",Financial Services,Credit Services,United States,EQUITY,20866343.0,20377445.0,0.056399997,0.183,yahoo,2026-12-15
-ECVT,Ecovyst Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,108615380.0,97449719.0,0.0618,0.506,yahoo,2026-12-15
-ECX,ECARX Holdings Inc.,Consumer Cyclical,Auto Parts,United Kingdom,EQUITY,347029953.0,128947827.0,0.0471,0.095,yahoo,2026-12-15
+ECF,Ellsworth Growth and Income Fund Ltd.,Financial Services,Asset Management,United States,EQUITY,13514217.0,13514217.0,0.0001,-0.311,yahoo,2026-12-29
+ECG,"Everus Construction Group, Inc.",Industrials,Engineering & Construction,United States,EQUITY,51064160.0,50862457.0,0.05,0.403,yahoo,2026-12-29
+ECHO,EchoStar Corporation,Communication Services,Telecom Services,United States,EQUITY,159629687.0,137978931.0,0.2223,-0.688,yahoo,2026-12-29
+ECL,Ecolab Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,280467785.0,279909654.0,0.0159,0.127,yahoo,2026-12-29
+ECO,Okeanis Eco Tankers Corp.,Industrials,Marine Shipping,Greece,EQUITY,39044655.0,39044655.0,0.0624,4.535,yahoo,2026-12-29
+ECOR,"electroCore, Inc.",Healthcare,Medical Devices,United States,EQUITY,9226006.0,6178656.0,0.048699997,0.115,yahoo,2026-12-29
+ECPG,"Encore Capital Group, Inc.",Financial Services,Credit Services,United States,EQUITY,20866343.0,20377445.0,0.0517,0.183,yahoo,2026-12-29
+ECVT,Ecovyst Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,108615380.0,97449719.0,0.064,0.506,yahoo,2026-12-29
+ECX,ECARX Holdings Inc.,Consumer Cyclical,Auto Parts,United Kingdom,EQUITY,347029953.0,126953548.0,0.0539,0.095,yahoo,2026-12-29
 ECXWW,,n/a,n/a,,,,,,0.095,fred_seed,2000-01-01
-ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,371184015.0,370643863.0,0.0369,0.085,yahoo,2026-12-15
+ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,United States,EQUITY,371184015.0,370643863.0,0.0375,0.085,yahoo,2026-12-29
 EDAP,,n/a,n/a,,,37481986.0,37481986.0,,,fred_seed,2000-01-01
-EDBL,Edible Garden AG Incorporated,Consumer Defensive,Farm Products,United States,EQUITY,504135.0,503833.0,0.0541,0.14,yahoo,2026-12-15
+EDBL,Edible Garden AG Incorporated,Consumer Defensive,Farm Products,United States,EQUITY,504135.0,503833.0,0.0698,0.14,yahoo,2026-12-29
 EDBLW,,n/a,n/a,,,,,,0.14,fred_seed,2000-01-01
-EDD,"Morgan Stanley Emerging Markets Domestic Debt Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,64456047.0,64456047.0,,,yahoo,2026-12-15
-EDF,Virtus Stone Harbor Emerging Markets Income Fund,Financial Services,Asset Management,United States,EQUITY,32174183.0,32174183.0,0.0023,,yahoo,2026-12-15
-EDHL,Everbright Digital Holding Limited,Communication Services,Advertising Agencies,Hong Kong,EQUITY,5959275.0,1351716.0,0.020399999,-0.312,yahoo,2026-12-15
-EDIT,"Editas Medicine, Inc.",Healthcare,Biotechnology,United States,EQUITY,154339748.0,108466888.0,0.24430001,0.374,yahoo,2026-12-15
-EDN,Empresa Distribuidora y Comercializadora Norte Sociedad Anónima,Utilities,Utilities - Regulated Electric,Argentina,EQUITY,20589678.0,8433259.0,0.0352,0.137,yahoo,2026-12-15
+EDD,"Morgan Stanley Emerging Markets Domestic Debt Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,64456047.0,64456047.0,,,yahoo,2026-12-29
+EDF,Virtus Stone Harbor Emerging Markets Income Fund,Financial Services,Asset Management,United States,EQUITY,32174183.0,32174183.0,0.0011999999,,yahoo,2026-12-29
+EDHL,Everbright Digital Holding Limited,Communication Services,Advertising Agencies,Hong Kong,EQUITY,5959275.0,1351716.0,0.0715,-0.312,yahoo,2026-12-29
+EDIT,"Editas Medicine, Inc.",Healthcare,Biotechnology,United States,EQUITY,154339748.0,108466888.0,0.24219999,0.374,yahoo,2026-12-29
+EDN,Empresa Distribuidora y Comercializadora Norte Sociedad Anónima,Utilities,Utilities - Regulated Electric,Argentina,EQUITY,20589678.0,8433259.0,0.038599998,0.137,yahoo,2026-12-29
 EDR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EDRY,EuroDry Ltd.,Industrials,Marine Shipping,Greece,EQUITY,3016854.0,79283.0,0.0626,0.349,yahoo,2026-12-15
-EDSA,"Edesa Biotech, Inc.",Healthcare,Biotechnology,Canada,EQUITY,13511531.0,4925121.0,0.0417,,yahoo,2026-12-15
-EDTK,Skillful Craftsman Education Technology Limited,Consumer Defensive,Education & Training Services,China,EQUITY,16199451.0,8014516.0,0.0001,-0.984,yahoo,2026-12-15
-EDU,New Oriental Education & Technology Group Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,155029580.0,108923437.0,0.0222,0.231,yahoo,2026-12-15
-EDUC,Educational Development Corporation,Communication Services,Publishing,United States,EQUITY,8524964.0,7513221.0,0.0017,-0.119,yahoo,2026-12-15
-EDVA,"Endovia Health Sciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,11138015.0,10339976.0,0.019,,yahoo,2026-12-15
-EE,"Excelerate Energy, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,30799405.0,30367905.0,0.1193,-0.24,yahoo,2026-12-15
-EEA,"The European Equity Fund, Inc.",Financial Services,Asset Management,Germany,EQUITY,6852163.0,6852163.0,0.001,-0.167,yahoo,2026-12-15
-EEFT,"Euronet Worldwide, Inc.",Technology,Software - Infrastructure,United States,EQUITY,36737747.0,33962945.0,0.1766,0.013,yahoo,2026-12-15
-EEIQ,EpicQuest Education Group International Limited,Consumer Defensive,Education & Training Services,United States,EQUITY,1646623.0,894861.0,0.0053,0.168,yahoo,2026-12-15
+EDRY,EuroDry Ltd.,Industrials,Marine Shipping,Greece,EQUITY,3016854.0,79283.0,0.0633,0.349,yahoo,2026-12-29
+EDSA,"Edesa Biotech, Inc.",Healthcare,Biotechnology,Canada,EQUITY,14224882.0,8326108.0,0.0417,,yahoo,2026-12-29
+EDTK,Skillful Craftsman Education Technology Limited,Consumer Defensive,Education & Training Services,China,EQUITY,16199451.0,8014516.0,0.0,-0.984,yahoo,2026-12-29
+EDU,New Oriental Education & Technology Group Inc.,Consumer Defensive,Education & Training Services,China,EQUITY,155029580.0,108923437.0,0.025999999,0.231,yahoo,2026-12-29
+EDUC,Educational Development Corporation,Communication Services,Publishing,United States,EQUITY,8524964.0,6841369.0,0.0019,-0.119,yahoo,2026-12-29
+EDVA,"Endovia Health Sciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,11138015.0,10339976.0,0.050100002,,yahoo,2026-12-29
+EE,"Excelerate Energy, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,30799405.0,30367905.0,0.1145,-0.24,yahoo,2026-12-29
+EEA,"The European Equity Fund, Inc.",Financial Services,Asset Management,Germany,EQUITY,6852163.0,6852163.0,0.0008,-0.167,yahoo,2026-12-29
+EEFT,"Euronet Worldwide, Inc.",Technology,Software - Infrastructure,United States,EQUITY,36737747.0,33962945.0,0.2146,0.013,yahoo,2026-12-29
+EEIQ,EpicQuest Education Group International Limited,Consumer Defensive,Education & Training Services,United States,EQUITY,1646623.0,894861.0,0.0049,0.168,yahoo,2026-12-29
 EEX,,n/a,n/a,,,197917833.0,197917833.0,,,fred_seed,2000-01-01
-EFC,Ellington Financial Inc.,Real Estate,REIT - Mortgage,United States,EQUITY,129794640.0,126651014.0,0.12189999,0.412,yahoo,2026-12-15
-EFOI,"Energy Focus, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,6369222.0,2719148.0,0.0027,4.812,yahoo,2026-12-15
-EFOR,"Everforth, Inc.",Technology,Information Technology Services,United States,EQUITY,41100000.0,39559983.0,0.1022,0.02,yahoo,2026-12-15
-EFR,Eaton Vance Senior Floating-Rate Trust,Financial Services,Asset Management,United States,EQUITY,29523618.0,29523618.0,,-0.214,yahoo,2026-12-15
-EFSC,Enterprise Financial Services Corp,Financial Services,Banks - Regional,United States,EQUITY,35683235.0,34367594.0,0.031400003,0.049,yahoo,2026-12-15
+EFC,Ellington Financial Inc.,Real Estate,REIT - Mortgage,United States,EQUITY,129794640.0,126651014.0,0.1269,0.412,yahoo,2026-12-29
+EFOI,"Energy Focus, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States,EQUITY,6369222.0,2719148.0,0.0011999999,4.812,yahoo,2026-12-29
+EFOR,"Everforth, Inc.",Technology,Information Technology Services,United States,EQUITY,41100000.0,39559983.0,0.1017,0.02,yahoo,2026-12-29
+EFR,Eaton Vance Senior Floating-Rate Trust,Financial Services,Asset Management,United States,EQUITY,29523618.0,29523618.0,,-0.214,yahoo,2026-12-29
+EFSC,Enterprise Financial Services Corp,Financial Services,Banks - Regional,United States,EQUITY,35683235.0,34505688.0,0.038599998,0.049,yahoo,2026-12-29
 EFSCP,,Financial Services,Banks - Regional,,,,,0.0027,0.049,fred_seed,2000-01-01
 EFSH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EFSI,"Eagle Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5413262.0,4091968.0,0.026400002,0.029,yahoo,2026-12-15
-EFT,Eaton Vance Floating-Rate Income Trust,Financial Services,Asset Management,United States,EQUITY,26578058.0,26578058.0,,-0.231,yahoo,2026-12-15
-EFTY,"Etoiles Capital Group Co., Ltd",Industrials,Consulting Services,Hong Kong,EQUITY,15110000.0,4822961.0,0.105,-0.023,yahoo,2026-12-15
-EFX,Equifax Inc.,Industrials,Consulting Services,United States,EQUITY,117017174.0,116609954.0,0.060100004,0.096,yahoo,2026-12-15
-EFXT,Enerflex Ltd.,Energy,Oil & Gas Equipment & Services,Canada,EQUITY,122102883.0,121480158.0,,-0.198,yahoo,2026-12-15
-EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,Bermuda,EQUITY,37042996.0,36350662.0,0.040700004,-0.144,yahoo,2026-12-15
-EGAN,eGain Corporation,Technology,Software - Application,United States,EQUITY,25221970.0,12813265.0,0.09770001,-0.07,yahoo,2026-12-15
-EGBN,"Eagle Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,30492736.0,27958180.0,0.1265,,yahoo,2026-12-15
+EFSI,"Eagle Financial Services, Inc.",Financial Services,Banks - Regional,United States,EQUITY,5413262.0,4207976.0,0.0248,0.029,yahoo,2026-12-29
+EFT,Eaton Vance Floating-Rate Income Trust,Financial Services,Asset Management,United States,EQUITY,26578058.0,26578058.0,,-0.231,yahoo,2026-12-29
+EFTY,"Etoiles Capital Group Co., Ltd",Industrials,Consulting Services,Hong Kong,EQUITY,15110000.0,4822961.0,0.10520001,-0.023,yahoo,2026-12-29
+EFX,Equifax Inc.,Industrials,Consulting Services,United States,EQUITY,117017174.0,116609954.0,0.0643,0.096,yahoo,2026-12-29
+EFXT,Enerflex Ltd.,Energy,Oil & Gas Equipment & Services,Canada,EQUITY,122102883.0,121525336.0,,-0.198,yahoo,2026-12-29
+EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,Bermuda,EQUITY,37042996.0,36694792.0,0.0432,-0.144,yahoo,2026-12-29
+EGAN,eGain Corporation,Technology,Software - Application,United States,EQUITY,25221970.0,12813265.0,0.096,-0.07,yahoo,2026-12-29
+EGBN,"Eagle Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,30492736.0,28126195.0,0.1356,,yahoo,2026-12-29
 EGF,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EGG,Enigmatig Limited,Industrials,Consulting Services,Singapore,EQUITY,12255200.0,8255093.0,0.0053,-0.591,yahoo,2026-12-15
-EGHA,EGH Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,15500000.0,12224970.0,0.0,,yahoo,2026-12-15
+EGG,Enigmatig Limited,Industrials,Consulting Services,Singapore,EQUITY,12255200.0,8255093.0,0.0239,-0.591,yahoo,2026-12-29
+EGHA,EGH Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,15500000.0,12224970.0,0.0,,yahoo,2026-12-29
 EGHAR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 EGHAU,,Financial Services,Shell Companies,,,,,1.17,,fred_seed,2000-01-01
-EGHT,"8x8, Inc.",Technology,Software - Application,United States,EQUITY,145897920.0,138961933.0,0.020599999,0.043,yahoo,2026-12-15
-EGO,Eldorado Gold Corporation,Basic Materials,Gold,Canada,EQUITY,261061121.0,257991042.0,,0.177,yahoo,2026-12-15
-EGP,"EastGroup Properties, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,53774645.0,52925043.0,0.1004,0.095,yahoo,2026-12-15
-EGY,"VAALCO Energy, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,105191778.0,101775149.0,0.069699995,1.409,yahoo,2026-12-15
-EH,EHang Holdings Limited,Industrials,Aerospace & Defense,China,EQUITY,56332082.0,54617924.0,0.22600001,-0.471,yahoo,2026-12-15
+EGHT,"8x8, Inc.",Technology,Software - Application,United States,EQUITY,145897920.0,139001325.0,0.0217,0.043,yahoo,2026-12-29
+EGO,Eldorado Gold Corporation,Basic Materials,Gold,Canada,EQUITY,261061121.0,257991042.0,,0.177,yahoo,2026-12-29
+EGP,"EastGroup Properties, Inc.",Real Estate,REIT - Industrial,United States,EQUITY,53774645.0,52925043.0,0.0752,0.095,yahoo,2026-12-29
+EGY,"VAALCO Energy, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,105191778.0,101775149.0,0.0757,1.409,yahoo,2026-12-29
+EH,EHang Holdings Limited,Industrials,Aerospace & Defense,China,EQUITY,56332082.0,54977489.0,0.2323,-0.851,yahoo,2026-12-29
 EHAB,,n/a,n/a,,,51225606.0,51225606.0,,,fred_seed,2000-01-01
-EHC,Encompass Health Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,98123613.0,97191439.0,0.0304,0.089,yahoo,2026-12-15
-EHGO,Eshallgo International Inc.,Industrials,Business Equipment & Supplies,China,EQUITY,1107338.0,338775.0,0.0197,0.262,yahoo,2026-12-15
-EHI,Western Asset Global High Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,30299742.0,30299742.0,0.0021,0.025,yahoo,2026-12-15
-EHLD,Euroholdings Ltd.,Industrials,Marine Shipping,Greece,EQUITY,2816615.0,1207708.0,0.0004,1.785,yahoo,2026-12-15
-EHTH,"eHealth, Inc.",Financial Services,Insurance Brokers,United States,EQUITY,32358486.0,28296202.0,0.0199,-0.605,yahoo,2026-12-15
-EIC,Eagle Point Income Company,Financial Services,Asset Management,United States,EQUITY,23043757.0,23433557.0,0.0033000002,0.231,yahoo,2026-12-15
+EHC,Encompass Health Corporation,Healthcare,Medical Care Facilities,United States,EQUITY,98123613.0,97191439.0,0.031,0.089,yahoo,2026-12-29
+EHGO,Eshallgo International Inc.,Industrials,Business Equipment & Supplies,China,EQUITY,1107338.0,338775.0,0.0221,0.262,yahoo,2026-12-29
+EHI,Western Asset Global High Income Fund Inc.,Financial Services,Asset Management,United States,EQUITY,30299742.0,30299742.0,0.00090000004,0.025,yahoo,2026-12-29
+EHLD,Euroholdings Ltd.,Industrials,Marine Shipping,Greece,EQUITY,2816615.0,1207708.0,0.0004,1.785,yahoo,2026-12-29
+EHTH,"eHealth, Inc.",Financial Services,Insurance Brokers,United States,EQUITY,32358486.0,28308498.0,0.0219,-0.605,yahoo,2026-12-29
+EIC,Eagle Point Income Company,Financial Services,Asset Management,United States,EQUITY,23043757.0,23433557.0,0.0034999999,0.231,yahoo,2026-12-29
 EICA,,Financial Services,Asset Management,,,,,0.2,-0.204,fred_seed,2000-01-01
 EICB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 EICC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EIG,"Employers Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,17537461.0,17129715.0,0.117,-0.209,yahoo,2026-12-15
+EIG,"Employers Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,17537461.0,17132521.0,0.1295,-0.209,yahoo,2026-12-29
 EIGQ,,,,,EQUITY,,,,,yahoo,2026-12-29
 EIIA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-EIKN,"Eikon Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,54186095.0,33482672.0,0.13,,yahoo,2026-12-15
-EIM,Eaton Vance Municipal Bond Fund,Financial Services,Asset Management,United States,EQUITY,51372599.0,51372599.0,,,yahoo,2026-12-15
-EIX,Edison International,Utilities,Utilities - Regulated Electric,United States,EQUITY,384787221.0,383729056.0,0.0479,-0.15,yahoo,2026-12-15
-EJH,E-Home Household Service Holdings Limited,Consumer Cyclical,Personal Services,China,EQUITY,75000210.0,74256208.0,0.0008,,yahoo,2026-12-15
+EIKN,"Eikon Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,54186095.0,33482672.0,0.1331,,yahoo,2026-12-29
+EIM,Eaton Vance Municipal Bond Fund,Financial Services,Asset Management,United States,EQUITY,51372599.0,51372599.0,,,yahoo,2026-12-29
+EIX,Edison International,Utilities,Utilities - Regulated Electric,United States,EQUITY,384787221.0,383729056.0,0.0392,-0.15,yahoo,2026-12-29
+EJH,E-Home Household Service Holdings Limited,Consumer Cyclical,Personal Services,China,EQUITY,75000210.0,74256208.0,0.0005,,yahoo,2026-12-29
 EKSO,,n/a,n/a,,,3563381.0,3563381.0,,,fred_seed,2000-01-01
-EL,The Estée Lauder Companies Inc.,Consumer Defensive,Household & Personal Products,United States,EQUITY,247823116.0,246779653.0,0.04,0.067,yahoo,2026-12-15
-ELA,Envela Corporation,Consumer Cyclical,Luxury Goods,United States,EQUITY,25896041.0,5284605.0,0.082200006,-0.243,yahoo,2026-12-15
-ELAB,PMGC Holdings Inc.,Healthcare,Biotechnology,United States,EQUITY,1168935.0,1168935.0,0.016,7.849,yahoo,2026-12-15
-ELAN,Elanco Animal Health Incorporated,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,499827067.0,495703494.0,0.0888,0.113,yahoo,2026-12-15
-ELBM,Electra Battery Materials Corporation,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,107024823.0,91338195.0,0.0094,,yahoo,2026-12-15
+EL,The Estée Lauder Companies Inc.,Consumer Defensive,Household & Personal Products,United States,EQUITY,247823116.0,246779653.0,0.0382,0.067,yahoo,2026-12-29
+ELA,Envela Corporation,Consumer Cyclical,Luxury Goods,United States,EQUITY,25896041.0,5284605.0,0.097600006,-0.243,yahoo,2026-12-29
+ELAB,PMGC Holdings Inc.,Healthcare,Biotechnology,United States,EQUITY,1168935.0,1168935.0,0.0275,7.849,yahoo,2026-12-29
+ELAN,Elanco Animal Health Incorporated,Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,499827067.0,495743480.0,0.0853,0.113,yahoo,2026-12-29
+ELBM,Electra Battery Materials Corporation,Basic Materials,Other Industrial Metals & Mining,Canada,EQUITY,107024823.0,91338195.0,0.0082,,yahoo,2026-12-29
 ELC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ELDN,"Eledon Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,84459713.0,77794152.0,0.1179,,yahoo,2026-12-15
+ELDN,"Eledon Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,84459713.0,77794152.0,0.1193,,yahoo,2026-12-29
 ELE,Elemental Royalty Corporation,Basic Materials,Gold,United States,EQUITY,76476858.0,50516789.0,,2.033,yahoo,2026-12-15
 ELEV,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ELF,"e.l.f. Beauty, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,59147637.0,57577267.0,0.0766,0.514,yahoo,2026-12-15
@@ -3340,6 +3341,7 @@ GLSI,"Greenwich LifeSciences, Inc.",Healthcare,Biotechnology,United States,EQUIT
 GLST,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GLSTU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 GLSTW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
+GLTK,GlobalTech Corporation,Communication Services,Telecom Services,United States,EQUITY,50712241.0,4089942.0,,0.863,yahoo,2026-12-29
 GLTO,,n/a,n/a,,,60240072.0,60240072.0,,,fred_seed,2000-01-01
 GLU,The Gabelli Global Utility & Income Trust,Financial Services,Asset Management,United States,EQUITY,5991855.0,5991855.0,0.00059999997,0.224,yahoo,2026-12-16
 GLUE,"Monte Rosa Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,85450119.0,56889271.0,0.27290002,3.258,yahoo,2026-12-16
