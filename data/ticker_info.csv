@@ -3979,60 +3979,60 @@ ING,ING Groep N.V.,Financial Services,Banks - Diversified,Netherlands,EQUITY,282
 INGM,Ingram Micro Holding Corporation,Technology,Information Technology Services,United States,EQUITY,229216995.0,89809392.0,0.3152,0.208,yahoo,2026-12-31
 INGN,"Inogen, Inc.",Healthcare,Medical Devices,United States,EQUITY,26002082.0,22590349.0,0.050100002,-0.024,yahoo,2026-12-31
 INGR,Ingredion Incorporated,Consumer Defensive,Packaged Foods,United States,EQUITY,62287538.0,61839068.0,0.0883,-0.013,yahoo,2026-12-31
-INHD,Inno Holdings Inc.,Basic Materials,Steel,Hong Kong,EQUITY,3104581.0,2495451.0,0.0729,0.903,yahoo,2026-12-17
-INIO,Innio N.V.,Industrials,Specialty Industrial Machinery,Germany,EQUITY,750000000.0,414922500.0,0.2002,0.573,yahoo,2026-12-17
-INKT,"MiNK Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,5133645.0,2085903.0,0.0179,,yahoo,2026-12-17
-INLF,INLIF Limited,Industrials,Specialty Industrial Machinery,China,EQUITY,1306246.0,54752.0,0.148,0.26,yahoo,2026-12-17
-INLX,"Intellinetics, Inc.",Technology,Software - Application,United States,EQUITY,4487324.0,2945614.0,0.0034999999,0.007,yahoo,2026-12-17
+INHD,Inno Holdings Inc.,Basic Materials,Steel,Hong Kong,EQUITY,3104581.0,3073628.0,0.085,2.803,yahoo,2026-12-31
+INIO,Innio N.V.,Industrials,Specialty Industrial Machinery,Germany,EQUITY,750000000.0,414922500.0,0.2743,0.573,yahoo,2026-12-31
+INKT,"MiNK Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,5133645.0,2085903.0,0.0207,,yahoo,2026-12-31
+INLF,INLIF Limited,Industrials,Specialty Industrial Machinery,China,EQUITY,1306246.0,54752.0,0.048800003,0.26,yahoo,2026-12-31
+INLX,"Intellinetics, Inc.",Technology,Software - Application,United States,EQUITY,4487324.0,2945614.0,0.0029,0.007,yahoo,2026-12-31
 INM,,Healthcare,Drug Manufacturers - Specialty & Generic,,,549374.0,549374.0,0.0011999999,,fred_seed,2000-01-01
-INMB,INmune Bio Inc.,Healthcare,Biotechnology,United States,EQUITY,30959079.0,27959763.0,0.0636,,yahoo,2026-12-17
-INMD,InMode Ltd.,Healthcare,Medical Devices,Israel,EQUITY,57544172.0,48019196.0,0.0545,-0.011,yahoo,2026-12-17
-INN,"Summit Hotel Properties, Inc.",Real Estate,REIT - Hotel & Motel,United States,EQUITY,135559161.0,100771374.0,0.0001,0.048,yahoo,2026-12-17
-INNV,InnovAge Holding Corp.,Healthcare,Medical Care Facilities,United States,EQUITY,136456506.0,34411602.0,0.033299997,0.121,yahoo,2026-12-17
-INO,"Inovio Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,187306884.0,163584467.0,0.1367,,yahoo,2026-12-17
-INOD,Innodata Inc.,Technology,Information Technology Services,United States,EQUITY,34412692.0,33105010.0,0.1495,0.529,yahoo,2026-12-17
-INR,"Infinity Natural Resources, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,63422258.0,20164547.0,0.14840001,1.478,yahoo,2026-12-17
-INSE,"Inspired Entertainment, Inc.",Consumer Cyclical,Gambling,United States,EQUITY,26366684.0,24579814.0,0.0727,-0.288,yahoo,2026-12-17
-INSG,Inseego Corp.,Technology,Communication Equipment,United States,EQUITY,18486890.0,14193310.0,0.15359999,-0.275,yahoo,2026-12-17
+INMB,INmune Bio Inc.,Healthcare,Biotechnology,United States,EQUITY,30959079.0,27959763.0,0.0718,,yahoo,2026-12-31
+INMD,InMode Ltd.,Healthcare,Medical Devices,Israel,EQUITY,57544172.0,48019196.0,0.052800003,-0.011,yahoo,2026-12-31
+INN,"Summit Hotel Properties, Inc.",Real Estate,REIT - Hotel & Motel,United States,EQUITY,135559161.0,100771374.0,0.0001,0.048,yahoo,2026-12-31
+INNV,InnovAge Holding Corp.,Healthcare,Medical Care Facilities,United States,EQUITY,136456506.0,34411602.0,0.0354,0.121,yahoo,2026-12-31
+INO,"Inovio Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,187309292.0,163584467.0,0.1417,,yahoo,2026-12-31
+INOD,Innodata Inc.,Technology,Information Technology Services,United States,EQUITY,34412692.0,33091589.0,0.1521,0.529,yahoo,2026-12-31
+INR,"Infinity Natural Resources, Inc.",Energy,Oil & Gas E&P,United States,EQUITY,63422258.0,20164547.0,0.0432,1.478,yahoo,2026-12-31
+INSE,"Inspired Entertainment, Inc.",Consumer Cyclical,Gambling,United States,EQUITY,26366684.0,24579814.0,0.042600002,-0.288,yahoo,2026-12-31
+INSG,Inseego Corp.,Technology,Communication Equipment,United States,EQUITY,18486890.0,14193310.0,0.1241,-0.275,yahoo,2026-12-31
 INSI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-INSM,Insmed Incorporated,Healthcare,Biotechnology,United States,EQUITY,219750747.0,218044283.0,0.0594,2.684,yahoo,2026-12-17
-INSP,"Inspire Medical Systems, Inc.",Healthcare,Medical Devices,United States,EQUITY,28966119.0,28587821.0,0.19489999,-0.079,yahoo,2026-12-17
-INSW,"International Seaways, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,51155347.0,43760330.0,0.0941,1.472,yahoo,2026-12-17
-INTA,"Intapp, Inc.",Technology,Software - Application,United States,EQUITY,76651377.0,50898814.0,0.0397,0.16,yahoo,2026-12-17
-INTC,Intel Corporation,Technology,Semiconductors,United States,EQUITY,5315000000.0,4872419950.0,0.0337,0.209,yahoo,2026-12-17
-INTG,The InterGroup Corporation,Consumer Cyclical,Lodging,United States,EQUITY,2148812.0,605170.0,0.0789,-0.069,yahoo,2026-12-17
-INTJ,Intelligent Group Limited,Industrials,Consulting Services,Hong Kong,EQUITY,1462498.0,1087281.0,0.006,0.89,yahoo,2026-12-17
-INTR,"Inter & Co, Inc.",Financial Services,Banks - Regional,Brazil,EQUITY,325822548.0,246239825.0,0.0587,0.2,yahoo,2026-12-17
-INTS,"Intensity Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,3301175.0,3075243.0,0.0086,,yahoo,2026-12-17
-INTT,InTest Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,12836167.0,11789396.0,0.0242,0.337,yahoo,2026-12-17
-INTU,Intuit Inc.,Technology,Software - Application,United States,EQUITY,263469358.0,257705042.0,0.0309,0.121,yahoo,2026-12-17
-INTZ,Intrusion Inc.,Technology,Software - Infrastructure,United States,EQUITY,27599425.0,23029236.0,0.010199999,0.363,yahoo,2026-12-17
-INUV,"Inuvo, Inc.",Technology,Software - Application,United States,EQUITY,17862771.0,13862225.0,0.0155,-0.699,yahoo,2026-12-17
+INSM,Insmed Incorporated,Healthcare,Biotechnology,United States,EQUITY,220596086.0,218110097.0,0.0481,2.684,yahoo,2026-12-31
+INSP,"Inspire Medical Systems, Inc.",Healthcare,Medical Devices,United States,EQUITY,28966119.0,28587821.0,0.19530001,-0.079,yahoo,2026-12-31
+INSW,"International Seaways, Inc.",Energy,Oil & Gas Midstream,United States,EQUITY,51155347.0,43762376.0,0.093100004,1.472,yahoo,2026-12-31
+INTA,"Intapp, Inc.",Technology,Software - Application,United States,EQUITY,76651377.0,50906479.0,0.0399,0.16,yahoo,2026-12-31
+INTC,Intel Corporation,Technology,Semiconductors,United States,EQUITY,5315000000.0,4872526250.0,0.0352,0.209,yahoo,2026-12-31
+INTG,The InterGroup Corporation,Consumer Cyclical,Lodging,United States,EQUITY,2148812.0,605170.0,0.0809,-0.069,yahoo,2026-12-31
+INTJ,Intelligent Group Limited,Industrials,Consulting Services,Hong Kong,EQUITY,1462498.0,1087281.0,0.0070999996,0.89,yahoo,2026-12-31
+INTR,"Inter & Co, Inc.",Financial Services,Banks - Regional,Brazil,EQUITY,325822548.0,244840133.0,0.0458,0.2,yahoo,2026-12-31
+INTS,"Intensity Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,3301175.0,3075243.0,0.0089,,yahoo,2026-12-31
+INTT,InTest Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,12836167.0,11789396.0,0.025899999,0.337,yahoo,2026-12-31
+INTU,Intuit Inc.,Technology,Software - Application,United States,EQUITY,263469358.0,257734083.0,0.033800002,0.121,yahoo,2026-12-31
+INTZ,Intrusion Inc.,Technology,Software - Infrastructure,United States,EQUITY,27599425.0,23029236.0,0.0442,0.363,yahoo,2026-12-31
+INUV,"Inuvo, Inc.",Technology,Software - Application,United States,EQUITY,17862771.0,13862225.0,0.010299999,-0.699,yahoo,2026-12-31
 INV,,Financial Services,Asset Management,,,104700186.0,104700186.0,0.1583,1.773,fred_seed,2000-01-01
-INVA,"Innoviva, Inc.",Healthcare,Biotechnology,United States,EQUITY,71081477.0,66859948.0,0.141,-0.016,yahoo,2026-12-17
-INVE,"INVE Technologies, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,23859585.0,17906619.0,0.0156,-0.384,yahoo,2026-12-17
-INVH,Invitation Homes Inc.,Real Estate,REIT - Residential,United States,EQUITY,576154556.0,522186159.0,0.0423,0.013,yahoo,2026-12-17
-INVX,"Innovex International, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,70107908.0,51349135.0,0.0733,0.104,yahoo,2026-12-17
-INVZ,Innoviz Technologies Ltd.,Consumer Cyclical,Auto Parts,Israel,EQUITY,15002491.0,14508245.0,0.0704,-0.208,yahoo,2026-12-17
+INVA,"Innoviva, Inc.",Healthcare,Biotechnology,United States,EQUITY,71081477.0,66859948.0,0.1425,-0.016,yahoo,2026-12-31
+INVE,"INVE Technologies, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,23859585.0,17906619.0,0.02,-0.384,yahoo,2026-12-31
+INVH,Invitation Homes Inc.,Real Estate,REIT - Residential,United States,EQUITY,576154556.0,522318674.0,0.0431,0.013,yahoo,2026-12-31
+INVX,"Innovex International, Inc.",Energy,Oil & Gas Equipment & Services,United States,EQUITY,70107908.0,51349135.0,0.0744,0.104,yahoo,2026-12-31
+INVZ,Innoviz Technologies Ltd.,Consumer Cyclical,Auto Parts,Israel,EQUITY,15002491.0,14499882.0,0.0771,-0.208,yahoo,2026-12-31
 INVZW,,n/a,n/a,,,,,,1.103,fred_seed,2000-01-01
 INZY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IOBT,,n/a,n/a,,,71948842.0,71948842.0,,,fred_seed,2000-01-01
-IOND,Ionic Digital Inc.,Financial Services,Capital Markets,United States,EQUITY,44996175.0,30493008.0,,0.321,yahoo,2026-12-17
-IONQ,"IonQ, Inc.",Technology,Computer Hardware,United States,EQUITY,462881896.0,429504606.0,0.1285,3.36,yahoo,2026-12-17
-IONR,ioneer Ltd,Basic Materials,Other Industrial Metals & Mining,Australia,EQUITY,77250000.0,61592605.0,0.0021,,yahoo,2026-12-17
-IONS,"Ionis Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,166545100.0,165184427.0,0.1866,0.549,yahoo,2026-12-17
-IOR,"Income Opportunity Realty Investors, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,4066178.0,65425.0,0.006,,yahoo,2026-12-17
-IOSP,Innospec Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,24631595.0,24337986.0,0.0242,0.072,yahoo,2026-12-17
-IOT,Samsara Inc.,Technology,Software - Infrastructure,United States,EQUITY,383177586.0,372257472.0,0.0932,0.301,yahoo,2026-12-17
-IOTR,iOThree Limited,Communication Services,Telecom Services,Singapore,EQUITY,3032199.0,644074.0,0.0038,0.41,yahoo,2026-12-17
-IOVA,"Iovance Biotherapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,462655151.0,403916453.0,0.1488,0.801,yahoo,2026-12-17
-IP,International Paper Company,Consumer Cyclical,Packaging & Containers,United States,EQUITY,529602540.0,528167317.0,0.1709,-0.004,yahoo,2026-12-17
+IOND,Ionic Digital Inc.,Financial Services,Capital Markets,United States,EQUITY,44996175.0,30493008.0,,0.321,yahoo,2026-12-31
+IONQ,"IonQ, Inc.",Technology,Computer Hardware,United States,EQUITY,462881896.0,429690565.0,0.1189,3.36,yahoo,2026-12-31
+IONR,ioneer Ltd,Basic Materials,Other Industrial Metals & Mining,Australia,EQUITY,77250000.0,61592605.0,0.003,,yahoo,2026-12-31
+IONS,"Ionis Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,EQUITY,166545100.0,165186092.0,0.1718,0.549,yahoo,2026-12-31
+IOR,"Income Opportunity Realty Investors, Inc.",Financial Services,Mortgage Finance,United States,EQUITY,4066178.0,65425.0,0.0034999999,,yahoo,2026-12-31
+IOSP,Innospec Inc.,Basic Materials,Specialty Chemicals,United States,EQUITY,24631595.0,24337986.0,0.021,0.072,yahoo,2026-12-31
+IOT,Samsara Inc.,Technology,Software - Infrastructure,United States,EQUITY,383177586.0,373873097.0,0.0879,0.301,yahoo,2026-12-31
+IOTR,iOThree Limited,Communication Services,Telecom Services,Singapore,EQUITY,3032199.0,644074.0,0.0026,0.06,yahoo,2026-12-31
+IOVA,"Iovance Biotherapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,462655151.0,403916453.0,0.1437,0.801,yahoo,2026-12-31
+IP,International Paper Company,Consumer Cyclical,Packaging & Containers,United States,EQUITY,529602540.0,528177909.0,0.16600001,-0.004,yahoo,2026-12-31
 IPA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPAR,"Interparfums, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,32027581.0,18051705.0,0.0937,-0.0,yahoo,2026-12-17
+IPAR,"Interparfums, Inc.",Consumer Defensive,Household & Personal Products,United States,EQUITY,32027581.0,18051705.0,0.083000004,-0.0,yahoo,2026-12-31
 IPCX,,n/a,n/a,,,34473333.0,34473333.0,,,fred_seed,2000-01-01
 IPCXR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPCXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPDN,"Professional Diversity Network, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,1630015.0,1285921.0,0.0462,-0.481,yahoo,2026-12-17
+IPDN,"Professional Diversity Network, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,1630015.0,1285921.0,0.0272,-0.481,yahoo,2026-12-31
 IPEX,,n/a,n/a,,,11909375.0,11909375.0,,,fred_seed,2000-01-01
 IPEXR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPEXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
@@ -4040,243 +4040,243 @@ IPFX,,Financial Services,Shell Companies,,,33733333.0,33733333.0,0.5,,fred_seed,
 IPFXU,,Financial Services,Shell Companies,,,,,0.75,,fred_seed,2000-01-01
 IPFXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPG,,n/a,n/a,,,366266390.0,366266390.0,,,fred_seed,2000-01-01
-IPGP,IPG Photonics Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,42508140.0,27839431.0,0.2529,0.146,yahoo,2026-12-17
-IPHA,Innate Pharma S.A.,Healthcare,Biotechnology,France,EQUITY,111700347.0,68867239.0,0.0005,0.165,yahoo,2026-12-17
-IPHX,Inflection Point Acquisition Corp. VIII,Financial Services,Shell Companies,United States,EQUITY,28750000.0,38333333.0,0.0,,yahoo,2026-12-17
+IPGP,IPG Photonics Corporation,Technology,Semiconductor Equipment & Materials,United States,EQUITY,42508140.0,27839431.0,0.2387,0.146,yahoo,2026-12-31
+IPHA,Innate Pharma S.A.,Healthcare,Biotechnology,France,EQUITY,111700347.0,72869198.0,0.0005,0.165,yahoo,2026-12-31
+IPHX,Inflection Point Acquisition Corp. VIII,Financial Services,Shell Companies,United States,EQUITY,28750000.0,38333333.0,0.0001,,yahoo,2026-12-31
 IPHXU,,Financial Services,Shell Companies,,,,,5.13,,fred_seed,2000-01-01
 IPHXW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPI,"Intrepid Potash, Inc.",Basic Materials,Agricultural Inputs,United States,EQUITY,13364469.0,10544695.0,0.0385,-0.013,yahoo,2026-12-17
-IPM,Intelligent Protection Management Corp.,Technology,Software - Application,United States,EQUITY,9035729.0,5548873.0,0.0045,0.755,yahoo,2026-12-17
+IPI,"Intrepid Potash, Inc.",Basic Materials,Agricultural Inputs,United States,EQUITY,13364469.0,10544695.0,0.0425,-0.013,yahoo,2026-12-31
+IPM,Intelligent Protection Management Corp.,Technology,Software - Application,United States,EQUITY,9035729.0,5548873.0,0.0044,0.755,yahoo,2026-12-31
 IPOD,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPODU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPODW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPSC,"Century Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,181597002.0,101736088.0,0.1822,,yahoo,2026-12-17
-IPST,"IP Strategy Holdings, Inc.",Financial Services,Capital Markets,United States,EQUITY,995933.0,972439.0,0.0321,-0.428,yahoo,2026-12-17
-IPVV,"InterPrivate Investment Partners V, Inc.",Financial Services,Shell Companies,United States,EQUITY,20665000.0,16682776.0,0.0,,yahoo,2026-12-17
+IPSC,"Century Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,181597002.0,101717929.0,0.1898,,yahoo,2026-12-31
+IPST,"IP Strategy Holdings, Inc.",Financial Services,Capital Markets,United States,EQUITY,995933.0,972439.0,0.0369,-0.428,yahoo,2026-12-31
+IPVV,"InterPrivate Investment Partners V, Inc.",Financial Services,Shell Companies,United States,EQUITY,20665000.0,16682776.0,0.0,,yahoo,2026-12-31
 IPVVU,,Financial Services,Shell Companies,,,,,0.64,,fred_seed,2000-01-01
 IPVVW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IPW,iPower Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,802325.0,801771.0,0.1038,-0.676,yahoo,2026-12-17
-IPWR,Ideal Power Inc.,Technology,Semiconductors,United States,EQUITY,16565048.0,14411426.0,0.0187,-0.714,yahoo,2026-12-17
-IPX,IperionX Limited,Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,36224016.0,28331890.0,0.0494,,yahoo,2026-12-17
+IPW,iPower Inc.,Consumer Cyclical,Internet Retail,United States,EQUITY,802325.0,801771.0,0.090500005,-0.676,yahoo,2026-12-31
+IPWR,Ideal Power Inc.,Technology,Semiconductors,United States,EQUITY,16565048.0,14411426.0,0.0219,-0.714,yahoo,2026-12-31
+IPX,IperionX Limited,Basic Materials,Other Industrial Metals & Mining,United States,EQUITY,36230354.0,28299288.0,0.0506,,yahoo,2026-12-31
 IPXG,,Financial Services,Shell Companies,,,31331667.0,31331667.0,0.0027,,fred_seed,2000-01-01
 IPXGU,,Financial Services,Shell Companies,,,,,0.0,,fred_seed,2000-01-01
 IPXGW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IPXX,,n/a,n/a,,NONE,,,,,yahoo,2026-12-24
 IPXXU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IQ,"iQIYI, Inc.",Communication Services,Entertainment,China,EQUITY,530582267.0,500821932.0,0.13949999,-0.101,yahoo,2026-12-17
-IQI,Invesco Quality Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,52908378.0,52908378.0,0.0007,-0.042,yahoo,2026-12-17
-IQMX,IQM Quantum Computers Oyj,Technology,Computer Hardware,Finland,EQUITY,200567413.0,124531230.0,,0.507,yahoo,2026-12-17
+IQ,"iQIYI, Inc.",Communication Services,Entertainment,China,EQUITY,530582267.0,500821932.0,0.115200005,-0.101,yahoo,2026-12-31
+IQI,Invesco Quality Municipal Income Trust,Financial Services,Asset Management,United States,EQUITY,52908378.0,52908378.0,0.0061000003,-0.042,yahoo,2026-12-31
+IQMX,IQM Quantum Computers Oyj,Technology,Computer Hardware,Finland,EQUITY,200567413.0,137883133.0,,0.507,yahoo,2026-12-31
 IQMXW,,n/a,n/a,,,,,,0.507,fred_seed,2000-01-01
-IQST,iQSTEL Inc.,Communication Services,Telecom Services,United States,EQUITY,11185234.0,11139151.0,0.0372,0.031,yahoo,2026-12-17
-IQV,IQVIA Holdings Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,164800000.0,156444640.0,0.0218,0.08,yahoo,2026-12-17
-IR,Ingersoll Rand Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,384019778.0,382902280.0,0.045900002,0.056,yahoo,2026-12-17
-IRAB,Iris Acquisition Corp II,Financial Services,Shell Companies,United Arab Emirates,EQUITY,17288000.0,14688076.0,0.0,,yahoo,2026-12-17
+IQST,iQSTEL Inc.,Communication Services,Telecom Services,United States,EQUITY,11185234.0,11139151.0,0.0363,0.031,yahoo,2026-12-31
+IQV,IQVIA Holdings Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,164800000.0,156464416.0,0.0242,0.08,yahoo,2026-12-31
+IR,Ingersoll Rand Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,384019778.0,382902280.0,0.0495,0.056,yahoo,2026-12-31
+IRAB,Iris Acquisition Corp II,Financial Services,Shell Companies,United Arab Emirates,EQUITY,17288000.0,14688076.0,0.0,,yahoo,2026-12-31
 IRBT,,n/a,n/a,,,31826203.0,31826203.0,,,fred_seed,2000-01-01
-IRD,"Opus Genetics, Inc.",Healthcare,Biotechnology,United States,EQUITY,96654336.0,63516397.0,0.1285,-0.631,yahoo,2026-12-17
+IRD,"Opus Genetics, Inc.",Healthcare,Biotechnology,United States,EQUITY,96654336.0,63516397.0,0.16610001,-0.631,yahoo,2026-12-31
 IRDM,Iridium Communications Inc.,Communication Services,Telecom Services,United States,EQUITY,105981552.0,94036242.0,0.0291,0.083,yahoo,2026-12-17
-IREN,IREN Limited,Financial Services,Capital Markets,Australia,EQUITY,424357381.0,408125711.0,0.3168,-0.05,yahoo,2026-12-17
-IRHO,Iron Horse Acquisitions Corp. II,Financial Services,Shell Companies,United States,EQUITY,29320000.0,16425064.0,0.0,,yahoo,2026-12-17
+IREN,IREN Limited,Financial Services,Capital Markets,Australia,EQUITY,424357381.0,408125711.0,0.32389998,-0.05,yahoo,2026-12-31
+IRHO,Iron Horse Acquisitions Corp. II,Financial Services,Shell Companies,United States,EQUITY,29320000.0,16425064.0,0.0,,yahoo,2026-12-31
 IRHOR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IRHOU,,Financial Services,Shell Companies,,,,,7.13,,fred_seed,2000-01-01
-IRIX,IRIDEX Corporation,Healthcare,Medical Devices,United States,EQUITY,17807470.0,10258705.0,0.0064999997,-0.186,yahoo,2026-12-17
-IRLA,IRulya Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,10841470.0,8660383.0,0.0387,,yahoo,2026-12-17
-IRM,Iron Mountain Incorporated,Real Estate,REIT - Specialty,United States,EQUITY,297833786.0,294968625.0,0.0306,0.135,yahoo,2026-12-17
-IRMD,IRADIMED CORPORATION,Healthcare,Medical Devices,United States,EQUITY,12788153.0,8515375.0,0.0731,0.142,yahoo,2026-12-17
+IRIX,IRIDEX Corporation,Healthcare,Medical Devices,United States,EQUITY,17807470.0,10258705.0,0.0062,-0.186,yahoo,2026-12-31
+IRLA,IRulya Therapeutics Inc.,Healthcare,Biotechnology,United States,EQUITY,10841470.0,8660383.0,0.060700003,,yahoo,2026-12-31
+IRM,Iron Mountain Incorporated,Real Estate,REIT - Specialty,United States,EQUITY,297833786.0,294980538.0,0.036199998,0.135,yahoo,2026-12-31
+IRMD,IRADIMED CORPORATION,Healthcare,Medical Devices,United States,EQUITY,12788153.0,8519979.0,0.0694,0.142,yahoo,2026-12-31
 IROH,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IROHU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IROHW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IRON,"Disc Medicine, Inc.",Healthcare,Biotechnology,United States,EQUITY,45540842.0,40165656.0,0.1681,,yahoo,2026-12-17
+IRON,"Disc Medicine, Inc.",Healthcare,Biotechnology,United States,EQUITY,45540842.0,40165656.0,0.17639999,,yahoo,2026-12-31
 IROQ,,n/a,n/a,,,3351527.0,3351527.0,,,fred_seed,2000-01-01
-IRS,IRSA Inversiones y Representaciones Sociedad Anónima,Real Estate,Real Estate Services,Argentina,EQUITY,84599499.0,21885518.0,0.024400001,0.103,yahoo,2026-12-17
-IRT,"Independence Realty Trust, Inc.",Real Estate,REIT - Residential,United States,EQUITY,235869729.0,233766368.0,0.1272,-0.031,yahoo,2026-12-17
-IRTC,"iRhythm Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,33618146.0,30003859.0,0.097399995,0.149,yahoo,2026-12-17
-IRWD,"Ironwood Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,165550760.0,136034715.0,0.112799995,0.09,yahoo,2026-12-17
-ISBA,Isabella Bank Corporation,Financial Services,Banks - Regional,United States,EQUITY,8624378.0,7126566.0,0.028499998,0.179,yahoo,2026-12-17
-ISD,"PGIM High Yield Bond Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,33344037.0,33344037.0,,,yahoo,2026-12-17
+IRS,IRSA Inversiones y Representaciones Sociedad Anónima,Real Estate,Real Estate Services,Argentina,EQUITY,84599499.0,21875471.0,0.025999999,0.103,yahoo,2026-12-31
+IRT,"Independence Realty Trust, Inc.",Real Estate,REIT - Residential,United States,EQUITY,235869729.0,233839362.0,0.1336,-0.031,yahoo,2026-12-31
+IRTC,"iRhythm Holdings, Inc.",Healthcare,Medical Devices,United States,EQUITY,33618146.0,30003859.0,0.0958,0.149,yahoo,2026-12-31
+IRWD,"Ironwood Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,EQUITY,165550760.0,136033059.0,0.126,0.09,yahoo,2026-12-31
+ISBA,Isabella Bank Corporation,Financial Services,Banks - Regional,United States,EQUITY,8624378.0,7126566.0,0.032,0.179,yahoo,2026-12-31
+ISD,"PGIM High Yield Bond Fund, Inc.",Financial Services,Asset Management,United States,EQUITY,33344037.0,33344037.0,,,yahoo,2026-12-31
 ISDR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ISNR,Snow Rothschild Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,22600000.0,22600000.0,,,yahoo,2026-12-17
+ISNR,Snow Rothschild Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,22600000.0,22600000.0,,,yahoo,2026-12-31
 ISNRU,,Financial Services,Shell Companies,,,,,10.93,,fred_seed,2000-01-01
 ISNRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ISOU,IsoEnergy Ltd.,Energy,Uranium,Canada,EQUITY,65665669.0,42612942.0,,,yahoo,2026-12-17
-ISPC,iSpecimen Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,1204907.0,964836.0,0.0152,1.289,yahoo,2026-12-17
+ISOU,IsoEnergy Ltd.,Energy,Uranium,Canada,EQUITY,65665669.0,42721304.0,,,yahoo,2026-12-31
+ISPC,iSpecimen Inc.,Healthcare,Diagnostics & Research,United States,EQUITY,1252907.0,964836.0,0.040799998,1.289,yahoo,2026-12-31
 ISPO,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ISPOW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ISPR,Ispire Technology Inc.,Consumer Defensive,Tobacco,United States,EQUITY,57766035.0,20071511.0,0.0305,-0.093,yahoo,2026-12-17
-ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,346643718.0,344619319.0,0.021300001,0.217,yahoo,2026-12-17
+ISPR,Ispire Technology Inc.,Consumer Defensive,Tobacco,United States,EQUITY,57766035.0,20071511.0,0.020499999,-0.093,yahoo,2026-12-31
+ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,United States,EQUITY,346643718.0,344622785.0,0.0228,0.217,yahoo,2026-12-31
 ISRL,,n/a,n/a,,,6352100.0,6352100.0,,,fred_seed,2000-01-01
 ISRLU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 ISSC,,Industrials,Aerospace & Defense,,,17899173.0,17899173.0,0.0417,0.107,fred_seed,2000-01-01
-ISTR,Investar Holding Corporation,Financial Services,Banks - Regional,United States,EQUITY,13731799.0,12471357.0,0.015800001,0.54,yahoo,2026-12-17
-IT,"Gartner, Inc.",Technology,Information Technology Services,United States,EQUITY,63081351.0,57269666.0,0.1417,-0.013,yahoo,2026-12-17
+ISTR,Investar Holding Corporation,Financial Services,Banks - Regional,United States,EQUITY,13662890.0,12477674.0,0.0147,0.54,yahoo,2026-12-31
+IT,"Gartner, Inc.",Technology,Information Technology Services,United States,EQUITY,63081351.0,57271559.0,0.139,-0.013,yahoo,2026-12-31
 ITCI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITG,"ITG, Inc.",Industrials,Engineering & Construction,United States,EQUITY,48465158.0,22235814.0,0.082399994,0.493,yahoo,2026-12-17
+ITG,"ITG, Inc.",Industrials,Engineering & Construction,United States,EQUITY,48465158.0,22235814.0,0.098400004,0.493,yahoo,2026-12-31
 ITGR,,Healthcare,Medical Devices,,,33997337.0,33997337.0,0.119899996,-0.039,fred_seed,2000-01-01
-ITHA,ITHAX Acquisition Corp III,Financial Services,Shell Companies,United States,EQUITY,23000000.0,23000000.0,0.0001,,yahoo,2026-12-17
+ITHA,ITHAX Acquisition Corp III,Financial Services,Shell Companies,United States,EQUITY,23000000.0,23000000.0,0.0004,,yahoo,2026-12-31
 ITHAU,,Financial Services,Shell Companies,,,,,1.96,,fred_seed,2000-01-01
 ITHAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITIC,Investors Title Company,Financial Services,Insurance - Specialty,United States,EQUITY,1888721.0,1513319.0,0.090100005,0.122,yahoo,2026-12-17
-ITOC,iTonic Holdings Ltd.,Healthcare,Medical Devices,China,EQUITY,6836375.0,6712013.0,0.0011,0.495,yahoo,2026-12-17
+ITIC,Investors Title Company,Financial Services,Insurance - Specialty,United States,EQUITY,1888721.0,1513111.0,0.0856,0.122,yahoo,2026-12-31
+ITOC,iTonic Holdings Ltd.,Healthcare,Medical Devices,China,EQUITY,6836375.0,6712013.0,0.001,0.495,yahoo,2026-12-31
 ITOS,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITP,"IT Tech Packaging, Inc.",Basic Materials,Paper & Paper Products,China,EQUITY,499179.0,485631.0,0.015,-0.246,yahoo,2026-12-17
-ITRG,Integra Resources Corp.,Basic Materials,Gold,Canada,EQUITY,203129414.0,185552626.0,0.0294,0.024,yahoo,2026-12-17
-ITRI,"Itron, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,43860429.0,43120504.0,0.18540001,0.03,yahoo,2026-12-17
+ITP,"IT Tech Packaging, Inc.",Basic Materials,Paper & Paper Products,China,EQUITY,499179.0,460343.0,0.0218,-0.126,yahoo,2026-12-31
+ITRG,Integra Resources Corp.,Basic Materials,Gold,Canada,EQUITY,203129414.0,184524791.0,0.0328,0.024,yahoo,2026-12-31
+ITRI,"Itron, Inc.",Technology,Scientific & Technical Instruments,United States,EQUITY,43860429.0,43120504.0,0.18540001,0.03,yahoo,2026-12-31
 ITRM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-ITRN,Ituran Location and Control Ltd.,Technology,Scientific & Technical Instruments,Israel,EQUITY,19835580.0,15457118.0,0.022,0.155,yahoo,2026-12-17
-ITT,ITT Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,89200000.0,88842308.0,0.0653,0.442,yahoo,2026-12-17
+ITRN,Ituran Location and Control Ltd.,Technology,Scientific & Technical Instruments,Israel,EQUITY,19835580.0,15457118.0,0.0228,0.155,yahoo,2026-12-31
+ITT,ITT Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,89200000.0,88842308.0,0.0509,0.442,yahoo,2026-12-31
 ITUB,,Financial Services,Banks - Regional,,,11022025902.0,11022025902.0,0.0101,0.095,fred_seed,2000-01-01
-ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,284200000.0,257147002.0,0.031400003,0.044,yahoo,2026-12-17
-IVA,Inventiva S.A.,Healthcare,Biotechnology,France,EQUITY,239102801.0,179979355.0,0.0507,-0.767,yahoo,2026-12-17
+ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,284200000.0,257149844.0,0.0317,0.044,yahoo,2026-12-31
+IVA,Inventiva S.A.,Healthcare,Biotechnology,France,EQUITY,239652963.0,159486774.0,0.060700003,-0.767,yahoo,2026-12-31
 IVAC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IVAI,Ives Ultra AI Opportunities Inc.,Financial Services,Asset Management,United States,EQUITY,25000000.0,25000000.0,,,yahoo,2026-12-17
+IVAI,Ives Ultra AI Opportunities Inc.,Financial Services,Asset Management,United States,EQUITY,25000000.0,25000000.0,,,yahoo,2026-12-31
 IVCA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IVCAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 IVCAW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IVDA,"Iveda Solutions, Inc.",Industrials,Security & Protection Services,United States,EQUITY,13354739.0,13323355.0,0.0471,-0.017,yahoo,2026-12-17
+IVDA,"Iveda Solutions, Inc.",Industrials,Security & Protection Services,United States,EQUITY,14230764.0,13323355.0,0.0029,-0.017,yahoo,2026-12-31
 IVDAW,,n/a,n/a,,,,,,-0.017,fred_seed,2000-01-01
-IVF,"INVO Fertility, Inc.",Healthcare,Medical Devices,United States,EQUITY,1192860.0,1191059.0,0.0088,0.265,yahoo,2026-12-17
+IVF,"INVO Fertility, Inc.",Healthcare,Medical Devices,United States,EQUITY,1192860.0,1191059.0,0.0124,0.265,yahoo,2026-12-31
 IVP,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-IVR,Invesco Mortgage Capital Inc.,Real Estate,REIT - Mortgage,United States,EQUITY,109103682.0,108818921.0,0.1445,,yahoo,2026-12-17
-IVT,InvenTrust Properties Corp.,Real Estate,REIT - Retail,United States,EQUITY,77978431.0,77261029.0,0.085200004,0.17,yahoo,2026-12-17
-IVVD,"Invivyd, Inc.",Healthcare,Biotechnology,United States,EQUITY,295632147.0,221724110.0,0.1175,0.177,yahoo,2026-12-17
-IVZ,Invesco Ltd.,Financial Services,Asset Management,United States,EQUITY,439528938.0,354559204.0,0.0471,0.142,yahoo,2026-12-17
-IX,ORIX Corporation,Financial Services,Financial Conglomerates,Japan,EQUITY,1068124312.0,1067839915.0,0.0008,0.021,yahoo,2026-12-17
-IXHL,Incannex Healthcare Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Australia,EQUITY,12546030.0,10510060.0,0.025,,yahoo,2026-12-17
-IZEA,"IZEA Worldwide, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,17292162.0,12885600.0,0.0087,-0.233,yahoo,2026-12-17
-IZM,ICZOOM Group Inc.,Technology,Electronics & Computer Distribution,China,EQUITY,1637722.0,1554278.0,0.0127,0.072,yahoo,2026-12-17
+IVR,Invesco Mortgage Capital Inc.,Real Estate,REIT - Mortgage,United States,EQUITY,109103682.0,108818921.0,0.1293,,yahoo,2026-12-31
+IVT,InvenTrust Properties Corp.,Real Estate,REIT - Retail,United States,EQUITY,77978431.0,77261029.0,0.0865,0.17,yahoo,2026-12-31
+IVVD,"Invivyd, Inc.",Healthcare,Biotechnology,United States,EQUITY,295632147.0,221732979.0,0.1,0.177,yahoo,2026-12-31
+IVZ,Invesco Ltd.,Financial Services,Asset Management,United States,EQUITY,439528938.0,354559204.0,0.0639,0.142,yahoo,2026-12-31
+IX,ORIX Corporation,Financial Services,Financial Conglomerates,Japan,EQUITY,1068124312.0,1067839915.0,0.00090000004,0.021,yahoo,2026-12-31
+IXHL,Incannex Healthcare Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,Australia,EQUITY,12546030.0,10510060.0,0.0294,,yahoo,2026-12-31
+IZEA,"IZEA Worldwide, Inc.",Communication Services,Advertising Agencies,United States,EQUITY,17292162.0,12885600.0,0.0085,-0.233,yahoo,2026-12-31
+IZM,ICZOOM Group Inc.,Technology,Electronics & Computer Distribution,Hong Kong,EQUITY,818872.0,777387.0,0.0622,,yahoo,2026-12-31
 IZTC,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-J,Jacobs Solutions Inc.,Industrials,Engineering & Construction,United States,EQUITY,116151741.0,115260857.0,0.0322,0.494,yahoo,2026-12-17
+J,Jacobs Solutions Inc.,Industrials,Engineering & Construction,United States,EQUITY,116000284.0,115262019.0,0.0319,0.494,yahoo,2026-12-31
 JAB,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JABRR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JABRU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JABRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JACK,Jack in the Box Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,19295259.0,12543269.0,0.26049998,-0.005,yahoo,2026-12-17
+JACK,Jack in the Box Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,19295259.0,12472648.0,0.2647,-0.005,yahoo,2026-12-31
 JACS,,Financial Services,Shell Companies,,,29590000.0,29590000.0,0.0001,,fred_seed,2000-01-01
-JAGU,Jaguar Uranium Corp.,Energy,Uranium,Canada,EQUITY,20263777.0,9334712.0,0.0077,,yahoo,2026-12-17
-JAGX,"Jaguar Health, Inc.",Healthcare,Biotechnology,United States,EQUITY,533839.0,532221.0,0.142,-0.24,yahoo,2026-12-17
-JAKK,"JAKKS Pacific, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,11519192.0,9127347.0,0.0531,0.204,yahoo,2026-12-17
+JAGU,Jaguar Uranium Corp.,Energy,Uranium,Canada,EQUITY,20263777.0,9284457.0,0.0087,,yahoo,2026-12-31
+JAGX,"Jaguar Health, Inc.",Healthcare,Biotechnology,United States,EQUITY,533839.0,478891.0,0.1254,-0.24,yahoo,2026-12-31
+JAKK,"JAKKS Pacific, Inc.",Consumer Cyclical,Leisure,United States,EQUITY,11519192.0,9127347.0,0.061,0.204,yahoo,2026-12-31
 JAMF,,n/a,n/a,,,134076214.0,134076214.0,,,fred_seed,2000-01-01
-JAN,"Janus Living, Inc.",Real Estate,REIT - Residential,United States,EQUITY,264560496.0,111125612.0,0.0763,0.783,yahoo,2026-12-17
-JANX,"Janux Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,61183417.0,45545547.0,0.1225,-0.071,yahoo,2026-12-17
+JAN,"Janus Living, Inc.",Real Estate,REIT - Residential,United States,EQUITY,264560496.0,111125612.0,0.072399996,0.783,yahoo,2026-12-31
+JANX,"Janux Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,61183417.0,45545547.0,0.127,-0.071,yahoo,2026-12-31
 JATT,,Financial Services,Shell Companies,,,7800000.0,7800000.0,0.0001,,fred_seed,2000-01-01
-JAZZ,Jazz Pharmaceuticals plc,Healthcare,Biotechnology,Ireland,EQUITY,64189052.0,62260171.0,0.0881,0.104,yahoo,2026-12-17
+JAZZ,Jazz Pharmaceuticals plc,Healthcare,Biotechnology,Ireland,EQUITY,64189052.0,62260171.0,0.0856,0.104,yahoo,2026-12-31
 JBDI,,Consumer Cyclical,Specialty Retail,,,9514544.0,9514544.0,0.0108,0.109,fred_seed,2000-01-01
-JBGS,JBG SMITH Properties,Real Estate,REIT - Diversified,United States,EQUITY,57798620.0,53030812.0,0.2994,0.073,yahoo,2026-12-17
-JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,93218722.0,72536284.0,0.037100002,0.204,yahoo,2026-12-17
-JBI,"Janus International Group, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,131517297.0,125067689.0,0.0425,-0.028,yahoo,2026-12-17
-JBIO,"Jade Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,69189448.0,58350921.0,0.1733,,yahoo,2026-12-17
+JBGS,JBG SMITH Properties,Real Estate,REIT - Diversified,United States,EQUITY,57798620.0,53030812.0,0.2879,0.073,yahoo,2026-12-31
+JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,Integrated Freight & Logistics,United States,EQUITY,93218722.0,72536284.0,0.0381,0.204,yahoo,2026-12-31
+JBI,"Janus International Group, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,131517297.0,125286007.0,0.0509,-0.028,yahoo,2026-12-31
+JBIO,"Jade Biosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,69189448.0,58350921.0,0.1666,,yahoo,2026-12-31
 JBK,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JBL,Jabil Inc.,Technology,Electronic Components,United States,EQUITY,102641755.0,100832601.0,0.0402,0.286,yahoo,2026-12-17
-JBLU,JetBlue Airways Corporation,Industrials,Airlines,United States,EQUITY,377351854.0,337801606.0,0.325,0.211,yahoo,2026-12-17
-JBS,JBS N.V.,Consumer Defensive,Packaged Foods,Netherlands,EQUITY,776405057.0,296679967.0,0.18020001,0.006,yahoo,2026-12-17
-JBSS,"John B. Sanfilippo & Son, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,9096055.0,8956271.0,0.0934,-0.035,yahoo,2026-12-17
+JBL,Jabil Inc.,Technology,Electronic Components,United States,EQUITY,102641755.0,101212307.0,0.039,0.511,yahoo,2026-12-31
+JBLU,JetBlue Airways Corporation,Industrials,Airlines,United States,EQUITY,377351854.0,337801606.0,0.3196,0.211,yahoo,2026-12-31
+JBS,JBS N.V.,Consumer Defensive,Packaged Foods,Netherlands,EQUITY,776068594.0,296679967.0,0.1442,0.006,yahoo,2026-12-31
+JBSS,"John B. Sanfilippo & Son, Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,9096055.0,8956271.0,0.096599996,-0.035,yahoo,2026-12-31
 JBT,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JBTM,JBT Marel Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,51077880.0,50551267.0,0.0991,-0.007,yahoo,2026-12-17
-JCAP,"Jefferson Capital, Inc.",Financial Services,Credit Services,United States,EQUITY,56462853.0,22246686.0,0.0499,0.186,yahoo,2026-12-17
-JCE,Nuveen Core Equity Alpha Fund,Financial Services,Asset Management,United States,EQUITY,17002678.0,17002678.0,0.0023,,yahoo,2026-12-17
-JCI,Johnson Controls International plc,Industrials,Building Products & Equipment,Ireland,EQUITY,600199736.0,598213075.0,0.0227,0.104,yahoo,2026-12-17
-JCSE,JE Cleantech Holdings Limited,Industrials,Specialty Industrial Machinery,Singapore,EQUITY,2159732.0,1387301.0,0.0015,2.205,yahoo,2026-12-17
-JCTC,Jewett-Cameron Trading Company Ltd.,Basic Materials,Lumber & Wood Production,United States,EQUITY,3520113.0,2656840.0,0.0109,-0.26,yahoo,2026-12-17
-JD,"JD.com, Inc.",Consumer Cyclical,Internet Retail,China,EQUITY,1350500000.0,1196898581.0,0.0168,0.035,yahoo,2026-12-17
-JDZG,JIADE Limited,Consumer Defensive,Education & Training Services,China,EQUITY,590199.0,263750.0,0.0174,-0.118,yahoo,2026-12-17
-JEF,Jefferies Financial Group Inc.,Financial Services,Capital Markets,United States,EQUITY,189090556.0,138982284.0,0.0417,0.085,yahoo,2026-12-17
-JELD,"JELD-WEN Holding, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,86774941.0,80279837.0,0.14840001,-0.014,yahoo,2026-12-17
-JEM,707 Cayman Holdings Limited,Consumer Cyclical,Apparel Retail,Hong Kong,EQUITY,10729816.0,136064.0,0.0013,-0.225,yahoo,2026-12-17
-JENA,Jena Acquisition Corporation II,Financial Services,Shell Companies,United States,EQUITY,23225000.0,21300102.0,0.00059999997,,yahoo,2026-12-17
+JBTM,JBT Marel Corporation,Industrials,Specialty Industrial Machinery,United States,EQUITY,51077880.0,50567101.0,0.103,-0.007,yahoo,2026-12-31
+JCAP,"Jefferson Capital, Inc.",Financial Services,Credit Services,United States,EQUITY,56462853.0,22246686.0,0.0465,0.186,yahoo,2026-12-31
+JCE,Nuveen Core Equity Alpha Fund,Financial Services,Asset Management,United States,EQUITY,17002678.0,17002678.0,0.0029,,yahoo,2026-12-31
+JCI,Johnson Controls International plc,Industrials,Building Products & Equipment,Ireland,EQUITY,600199736.0,598249087.0,0.0191,0.104,yahoo,2026-12-31
+JCSE,JE Cleantech Holdings Limited,Industrials,Specialty Industrial Machinery,Singapore,EQUITY,2159732.0,1387301.0,0.0013,2.205,yahoo,2026-12-31
+JCTC,Jewett-Cameron Trading Company Ltd.,Basic Materials,Lumber & Wood Production,United States,EQUITY,3520113.0,2646773.0,0.0049,-0.26,yahoo,2026-12-31
+JD,"JD.com, Inc.",Consumer Cyclical,Internet Retail,China,EQUITY,1350500000.0,1196898581.0,0.020299999,0.035,yahoo,2026-12-31
+JDZG,JIADE Limited,Consumer Defensive,Education & Training Services,China,EQUITY,590199.0,263750.0,0.0432,-0.118,yahoo,2026-12-31
+JEF,Jefferies Financial Group Inc.,Financial Services,Capital Markets,United States,EQUITY,189090556.0,135364987.0,0.0448,0.085,yahoo,2026-12-31
+JELD,"JELD-WEN Holding, Inc.",Industrials,Building Products & Equipment,United States,EQUITY,86774941.0,80312811.0,0.1498,-0.014,yahoo,2026-12-31
+JEM,707 Cayman Holdings Limited,Consumer Cyclical,Apparel Retail,Hong Kong,EQUITY,536491.0,136064.0,0.0689,-0.225,yahoo,2026-12-31
+JENA,Jena Acquisition Corporation II,Financial Services,Shell Companies,United States,EQUITY,23225000.0,21300102.0,0.00059999997,,yahoo,2026-12-31
 JEQ,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JF,J and Friends Holdings Limited,Financial Services,Credit Services,Hong Kong,EQUITY,17127596.0,10556776.0,0.001,,yahoo,2026-12-17
+JF,J and Friends Holdings Limited,Financial Services,Credit Services,Hong Kong,EQUITY,17028056.0,10457344.0,0.0001,0.126,yahoo,2026-12-31
 JFB,,Real Estate,Real Estate - Development,,,20230403.0,20230403.0,0.2376,1.462,fred_seed,2000-01-01
 JFBR,,n/a,n/a,,,653078.0,653078.0,,,fred_seed,2000-01-01
 JFBRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JFIN,Jiayin Group Inc.,Financial Services,Credit Services,China,EQUITY,25329546.0,16974868.0,0.0095999995,-0.744,yahoo,2026-12-17
-JFR,Nuveen Floating Rate Income Fund,Financial Services,Asset Management,United States,EQUITY,160967425.0,160967425.0,0.00090000004,-0.061,yahoo,2026-12-17
-JFU,9F Inc.,Technology,Information Technology Services,China,EQUITY,8715213.0,4622564.0,0.001,-0.483,yahoo,2026-12-17
-JG,Aurora Mobile Limited,Technology,Software - Application,China,EQUITY,4458754.0,2512251.0,0.0025,0.172,yahoo,2026-12-17
-JGH,Nuveen Global Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,28125837.0,28125837.0,0.0032,,yahoo,2026-12-17
+JFIN,Jiayin Group Inc.,Financial Services,Credit Services,China,EQUITY,25329546.0,16974868.0,0.0112,-0.744,yahoo,2026-12-31
+JFR,Nuveen Floating Rate Income Fund,Financial Services,Asset Management,United States,EQUITY,160967425.0,160967425.0,0.00090000004,-0.061,yahoo,2026-12-31
+JFU,9F Inc.,Technology,Information Technology Services,China,EQUITY,8715213.0,4622564.0,0.00090000004,-0.483,yahoo,2026-12-31
+JG,Aurora Mobile Limited,Technology,Software - Application,China,EQUITY,4458754.0,2517261.0,0.0032,0.172,yahoo,2026-12-31
+JGH,Nuveen Global Credit Income Fund,Financial Services,Asset Management,United States,EQUITY,28125837.0,28125837.0,0.0028,,yahoo,2026-12-31
 JHG,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JHI,John Hancock Investors Trust,Financial Services,Asset Management,United States,EQUITY,8744547.0,8744547.0,0.0043,0.022,yahoo,2026-12-17
-JHS,John Hancock Income Securities Trust,Financial Services,Asset Management,United States,EQUITY,11646585.0,11646585.0,,-0.013,yahoo,2026-12-17
-JHX,James Hardie Industries plc,Basic Materials,Building Materials,Ireland,EQUITY,581654349.0,578158606.0,0.049200002,0.237,yahoo,2026-12-17
-JILL,"J.Jill, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,14721604.0,5451557.0,0.107700005,0.003,yahoo,2026-12-17
-JJSF,J&J Snack Foods Corp.,Consumer Defensive,Packaged Foods,United States,EQUITY,18650946.0,14691164.0,0.0952,-0.01,yahoo,2026-12-17
-JKHY,"Jack Henry & Associates, Inc.",Technology,Information Technology Services,United States,EQUITY,69618713.0,69259480.0,0.0514,0.088,yahoo,2026-12-17
-JKS,Jinko Holdings Limited,Technology,Solar,China,EQUITY,52370188.0,31231329.0,0.0842,-0.157,yahoo,2026-12-17
-JL,J-Long Group Limited,Consumer Cyclical,Apparel Manufacturing,Hong Kong,EQUITY,1451701.0,3560701.0,0.0044,-0.026,yahoo,2026-12-17
-JLHL,Julong Holding Limited,Industrials,Building Products & Equipment,China,EQUITY,14448632.0,3902793.0,0.009,0.216,yahoo,2026-12-17
-JLL,Jones Lang LaSalle Incorporated,Real Estate,Real Estate Services,United States,EQUITY,45679322.0,45066305.0,0.0269,0.118,yahoo,2026-12-17
-JLS,Nuveen Mortgage and Income Fund,Financial Services,Asset Management,United States,EQUITY,5476626.0,5476627.0,0.0062,,yahoo,2026-12-17
+JHI,John Hancock Investors Trust,Financial Services,Asset Management,United States,EQUITY,8744547.0,8744547.0,0.0023999999,-0.004,yahoo,2026-12-31
+JHS,John Hancock Income Securities Trust,Financial Services,Asset Management,United States,EQUITY,11646585.0,11646585.0,,-0.001,yahoo,2026-12-31
+JHX,James Hardie Industries plc,Basic Materials,Building Materials,Ireland,EQUITY,581654349.0,579013638.0,0.0427,0.237,yahoo,2026-12-31
+JILL,"J.Jill, Inc.",Consumer Cyclical,Apparel Retail,United States,EQUITY,14721604.0,5576838.0,0.1262,0.003,yahoo,2026-12-31
+JJSF,J&J Snack Foods Corp.,Consumer Defensive,Packaged Foods,United States,EQUITY,18650946.0,14691164.0,0.1129,-0.01,yahoo,2026-12-31
+JKHY,"Jack Henry & Associates, Inc.",Technology,Information Technology Services,United States,EQUITY,69618713.0,69258784.0,0.0836,0.088,yahoo,2026-12-31
+JKS,Jinko Holdings Limited,Technology,Solar,China,EQUITY,52370188.0,31231329.0,0.0684,-0.157,yahoo,2026-12-31
+JL,J-Long Group Limited,Consumer Cyclical,Apparel Manufacturing,Hong Kong,EQUITY,1451701.0,3560701.0,0.0027,-0.026,yahoo,2026-12-31
+JLHL,Julong Holding Limited,Industrials,Building Products & Equipment,China,EQUITY,14448632.0,3902793.0,0.0257,0.216,yahoo,2026-12-31
+JLL,Jones Lang LaSalle Incorporated,Real Estate,Real Estate Services,United States,EQUITY,45679322.0,45065849.0,0.0305,0.118,yahoo,2026-12-31
+JLS,Nuveen Mortgage and Income Fund,Financial Services,Asset Management,United States,EQUITY,5476626.0,5476627.0,0.0063,,yahoo,2026-12-31
 JMG,,n/a,n/a,,,20312500.0,20312500.0,,,fred_seed,2000-01-01
-JMIA,Jumia Technologies AG,Consumer Cyclical,Internet Retail,Germany,EQUITY,133625841.0,104260818.0,0.0525,0.331,yahoo,2026-12-17
-JMKE,Jersey Mike's Subs Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,233405414.0,45985535.0,0.066700004,0.1,yahoo,2026-12-17
-JMM,Nuveen Multi-Market Income Fund,Financial Services,Asset Management,United States,EQUITY,9462350.0,9462350.0,0.0033000002,-0.01,yahoo,2026-12-17
-JMSB,"John Marshall Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,14111934.0,12254671.0,0.039,0.156,yahoo,2026-12-17
-JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,United States,EQUITY,2407310266.0,2403554862.0,0.0107,0.059,yahoo,2026-12-17
+JMIA,Jumia Technologies AG,Consumer Cyclical,Internet Retail,Germany,EQUITY,133625841.0,103980541.0,0.0655,0.331,yahoo,2026-12-31
+JMKE,Jersey Mike's Subs Inc.,Consumer Cyclical,Restaurants,United States,EQUITY,233405414.0,45985535.0,0.0675,0.1,yahoo,2026-12-31
+JMM,Nuveen Multi-Market Income Fund,Financial Services,Asset Management,United States,EQUITY,9462350.0,9462350.0,0.0011999999,-0.01,yahoo,2026-12-31
+JMSB,"John Marshall Bancorp, Inc.",Financial Services,Banks - Regional,United States,EQUITY,14111934.0,12221806.0,0.0419,0.156,yahoo,2026-12-31
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,United States,EQUITY,2407310266.0,2403578935.0,0.0089,0.059,yahoo,2026-12-31
 JNPR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JNVR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JOB,GEE Group Inc.,Industrials,Staffing & Employment Services,United States,EQUITY,3662356.0,2763733.0,0.0057,-0.153,yahoo,2026-12-17
-JOBY,"Joby Aviation, Inc.",Industrials,Airports & Air Services,United States,EQUITY,1016642259.0,697182762.0,0.1982,1.44,yahoo,2026-12-17
-JOE,The St. Joe Company,Real Estate,Real Estate - Diversified,United States,EQUITY,56524851.0,54396690.0,0.0388,-0.03,yahoo,2026-12-17
-JOF,"Japan Smaller Capitalization Fund, Inc.",Financial Services,Asset Management,Japan,EQUITY,25500504.0,25500504.0,,,yahoo,2026-12-17
-JONE,Jones Ventures INTL Acquisition1 Corp,Financial Services,Shell Companies,United States,EQUITY,21040500.0,17552490.0,0.0,,yahoo,2026-12-17
+JOB,GEE Group Inc.,Industrials,Staffing & Employment Services,United States,EQUITY,3672913.0,2566517.0,0.0047999998,-0.153,yahoo,2026-12-31
+JOBY,"Joby Aviation, Inc.",Industrials,Airports & Air Services,United States,EQUITY,1016642259.0,697182762.0,0.1919,1.44,yahoo,2026-12-31
+JOE,The St. Joe Company,Real Estate,Real Estate - Diversified,United States,EQUITY,56524851.0,54396690.0,0.0404,-0.03,yahoo,2026-12-31
+JOF,"Japan Smaller Capitalization Fund, Inc.",Financial Services,Asset Management,Japan,EQUITY,25500504.0,25500504.0,,,yahoo,2026-12-31
+JONE,Jones Ventures INTL Acquisition1 Corp,Financial Services,Shell Companies,United States,EQUITY,21040500.0,17552490.0,0.0,,yahoo,2026-12-31
 JONER,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JONEU,,Financial Services,Shell Companies,,,,,220.64,,fred_seed,2000-01-01
-JOUT,Johnson Outdoors Inc.,Consumer Cyclical,Leisure,United States,EQUITY,9250313.0,5907778.0,0.1287,-0.235,yahoo,2026-12-17
-JOYY,JOYY Inc.,Communication Services,Internet Content & Information,Singapore,EQUITY,31275411.0,23432490.0,0.066199996,0.156,yahoo,2026-12-17
+JOUT,Johnson Outdoors Inc.,Consumer Cyclical,Leisure,United States,EQUITY,9250313.0,5907778.0,0.1457,-0.235,yahoo,2026-12-31
+JOYY,JOYY Inc.,Communication Services,Internet Content & Information,Singapore,EQUITY,31275411.0,23432490.0,0.075500004,0.156,yahoo,2026-12-31
 JPC,,Financial Services,Asset Management,,,375880496.0,375880496.0,0.0057,,fred_seed,2000-01-01
 JPI,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JPM,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,United States,EQUITY,2655609509.0,2641508223.0,0.0098,0.102,yahoo,2026-12-17
-JQC,Nuveen Credit Strategies Income Fund,Financial Services,Asset Management,United States,EQUITY,147816679.0,147816679.0,0.0015,-0.066,yahoo,2026-12-17
-JRI,Nuveen Real Asset Income and Growth Fund,Financial Services,Asset Management,United States,EQUITY,36198277.0,36198277.0,0.0005,,yahoo,2026-12-17
-JRS,Nuveen Real Estate Income Fund,Financial Services,Asset Management,United States,EQUITY,28892471.0,28892471.0,0.00059999997,-0.064,yahoo,2026-12-17
-JRSH,"Jerash Holdings (US), Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,12699940.0,6348700.0,0.0034999999,0.198,yahoo,2026-12-17
-JRVR,"James River Group Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,46249038.0,40616368.0,0.0715,-0.145,yahoo,2026-12-17
+JPM,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,United States,EQUITY,2655609509.0,2642251793.0,0.01,0.102,yahoo,2026-12-31
+JQC,Nuveen Credit Strategies Income Fund,Financial Services,Asset Management,United States,EQUITY,147816679.0,147816679.0,0.0031,-0.066,yahoo,2026-12-31
+JRI,Nuveen Real Asset Income and Growth Fund,Financial Services,Asset Management,United States,EQUITY,36198277.0,36198277.0,0.0021,,yahoo,2026-12-31
+JRS,Nuveen Real Estate Income Fund,Financial Services,Asset Management,United States,EQUITY,28892471.0,28892471.0,0.0011999999,-0.064,yahoo,2026-12-31
+JRSH,"Jerash Holdings (US), Inc.",Consumer Cyclical,Apparel Manufacturing,United States,EQUITY,12699940.0,6348700.0,0.0046,0.198,yahoo,2026-12-31
+JRVR,"James River Group Holdings, Inc.",Financial Services,Insurance - Specialty,United States,EQUITY,46249038.0,40616368.0,0.0747,-0.145,yahoo,2026-12-31
 JSM,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JSPR,"Jasper Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,1109133.0,1109133.0,0.2448,,yahoo,2026-12-17
+JSPR,"Jasper Therapeutics, Inc.",Healthcare,Biotechnology,United States,EQUITY,1109133.0,1109133.0,0.2543,,yahoo,2026-12-31
 JSPRW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JTAI,Jet.AI Inc.,Technology,Software - Application,United States,EQUITY,3581713.0,3485795.0,0.052699998,0.236,yahoo,2026-12-17
-JTTT,JATT III Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,8859000.0,8859000.0,0.0002,,yahoo,2026-12-17
+JTAI,Jet.AI Inc.,Technology,Software - Application,United States,EQUITY,3581713.0,3485795.0,0.0933,0.236,yahoo,2026-12-31
+JTTT,JATT III Acquisition Corp,Financial Services,Shell Companies,United States,EQUITY,8859000.0,8859000.0,0.0002,,yahoo,2026-12-31
 JUNE,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JUNS,"Jupiter Neurosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,1318521.0,965803.0,0.0425,,yahoo,2026-12-17
-JVA,"Coffee Holding Co., Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,5708599.0,4566651.0,0.0050999997,-0.093,yahoo,2026-12-17
+JUNS,"Jupiter Neurosciences, Inc.",Healthcare,Biotechnology,United States,EQUITY,1580901.0,965803.0,0.1182,,yahoo,2026-12-31
+JVA,"Coffee Holding Co., Inc.",Consumer Defensive,Packaged Foods,United States,EQUITY,5708599.0,4566651.0,0.0042,-0.093,yahoo,2026-12-31
 JVSA,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 JVSAU,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JWEL,Jowell Global Ltd.,Consumer Cyclical,Internet Retail,China,EQUITY,2376131.0,2034824.0,0.0042,-0.172,yahoo,2026-12-17
+JWEL,Jowell Global Ltd.,Consumer Cyclical,Internet Retail,China,EQUITY,2376131.0,2034824.0,0.0058,-0.172,yahoo,2026-12-31
 JWN,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-JXG,JX Luxventure Group Inc.,Consumer Cyclical,Apparel Manufacturing,China,EQUITY,21829877.0,11508552.0,0.00029999999,1.72,yahoo,2026-12-17
-JXN,Jackson Financial Inc.,Financial Services,Insurance - Life,United States,EQUITY,66059174.0,60396582.0,0.0511,0.086,yahoo,2026-12-17
-JYD,Jayud Global Logistics Limited,Industrials,Integrated Freight & Logistics,China,EQUITY,8350708.0,7958725.0,0.0061000003,0.5,yahoo,2026-12-17
-JYNT,The Joint Corp.,Healthcare,Medical Care Facilities,United States,EQUITY,13689211.0,5765150.0,0.090299994,0.013,yahoo,2026-12-17
-JZ,Jianzhi Education Technology Group Company Limited,Technology,Information Technology Services,China,EQUITY,2377874.0,1427437.0,0.0335,0.398,yahoo,2026-12-17
-JZXN,"Jiuzi Holdings, Inc.",Consumer Cyclical,Auto & Truck Dealerships,China,EQUITY,51512759.0,462184.0,0.0046,6.304,yahoo,2026-12-17
+JXG,JX Luxventure Group Inc.,Consumer Cyclical,Apparel Manufacturing,China,EQUITY,21829877.0,11508552.0,0.0002,1.72,yahoo,2026-12-31
+JXN,Jackson Financial Inc.,Financial Services,Insurance - Life,United States,EQUITY,66059174.0,60401206.0,0.0467,0.086,yahoo,2026-12-31
+JYD,Jayud Global Logistics Limited,Industrials,Integrated Freight & Logistics,China,EQUITY,8350708.0,7958725.0,0.0726,0.5,yahoo,2026-12-31
+JYNT,The Joint Corp.,Healthcare,Medical Care Facilities,United States,EQUITY,13689211.0,5765150.0,0.0962,0.013,yahoo,2026-12-31
+JZ,Jianzhi Education Technology Group Company Limited,Technology,Information Technology Services,China,EQUITY,2377874.0,1427437.0,0.118599996,0.398,yahoo,2026-12-31
+JZXN,"Jiuzi Holdings, Inc.",Consumer Cyclical,Auto & Truck Dealerships,China,EQUITY,51512759.0,462184.0,0.0042,6.304,yahoo,2026-12-31
 K,,n/a,n/a,,,347932629.0,347932629.0,,,fred_seed,2000-01-01
-KAI,Kadant Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,11809757.0,11668276.0,0.106300004,0.153,yahoo,2026-12-17
-KALA,"KALA BIO, Inc.",Healthcare,Biotechnology,United States,EQUITY,644660.0,642713.0,0.030299999,,yahoo,2026-12-17
-KALU,Kaiser Aluminum Corporation,Basic Materials,Aluminum,United States,EQUITY,16349886.0,16000150.0,0.0637,0.44,yahoo,2026-12-17
+KAI,Kadant Inc.,Industrials,Specialty Industrial Machinery,United States,EQUITY,11809757.0,11668276.0,0.1009,0.153,yahoo,2026-12-31
+KALA,"KALA BIO, Inc.",Healthcare,Biotechnology,United States,EQUITY,644660.0,642713.0,0.082600005,,yahoo,2026-12-31
+KALU,Kaiser Aluminum Corporation,Basic Materials,Aluminum,United States,EQUITY,16349886.0,16000150.0,0.0598,0.44,yahoo,2026-12-31
 KALV,,Healthcare,Biotechnology,,,53240888.0,53240888.0,0.1437,,fred_seed,2000-01-01
-KAPA,"Kairos Pharma, Ltd.",Healthcare,Biotechnology,United States,EQUITY,5604961.0,2632890.0,0.023599999,,yahoo,2026-12-17
+KAPA,"Kairos Pharma, Ltd.",Healthcare,Biotechnology,United States,EQUITY,560496.0,263285.0,0.1424,,yahoo,2026-12-31
 KAR,,n/a,n/a,,,106303638.0,106303638.0,,,fred_seed,2000-01-01
-KARD,"Kardigan, Inc.",Healthcare,Biotechnology,United States,EQUITY,93597398.0,51852023.0,0.0785,,yahoo,2026-12-17
-KARO,Karooooo Ltd.,Technology,Software - Application,Singapore,EQUITY,30893300.0,10946423.0,0.0146,0.22,yahoo,2026-12-17
+KARD,"Kardigan, Inc.",Healthcare,Biotechnology,United States,EQUITY,93597398.0,51852023.0,0.0789,,yahoo,2026-12-31
+KARO,Karooooo Ltd.,Technology,Software - Application,Singapore,EQUITY,30893300.0,10946423.0,0.0138,0.22,yahoo,2026-12-31
 KAVL,,Consumer Defensive,Tobacco,,,19535402.0,19535402.0,0.1074,-0.612,fred_seed,2000-01-01
 KAZR,,Industrials,Engineering & Construction,,,17942094.0,17942094.0,0.0622,0.121,fred_seed,2000-01-01
-KB,KB Financial Group Inc.,Financial Services,Banks - Regional,South Korea,EQUITY,347146111.0,1358508031.0,0.0013,0.022,yahoo,2026-12-17
-KBDC,"Kayne Anderson BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,65804559.0,65804559.0,0.0053,,yahoo,2026-12-17
-KBH,KB Home,Consumer Cyclical,Residential Construction,United States,EQUITY,60762736.0,57908710.0,0.22629999,-0.2,yahoo,2026-12-17
-KBON,Karbon Capital Partners Corp.,Financial Services,Shell Companies,United States,EQUITY,35390000.0,29167420.0,0.0,,yahoo,2026-12-17
+KB,KB Financial Group Inc.,Financial Services,Banks - Regional,South Korea,EQUITY,347146111.0,1358508031.0,0.0013,0.022,yahoo,2026-12-31
+KBDC,"Kayne Anderson BDC, Inc.",Financial Services,Asset Management,United States,EQUITY,65804559.0,65804559.0,0.0039,,yahoo,2026-12-31
+KBH,KB Home,Consumer Cyclical,Residential Construction,United States,EQUITY,60762736.0,57245851.0,0.2018,-0.09,yahoo,2026-12-31
+KBON,Karbon Capital Partners Corp.,Financial Services,Shell Companies,United States,EQUITY,35390000.0,29167420.0,0.0,,yahoo,2026-12-31
 KBONU,,Financial Services,Shell Companies,,,,,0.06,,fred_seed,2000-01-01
 KBONW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KBR,"KBR, Inc.",Industrials,Engineering & Construction,United States,EQUITY,126108987.0,124483442.0,0.0871,0.05,yahoo,2026-12-17
-KBSX,FST Corp.,Consumer Cyclical,Leisure,Taiwan,EQUITY,45146583.0,26116223.0,0.008,0.02,yahoo,2026-12-17
-KC,Kingsoft Cloud Holdings Limited,Technology,Software - Application,China,EQUITY,307457002.0,171450828.0,0.0618,0.404,yahoo,2026-12-17
-KCHV,Kochav Defense Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,13128517.0,21249855.0,0.0002,,yahoo,2026-12-17
+KBR,"KBR, Inc.",Industrials,Engineering & Construction,United States,EQUITY,126108987.0,124483442.0,0.0917,0.05,yahoo,2026-12-31
+KBSX,FST Corp.,Consumer Cyclical,Leisure,Taiwan,EQUITY,45146583.0,26116223.0,0.0076,0.02,yahoo,2026-12-31
+KC,Kingsoft Cloud Holdings Limited,Technology,Software - Application,China,EQUITY,307457002.0,171450828.0,0.0647,0.404,yahoo,2026-12-31
+KCHV,Kochav Defense Acquisition Corp.,Financial Services,Shell Companies,United States,EQUITY,13128517.0,21249855.0,0.0002,,yahoo,2026-12-31
 KCHVR,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KCHVU,,Financial Services,Shell Companies,,,,,0.61,,fred_seed,2000-01-01
-KD,"Kyndryl Holdings, Inc.",Technology,Information Technology Services,United States,EQUITY,217828178.0,200794014.0,0.0998,-0.019,yahoo,2026-12-17
-KDK,"Kodiak AI, Inc.",Technology,Software - Infrastructure,United States,EQUITY,206977661.0,135340082.0,0.1082,2.856,yahoo,2026-12-17
+KD,"Kyndryl Holdings, Inc.",Technology,Information Technology Services,United States,EQUITY,217828178.0,200794014.0,0.1062,-0.019,yahoo,2026-12-31
+KDK,"Kodiak AI, Inc.",Technology,Software - Infrastructure,United States,EQUITY,206977661.0,135325796.0,0.16399999,2.856,yahoo,2026-12-31
 KDKRW,,n/a,n/a,,,,,,2.856,fred_seed,2000-01-01
 KDLY,,n/a,n/a,,,,,,,fred_seed,2000-01-01
 KDLYW,,n/a,n/a,,,,,,,fred_seed,2000-01-01
-KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,1427615017.0,1354932958.0,0.0479,0.706,yahoo,2026-12-17
-KE,"Kimball Electronics, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,23976241.0,23364367.0,0.0644,0.069,yahoo,2026-12-17
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,United States,EQUITY,1427615017.0,1354919349.0,0.0493,0.706,yahoo,2026-12-31
+KE,"Kimball Electronics, Inc.",Industrials,Electrical Equipment & Parts,United States,EQUITY,23976241.0,23364367.0,0.0615,0.069,yahoo,2026-12-31
 KEEL,Keel Infrastructure Corp.,Technology,Information Technology Services,United States,EQUITY,617883881.0,590116179.0,0.1849,-0.594,yahoo,2026-12-17
 KELYA,"Kelly Services, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,31545145.0,29673193.0,0.045700002,-0.008,yahoo,2026-12-17
 KELYB,"Kelly Services, Inc.",Industrials,Staffing & Employment Services,United States,EQUITY,3296041.0,29673193.0,0.0050999997,-0.008,yahoo,2026-12-17

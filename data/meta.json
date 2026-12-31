@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-31T13:10:49Z",
+  "generated_utc": "2026-12-31T21:56:31Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
     "^NYA": {
-      "date": "2026-12-30",
-      "close": 23518.8008,
-      "volume": 4120980000,
-      "vol_status": "ok"
+      "date": "2026-12-31",
+      "close": 23345.3984,
+      "volume": 0,
+      "vol_status": "missing"
     },
     "^GSPC": {
-      "date": "2026-12-30",
-      "close": 7331.4399,
-      "volume": 4120980000,
-      "vol_status": "ok"
+      "date": "2026-12-31",
+      "close": 7265.6099,
+      "volume": 2139651000,
+      "vol_status": "low_check"
     },
     "^IXIC": {
-      "date": "2026-12-30",
-      "close": 24729.8203,
-      "volume": 7900280000,
+      "date": "2026-12-31",
+      "close": 24493.168,
+      "volume": 5837190000,
       "vol_status": "ok"
     },
     "SPY": {
-      "date": "2026-12-30",
-      "close": 729.61,
-      "volume": 50372100,
+      "date": "2026-12-31",
+      "close": 723.41,
+      "volume": 58792756,
       "vol_status": "ok"
     },
     "QQQ": {
-      "date": "2026-12-30",
-      "close": 669.63,
-      "volume": 29927100,
+      "date": "2026-12-31",
+      "close": 662.52,
+      "volume": 33571081,
       "vol_status": "ok"
     },
     "^VIX": {
-      "date": "2026-12-30",
-      "close": 16.82,
+      "date": "2026-12-31",
+      "close": 17.69,
       "volume": 0,
       "vol_status": "n/a"
     },
     "^RUT": {
-      "date": "2026-12-30",
-      "close": 2645.1799,
-      "volume": 4120980000,
+      "date": "2026-12-31",
+      "close": 2621.4421,
+      "volume": 0,
       "vol_status": "unreliable"
     }
   },
@@ -58,25 +58,25 @@
   },
   "distribution_days": {
     "S&P 500": {
-      "last_date": "2026-12-30",
-      "today": "DD",
-      "pct_change": -0.838,
-      "vol_symbol": "^NYA",
-      "vol_status": "final",
-      "vol_vs_prev_pct": 2.65,
+      "last_date": "2026-12-31",
+      "today": "pending",
+      "pct_change": -0.898,
+      "vol_symbol": "^GSPC",
+      "vol_status": "provisional",
+      "vol_vs_prev_pct": -48.08,
       "dd_last25_raw": 6,
-      "pending_last25": 0,
+      "pending_last25": 1,
       "note": "raw count: no 5% rally expiry applied"
     },
     "Nasdaq Composite": {
-      "last_date": "2026-12-30",
-      "today": "DD",
-      "pct_change": -0.828,
+      "last_date": "2026-12-31",
+      "today": "pending",
+      "pct_change": -0.957,
       "vol_symbol": "^IXIC",
-      "vol_status": "final",
-      "vol_vs_prev_pct": 6.22,
+      "vol_status": "provisional",
+      "vol_vs_prev_pct": -26.11,
       "dd_last25_raw": 6,
-      "pending_last25": 0,
+      "pending_last25": 1,
       "note": "raw count: no 5% rally expiry applied"
     }
   },
@@ -85,23 +85,22 @@
     "refreshed_this_run": 198,
     "never_refreshed_from_yahoo": 2711
   },
-  "session_date": "2026-12-30",
-  "universe": 5856,
-  "fetched": 5842,
+  "session_date": "2026-12-31",
+  "universe": 5857,
+  "fetched": 5843,
   "fetch_failed": 2,
-  "priced_on_session": 5841,
-  "coverage_pct": 99.7,
-  "rs_rows": 5666,
-  "rs_rows_on_session": 5666,
+  "priced_on_session": 5695,
+  "coverage_pct": 97.2,
+  "rs_rows": 5663,
+  "rs_rows_on_session": 5533,
   "groups": {
-    "ranked_industries": 91,
+    "ranked_industries": 90,
     "baskets": 7,
     "flags": {
       "AI data centers and neoclouds": "BREAKING DOWN",
-      "Cybersecurity": "RIPPING",
       "Memory and storage": "BREAKING DOWN",
       "Optics": "BREAKING DOWN",
-      "Power and grid for AI": "BREAKING DOWN",
+      "Power and grid for AI": "BREAKING DOWN; FADING",
       "Semiconductor equipment": "BREAKING DOWN",
       "Oil & Gas Refining & Marketing": "BREAKING DOWN",
       "Healthcare Plans": "BREAKING DOWN"
@@ -112,5 +111,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG, VRNS"
   ],
   "status": "ok",
-  "runtime_s": 607
+  "runtime_s": 621
 }
