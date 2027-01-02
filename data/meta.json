@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T22:54:48Z",
+  "generated_utc": "2027-01-02T13:00:36Z",
   "source": "Yahoo Finance chart endpoint (free); symbols from Nasdaq Trader",
   "rs_method": "Fred6725/skyte: 0.4*3m + 0.2*6m + 0.2*9m + 0.2*12m vs SPY, percentile = qcut 100 (0 to 99)",
   "index_volume": {
@@ -111,5 +111,5 @@
     "basket tickers not in the RS file (delisted, renamed or no data): CYBR, PSTG, VRNS"
   ],
   "status": "ok",
-  "runtime_s": 654
+  "runtime_s": 627
 }
